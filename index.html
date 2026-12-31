@@ -1,0 +1,1671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="no-referrer">
+<title>The Constitution of India · Interactive Book &amp; 71-Unit Index · భారత రాజ్యాంగం</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-desk-1: #1a0f0c;
+  --bg-desk-2: #0e0705;
+  --leather-1: #6b111d;
+  --leather-2: #4a0a13;
+  --leather-3: #2e050b;
+  --gold-1: #f7df94;
+  --gold-2: #d4a644;
+  --gold-3: #9e7322;
+  --paper-1: #fbf5e6;
+  --paper-2: #f3e7cc;
+  --paper-3: #e4d3ae;
+  --ink: #241610;
+  --ink-muted: #5e4434;
+  --accent-red: #8c1c28;
+  --done-green: #1f6f4a;
+  --f-serif: 'Cinzel', Georgia, serif;
+  --f-book: 'Cormorant Garamond', Georgia, serif;
+  --f-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --f-te: 'Noto Sans Telugu', sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  min-height: 100%;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 30%, rgba(130, 62, 34, 0.28), transparent 70%),
+    radial-gradient(circle at 50% 100%, rgba(212, 166, 68, 0.08), transparent 60%),
+    linear-gradient(160deg, var(--bg-desk-1) 0%, var(--bg-desk-2) 100%);
+  color: #f6ead4;
+  font-family: var(--f-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Language visibility */
+body[data-lang="en"] .te { display: none !important; }
+body[data-lang="te"] .en { display: none !important; }
+body[data-lang="both"] .brand-txt strong .te::before { content: " · "; color: rgba(247, 223, 148, 0.55); }
+body[data-lang="both"] .tbtn .te,
+body[data-lang="both"] .nav-btn .te,
+body[data-lang="both"] .brand-sub .te { display: none; }
+body[data-lang="both"] .hint-line .te { display: block; margin-top: 2px; font-family: var(--f-te); opacity: 0.85; }
+body[data-lang="both"] .page-badge .te,
+body[data-lang="both"] .page-header-title span.k .te,
+body[data-lang="both"] .page-footer .te { display: none; }
+body[data-lang="both"] .cover-kicker .te::before { content: " · "; color: rgba(247, 223, 148, 0.5); }
+body[data-lang="both"] .cover-sub .te { display: block; margin-top: 4px; font-style: normal; font-family: var(--f-te); font-size: 0.8rem; opacity: 0.9; }
+body[data-lang="both"] .page-header-title h2 .te { display: block; font-family: var(--f-te); font-size: 0.78rem; font-weight: 600; color: var(--ink-muted); margin-top: 1px; }
+body[data-lang="te"] .page-header-title h2 .te { font-family: var(--f-te); font-size: 0.94rem; font-weight: 700; color: var(--ink); }
+body[data-lang="te"] .ch-te { font-size: 0.82rem; font-weight: 600; color: var(--ink); }
+body[data-lang="te"] .modal-te { font-size: 1.08rem; font-weight: 700; color: var(--gold-1); margin-top: 0; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.ch-item.highlight { box-shadow: 0 0 0 2.5px var(--gold-2), 0 6px 18px rgba(140, 28, 40, 0.25); background: #fff9e8; }
+
+/* Subtle ornate desk watermark behind the book */
+.desk-bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+.desk-bg svg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(92vw, 760px);
+  height: auto;
+  transform: translate(-50%, -50%);
+  opacity: 0.045;
+}
+
+/* Top Bar */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 16px;
+  background: rgba(20, 10, 8, 0.88);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(212, 166, 68, 0.24);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.brand-seal {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, var(--gold-1), var(--gold-3));
+  display: grid;
+  place-items: center;
+  color: var(--leather-3);
+  font-family: var(--f-serif);
+  font-weight: 800;
+  font-size: 13px;
+  flex-shrink: 0;
+  box-shadow: 0 2px 10px rgba(212, 166, 68, 0.3);
+}
+.brand-txt {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.18;
+}
+.brand-txt strong {
+  font-family: var(--f-serif);
+  font-size: 0.88rem;
+  letter-spacing: 0.06em;
+  color: var(--gold-1);
+}
+.brand-txt strong .te { font-family: var(--f-te); letter-spacing: 0; }
+.brand-sub {
+  font-size: 0.72rem;
+  color: rgba(246, 234, 212, 0.72);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.progress-pill {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #f7df94;
+  background: rgba(212, 166, 68, 0.16);
+  border: 1px solid rgba(212, 166, 68, 0.32);
+  padding: 1px 7px;
+  border-radius: 999px;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.search-wrap {
+  position: relative;
+}
+.search-input {
+  width: 196px;
+  max-width: 46vw;
+  padding: 6px 10px 6px 30px;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 166, 68, 0.35);
+  background: rgba(255, 248, 232, 0.08);
+  color: #fdf6e7;
+  font-size: 0.78rem;
+  outline: none;
+  transition: border-color 0.2s, background 0.2s;
+}
+.search-input::placeholder { color: rgba(246, 234, 212, 0.52); }
+.search-input:focus {
+  border-color: var(--gold-1);
+  background: rgba(255, 248, 232, 0.14);
+}
+.search-ico {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.78rem;
+  opacity: 0.7;
+  pointer-events: none;
+}
+.search-results {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  width: min(330px, 86vw);
+  max-height: 310px;
+  overflow-y: auto;
+  background: #22120e;
+  border: 1px solid rgba(212, 166, 68, 0.45);
+  border-radius: 12px;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.65);
+  display: none;
+  z-index: 60;
+}
+.search-results.open { display: block; }
+.sr-item {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid rgba(212, 166, 68, 0.14);
+  padding: 9px 12px;
+  color: #f8eed8;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-family: var(--f-sans);
+}
+.sr-item:hover, .sr-item:focus-visible { background: rgba(212, 166, 68, 0.16); outline: none; }
+.sr-num {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--gold-1);
+  background: rgba(212, 166, 68, 0.18);
+  padding: 2px 6px;
+  border-radius: 6px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+.sr-meta { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.sr-en { font-size: 0.78rem; font-weight: 600; color: #fff6e5; }
+.sr-te { font-size: 0.72rem; color: var(--gold-1); font-family: var(--f-te); }
+
+.tbtn {
+  border: 1px solid rgba(212, 166, 68, 0.35);
+  background: rgba(212, 166, 68, 0.1);
+  color: var(--gold-1);
+  font-family: var(--f-sans);
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.18s, transform 0.12s, border-color 0.18s;
+  white-space: nowrap;
+}
+.tbtn:hover { background: rgba(212, 166, 68, 0.22); border-color: var(--gold-1); }
+.tbtn:active { transform: scale(0.97); }
+.tbtn.active {
+  background: linear-gradient(135deg, var(--gold-1), var(--gold-2));
+  color: #2b070c;
+  border-color: var(--gold-1);
+}
+.lang-group {
+  display: inline-flex;
+  background: rgba(255, 248, 232, 0.06);
+  border: 1px solid rgba(212, 166, 68, 0.3);
+  border-radius: 8px;
+  padding: 2px;
+  gap: 2px;
+}
+.lang-group button {
+  border: 0;
+  background: transparent;
+  color: rgba(246, 234, 212, 0.78);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.lang-group button[lang="te"] { font-family: var(--f-te); }
+.lang-group button[aria-pressed="true"] {
+  background: linear-gradient(135deg, var(--gold-1), var(--gold-2));
+  color: #2b070c;
+}
+
+/* Main Book Stage */
+.stage {
+  position: relative;
+  z-index: 5;
+  min-height: calc(100vh - 118px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 14px 20px;
+  gap: 14px;
+}
+
+.book-scene {
+  position: relative;
+  width: min(580px, 95vw);
+  height: min(740px, 80vh);
+  min-height: 560px;
+  perspective: 2200px;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+/* Stacked pages edge behind the active book */
+.book-stack {
+  position: absolute;
+  inset: 0;
+  border-radius: 6px 18px 18px 6px;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      #f2e5c6 0px, #f2e5c6 2px,
+      #d6c298 2px, #d6c298 3px
+    );
+  transform: translate(10px, 8px);
+  box-shadow:
+    16px 26px 52px rgba(0, 0, 0, 0.72),
+    4px 6px 16px rgba(0, 0, 0, 0.55),
+    inset 0 0 0 1px rgba(158, 115, 34, 0.45);
+  transition: transform 0.4s ease;
+}
+.book-scene.is-back .book-stack {
+  border-radius: 18px 6px 6px 18px;
+  transform: translate(-10px, 8px);
+}
+
+/* Individual Page Card inside the Book */
+.book-viewport {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+}
+
+.page-layer {
+  position: absolute;
+  inset: 0;
+  border-radius: 6px 16px 16px 6px;
+  overflow: hidden;
+  transform-origin: left center;
+  backface-visibility: hidden;
+  transition: transform 0.52s cubic-bezier(0.22, 0.78, 0.25, 1), opacity 0.35s ease, box-shadow 0.4s ease;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+}
+.page-layer.dragging {
+  transition: none !important;
+}
+.page-layer.back-cover-shape {
+  border-radius: 16px 6px 6px 16px;
+}
+
+/* Leather Front & Back Cover */
+.cover-surface {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background:
+    radial-gradient(circle at 25% 20%, rgba(255, 215, 128, 0.12), transparent 55%),
+    radial-gradient(circle at 80% 85%, rgba(0, 0, 0, 0.45), transparent 60%),
+    repeating-linear-gradient(45deg, rgba(255,255,255,0.015) 0 2px, transparent 2px 6px),
+    linear-gradient(155deg, var(--leather-1) 0%, var(--leather-2) 52%, var(--leather-3) 100%);
+  padding: 20px 20px 20px 34px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  color: var(--gold-1);
+}
+.cover-surface.back-side {
+  padding: 20px 34px 20px 20px;
+}
+
+/* Leather Book Spine Ribs */
+.spine-band {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 24px;
+  background: linear-gradient(90deg, #250408 0%, #520d17 45%, #30060c 80%, rgba(0,0,0,0.5) 100%);
+  border-right: 1px solid rgba(247, 223, 148, 0.25);
+  box-shadow: inset -4px 0 10px rgba(0,0,0,0.45);
+}
+.cover-surface.back-side .spine-band {
+  left: auto;
+  right: 0;
+  border-right: 0;
+  border-left: 1px solid rgba(247, 223, 148, 0.25);
+  box-shadow: inset 4px 0 10px rgba(0,0,0,0.45);
+}
+.spine-rib {
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--gold-2), transparent);
+  opacity: 0.7;
+}
+
+/* Ornamental Gold Filigree Frame */
+.gold-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border: 2px solid rgba(212, 166, 68, 0.78);
+  border-radius: 6px;
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow:
+    inset 0 0 0 5px rgba(74, 10, 19, 0.9),
+    inset 0 0 0 6.5px rgba(247, 223, 148, 0.45),
+    0 0 24px rgba(0, 0, 0, 0.35);
+}
+
+.corner-orn {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  pointer-events: none;
+}
+.corner-orn.tl { top: 6px; left: 6px; }
+.corner-orn.tr { top: 6px; right: 6px; transform: scaleX(-1); }
+.corner-orn.bl { bottom: 6px; left: 6px; transform: scaleY(-1); }
+.corner-orn.br { bottom: 6px; right: 6px; transform: scale(-1); }
+
+.cover-kicker {
+  font-family: var(--f-serif);
+  font-size: 0.68rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: rgba(247, 223, 148, 0.85);
+  margin-top: 4px;
+}
+.cover-kicker .te { font-family: var(--f-te); letter-spacing: 0.04em; }
+.emblem-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+.emblem-svg {
+  width: 112px;
+  height: 112px;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.5));
+}
+.motto {
+  font-family: var(--f-serif);
+  font-size: 0.66rem;
+  letter-spacing: 0.22em;
+  color: var(--gold-1);
+  opacity: 0.9;
+}
+.motto-te {
+  font-family: var(--f-te);
+  font-size: 0.72rem;
+  color: rgba(247, 223, 148, 0.85);
+}
+
+.cover-title-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+.cover-title {
+  font-family: var(--f-serif);
+  font-size: clamp(1.38rem, 3.8vw, 1.85rem);
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: 0.08em;
+  background: linear-gradient(180deg, #fff3c4 0%, #f1cb6e 48%, #b68425 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+}
+.cover-title-te {
+  font-family: var(--f-te);
+  font-size: clamp(1.05rem, 2.8vw, 1.28rem);
+  font-weight: 700;
+  color: #f9e3a8;
+}
+.gold-divider {
+  width: 68%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-1), transparent);
+  margin: 4px 0;
+}
+.cover-sub {
+  font-family: var(--f-book);
+  font-size: 0.96rem;
+  font-style: italic;
+  color: rgba(251, 240, 212, 0.86);
+  max-width: 320px;
+}
+
+.swipe-cue {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 9px 20px;
+  border-radius: 999px;
+  border: 1px solid rgba(247, 223, 148, 0.55);
+  background: rgba(20, 4, 7, 0.45);
+  color: var(--gold-1);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  animation: pulseCue 2.2s ease-in-out infinite;
+}
+.swipe-cue:hover { background: rgba(212, 166, 68, 0.22); }
+@keyframes pulseCue {
+  0%, 100% { transform: translateX(0); box-shadow: 0 0 0 0 rgba(247, 223, 148, 0.3); }
+  50% { transform: translateX(4px); box-shadow: 0 0 0 8px rgba(247, 223, 148, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .swipe-cue { animation: none; }
+}
+
+/* Parchment Interior Pages (Table of Contents) */
+.paper-surface {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background:
+    radial-gradient(ellipse at 100% 0%, rgba(196, 152, 74, 0.14), transparent 55%),
+    linear-gradient(90deg, rgba(84, 52, 24, 0.18) 0%, rgba(84, 52, 24, 0.04) 4%, transparent 10%),
+    linear-gradient(180deg, var(--paper-1) 0%, var(--paper-2) 100%);
+  color: var(--ink);
+  padding: 16px 18px 14px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.paper-border {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border: 1.5px solid rgba(158, 115, 34, 0.55);
+  border-radius: 4px;
+  padding: 12px 13px 10px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: inset 0 0 0 3px rgba(251, 245, 230, 0.9), inset 0 0 0 4px rgba(140, 28, 40, 0.22);
+  overflow: hidden;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1.5px double rgba(140, 28, 40, 0.38);
+  margin-bottom: 8px;
+  flex-shrink: 0;
+}
+.page-header-title {
+  display: flex;
+  flex-direction: column;
+}
+.page-header-title span.k {
+  font-family: var(--f-serif);
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-red);
+  font-weight: 700;
+}
+.page-header-title h2 {
+  font-family: var(--f-serif);
+  font-size: 0.96rem;
+  color: var(--ink);
+  letter-spacing: 0.04em;
+}
+.page-badge {
+  font-family: var(--f-serif);
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--accent-red);
+  background: rgba(140, 28, 40, 0.09);
+  border: 1px solid rgba(140, 28, 40, 0.25);
+  padding: 3px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* Chapter List inside Page */
+.ch-list {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 6px;
+  overflow-y: auto;
+  padding-right: 4px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(140, 28, 40, 0.35) transparent;
+}
+.ch-item {
+  width: 100%;
+  text-align: left;
+  background: rgba(255, 252, 244, 0.72);
+  border: 1px solid rgba(158, 115, 34, 0.28);
+  border-left: 3.5px solid var(--accent-red);
+  border-radius: 7px;
+  padding: 7px 10px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  flex-shrink: 0;
+  cursor: pointer;
+  color: var(--ink);
+  transition: transform 0.15s ease, background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.ch-item.is-done {
+  border-left-color: var(--done-green);
+  background: rgba(236, 250, 242, 0.78);
+}
+.ch-item:hover {
+  background: #fffdf7;
+  border-color: var(--gold-3);
+  border-left-color: #6b111d;
+  transform: translateX(3px);
+  box-shadow: 0 4px 12px rgba(107, 17, 29, 0.12);
+}
+.ch-item.is-done:hover {
+  border-left-color: var(--done-green);
+}
+.ch-item:focus-visible {
+  outline: 2px solid var(--accent-red);
+  outline-offset: 2px;
+}
+.ch-num {
+  font-family: var(--f-serif);
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: #fff8e8;
+  background: linear-gradient(135deg, #7c1623, #4a0a13);
+  min-width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  box-shadow: 0 2px 6px rgba(74, 10, 19, 0.25);
+}
+.ch-item.is-done .ch-num {
+  background: linear-gradient(135deg, #25855a, #175438);
+}
+.ch-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.ch-en {
+  font-family: var(--f-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.3;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+.ch-te {
+  font-family: var(--f-te);
+  font-size: 0.73rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  line-height: 1.35;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+.ch-go {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent-red);
+  opacity: 0.75;
+  flex-shrink: 0;
+  align-self: center;
+}
+.ch-item.is-done .ch-go { color: var(--done-green); opacity: 1; }
+.ch-item:hover .ch-go { opacity: 1; transform: translateX(2px); }
+
+.page-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding-top: 7px;
+  margin-top: 6px;
+  border-top: 1px solid rgba(158, 115, 34, 0.32);
+  font-family: var(--f-serif);
+  font-size: 0.66rem;
+  color: var(--ink-muted);
+  flex-shrink: 0;
+}
+.page-footer .te { font-family: var(--f-te); }
+
+/* Page Corner Peel Hint */
+.corner-peel {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 34px;
+  height: 34px;
+  background: linear-gradient(135deg, transparent 50%, rgba(158, 115, 34, 0.25) 50%, rgba(107, 17, 29, 0.32) 100%);
+  border-top-left-radius: 6px;
+  cursor: pointer;
+  border: 0;
+}
+
+/* Bottom Navigation Bar */
+.nav-dock {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  max-width: 96vw;
+}
+.nav-btn {
+  border: 1px solid rgba(212, 166, 68, 0.45);
+  background: rgba(34, 16, 12, 0.85);
+  color: var(--gold-1);
+  font-family: var(--f-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.18s, transform 0.12s;
+}
+.nav-btn:hover:not(:disabled) { background: rgba(212, 166, 68, 0.22); }
+.nav-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+
+.page-dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.dot {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid rgba(212, 166, 68, 0.38);
+  background: rgba(255, 248, 232, 0.06);
+  color: rgba(246, 234, 212, 0.78);
+  font-size: 0.68rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: all 0.18s;
+}
+.dot:hover { border-color: var(--gold-1); color: var(--gold-1); }
+.dot.act {
+  background: linear-gradient(135deg, var(--gold-1), var(--gold-2));
+  color: #2b070c;
+  border-color: var(--gold-1);
+  transform: scale(1.1);
+}
+
+.hint-line {
+  font-size: 0.73rem;
+  color: rgba(246, 234, 212, 0.62);
+  text-align: center;
+}
+
+/* Unit Reader / Launch Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 4, 3, 0.78);
+  backdrop-filter: blur(8px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 90;
+}
+.modal-backdrop.open { display: flex; }
+.modal-card {
+  width: min(470px, 94vw);
+  background: linear-gradient(165deg, #2a1215 0%, #170a0b 100%);
+  border: 1.5px solid rgba(212, 166, 68, 0.55);
+  border-radius: 16px;
+  padding: 22px;
+  color: #fdf5e4;
+  box-shadow: 0 26px 60px rgba(0, 0, 0, 0.75);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.modal-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.modal-unit-tag {
+  font-family: var(--f-serif);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #2b070c;
+  background: linear-gradient(135deg, var(--gold-1), var(--gold-2));
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.modal-close {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(212, 166, 68, 0.35);
+  color: var(--gold-1);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1;
+}
+.modal-title {
+  font-family: var(--f-serif);
+  font-size: 1.18rem;
+  color: var(--gold-1);
+  line-height: 1.3;
+}
+.modal-te {
+  font-family: var(--f-te);
+  font-size: 0.96rem;
+  color: #f6e4bc;
+  margin-top: 4px;
+}
+.modal-meta {
+  font-size: 0.78rem;
+  color: rgba(246, 234, 212, 0.78);
+  background: rgba(255, 248, 232, 0.06);
+  border: 1px solid rgba(212, 166, 68, 0.2);
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: space-between;
+  align-items: center;
+}
+.btn-primary {
+  flex: 1;
+  min-width: 145px;
+  border: 0;
+  background: linear-gradient(135deg, var(--gold-1), var(--gold-2));
+  color: #2b070c;
+  font-weight: 700;
+  font-size: 0.84rem;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+}
+.btn-primary:hover { filter: brightness(1.06); }
+.btn-done {
+  width: 100%;
+  border: 1px solid rgba(212, 166, 68, 0.38);
+  background: rgba(255, 248, 232, 0.06);
+  color: var(--gold-1);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+.btn-done.done {
+  background: rgba(31, 111, 74, 0.28);
+  border-color: #34d399;
+  color: #a7f3d0;
+}
+
+.toast {
+  position: fixed;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background: #2b0e12;
+  border: 1px solid rgba(247, 223, 148, 0.55);
+  color: var(--gold-1);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.22s, transform 0.22s;
+  z-index: 120;
+}
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+@media (max-width: 560px) {
+  .topbar { padding: 8px 10px; }
+  .book-scene { height: min(620px, 72vh); min-height: 490px; }
+  .ch-item { padding: 6px 8px; gap: 8px; }
+  .ch-num { min-width: 26px; height: 26px; font-size: 0.68rem; }
+  .ch-en { font-size: 0.75rem; }
+  .ch-te { font-size: 0.68rem; }
+  .search-input { width: 145px; }
+}
+</style>
+</head>
+<body data-lang="both">
+<!-- Atmospheric Indian Constitution Ashoka Chakra Desk Background -->
+<div class="desk-bg" aria-hidden="true">
+  <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="200" cy="200" r="180" stroke="#f7df94" stroke-width="4"/>
+    <circle cx="200" cy="200" r="158" stroke="#f7df94" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <circle cx="200" cy="200" r="32" stroke="#f7df94" stroke-width="3"/>
+    <g stroke="#f7df94" stroke-width="2" id="bgSpokes"></g>
+  </svg>
+</div>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-seal" aria-hidden="true">IN</div>
+    <div class="brand-txt">
+      <strong><span class="en">CONSTITUTION OF INDIA</span><span class="te" lang="te">భారత రాజ్యాంగం</span></strong>
+      <div class="brand-sub">
+        <span><span class="en">71 Units · Interactive Book</span><span class="te" lang="te">71 యూనిట్లు · ఇంటరాక్టివ్ పుస్తకం</span></span>
+        <span class="progress-pill" id="progressPill" title="Units marked as completed">0 / 71</span>
+      </div>
+    </div>
+  </div>
+  <div class="toolbar">
+    <div class="search-wrap">
+      <span class="search-ico" aria-hidden="true">⌕</span>
+      <input type="search" id="chSearch" class="search-input" placeholder="Find unit or topic…" aria-label="Search chapters" aria-controls="searchResults" aria-expanded="false" autocomplete="off">
+      <div class="search-results" id="searchResults" role="listbox" aria-label="Matching chapters"></div>
+    </div>
+    <button type="button" class="tbtn" id="btnFront"><span class="en">Front Cover</span><span class="te" lang="te">ముందు కవర్</span></button>
+    <button type="button" class="tbtn" id="btnToc"><span class="en">Contents</span><span class="te" lang="te">విషయ సూచిక</span></button>
+    <button type="button" class="tbtn" id="btnBack"><span class="en">Back Cover</span><span class="te" lang="te">వెనుక కవర్</span></button>
+    <button type="button" class="tbtn" id="btnSound" aria-pressed="true" aria-label="Toggle page flip sound" title="Toggle page flip sound">🔊</button>
+    <div class="lang-group" role="group" aria-label="Language mode">
+      <button type="button" data-lang="both" aria-pressed="true">Both</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="te" lang="te" aria-pressed="false">తెలుగు</button>
+    </div>
+  </div>
+</header>
+
+<main class="stage">
+  <div class="book-scene" id="bookScene" aria-label="Interactive Constitution of India book">
+    <div class="book-stack" aria-hidden="true"></div>
+    <div class="book-viewport" id="bookViewport"></div>
+  </div>
+
+  <nav class="nav-dock" aria-label="Book page navigation">
+    <button type="button" class="nav-btn" id="btnPrev"><span class="en">← Previous</span><span class="te" lang="te">← మునుపటి</span></button>
+    <div class="page-dots" id="pageDots"></div>
+    <button type="button" class="nav-btn" id="btnNext"><span class="en">Next →</span><span class="te" lang="te">తదుపరి →</span></button>
+  </nav>
+  <p class="hint-line">
+    <span class="en">Swipe or drag any page · Use ← / → keys · Tap any chapter to open its unit</span>
+    <span class="te" lang="te">పేజీని స్వైప్ చేయండి · ← / → కీలు · యూనిట్ తెరవడానికి అధ్యాయాన్ని నొక్కండి</span>
+  </p>
+</main>
+
+<!-- Chapter Launch / Preview Modal -->
+<div class="modal-backdrop" id="unitModal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="modal-card">
+    <div class="modal-top">
+      <span class="modal-unit-tag" id="mBadge">UNIT 01</span>
+      <button type="button" class="modal-close" id="mClose" aria-label="Close">×</button>
+    </div>
+    <div>
+      <h3 class="modal-title en" id="mTitle">Unit Title</h3>
+      <p class="modal-te te" id="mTe" lang="te"></p>
+    </div>
+    <div class="modal-meta">
+      <div id="mPart"></div>
+      <div id="mFile"></div>
+    </div>
+    <button type="button" class="btn-done" id="mToggleDone">Mark as Completed</button>
+    <div class="modal-actions">
+      <button type="button" class="tbtn" id="mPrevUnit">← Prev Unit</button>
+      <button type="button" class="btn-primary" id="mOpenBtn">Open Unit →</button>
+      <button type="button" class="tbtn" id="mNextUnit">Next Unit →</button>
+    </div>
+  </div>
+</div>
+
+<div class="sr-only" id="pageAnnounce" role="status" aria-live="polite"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+
+const UNITS = [
+  {"n": 1, "file": "1.html", "en": "Historical Background & Constitutional Development", "te": "భారత రాజ్యాంగ చరిత్ర", "partEn": "Foundations & Philosophy", "partTe": "రాజ్యాంగ పునాదులు"},
+  {"n": 2, "file": "2.html", "en": "Constituent Assembly & Framing of the Constitution", "te": "రాజ్యాంగ సభ", "partEn": "Foundations & Philosophy", "partTe": "రాజ్యాంగ పునాదులు"},
+  {"n": 3, "file": "3.html", "en": "Salient Features of the Indian Constitution", "te": "భారత రాజ్యాంగ ముఖ్య లక్షణాలు", "partEn": "Foundations & Philosophy", "partTe": "రాజ్యాంగ పునాదులు"},
+  {"n": 4, "file": "4.html", "en": "Preamble & Constitutional Philosophy", "te": "ప్రవేశిక & రాజ్యాంగ తత్వం", "partEn": "Foundations & Philosophy", "partTe": "రాజ్యాంగ పునాదులు"},
+  {"n": 5, "file": "5.html", "en": "Union & Its Territory", "te": "భారత సమాఖ్య & భూభాగం", "partEn": "Rights, Duties & Amendment", "partTe": "హక్కులు, విధులు, సవరణ"},
+  {"n": 6, "file": "6.html", "en": "Citizenship", "te": "పౌరసత్వం", "partEn": "Rights, Duties & Amendment", "partTe": "హక్కులు, విధులు, సవరణ"},
+  {"n": 7, "file": "7.html", "en": "Fundamental Rights I: Equality & Freedom", "te": "ప్రాథమిక హక్కులు I", "partEn": "Rights, Duties & Amendment", "partTe": "హక్కులు, విధులు, సవరణ"},
+  {"n": 8, "file": "8.html", "en": "Fundamental Rights II: Protection, Religion & Remedies", "te": "ప్రాథమిక హక్కులు II", "partEn": "Rights, Duties & Amendment", "partTe": "హక్కులు, విధులు, సవరణ"},
+  {"n": 9, "file": "9.html", "en": "Directive Principles of State Policy", "te": "ఆదేశిక సూత్రాలు", "partEn": "Rights, Duties & Amendment", "partTe": "హక్కులు, విధులు, సవరణ"},
+  {"n": 10, "file": "10.html", "en": "Fundamental Duties", "te": "ప్రాథమిక విధులు", "partEn": "Rights, Duties & Amendment", "partTe": "హక్కులు, విధులు, సవరణ"},
+  {"n": 11, "file": "11.html", "en": "Constitutional Amendment Procedure", "te": "రాజ్యాంగ సవరణ విధానం", "partEn": "Rights, Duties & Amendment", "partTe": "హక్కులు, విధులు, సవరణ"},
+  {"n": 12, "file": "12.html", "en": "Basic Structure Doctrine", "te": "మౌలిక స్వరూప సిద్ధాంతం", "partEn": "Rights, Duties & Amendment", "partTe": "హక్కులు, విధులు, సవరణ"},
+  {"n": 13, "file": "13.html", "en": "Constitutionalism, Rule of Law & Separation of Powers", "te": "రాజ్యాంగవాదం", "partEn": "Federalism & Emergency", "partTe": "సమాఖ్య, అత్యవసర నిబంధనలు"},
+  {"n": 14, "file": "14.html", "en": "Nature of Indian Federalism", "te": "భారత సమాఖ్య స్వరూపం", "partEn": "Federalism & Emergency", "partTe": "సమాఖ్య, అత్యవసర నిబంధనలు"},
+  {"n": 15, "file": "15.html", "en": "Centre–State Legislative Relations", "te": "కేంద్ర–రాష్ట్ర శాసన సంబంధాలు", "partEn": "Federalism & Emergency", "partTe": "సమాఖ్య, అత్యవసర నిబంధనలు"},
+  {"n": 16, "file": "16.html", "en": "Centre–State Administrative & Inter-State Relations", "te": "కేంద్ర–రాష్ట్ర పరిపాలనా సంబంధాలు", "partEn": "Federalism & Emergency", "partTe": "సమాఖ్య, అత్యవసర నిబంధనలు"},
+  {"n": 17, "file": "17.html", "en": "Financial Relations, GST & Fiscal Federalism", "te": "ఆర్థిక సంబంధాలు", "partEn": "Federalism & Emergency", "partTe": "సమాఖ్య, అత్యవసర నిబంధనలు"},
+  {"n": 18, "file": "18.html", "en": "Emergency Provisions", "te": "అత్యవసర నిబంధనలు", "partEn": "Federalism & Emergency", "partTe": "సమాఖ్య, అత్యవసర నిబంధనలు"},
+  {"n": 19, "file": "19.html", "en": "President of India", "te": "భారత రాష్ట్రపతి", "partEn": "Union Executive", "partTe": "కేంద్ర కార్యనిర్వాహక వర్గం"},
+  {"n": 20, "file": "20.html", "en": "Vice-President of India", "te": "భారత ఉపరాష్ట్రపతి", "partEn": "Union Executive", "partTe": "కేంద్ర కార్యనిర్వాహక వర్గం"},
+  {"n": 21, "file": "21.html", "en": "Prime Minister and Union Council of Ministers", "te": "ప్రధానమంత్రి మరియు కేంద్ర మంత్రిమండలి", "partEn": "Union Executive", "partTe": "కేంద్ర కార్యనిర్వాహక వర్గం"},
+  {"n": 22, "file": "22.html", "en": "Cabinet System, Cabinet Committees & PMO", "te": "కేబినెట్ వ్యవస్థ, కేబినెట్ కమిటీలు, ప్రధానమంత్రి కార్యాలయం", "partEn": "Union Executive", "partTe": "కేంద్ర కార్యనిర్వాహక వర్గం"},
+  {"n": 23, "file": "23.html", "en": "Attorney General and Union Law Officers", "te": "అటార్నీ జనరల్ మరియు కేంద్ర న్యాయ అధికారులు", "partEn": "Union Executive", "partTe": "కేంద్ర కార్యనిర్వాహక వర్గం"},
+  {"n": 24, "file": "24.html", "en": "Parliament: Composition, Powers and Functions", "te": "పార్లమెంట్: నిర్మాణం, అధికారాలు మరియు విధులు", "partEn": "Parliament of India", "partTe": "భారత పార్లమెంటు"},
+  {"n": 25, "file": "25.html", "en": "Parliamentary Sessions, Devices and Procedure", "te": "పార్లమెంట్ సమావేశాలు, పద్ధతులు మరియు ప్రక్రియ", "partEn": "Parliament of India", "partTe": "భారత పార్లమెంటు"},
+  {"n": 26, "file": "26.html", "en": "Legislative Process and Types of Bills", "te": "శాసన ప్రక్రియ మరియు బిల్లుల రకాలు", "partEn": "Parliament of India", "partTe": "భారత పార్లమెంటు"},
+  {"n": 27, "file": "27.html", "en": "Parliamentary Committees", "te": "పార్లమెంటరీ కమిటీలు", "partEn": "Parliament of India", "partTe": "భారత పార్లమెంటు"},
+  {"n": 28, "file": "28.html", "en": "Union Budget and Parliamentary Financial Control", "te": "కేంద్ర బడ్జెట్ మరియు పార్లమెంటరీ ఆర్థిక నియంత్రణ", "partEn": "Parliament of India", "partTe": "భారత పార్లమెంటు"},
+  {"n": 29, "file": "29.html", "en": "Parliamentary Privileges and House Autonomy", "te": "పార్లమెంటరీ హక్కులు మరియు సభ స్వయంప్రతిపత్తి", "partEn": "Parliament of India", "partTe": "భారత పార్లమెంటు"},
+  {"n": 30, "file": "30.html", "en": "Governor of a State", "te": "రాష్ట్ర గవర్నర్", "partEn": "State Government & Special Provisions", "partTe": "రాష్ట్ర పాలన, ప్రత్యేక నిబంధనలు"},
+  {"n": 31, "file": "31.html", "en": "Chief Minister and State Council of Ministers", "te": "ముఖ్యమంత్రి మరియు రాష్ట్ర మంత్రిమండలి", "partEn": "State Government & Special Provisions", "partTe": "రాష్ట్ర పాలన, ప్రత్యేక నిబంధనలు"},
+  {"n": 32, "file": "32.html", "en": "State Legislature: Assembly and Council", "te": "రాష్ట్ర శాసనసభ: శాసనసభ మరియు శాసనమండలి", "partEn": "State Government & Special Provisions", "partTe": "రాష్ట్ర పాలన, ప్రత్యేక నిబంధనలు"},
+  {"n": 33, "file": "33.html", "en": "Union Territories and Special Governance Arrangements", "te": "కేంద్రపాలిత ప్రాంతాలు మరియు ప్రత్యేక పరిపాలనా ఏర్పాట్లు", "partEn": "State Government & Special Provisions", "partTe": "రాష్ట్ర పాలన, ప్రత్యేక నిబంధనలు"},
+  {"n": 34, "file": "34.html", "en": "Special Provisions for States and Regional Autonomy", "te": "రాష్ట్రాలకు ప్రత్యేక నిబంధనలు మరియు ప్రాంతీయ స్వయంప్రతిపత్తి", "partEn": "State Government & Special Provisions", "partTe": "రాష్ట్ర పాలన, ప్రత్యేక నిబంధనలు"},
+  {"n": 35, "file": "35.html", "en": "Andhra Pradesh Reorganisation Act, 2014", "te": "ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014", "partEn": "State Government & Special Provisions", "partTe": "రాష్ట్ర పాలన, ప్రత్యేక నిబంధనలు"},
+  {"n": 36, "file": "36.html", "en": "Supreme Court of India", "te": "భారత సుప్రీంకోర్టు", "partEn": "Judiciary & Access to Justice", "partTe": "న్యాయవ్యవస్థ, న్యాయ ప్రాప్యత"},
+  {"n": 37, "file": "37.html", "en": "High Courts and Subordinate Judiciary", "te": "హైకోర్టులు మరియు అధీన న్యాయవ్యవస్థ", "partEn": "Judiciary & Access to Justice", "partTe": "న్యాయవ్యవస్థ, న్యాయ ప్రాప్యత"},
+  {"n": 38, "file": "38.html", "en": "Judicial Review, Writs and Public Interest Litigation", "te": "న్యాయ సమీక్ష, రిట్‌లు మరియు ప్రజా ప్రయోజన వ్యాజ్యం", "partEn": "Judiciary & Access to Justice", "partTe": "న్యాయవ్యవస్థ, న్యాయ ప్రాప్యత"},
+  {"n": 39, "file": "39.html", "en": "Judicial Independence, Appointments and Tribunals", "te": "న్యాయ స్వాతంత్ర్యం, నియామకాలు మరియు ట్రిబ్యునళ్లు", "partEn": "Judiciary & Access to Justice", "partTe": "న్యాయవ్యవస్థ, న్యాయ ప్రాప్యత"},
+  {"n": 40, "file": "40.html", "en": "Legal Services, Lok Adalats and Access to Justice", "te": "న్యాయ సేవలు, లోక్ అదాలత్‌లు మరియు న్యాయ ప్రాప్యత", "partEn": "Judiciary & Access to Justice", "partTe": "న్యాయవ్యవస్థ, న్యాయ ప్రాప్యత"},
+  {"n": 41, "file": "41.html", "en": "Election Commission of India and Electoral Machinery", "te": "భారత ఎన్నికల సంఘం మరియు ఎన్నికల యంత్రాంగం", "partEn": "Elections, Local Bodies & Parties", "partTe": "ఎన్నికలు, స్థానిక పాలన, పార్టీలు"},
+  {"n": 42, "file": "42.html", "en": "Political Parties, Anti-Defection and Electoral Reforms", "te": "రాజకీయ పార్టీలు, ఫిరాయింపు నిరోధక చట్టం మరియు ఎన్నికల సంస్కరణలు", "partEn": "Elections, Local Bodies & Parties", "partTe": "ఎన్నికలు, స్థానిక పాలన, పార్టీలు"},
+  {"n": 43, "file": "43.html", "en": "Panchayati Raj and Local Governance", "te": "పంచాయతీ రాజ్ మరియు స్థానిక పాలన", "partEn": "Elections, Local Bodies & Parties", "partTe": "ఎన్నికలు, స్థానిక పాలన, పార్టీలు"},
+  {"n": 44, "file": "44.html", "en": "Urban Local Governance and Municipalities", "te": "నగర స్థానిక పాలన మరియు మునిసిపాలిటీలు", "partEn": "Elections, Local Bodies & Parties", "partTe": "ఎన్నికలు, స్థానిక పాలన, పార్టీలు"},
+  {"n": 45, "file": "45.html", "en": "Election Commission of India and Electoral Institutions", "te": "భారత ఎన్నికల సంఘం మరియు ఎన్నికల సంస్థలు", "partEn": "Elections, Local Bodies & Parties", "partTe": "ఎన్నికలు, స్థానిక పాలన, పార్టీలు"},
+  {"n": 46, "file": "46.html", "en": "Electoral Process and Representation of the People Acts", "te": "ఎన్నికల ప్రక్రియ మరియు ప్రజాప్రాతినిధ్య చట్టాలు", "partEn": "Elections, Local Bodies & Parties", "partTe": "ఎన్నికలు, స్థానిక పాలన, పార్టీలు"},
+  {"n": 47, "file": "47.html", "en": "Electoral Reforms, Delimitation and Political Finance", "te": "ఎన్నికల సంస్కరణలు, నియోజకవర్గాల పునర్విభజన మరియు రాజకీయ ఆర్థిక వ్యవహారాలు", "partEn": "Elections, Local Bodies & Parties", "partTe": "ఎన్నికలు, స్థానిక పాలన, పార్టీలు"},
+  {"n": 48, "file": "48.html", "en": "Political Parties, Pressure Groups and Civil Society", "te": "రాజకీయ పార్టీలు, ఒత్తిడి సమూహాలు మరియు పౌర సమాజం", "partEn": "Elections, Local Bodies & Parties", "partTe": "ఎన్నికలు, స్థానిక పాలన, పార్టీలు"},
+  {"n": 49, "file": "49.html", "en": "Anti-Defection Law and Coalition Government", "te": "పార్టీ ఫిరాయింపుల నిరోధక చట్టం మరియు సంకీర్ణ ప్రభుత్వాలు", "partEn": "Elections, Local Bodies & Parties", "partTe": "ఎన్నికలు, స్థానిక పాలన, పార్టీలు"},
+  {"n": 50, "file": "50.html", "en": "Official Language and Language Policy", "te": "అధికార భాష మరియు భాషా విధానం", "partEn": "Core Institutions & Judicial Review", "partTe": "ప్రధాన సంస్థలు, న్యాయ సమీక్ష"},
+  {"n": 51, "file": "51.html", "en": "Emergency Provisions", "te": "అత్యవసర నిబంధనలు", "partEn": "Core Institutions & Judicial Review", "partTe": "ప్రధాన సంస్థలు, న్యాయ సమీక్ష"},
+  {"n": 52, "file": "52.html", "en": "President of India", "te": "భారత రాష్ట్రపతి", "partEn": "Core Institutions & Judicial Review", "partTe": "ప్రధాన సంస్థలు, న్యాయ సమీక్ష"},
+  {"n": 53, "file": "53.html", "en": "President of India (Extended)", "te": "భారత రాష్ట్రపతి (విస్తృత)", "partEn": "Core Institutions & Judicial Review", "partTe": "ప్రధాన సంస్థలు, న్యాయ సమీక్ష"},
+  {"n": 54, "file": "54.html", "en": "Vice-President of India", "te": "భారత ఉప-రాష్ట్రపతి", "partEn": "Core Institutions & Judicial Review", "partTe": "ప్రధాన సంస్థలు, న్యాయ సమీక్ష"},
+  {"n": 55, "file": "55.html", "en": "Parliament of India", "te": "భారత పార్లమెంటు", "partEn": "Core Institutions & Judicial Review", "partTe": "ప్రధాన సంస్థలు, న్యాయ సమీక్ష"},
+  {"n": 56, "file": "56.html", "en": "Supreme Court of India", "te": "భారత సుప్రీంకోర్టు", "partEn": "Core Institutions & Judicial Review", "partTe": "ప్రధాన సంస్థలు, న్యాయ సమీక్ష"},
+  {"n": 57, "file": "57.html", "en": "High Courts of the States", "te": "రాష్ట్రాల హైకోర్టులు", "partEn": "Core Institutions & Judicial Review", "partTe": "ప్రధాన సంస్థలు, న్యాయ సమీక్ష"},
+  {"n": 58, "file": "58.html", "en": "Subordinate Courts & Grassroots Justice", "te": "అధీన కోర్టులు, గ్రామస్థాయి న్యాయం", "partEn": "Core Institutions & Judicial Review", "partTe": "ప్రధాన సంస్థలు, న్యాయ సమీక్ష"},
+  {"n": 59, "file": "59.html", "en": "Judicial Review, Activism & PIL", "te": "న్యాయ సమీక్ష, క్రియాశీలత, ప్రజా ప్రయోజన వ్యాజ్యం", "partEn": "Core Institutions & Judicial Review", "partTe": "ప్రధాన సంస్థలు, న్యాయ సమీక్ష"},
+  {"n": 60, "file": "60.html", "en": "Tribunals & Quasi-Judicial Bodies", "te": "ట్రిబ్యునళ్లు, అర్ధ-న్యాయ సంస్థలు", "partEn": "Core Institutions & Judicial Review", "partTe": "ప్రధాన సంస్థలు, న్యాయ సమీక్ష"},
+  {"n": 61, "file": "61.html", "en": "Constitutional Bodies", "te": "రాజ్యాంగ సంస్థలు", "partEn": "Bodies, Dynamics & Grand Synthesis", "partTe": "సంస్థలు, రాజకీయ గతిశీలత, మహా సమీక్ష"},
+  {"n": 62, "file": "62.html", "en": "Non-Constitutional Bodies", "te": "రాజ్యాంగేతర సంస్థలు", "partEn": "Bodies, Dynamics & Grand Synthesis", "partTe": "సంస్థలు, రాజకీయ గతిశీలత, మహా సమీక్ష"},
+  {"n": 63, "file": "63.html", "en": "Other Constitutional Dimensions", "te": "ఇతర రాజ్యాంగ కోణాలు", "partEn": "Bodies, Dynamics & Grand Synthesis", "partTe": "సంస్థలు, రాజకీయ గతిశీలత, మహా సమీక్ష"},
+  {"n": 64, "file": "64.html", "en": "Political Dynamics", "te": "రాజకీయ గతిశీలత", "partEn": "Bodies, Dynamics & Grand Synthesis", "partTe": "సంస్థలు, రాజకీయ గతిశీలత, మహా సమీక్ష"},
+  {"n": 65, "file": "65.html", "en": "National Integration & Fault Lines", "te": "జాతీయ సమగ్రత, విభజన రేఖలు", "partEn": "Bodies, Dynamics & Grand Synthesis", "partTe": "సంస్థలు, రాజకీయ గతిశీలత, మహా సమీక్ష"},
+  {"n": 66, "file": "66.html", "en": "Foreign Policy & the Constitution", "te": "విదేశాంగ విధానం, రాజ్యాంగం", "partEn": "Bodies, Dynamics & Grand Synthesis", "partTe": "సంస్థలు, రాజకీయ గతిశీలత, మహా సమీక్ష"},
+  {"n": 67, "file": "67.html", "en": "Tribunals & Alternative Dispute Resolution", "te": "ట్రిబ్యునళ్లు, ప్రత్యామ్నాయ వివాద పరిష్కారం", "partEn": "Bodies, Dynamics & Grand Synthesis", "partTe": "సంస్థలు, రాజకీయ గతిశీలత, మహా సమీక్ష"},
+  {"n": 68, "file": "68.html", "en": "India's Foreign Policy & the Constitution I", "te": "భారత విదేశాంగ విధానం I", "partEn": "Bodies, Dynamics & Grand Synthesis", "partTe": "సంస్థలు, రాజకీయ గతిశీలత, మహా సమీక్ష"},
+  {"n": 69, "file": "69.html", "en": "India's Foreign Policy & the Constitution II", "te": "భారత విదేశాంగ విధానం II", "partEn": "Bodies, Dynamics & Grand Synthesis", "partTe": "సంస్థలు, రాజకీయ గతిశీలత, మహా సమీక్ష"},
+  {"n": 70, "file": "70.html", "en": "Amendments, Comparison & Contemporary Debates", "te": "సవరణలు, తులన, సమకాలీన చర్చలు", "partEn": "Bodies, Dynamics & Grand Synthesis", "partTe": "సంస్థలు, రాజకీయ గతిశీలత, మహా సమీక్ష"},
+  {"n": 71, "file": "71.html", "en": "Constitutional Amendments & the Grand Synthesis", "te": "రాజ్యాంగ సవరణలు, మహా సమీక్ష", "partEn": "Bodies, Dynamics & Grand Synthesis", "partTe": "సంస్థలు, రాజకీయ గతిశీలత, మహా సమీక్ష"}
+];
+
+const PER_PAGE = 8;
+const TOC_PAGES = [];
+for (let i = 0; i < UNITS.length; i += PER_PAGE) {
+  TOC_PAGES.push(UNITS.slice(i, i + PER_PAGE));
+}
+const TOTAL_PAGES = 1 + TOC_PAGES.length + 1; // Front + 9 TOC + Back = 11 pages
+
+const state = {
+  page: 0,
+  lang: "both",
+  sound: true,
+  activeUnit: null,
+  done: new Set(),
+  isDragging: false,
+  startX: 0,
+  deltaX: 0,
+  lastFocus: null,
+  highlightUnit: null
+};
+
+const $ = s => document.querySelector(s);
+const $$ = s => Array.from(document.querySelectorAll(s));
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+
+/* Build 24 spokes on background Ashoka Chakra */
+(function buildBgChakra() {
+  const g = $("#bgSpokes");
+  if (!g) return;
+  let out = "";
+  for (let i = 0; i < 24; i++) {
+    const a = (i * 15) * Math.PI / 180;
+    const x1 = 200 + 32 * Math.cos(a), y1 = 200 + 32 * Math.sin(a);
+    const x2 = 200 + 158 * Math.cos(a), y2 = 200 + 158 * Math.sin(a);
+    out += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}"/>`;
+  }
+  g.innerHTML = out;
+})();
+
+/* Synthesized crisp paper-turn sound via Web Audio API */
+let audioCtx = null;
+function playPageSound() {
+  if (!state.sound) return;
+  try {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    if (!audioCtx) audioCtx = new AC();
+    if (audioCtx.state === "suspended") audioCtx.resume();
+    const dur = 0.16;
+    const buf = audioCtx.createBuffer(1, Math.floor(audioCtx.sampleRate * dur), audioCtx.sampleRate);
+    const data = buf.getChannelData(0);
+    for (let i = 0; i < data.length; i++) {
+      const env = Math.sin((i / data.length) * Math.PI);
+      data[i] = (Math.random() * 2 - 1) * env * 0.14;
+    }
+    const src = audioCtx.createBufferSource();
+    src.buffer = buf;
+    const filt = audioCtx.createBiquadFilter();
+    filt.type = "bandpass";
+    filt.frequency.value = 1400;
+    filt.Q.value = 1.2;
+    src.connect(filt);
+    filt.connect(audioCtx.destination);
+    src.start();
+  } catch (e) {}
+}
+
+function toast(msg) {
+  const el = $("#toast");
+  el.textContent = msg;
+  el.classList.add("show");
+  clearTimeout(el._t);
+  el._t = setTimeout(() => el.classList.remove("show"), 2300);
+}
+
+function saveDone() {
+  try { localStorage.setItem("const-book-done", JSON.stringify(Array.from(state.done))); } catch (e) {}
+  updateProgress();
+}
+
+function updateProgress() {
+  const pill = $("#progressPill");
+  if (pill) pill.textContent = `${state.done.size} / ${UNITS.length}`;
+}
+
+function cornerSVG(cls) {
+  return `<svg class="corner-orn ${cls}" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+    <path d="M3 37 V10 C3 6 6 3 10 3 H37" stroke="#f7df94" stroke-width="1.8"/>
+    <path d="M9 32 V14 C9 11 11 9 14 9 H32" stroke="#d4a644" stroke-width="1.1"/>
+    <circle cx="13" cy="13" r="2.6" fill="#f7df94"/>
+    <path d="M16 13 Q22 13 24 8 M13 16 Q13 22 8 24" stroke="#f7df94" stroke-width="1.1"/>
+  </svg>`;
+}
+
+function ashokaChakraSVG(size, gradId) {
+  let spokes = "";
+  for (let i = 0; i < 24; i++) {
+    const a = (i * 15) * Math.PI / 180;
+    const x1 = 60 + 10 * Math.cos(a), y1 = 60 + 10 * Math.sin(a);
+    const x2 = 60 + 46 * Math.cos(a), y2 = 60 + 46 * Math.sin(a);
+    spokes += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="#f7df94" stroke-width="1.5"/>`;
+  }
+  return `<svg class="emblem-svg" style="width:${size}px;height:${size}px" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+    <defs>
+      <radialGradient id="${gradId}" cx="35%" cy="30%" r="70%">
+        <stop offset="0%" stop-color="#fff4c4"/>
+        <stop offset="55%" stop-color="#d4a644"/>
+        <stop offset="100%" stop-color="#8b6016"/>
+      </radialGradient>
+    </defs>
+    <circle cx="60" cy="60" r="55" stroke="url(#${gradId})" stroke-width="2.6"/>
+    <circle cx="60" cy="60" r="47" stroke="#f7df94" stroke-width="1.4"/>
+    <circle cx="60" cy="60" r="10" fill="url(#${gradId})"/>
+    ${spokes}
+    <circle cx="60" cy="60" r="4.5" fill="#4a0a13"/>
+  </svg>`;
+}
+
+function renderFrontCover() {
+  return `
+    <div class="cover-surface">
+      <div class="spine-band" aria-hidden="true">
+        <span class="spine-rib" style="top:14%"></span>
+        <span class="spine-rib" style="top:32%"></span>
+        <span class="spine-rib" style="top:50%"></span>
+        <span class="spine-rib" style="top:68%"></span>
+        <span class="spine-rib" style="top:86%"></span>
+      </div>
+      <div class="gold-frame">
+        ${cornerSVG("tl")}${cornerSVG("tr")}${cornerSVG("bl")}${cornerSVG("br")}
+        <div class="cover-kicker"><span class="en">REPUBLIC OF INDIA</span><span class="te" lang="te">గణతంత్ర భారత్</span></div>
+        <div class="emblem-wrap">
+          ${ashokaChakraSVG(110, "gMedFront")}
+          <div class="motto en">SATYAMEVA JAYATE</div>
+          <div class="motto-te te" lang="te">సత్యమేవ జయతే</div>
+        </div>
+        <div class="cover-title-block">
+          <h1 class="cover-title en">THE CONSTITUTION<br>OF INDIA</h1>
+          <div class="cover-title-te te" lang="te">భారత రాజ్యాంగం</div>
+          <div class="gold-divider"></div>
+          <p class="cover-sub">
+            <span class="en">Complete 71-Unit Bilingual Indian Polity Codex</span>
+            <span class="te" lang="te">సంపూర్ణ 71-యూనిట్ ద్విభాషా భారత రాజ్యాంగ కోడెక్స్</span>
+          </p>
+        </div>
+        <button type="button" class="swipe-cue" id="openBookCue">
+          <span class="en">Swipe or tap to open chapters →</span>
+          <span class="te" lang="te">అధ్యాయాల కోసం స్వైప్ చేయండి →</span>
+        </button>
+      </div>
+    </div>`;
+}
+
+function renderBackCover() {
+  return `
+    <div class="cover-surface back-side">
+      <div class="spine-band" aria-hidden="true">
+        <span class="spine-rib" style="top:14%"></span>
+        <span class="spine-rib" style="top:32%"></span>
+        <span class="spine-rib" style="top:50%"></span>
+        <span class="spine-rib" style="top:68%"></span>
+        <span class="spine-rib" style="top:86%"></span>
+      </div>
+      <div class="gold-frame">
+        ${cornerSVG("tl")}${cornerSVG("tr")}${cornerSVG("bl")}${cornerSVG("br")}
+        <div class="cover-kicker"><span class="en">BACK COVER</span><span class="te" lang="te">వెనుక కవర్</span></div>
+        <div class="emblem-wrap">
+          ${ashokaChakraSVG(126, "gMedBack")}
+          <div class="motto en">WE, THE PEOPLE OF INDIA</div>
+          <div class="motto-te te" lang="te">భారత ప్రజలమైన మేము</div>
+        </div>
+        <div class="cover-title-block">
+          <div class="cover-title en" style="font-size:1.18rem">ADOPTED 26 NOVEMBER 1949</div>
+          <div class="cover-title-te te" lang="te" style="font-size:1.05rem">ఆమోదం 26 నవంబర్ 1949</div>
+          <div class="gold-divider"></div>
+          <p class="cover-sub">
+            <span class="en">Commenced 26 January 1950 · 71 Units across 9 Index Pages</span>
+            <span class="te" lang="te">అమలు 26 జనవరి 1950 · 9 సూచిక పేజీలలో 71 యూనిట్లు</span>
+          </p>
+        </div>
+        <button type="button" class="swipe-cue" id="backToFrontCue">
+          <span class="en">← Flip back to Front Cover</span>
+          <span class="te" lang="te">← ముందు కవర్‌కు తిప్పండి</span>
+        </button>
+      </div>
+    </div>`;
+}
+
+function renderTocPage(tocIdx) {
+  const items = TOC_PAGES[tocIdx];
+  const firstN = items[0].n;
+  const lastN = items[items.length - 1].n;
+  const roman = ["I","II","III","IV","V","VI","VII","VIII","IX","X"][tocIdx] || (tocIdx + 1);
+  return `
+    <div class="paper-surface">
+      <div class="paper-border">
+        <div class="page-header">
+          <div class="page-header-title">
+            <span class="k"><span class="en">THE CONSTITUTION OF INDIA · CONTENTS</span><span class="te" lang="te">భారత రాజ్యాంగం · విషయ సూచిక</span></span>
+            <h2>
+              <span class="en">Chapters · Units ${String(firstN).padStart(2,"0")}–${String(lastN).padStart(2,"0")}</span>
+              <span class="te" lang="te">అధ్యాయాలు · యూనిట్లు ${String(firstN).padStart(2,"0")}–${String(lastN).padStart(2,"0")}</span>
+            </h2>
+          </div>
+          <span class="page-badge"><span class="en">Page ${tocIdx + 1} / ${TOC_PAGES.length}</span><span class="te" lang="te">పేజీ ${tocIdx + 1} / ${TOC_PAGES.length}</span></span>
+        </div>
+        <div class="ch-list">
+          ${items.map(u => {
+            const done = state.done.has(u.n);
+            const hi = state.highlightUnit === u.n;
+            return `
+            <button type="button" class="ch-item ${done ? "is-done" : ""} ${hi ? "highlight" : ""}" data-unit="${u.n}" title="Open Unit ${String(u.n).padStart(2,"0")} (${u.file})">
+              <span class="ch-num">${done ? "✓" : String(u.n).padStart(2,"0")}</span>
+              <span class="ch-body">
+                <span class="ch-en en">${esc(u.en)}</span>
+                <span class="ch-te te" lang="te">${esc(u.te || u.en)}</span>
+              </span>
+              <span class="ch-go" aria-hidden="true">${done ? "★" : "→"}</span>
+            </button>`;
+          }).join("")}
+        </div>
+        <div class="page-footer">
+          <span><span class="en">${esc(items[0].partEn)}</span><span class="te" lang="te">${esc(items[0].partTe)}</span></span>
+          <span>— ${roman} —</span>
+          <span><span class="en">Swipe for next →</span><span class="te" lang="te">తదుపరి →</span></span>
+        </div>
+      </div>
+      <button type="button" class="corner-peel" id="cornerNext" aria-label="Turn to next page" title="Turn page"></button>
+    </div>`;
+}
+
+function renderPageContent(p) {
+  if (p === 0) return renderFrontCover();
+  if (p === TOTAL_PAGES - 1) return renderBackCover();
+  return renderTocPage(p - 1);
+}
+
+function renderBook(direction = 0) {
+  const vp = $("#bookViewport");
+  const scene = $("#bookScene");
+  scene.classList.toggle("is-back", state.page === TOTAL_PAGES - 1);
+
+  vp.querySelectorAll(".page-layer:not(.current)").forEach(el => el.remove());
+  const prevEl = vp.querySelector(".page-layer.current");
+  const nextEl = document.createElement("div");
+  nextEl.className = "page-layer current" + (state.page === TOTAL_PAGES - 1 ? " back-cover-shape" : "");
+  nextEl.innerHTML = renderPageContent(state.page);
+
+  if (prevEl && direction !== 0) {
+    prevEl.classList.remove("current");
+    if (direction > 0) {
+      vp.insertBefore(nextEl, prevEl);
+      requestAnimationFrame(() => {
+        prevEl.style.transform = "rotateY(-125deg)";
+        prevEl.style.opacity = "0";
+      });
+      setTimeout(() => prevEl.remove(), 520);
+    } else {
+      nextEl.style.transform = "rotateY(-115deg)";
+      nextEl.style.opacity = "0.25";
+      vp.appendChild(nextEl);
+      requestAnimationFrame(() => {
+        nextEl.style.transform = "rotateY(0deg)";
+        nextEl.style.opacity = "1";
+      });
+      setTimeout(() => prevEl.remove(), 520);
+    }
+  } else {
+    vp.innerHTML = "";
+    vp.appendChild(nextEl);
+  }
+
+  updateNav();
+  const ann = $("#pageAnnounce");
+  if (ann) ann.textContent = state.page === 0 ? "Front Cover" : state.page === TOTAL_PAGES - 1 ? "Back Cover" : `Contents Page ${state.page} of ${TOC_PAGES.length}`;
+}
+
+function goToPage(target) {
+  const clamped = Math.max(0, Math.min(TOTAL_PAGES - 1, target));
+  if (clamped === state.page) return;
+  const dir = clamped > state.page ? 1 : -1;
+  state.page = clamped;
+  try { localStorage.setItem("const-book-page", String(state.page)); } catch (e) {}
+  playPageSound();
+  renderBook(dir);
+}
+
+function updateNav() {
+  $("#btnPrev").disabled = state.page === 0;
+  $("#btnNext").disabled = state.page === TOTAL_PAGES - 1;
+  $("#btnFront").classList.toggle("active", state.page === 0);
+  $("#btnToc").classList.toggle("active", state.page > 0 && state.page < TOTAL_PAGES - 1);
+  $("#btnBack").classList.toggle("active", state.page === TOTAL_PAGES - 1);
+
+  const dots = $("#pageDots");
+  let html = "";
+  for (let i = 0; i < TOTAL_PAGES; i++) {
+    const lbl = i === 0 ? "F" : i === TOTAL_PAGES - 1 ? "B" : String(i);
+    const title = i === 0 ? "Front Cover" : i === TOTAL_PAGES - 1 ? "Back Cover" : `Contents Page ${i}`;
+    html += `<button type="button" class="dot ${i === state.page ? "act" : ""}" data-p="${i}" title="${title}" aria-label="${title}" aria-current="${i === state.page ? "page" : "false"}">${lbl}</button>`;
+  }
+  dots.innerHTML = html;
+}
+
+function syncModalContent() {
+  const u = state.activeUnit;
+  if (!u) return;
+  const te = state.lang === "te";
+  $("#mBadge").textContent = te ? `యూనిట్ ${String(u.n).padStart(2, "0")}` : `UNIT ${String(u.n).padStart(2, "0")}`;
+  $("#mTitle").textContent = u.en;
+  $("#mTe").textContent = u.te || u.en;
+  $("#mPart").textContent = state.lang === "en"
+    ? `Section: ${u.partEn}`
+    : te
+      ? `విభాగం: ${u.partTe}`
+      : `Section: ${u.partEn}${u.partTe ? " · " + u.partTe : ""}`;
+  $("#mFile").textContent = te ? `ఫైల్: ${u.file}` : `Target file: ${u.file}`;
+  $("#mOpenBtn").textContent = te ? `${u.file} తెరవండి →` : `Open ${u.file} →`;
+  $("#mPrevUnit").textContent = te ? "← మునుపటి" : "← Prev Unit";
+  $("#mNextUnit").textContent = te ? "తదుపరి →" : "Next Unit →";
+  $("#mPrevUnit").disabled = u.n <= 1;
+  $("#mNextUnit").disabled = u.n >= UNITS.length;
+  const btn = $("#mToggleDone");
+  const isDone = state.done.has(u.n);
+  btn.classList.toggle("done", isDone);
+  btn.textContent = te
+    ? (isDone ? "✓ పూర్తయింది (తొలగించడానికి నొక్కండి)" : "○ పూర్తయినదిగా గుర్తించండి")
+    : (isDone ? "✓ Completed (Click to unmark)" : "○ Mark Unit as Completed");
+}
+
+function syncModalDoneBtn() { syncModalContent(); }
+
+function isSafeUnitFile(f) { return /^\d{1,2}\.html$/.test(String(f || "")); }
+
+/* Open Unit Handler */
+function handleUnitClick(unitNum) {
+  const u = UNITS.find(x => x.n === unitNum);
+  if (!u || !isSafeUnitFile(u.file)) return;
+  state.activeUnit = u;
+
+  // When opened directly from a local folder alongside 1.html..71.html, navigate immediately
+  if (window.location.protocol === "file:") {
+    window.location.assign(u.file);
+    return;
+  }
+
+  if (!$("#unitModal").classList.contains("open")) {
+    state.lastFocus = document.activeElement;
+  }
+  syncModalContent();
+  $("#unitModal").classList.add("open");
+  $("#mClose").focus();
+}
+
+function closeModal() {
+  const modal = $("#unitModal");
+  if (!modal.classList.contains("open")) return;
+  modal.classList.remove("open");
+  if (state.lastFocus && typeof state.lastFocus.focus === "function") {
+    state.lastFocus.focus();
+  }
+  state.lastFocus = null;
+}
+
+/* Pointer / Touch Swipe Physics on the Book */
+const scene = $("#bookScene");
+scene.addEventListener("pointerdown", e => {
+  if (e.target.closest("button.ch-item")) return;
+  state.isDragging = true;
+  state.startX = e.clientX;
+  state.deltaX = 0;
+  const cur = $("#bookViewport .page-layer.current");
+  if (cur) cur.classList.add("dragging");
+});
+
+window.addEventListener("pointermove", e => {
+  if (!state.isDragging) return;
+  state.deltaX = e.clientX - state.startX;
+  const cur = $("#bookViewport .page-layer.current");
+  if (!cur) return;
+  if (state.deltaX < 0 && state.page < TOTAL_PAGES - 1) {
+    const angle = Math.max(-75, state.deltaX * 0.28);
+    cur.style.transform = `rotateY(${angle}deg)`;
+  } else if (state.deltaX > 0 && state.page > 0) {
+    const shift = Math.min(28, state.deltaX * 0.14);
+    cur.style.transform = `translateX(${shift}px) rotateY(${shift * 0.35}deg)`;
+  }
+});
+
+function finishDrag() {
+  if (!state.isDragging) return;
+  state.isDragging = false;
+  const cur = $("#bookViewport .page-layer.current");
+  if (cur) {
+    cur.classList.remove("dragging");
+    cur.style.transform = "";
+  }
+  if (state.deltaX < -48 && state.page < TOTAL_PAGES - 1) {
+    goToPage(state.page + 1);
+  } else if (state.deltaX > 48 && state.page > 0) {
+    goToPage(state.page - 1);
+  }
+  state.deltaX = 0;
+}
+window.addEventListener("pointerup", finishDrag);
+window.addEventListener("pointercancel", finishDrag);
+
+/* Delegated clicks inside the book viewport */
+$("#bookViewport").addEventListener("click", e => {
+  const ch = e.target.closest("button.ch-item");
+  if (ch) {
+    handleUnitClick(Number(ch.dataset.unit));
+    return;
+  }
+  if (e.target.closest("#openBookCue") || e.target.closest("#cornerNext")) {
+    goToPage(state.page + 1);
+    return;
+  }
+  if (e.target.closest("#backToFrontCue")) {
+    goToPage(0);
+    return;
+  }
+});
+
+/* Navigation & Topbar buttons */
+$("#btnPrev").addEventListener("click", () => goToPage(state.page - 1));
+$("#btnNext").addEventListener("click", () => goToPage(state.page + 1));
+$("#btnFront").addEventListener("click", () => goToPage(0));
+$("#btnToc").addEventListener("click", () => goToPage(1));
+$("#btnBack").addEventListener("click", () => goToPage(TOTAL_PAGES - 1));
+
+$("#pageDots").addEventListener("click", e => {
+  const d = e.target.closest("button.dot");
+  if (d) goToPage(Number(d.dataset.p));
+});
+
+function applySoundUI() {
+  $("#btnSound").textContent = state.sound ? "🔊" : "🔇";
+  $("#btnSound").setAttribute("aria-pressed", String(state.sound));
+}
+$("#btnSound").addEventListener("click", () => {
+  state.sound = !state.sound;
+  applySoundUI();
+  try { localStorage.setItem("const-book-sound", state.sound ? "1" : "0"); } catch (e) {}
+  toast(state.sound ? "Page sound on" : "Page sound muted");
+});
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden && audioCtx && audioCtx.state === "running") { try { audioCtx.suspend(); } catch (e) {} }
+});
+window.addEventListener("pagehide", () => {
+  if (audioCtx) { try { audioCtx.close(); } catch (e) {} audioCtx = null; }
+});
+
+/* Language Switcher */
+function setLang(l) {
+  state.lang = l;
+  document.body.dataset.lang = l;
+  $$(".lang-group button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === l)));
+  const si = $("#chSearch");
+  if (si) si.placeholder = l === "te" ? "యూనిట్ లేదా అంశం వెతకండి…" : "Find unit or topic…";
+  if ($("#unitModal").classList.contains("open")) syncModalContent();
+  try { localStorage.setItem("const-book-lang", l); } catch (e) {}
+}
+$$(".lang-group button").forEach(btn => {
+  btn.addEventListener("click", () => setLang(btn.dataset.lang));
+});
+
+/* Search Box */
+const searchInput = $("#chSearch");
+const searchBox = $("#searchResults");
+function closeSearch() {
+  searchBox.classList.remove("open");
+  searchInput.setAttribute("aria-expanded", "false");
+}
+function jumpToUnit(n) {
+  const targetPage = 1 + Math.floor((n - 1) / PER_PAGE);
+  closeSearch();
+  searchInput.value = "";
+  state.highlightUnit = n;
+  if (state.page === targetPage) renderBook(0); else goToPage(targetPage);
+  setTimeout(() => {
+    state.highlightUnit = null;
+    handleUnitClick(n);
+  }, 280);
+}
+searchInput.addEventListener("input", () => {
+  const q = searchInput.value.trim().toLowerCase();
+  if (!q) {
+    closeSearch();
+    searchBox.innerHTML = "";
+    return;
+  }
+  const matches = UNITS.filter(u =>
+    String(u.n).includes(q) ||
+    u.en.toLowerCase().includes(q) ||
+    u.partEn.toLowerCase().includes(q) ||
+    (u.te && u.te.toLowerCase().includes(q)) ||
+    (u.partTe && u.partTe.toLowerCase().includes(q))
+  ).slice(0, 12);
+  if (!matches.length) {
+    searchBox.innerHTML = `<div style="padding:12px;font-size:0.78rem;color:rgba(246,234,212,0.65)"><span class="en">No matching chapter found.</span><span class="te" lang="te">సరిపోలే అధ్యాయం కనబడలేదు.</span></div>`;
+  } else {
+    searchBox.innerHTML = matches.map(u => `
+      <button type="button" role="option" class="sr-item" data-jump="${u.n}">
+        <span class="sr-num">${String(u.n).padStart(2,"0")}</span>
+        <span class="sr-meta">
+          <span class="sr-en en">${esc(u.en)}</span>
+          <span class="sr-te te" lang="te">${esc(u.te || u.en)}</span>
+        </span>
+      </button>`).join("");
+  }
+  searchBox.classList.add("open");
+  searchInput.setAttribute("aria-expanded", "true");
+});
+
+searchInput.addEventListener("keydown", e => {
+  if (e.key === "Escape") { closeSearch(); searchInput.blur(); }
+  else if (e.key === "Enter") {
+    const first = searchBox.querySelector("button.sr-item");
+    if (first) { e.preventDefault(); jumpToUnit(Number(first.dataset.jump)); }
+  }
+});
+
+searchBox.addEventListener("click", e => {
+  const item = e.target.closest("button.sr-item");
+  if (item) jumpToUnit(Number(item.dataset.jump));
+});
+
+document.addEventListener("click", e => {
+  if (!e.target.closest(".search-wrap")) closeSearch();
+});
+
+/* Modal Controls */
+$("#mClose").addEventListener("click", closeModal);
+$("#unitModal").addEventListener("click", e => {
+  if (e.target === $("#unitModal")) closeModal();
+});
+$("#mPrevUnit").addEventListener("click", () => {
+  if (state.activeUnit && state.activeUnit.n > 1) handleUnitClick(state.activeUnit.n - 1);
+});
+$("#mNextUnit").addEventListener("click", () => {
+  if (state.activeUnit && state.activeUnit.n < UNITS.length) handleUnitClick(state.activeUnit.n + 1);
+});
+$("#mToggleDone").addEventListener("click", () => {
+  if (!state.activeUnit) return;
+  const n = state.activeUnit.n;
+  if (state.done.has(n)) {
+    state.done.delete(n);
+    toast(`Unit ${String(n).padStart(2, "0")} unmarked`);
+  } else {
+    state.done.add(n);
+    toast(`Unit ${String(n).padStart(2, "0")} marked complete ✓`);
+  }
+  saveDone();
+  syncModalDoneBtn();
+  renderBook(0);
+});
+$("#mOpenBtn").addEventListener("click", () => {
+  if (!state.activeUnit || !isSafeUnitFile(state.activeUnit.file)) return;
+  const f = state.activeUnit.file;
+  toast(`Opening ${f}…`);
+  window.location.assign(f);
+});
+
+/* Keyboard Navigation */
+document.addEventListener("keydown", e => {
+  if (e.target && e.target.matches && e.target.matches("input,textarea,select,[contenteditable]")) return;
+  if (e.key === "Escape") { closeModal(); return; }
+  if ($("#unitModal").classList.contains("open")) return;
+  if (e.key === "ArrowRight") goToPage(state.page + 1);
+  else if (e.key === "ArrowLeft") goToPage(state.page - 1);
+  else if (e.key.toLowerCase() === "l") {
+    const seq = ["both", "en", "te"];
+    setLang(seq[(seq.indexOf(state.lang) + 1) % 3]);
+    toast("Language: " + state.lang.toUpperCase());
+  }
+});
+
+/* Init */
+try {
+  const savedLang = localStorage.getItem("const-book-lang");
+  if (savedLang && ["both","en","te"].includes(savedLang)) setLang(savedLang);
+  const savedSound = localStorage.getItem("const-book-sound");
+  if (savedSound === "0" || savedSound === "1") { state.sound = savedSound === "1"; applySoundUI(); }
+  const savedPage = parseInt(localStorage.getItem("const-book-page"), 10);
+  if (Number.isInteger(savedPage) && savedPage >= 0 && savedPage < TOTAL_PAGES) state.page = savedPage;
+  const savedDone = JSON.parse(localStorage.getItem("const-book-done") || "[]");
+  if (Array.isArray(savedDone)) {
+    savedDone.forEach(n => { const v = parseInt(n, 10); if (Number.isInteger(v) && v >= 1 && v <= UNITS.length) state.done.add(v); });
+  }
+} catch (e) {}
+
+updateProgress();
+renderBook(0);
+</script>
+</body>
+</html>

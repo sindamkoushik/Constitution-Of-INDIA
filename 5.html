@@ -1,0 +1,1794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="no-referrer">
+<title>Indian Polity · Unit 05 · Union &amp; Its Territory · భారత సమాఖ్య &amp; భూభాగం</title>
+<meta name="description" content="Bilingual English–Telugu interactive exam codex for Indian Polity Unit 05: Union and Its Territory — Articles 1–4 and the territory of India, admission, establishment and formation of States, alteration of boundaries, names and reorganisation procedure, the Article 3 procedure, the First Schedule and the Berubari doctrine. Live Territory & Reorganisation Console, mind map, flowcharts, lookup tables, mnemonics and quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&family=Chivo+Mono:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== UNIT 05 · SURVEY MAP / TERRITORY CHART · ocean-navy / survey terracotta / cartographic teal / state amber / territory jade / boundary crimson ===== */
+:root{
+  --bg:#0a1016; --bg2:#0e1620; --surface:#131e2a; --surface2:#1a2735; --overlay:#253646; --scrim:rgba(4,7,10,.86);
+  --ink:#eef4f6; --muted:#b0c4cc; --dim:#7d95a0;
+  --line:rgba(255,107,53,.2); --line2:rgba(255,107,53,.4);
+  --terra:#ff6b35; --teal:#14b8a6; --amber:#fbbf24; --jade:#10b981; --crimson:#f43f5e; --cream:#f5f0e6; --sky:#60a5fa;
+  --success:#10b981; --warning:#fbbf24; --danger:#f43f5e; --info:#60a5fa;
+  --te-tint:#ffdca8;
+  --grad-hero:linear-gradient(112deg,#ff6b35 0%,#fbbf24 18%,#10b981 38%,#14b8a6 56%,#60a5fa 74%,#f43f5e 90%,#ff6b35 100%);
+  --grad-btn:linear-gradient(135deg,#ff6b35,#e0501c 50%,#fbbf24);
+  --shadow:0 20px 52px -20px rgba(0,0,0,.9);
+  --r:10px;
+  --f-disp:"Oswald","Noto Sans Telugu",sans-serif;
+  --f-body:"Sora","Noto Sans Telugu",system-ui,sans-serif;
+  --f-te:"Noto Sans Telugu","Nirmala UI","Gautami",sans-serif;
+  --f-mono:"Chivo Mono",ui-monospace,monospace;
+  --head-h:84px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--terra);color:#2a0d00}
+::-webkit-scrollbar{width:13px;height:13px}
+::-webkit-scrollbar-track{background:#0e1620;border-radius:7px;border:1px solid rgba(255,107,53,.14)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--terra),var(--teal));border-radius:7px;border:2px solid #0e1620}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,var(--amber),var(--sky))}
+::-webkit-scrollbar-corner{background:#0e1620}
+*{scrollbar-width:thin;scrollbar-color:#ff6b35 #0e1620}
+.te{font-family:var(--f-te)}
+body[data-lang="en"] .te{display:none!important}
+body[data-lang="te"] .en{display:none!important}
+body[data-lang="both"] .bi .te{display:block;font-size:.9em;color:var(--te-tint);line-height:1.65;margin-top:2px;font-weight:500}
+body[data-lang="both"] .bi.inline .te{display:inline;margin-left:.55em}
+body[data-lang="te"] .bi .te{font-size:1em;color:inherit}
+body[data-lang="te"]{font-family:var(--f-te)}
+body[data-lang="te"] h1,body[data-lang="te"] h2,body[data-lang="te"] h3{font-family:var(--f-te)}
+.bg-chart{position:fixed;inset:0;z-index:-3;overflow:hidden;pointer-events:none}
+.bg-chart i{position:absolute;border-radius:50%;filter:blur(130px);opacity:.18;will-change:transform}
+.bg-chart i:nth-child(1){width:58vw;height:58vw;left:-16vw;top:-20vw;background:radial-gradient(circle,#ff6b35,transparent 66%);animation:c1 52s ease-in-out infinite alternate}
+.bg-chart i:nth-child(2){width:52vw;height:52vw;right:-16vw;top:22vh;background:radial-gradient(circle,#14b8a6,transparent 66%);opacity:.15;animation:c2 60s ease-in-out infinite alternate}
+.bg-chart i:nth-child(3){width:56vw;height:56vw;left:20vw;bottom:-26vw;background:radial-gradient(circle,#60a5fa,transparent 66%);opacity:.13;animation:c3 66s ease-in-out infinite alternate}
+@keyframes c1{to{transform:translate(9vw,7vh) scale(1.14)}}
+@keyframes c2{to{transform:translate(-8vw,-9vh) scale(.9)}}
+@keyframes c3{to{transform:translate(-6vw,-6vh) scale(1.1)}}
+.contour{position:fixed;inset:-8%;z-index:-2;pointer-events:none;opacity:.3;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360' viewBox='0 0 360 360'%3E%3Cg fill='none' stroke-width='1'%3E%3Cpath d='M40 300 Q120 220 200 260 T360 240' stroke='%2314b8a6' stroke-opacity='.1'/%3E%3Cpath d='M0 260 Q100 180 200 220 T360 190' stroke='%2314b8a6' stroke-opacity='.09'/%3E%3Cpath d='M0 210 Q110 140 210 175 T360 150' stroke='%23ff6b35' stroke-opacity='.07'/%3E%3Ccircle cx='180' cy='120' r='40' stroke='%23fbbf24' stroke-opacity='.08'/%3E%3Ccircle cx='180' cy='120' r='60' stroke='%23fbbf24' stroke-opacity='.06'/%3E%3C/g%3E%3C/svg%3E");
+ animation:contourDrift 170s linear infinite}
+@keyframes contourDrift{to{transform:translate(-360px,-360px)}}
+.grain{position:fixed;inset:-50%;z-index:-1;pointer-events:none;opacity:.05;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E");animation:gr 9s steps(6) infinite}
+@keyframes gr{0%{transform:translate(0,0)}25%{transform:translate(-2%,3%)}50%{transform:translate(3%,-2%)}75%{transform:translate(-3%,-3%)}100%{transform:translate(2%,2%)}}
+header{position:fixed;top:0;left:0;right:0;z-index:90;background:rgba(10,16,22,.93);backdrop-filter:blur(13px);border-bottom:1px solid var(--line2);transition:box-shadow .3s}
+header.scrolled{box-shadow:0 12px 34px -14px rgba(0,0,0,.9)}
+.head-in{max-width:1480px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.brand svg{width:44px;height:44px}
+.brand b{font-family:var(--f-disp);font-size:1.04rem;letter-spacing:.05em;display:block;line-height:1.05;font-weight:600;text-transform:uppercase}
+.brand small{font-family:var(--f-te);color:var(--terra);font-size:.72rem;letter-spacing:.03em}
+nav{display:flex;gap:2px;overflow-x:auto;flex:1;padding:4px 2px;scrollbar-width:none}
+nav::-webkit-scrollbar{height:6px}
+nav::-webkit-scrollbar-thumb{background:var(--terra);border:0;border-radius:6px}
+nav a{color:var(--muted);text-decoration:none;font-size:.74rem;font-weight:600;padding:7px 10px;border-radius:6px;white-space:nowrap;transition:.18s;border:1px solid transparent}
+nav a:hover{color:var(--ink);background:var(--surface2)}
+nav a.act{color:#2a0d00;background:var(--grad-btn);box-shadow:0 4px 14px -4px rgba(255,107,53,.6);font-weight:700}
+.lang-seg{display:flex;background:var(--surface);border:1px solid var(--line2);border-radius:8px;padding:3px;gap:2px;flex-shrink:0}
+.lang-seg button{border:0;background:transparent;color:var(--muted);font:700 .74rem var(--f-body);padding:6px 10px;border-radius:5px;cursor:pointer;transition:.18s}
+.lang-seg button.te{font-family:var(--f-te)}
+.lang-seg button[aria-pressed="true"]{background:var(--grad-btn);color:#2a0d00}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--grad-hero);width:0%;transition:width .1s linear}
+main{max-width:1480px;margin:0 auto;padding:0 22px}
+section{padding:82px 0 30px;scroll-margin-top:calc(var(--head-h) + 14px);position:relative}
+.sec-head{margin-bottom:26px}
+.kicker{font:700 .68rem var(--f-mono);letter-spacing:.22em;text-transform:uppercase;color:var(--acc,var(--terra));display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:28px;height:3px;background:var(--acc,var(--terra));box-shadow:0 0 10px var(--acc,var(--terra))}
+.sec-head h2{font-family:var(--f-disp);font-weight:600;font-size:clamp(1.7rem,3.3vw,2.5rem);line-height:1.08;margin-top:10px;letter-spacing:.02em;text-transform:uppercase}
+.sec-head h2 .te{font-weight:700;font-family:var(--f-te);font-size:.8em;text-transform:none}
+.sec-head p.lede{color:var(--muted);max-width:980px;margin-top:12px;font-size:.95rem}
+.sec-head::after{content:"";display:block;width:100%;height:2px;margin-top:16px;background:repeating-linear-gradient(90deg,var(--acc,var(--terra)) 0 12px,transparent 12px 24px);opacity:.35}
+.card{background:linear-gradient(160deg,var(--surface),var(--bg2));border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.chip{display:inline-flex;align-items:center;gap:6px;font:700 .7rem var(--f-body);padding:4px 10px;border-radius:99px;border:1px solid var(--line2);color:var(--te-tint);background:rgba(251,191,36,.07)}
+.chip.acc{border-color:var(--acc,var(--terra));color:var(--acc,var(--terra));background:rgba(255,107,53,.12)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:700 .84rem var(--f-body);padding:11px 19px;border-radius:8px;background:var(--grad-btn);color:#2a0d00;transition:.18s;box-shadow:0 8px 22px -8px rgba(255,107,53,.6);text-decoration:none}
+.btn:hover{transform:translateY(-2px);box-shadow:0 13px 28px -8px rgba(251,191,36,.5)}
+.btn:active{transform:translateY(0)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line2);box-shadow:none}
+.btn.ghost:hover{border-color:var(--terra);color:var(--terra)}
+.btn.sm{padding:7px 12px;font-size:.73rem;border-radius:7px}
+.btn svg{width:15px;height:15px;flex-shrink:0}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--jade);outline-offset:2px}
+.hook{display:flex;gap:9px;align-items:flex-start;background:rgba(251,191,36,.09);border:1px dashed rgba(251,191,36,.45);border-radius:8px;padding:10px 13px;font-size:.82rem;color:var(--te-tint)}
+.hook b{color:var(--amber)}
+.hook::before{content:"✦";color:var(--amber);flex-shrink:0;font-size:.9rem;line-height:1.5}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.on{opacity:1;transform:none}
+#overview{padding-top:calc(var(--head-h) + 48px)}
+.hero{display:grid;grid-template-columns:1.06fr .94fr;gap:42px;align-items:center;position:relative}
+.hero-wm{position:absolute;right:-14px;top:-60px;font:600 clamp(3.6rem,9vw,7.4rem)/1 var(--f-disp);color:rgba(255,107,53,.1);pointer-events:none;user-select:none;z-index:0;white-space:nowrap;letter-spacing:.04em}
+.hero-copy{position:relative;z-index:2}
+.hero-tag{display:inline-flex;align-items:center;gap:9px;font:700 .68rem var(--f-mono);letter-spacing:.16em;color:var(--terra);border:1px solid var(--line2);padding:7px 14px;border-radius:99px;background:rgba(255,107,53,.08);text-transform:uppercase}
+.hero-tag i{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 12px var(--teal);animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.22}}
+h1{font-family:var(--f-disp);font-weight:600;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;margin:18px 0 6px;letter-spacing:.02em;text-transform:uppercase}
+h1 .grad{background:var(--grad-hero);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 .te{display:block;font-weight:700;font-size:.46em;color:var(--te-tint);margin-top:13px;line-height:1.4;font-family:var(--f-te);text-transform:none}
+body[data-lang="te"] h1 .te{font-size:1em;color:var(--ink)}
+.hero-sub{color:var(--muted);max-width:690px;font-size:.96rem;margin:14px 0 22px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.stat-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.stat{background:linear-gradient(160deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:10px;padding:13px 14px;position:relative;overflow:hidden}
+.stat::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--sc,var(--terra))}
+.stat b{font:700 .96rem var(--f-mono);color:var(--sc,var(--terra));display:block}
+.stat span{font-size:.68rem;color:var(--muted);display:block;margin-top:3px;line-height:1.4}
+.exam-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.hero-art{position:relative;z-index:1;display:flex;justify-content:center}
+.hero-art svg{width:min(100%,490px);height:auto;filter:drop-shadow(0 24px 52px rgba(255,107,53,.22))}
+.land-pulse{animation:lp 3.6s ease-in-out infinite}
+@keyframes lp{0%,100%{opacity:.75}50%{opacity:1}}
+.grid-rot{transform-box:fill-box;transform-origin:center;animation:grt 60s linear infinite}
+@keyframes grt{to{transform:rotate(360deg)}}
+.draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:dw 3s .3s ease forwards}
+@keyframes dw{to{stroke-dashoffset:0}}
+.mote-field{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.mote{position:absolute;bottom:-14px;border-radius:50%;opacity:.5;animation:rise linear infinite;will-change:transform}
+@keyframes rise{0%{transform:translate(0,4vh) scale(1);opacity:.6}50%{transform:translate(20px,-52vh) scale(.8);opacity:.4}100%{transform:translate(-12px,-112vh) scale(.4);opacity:0}}
+.staged{opacity:0;transform:translateY(20px);animation:stg .78s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:var(--sd,0s)}
+@keyframes stg{to{opacity:1;transform:none}}
+.syl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(292px,1fr));gap:13px}
+.syl{padding:16px;transition:.2s;border-top:3px solid var(--sc,var(--terra))}
+.syl:hover{transform:translateY(-4px);border-color:var(--line2)}
+.syl .num{font:700 .72rem var(--f-mono);color:var(--sc,var(--terra));letter-spacing:.12em}
+.syl h3{font-family:var(--f-disp);font-size:.98rem;font-weight:600;margin:8px 0 9px;line-height:1.36;text-transform:uppercase;letter-spacing:.02em}
+.syl ul{list-style:none;display:flex;flex-direction:column;gap:5px;margin-bottom:11px}
+.syl li{font-size:.77rem;color:var(--muted);padding-left:15px;position:relative}
+.syl li::before{content:"▸";position:absolute;left:0;top:0;font-size:.72rem;color:var(--sc,var(--terra))}
+.syl a.go{font:700 .71rem var(--f-mono);color:var(--sc,var(--terra));text-decoration:none;display:inline-flex;gap:5px;letter-spacing:.04em}
+.syl a.go:hover{text-decoration:underline}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:15px}
+.grid-4{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:13px}
+.panel{padding:22px}
+.panel h3{font-family:var(--f-disp);font-size:1.24rem;margin-bottom:12px;color:var(--acc,var(--terra));font-weight:600;text-transform:uppercase;letter-spacing:.02em}
+.panel h3 .te{font-family:var(--f-te);font-size:.85em;text-transform:none}
+.info-card{padding:17px;border-left:3px solid var(--ic,var(--terra));transition:.2s}
+.info-card:hover{transform:translateY(-3px);border-color:var(--line2)}
+.info-card h4{font-family:var(--f-disp);font-size:.95rem;font-weight:600;margin-bottom:7px;color:var(--ic,var(--terra));text-transform:uppercase;letter-spacing:.02em}
+.info-card p{font-size:.8rem;color:var(--muted)}
+.info-card .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.info-card .tags .chip{font-size:.6rem;padding:3px 8px}
+.subhead{font-family:var(--f-disp);font-size:1.24rem;margin:26px 0 14px;color:var(--acc,var(--terra));font-weight:600;text-transform:uppercase;letter-spacing:.02em}
+.subhead .te{font-family:var(--f-te);font-size:.84em;text-transform:none}
+/* article cards */
+.art-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:15px}
+.art-card{padding:18px;border-top:5px solid var(--ac,var(--terra));box-shadow:var(--shadow)}
+.art-card .no{font-family:var(--f-disp);font-size:2rem;font-weight:600;color:var(--ac,var(--terra));line-height:1;letter-spacing:.02em}
+.art-card .nm{font-family:var(--f-disp);font-size:1.02rem;font-weight:600;margin-top:6px;text-transform:uppercase;letter-spacing:.02em}
+.art-card .nmte{font-family:var(--f-te);font-size:.9rem;color:var(--te-tint);margin-top:2px;font-weight:600}
+.art-card p{font-size:.79rem;color:var(--muted);margin-top:9px}
+/* ===== TERRITORY CONSOLE ===== */
+.tc-wrap{display:grid;grid-template-columns:380px 1fr;gap:18px;align-items:start}
+.tc-controls{padding:18px;position:sticky;top:calc(var(--head-h) + 14px);max-height:calc(100vh - var(--head-h) - 34px);overflow-y:auto}
+.tc-controls h3{font:700 .7rem var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.tc-controls h3::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--teal);box-shadow:0 0 10px var(--teal);animation:blink 1.6s infinite}
+.ctl{margin-bottom:12px}
+.ctl label{display:flex;justify-content:space-between;font:700 .73rem var(--f-body);color:var(--muted);margin-bottom:6px;gap:8px}
+.ctl label output{color:var(--amber);font-family:var(--f-mono)}
+select{width:100%;font:700 .8rem var(--f-body);padding:9px 11px;border-radius:8px;border:1px solid var(--line2);background:var(--surface2);color:var(--ink);cursor:pointer}
+input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:8px;border-radius:5px;background:linear-gradient(90deg,var(--overlay),var(--terra) 50%,var(--amber));cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:var(--ink);border:3px solid var(--terra);box-shadow:0 0 10px rgba(255,107,53,.6);cursor:grab}
+input[type=range]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:var(--ink);border:3px solid var(--terra);cursor:grab}
+.sw-row{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-top:1px dashed var(--line);gap:10px}
+.sw-row>span{font:700 .74rem var(--f-body);color:var(--muted)}
+.sw{position:relative;width:44px;height:24px;flex-shrink:0;cursor:pointer}
+.sw input{opacity:0;width:100%;height:100%;position:absolute;cursor:pointer;margin:0}
+.sw i{position:absolute;inset:0;border-radius:99px;background:var(--overlay);border:1px solid var(--line2);transition:.2s;pointer-events:none}
+.sw i::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:var(--dim);transition:.2s}
+.sw input:checked + i{background:rgba(16,185,129,.28);border-color:var(--success)}
+.sw input:checked + i::after{left:23px;background:var(--success);box-shadow:0 0 8px var(--success)}
+.tc-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.tc-btns .btn{justify-content:center;padding:9px 6px;font-size:.7rem}
+.tc-stage{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line2);background:radial-gradient(ellipse at 50% 38%,#1a2b38 0%,#0e1620 62%,#070b10 100%);min-height:440px}
+.tc-stage svg{display:block;width:100%;height:auto}
+.tc-hud{position:absolute;left:14px;top:12px;display:flex;gap:8px;flex-wrap:wrap;pointer-events:none;z-index:2}
+.hud-pill{font:700 .62rem var(--f-mono);letter-spacing:.04em;padding:5px 10px;border-radius:5px;background:rgba(4,7,10,.9);border:1px solid var(--line2);color:var(--amber);text-transform:uppercase}
+.hud-pill.ok{color:var(--jade);border-color:rgba(16,185,129,.5)}
+.hud-pill.hot{color:var(--crimson);border-color:rgba(244,63,94,.5)}
+.hud-pill.cool{color:var(--sky);border-color:rgba(96,165,250,.5)}
+.tc-legend{position:absolute;right:14px;bottom:12px;display:flex;flex-direction:column;gap:4px;pointer-events:none;font:600 .58rem var(--f-mono);color:var(--muted);background:rgba(4,7,10,.88);padding:8px 11px;border-radius:8px;border:1px solid var(--line);max-width:220px}
+.tc-legend span{display:flex;align-items:center;gap:7px}
+.tc-legend i{width:11px;height:11px;border-radius:3px;display:block;flex-shrink:0}
+.verdict{margin-top:14px;padding:20px 22px;border-left:4px solid var(--terra);position:relative;overflow:hidden}
+.verdict::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad-hero)}
+.v-top{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.v-badge{display:inline-flex;align-items:center;gap:9px;font:600 1.04rem var(--f-disp);padding:10px 18px;border-radius:8px;border:2px solid;text-transform:uppercase;letter-spacing:.03em}
+.v-badge.yes{color:var(--jade);border-color:var(--jade);background:rgba(16,185,129,.12)}
+.v-badge.mid{color:var(--amber);border-color:var(--amber);background:rgba(251,191,36,.12)}
+.v-badge.no{color:var(--crimson);border-color:var(--crimson);background:rgba(244,63,94,.1)}
+.v-badge.cool{color:var(--sky);border-color:var(--sky);background:rgba(96,165,250,.12)}
+.v-badge .te{font-size:.64em;display:block;font-weight:600;font-family:var(--f-te);text-transform:none}
+.v-num{font:700 .75rem var(--f-mono);color:var(--muted)}
+.v-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));gap:10px;margin-top:12px}
+.v-cell{background:var(--surface2);border:1px solid var(--line);border-radius:8px;padding:10px 12px;border-left:3px solid var(--vc,var(--terra))}
+.v-cell b{display:block;font:700 .94rem var(--f-mono);color:var(--vc,var(--terra))}
+.v-cell span{font-size:.67rem;color:var(--muted);display:block;margin-top:2px}
+.v-meter{height:12px;border-radius:6px;background:var(--overlay);overflow:hidden;margin-top:14px;border:1px solid var(--line);display:flex}
+.v-meter i{display:block;height:100%;transition:width .45s cubic-bezier(.2,.7,.2,1)}
+.v-checks{list-style:none;display:flex;flex-direction:column;gap:6px;margin-top:14px}
+.v-checks li{display:flex;gap:9px;align-items:flex-start;font-size:.8rem;padding:8px 12px;border-radius:8px;background:var(--surface2);border:1px solid var(--line)}
+.v-checks li.pass{border-color:rgba(16,185,129,.4);background:rgba(16,185,129,.08)}
+.v-checks li .mk{font:700 .76rem var(--f-mono);flex-shrink:0;width:20px;text-align:center}
+.v-checks li.pass .mk{color:var(--success)}
+.v-checks li.fail .mk{color:var(--danger)}
+.v-note{margin-top:12px;font-size:.85rem;color:var(--muted)}
+/* mind map */
+.mm-wrap{display:grid;grid-template-columns:1fr 330px;gap:18px;align-items:start}
+.mm-stage{position:relative;border-radius:var(--r);overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#1a2b38 0%,#0e1620 62%,#070b10 100%);border:1px solid var(--line);height:clamp(470px,66vh,760px)}
+.mm-stage svg{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+.mm-stage svg.dragging{cursor:grabbing}
+.mm-hint{position:absolute;left:14px;bottom:12px;font:600 .62rem var(--f-mono);color:var(--dim);background:rgba(10,16,22,.88);padding:5px 11px;border-radius:6px;border:1px solid var(--line);pointer-events:none}
+.mm-panel{display:flex;flex-direction:column;gap:14px}
+.mm-controls{padding:18px}
+.mm-controls h3{font:700 .7rem var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
+.mm-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.mm-btns .btn{justify-content:center;padding:8px 6px;font-size:.68rem}
+.mm-detail{padding:18px;min-height:190px}
+.mm-detail .d-tag{font:700 .62rem var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dc,var(--terra))}
+.mm-detail h4{font-family:var(--f-disp);font-size:1.04rem;font-weight:600;margin:8px 0;text-transform:uppercase;letter-spacing:.02em}
+.mm-detail p{font-size:.83rem;color:var(--muted)}
+.mm-detail .hook{margin-top:12px;font-size:.76rem}
+.mm-branch{cursor:pointer}
+.mm-branch:hover rect{filter:brightness(1.18)}
+.mm-leaf{cursor:pointer}
+.mm-leaf:hover text{fill:#fff}
+.mm-leaf.sel text{fill:#fff;font-weight:700}
+.mm-pulse{transform-box:fill-box;transform-origin:center;animation:pls 3.4s ease-in-out infinite}
+@keyframes pls{0%,100%{opacity:.42;transform:scale(1)}50%{opacity:.09;transform:scale(1.13)}}
+/* flows */
+.flow-block{margin-bottom:34px}
+.flow-head{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+.flow-head h3{font-family:var(--f-disp);font-size:1.2rem;line-height:1.2;font-weight:600;text-transform:uppercase;letter-spacing:.02em}
+.flow-head h3 .te{font-family:var(--f-te);font-size:.85em;text-transform:none}
+.flow-actions{display:flex;gap:8px;flex-wrap:wrap}
+.flow-frame{position:relative;border-radius:var(--r);border:1px solid var(--line2);background:linear-gradient(160deg,#1a2735,#0d141c);padding:8px;box-shadow:var(--shadow)}
+.flow-frame::before,.flow-frame::after{content:"";position:absolute;width:20px;height:20px;border:3px solid var(--fc,var(--terra));opacity:.85;pointer-events:none}
+.flow-frame::before{left:-1px;top:-1px;border-right:0;border-bottom:0}
+.flow-frame::after{right:-1px;bottom:-1px;border-left:0;border-top:0}
+.flow-stage{overflow-x:auto;border-radius:8px}
+.flow-stage svg{display:block;width:100%;height:auto;min-width:900px}
+.flow-cap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 10px 2px;font:600 .62rem var(--f-mono);color:var(--dim)}
+.fnode{cursor:pointer}
+.fnode .fbox{transition:filter .16s,stroke-width .16s}
+.fnode:hover .fbox{filter:brightness(1.3)}
+.fnode.sel .fbox{stroke-width:3.6;filter:brightness(1.35)}
+.fnode text{pointer-events:none;user-select:none}
+.fedge{stroke-dasharray:9 6;animation:fd 1.5s linear infinite}
+@keyframes fd{to{stroke-dashoffset:-15}}
+.flow-detail{margin-top:12px;padding:16px 20px;border-left:4px solid var(--fc,var(--terra));display:none}
+.flow-detail.show{display:block;animation:stg .4s ease}
+.flow-detail h4{font-family:var(--f-disp);font-size:1rem;margin-bottom:6px;text-transform:uppercase;letter-spacing:.02em}
+.flow-detail p{font-size:.85rem;color:var(--muted)}
+.flow-detail .fyear{font:700 .7rem var(--f-mono);color:var(--fc,var(--terra));letter-spacing:.08em}
+/* lookups */
+.lk-toolbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.lk-tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;flex:1;min-width:260px}
+.lk-tabs button{border:1px solid var(--line);background:var(--surface);color:var(--muted);font:700 .71rem var(--f-body);padding:8px 12px;border-radius:6px;cursor:pointer;white-space:nowrap;transition:.18s}
+.lk-tabs button:hover{color:var(--ink);border-color:var(--line2)}
+.lk-tabs button.act{background:rgba(20,184,166,.16);color:var(--teal);border-color:var(--teal)}
+.lk-tabs button .cnt{font-family:var(--f-mono);font-size:.62rem;opacity:.85;margin-left:5px}
+.lk-search{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line2);border-radius:8px;padding:8px 13px;min-width:230px}
+.lk-search svg{width:15px;height:15px;color:var(--teal);flex-shrink:0}
+.lk-search input{background:transparent;border:0;color:var(--ink);font:500 .82rem var(--f-body);width:100%;outline:none}
+.lk-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.lk-meta .cnt-txt{font:700 .7rem var(--f-mono);color:var(--dim)}
+.tbl-wrap{overflow:auto;max-height:580px;border:1px solid var(--line);border-radius:9px;background:var(--bg2)}
+table{width:100%;border-collapse:collapse;font-size:.83rem;min-width:660px}
+thead th{position:sticky;top:0;z-index:2;background:linear-gradient(180deg,#253646,#1a2735);color:var(--amber);font:700 .7rem var(--f-mono);text-align:left;padding:12px 14px;border-bottom:2px solid var(--line2)}
+tbody td{padding:11px 14px;border-bottom:1px solid rgba(255,107,53,.08);vertical-align:top;color:var(--muted)}
+tbody td:first-child{color:var(--ink);font-weight:700}
+tbody tr:hover{background:rgba(255,107,53,.08)}
+tbody tr:nth-child(even){background:rgba(255,255,255,.014)}
+.lk-note{margin-top:12px}
+/* mnemonics */
+.mn-toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:20px}
+.mn-filter{border:1px solid var(--line2);background:transparent;color:var(--muted);font:700 .7rem var(--f-body);padding:7px 13px;border-radius:99px;cursor:pointer;transition:.18s}
+.mn-filter.act{background:linear-gradient(135deg,rgba(255,107,53,.24),rgba(20,184,166,.16));color:var(--terra);border-color:var(--terra)}
+.mn-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
+.mn-card{padding:19px;position:relative;overflow:hidden;border-top:3px solid var(--mc,var(--terra));display:flex;flex-direction:column}
+.mn-card .mn-theme{font:700 .6rem var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mc,var(--terra))}
+.mn-card h3{font-family:var(--f-disp);font-size:.94rem;font-weight:600;margin:7px 0 12px;text-transform:uppercase;letter-spacing:.02em}
+.mn-hook{background:linear-gradient(135deg,rgba(255,107,53,.1),rgba(96,165,250,.08));border:1px solid var(--line2);border-radius:8px;padding:13px 15px;font:600 1.02rem var(--f-disp);color:var(--terra);line-height:1.3;margin-bottom:12px;letter-spacing:.02em}
+.mn-hook .te{font-family:var(--f-te);font-weight:600;color:var(--te-tint);font-size:.9em}
+.mn-map{list-style:none;display:flex;flex-direction:column;gap:5px;transition:filter .32s;flex:1}
+.mn-map li{display:flex;gap:9px;font-size:.78rem;color:var(--muted);align-items:flex-start}
+.mn-map .k{font:700 .63rem var(--f-mono);color:#0a1016;background:var(--mc,var(--terra));border-radius:4px;padding:1px 7px;flex-shrink:0;min-width:34px;text-align:center;margin-top:2px}
+.mn-card.testing .mn-map{filter:blur(9px);pointer-events:none;user-select:none}
+.mn-reveal{position:absolute;inset:auto 0 62px;display:none;justify-content:center;z-index:3}
+.mn-card.testing .mn-reveal{display:flex}
+.mn-foot{display:flex;gap:8px;margin-top:14px}
+.mn-foot .btn{flex:1;justify-content:center}
+/* quiz */
+.quiz-shell{max-width:880px;margin:0 auto;padding:26px;position:relative;overflow:hidden}
+.quiz-shell::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad-hero)}
+.qz-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.qz-count{font:700 .76rem var(--f-mono);color:var(--amber)}
+.qz-bar{height:9px;background:var(--surface2);border-radius:5px;overflow:hidden;margin-bottom:22px;border:1px solid var(--line)}
+.qz-bar i{display:block;height:100%;background:var(--grad-hero);transition:width .4s ease}
+.qz-q{font-size:1.04rem;font-weight:700;line-height:1.55;margin-bottom:20px}
+.qz-opts{display:flex;flex-direction:column;gap:10px}
+.qz-opt{display:flex;gap:13px;align-items:flex-start;text-align:left;background:var(--surface2);border:1px solid var(--line);color:var(--ink);border-radius:9px;padding:13px 16px;cursor:pointer;font:500 .88rem var(--f-body);transition:.16s;width:100%}
+.qz-opt:hover:not(:disabled){border-color:var(--amber);transform:translateX(4px)}
+.qz-opt .abc{font:700 .74rem var(--f-mono);width:27px;height:27px;flex-shrink:0;display:grid;place-items:center;border-radius:5px;background:rgba(251,191,36,.14);border:1px solid var(--line2);color:var(--amber)}
+.qz-opt.correct{border-color:var(--success);background:rgba(16,185,129,.13);animation:pop .32s ease}
+.qz-opt.correct .abc{background:var(--success);color:#04231a;border-color:var(--success)}
+.qz-opt.wrong{border-color:var(--danger);background:rgba(244,63,94,.12);animation:shk .4s ease}
+.qz-opt.wrong .abc{background:var(--danger);color:#fff;border-color:var(--danger)}
+.qz-opt:disabled{cursor:default}
+.qz-opt.dim{opacity:.45}
+@keyframes pop{50%{transform:scale(1.02)}}
+@keyframes shk{20%,60%{transform:translateX(-5px)}40%,80%{transform:translateX(5px)}}
+.qz-why{margin-top:16px;padding:14px 17px;border-radius:9px;font-size:.84rem;display:none;border:1px solid var(--line2);background:rgba(96,165,250,.1);color:var(--muted)}
+.qz-why.show{display:block;animation:stg .4s ease}
+.qz-why b{color:var(--sky)}
+.qz-nav{display:flex;justify-content:flex-end;margin-top:18px}
+.qz-start{text-align:center;padding:16px 6px}
+.qz-start .big{font-size:3rem;line-height:1;margin-bottom:12px}
+.qz-start h3{font-family:var(--f-disp);font-size:1.6rem;margin-bottom:10px;font-weight:600;text-transform:uppercase;letter-spacing:.02em}
+.qz-start h3 .te{font-family:var(--f-te);font-size:.86em;text-transform:none}
+.qz-start p{color:var(--muted);font-size:.9rem;max-width:600px;margin:0 auto 18px}
+.qz-best{font:700 .76rem var(--f-mono);color:var(--amber);margin-bottom:20px}
+.qz-shuffle{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;font:700 .8rem var(--f-body);color:var(--muted)}
+.qz-result{text-align:center;padding:10px}
+.qz-ring{width:170px;height:170px;margin:0 auto 14px;position:relative}
+.qz-ring svg{transform:rotate(-90deg)}
+.qz-ring .val{position:absolute;inset:0;display:grid;place-items:center;font:700 2rem var(--f-mono);color:var(--amber)}
+.qz-ring .val small{font-size:.85rem;color:var(--dim)}
+.qz-grade{font-family:var(--f-disp);font-size:1.5rem;color:var(--amber);margin-bottom:6px;font-weight:600;text-transform:uppercase;letter-spacing:.02em}
+.qz-grade .te{font-family:var(--f-te);font-size:.86em;text-transform:none}
+.qz-result p{color:var(--muted);font-size:.88rem;margin-bottom:16px}
+.qz-review{text-align:left;margin:18px 0;display:flex;flex-direction:column;gap:9px;max-height:300px;overflow:auto;padding-right:6px}
+.qz-rev{background:var(--surface2);border:1px solid var(--line);border-left:4px solid var(--danger);border-radius:8px;padding:11px 14px;font-size:.8rem}
+.qz-rev .ans{color:var(--success);font-weight:700;margin-top:4px}
+.qz-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+/* timeline */
+.tl{position:relative;padding-left:34px}
+.tl::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--terra),var(--amber),var(--jade),var(--teal),var(--sky))}
+.tl-node{position:relative;margin-bottom:15px}
+.tl-node::before{content:"";position:absolute;left:-30px;top:20px;width:14px;height:14px;border-radius:50%;background:var(--ec,var(--terra));border:3px solid var(--bg);box-shadow:0 0 0 2px var(--ec,var(--terra)),0 0 12px var(--ec,var(--terra))}
+.tl-card{padding:15px 19px;display:grid;grid-template-columns:176px 1fr;gap:16px;border-left:3px solid var(--ec,var(--terra))}
+.tl-year{font:700 .88rem var(--f-mono);color:var(--ec,var(--terra));line-height:1.3}
+.tl-year small{display:block;font:700 .6rem var(--f-mono);color:var(--dim);letter-spacing:.08em;text-transform:uppercase;margin-top:4px}
+.tl-body h3{font-size:.95rem;font-weight:700;margin-bottom:5px}
+.tl-body p{font-size:.83rem;color:var(--muted)}
+.tl-tags{display:flex;gap:6px;margin-top:9px;flex-wrap:wrap}
+.tl-tags .chip{font-size:.6rem;padding:3px 8px}
+footer{margin-top:82px;border-top:1px solid var(--line);background:linear-gradient(180deg,transparent,rgba(255,107,53,.05))}
+.foot-in{max-width:1480px;margin:0 auto;padding:40px 22px 54px;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:34px}
+footer h4{font:700 .7rem var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--terra);margin-bottom:14px}
+footer p,footer li{font-size:.8rem;color:var(--muted)}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+footer a{color:var(--teal);text-decoration:none}
+footer a:hover{text-decoration:underline}
+.foot-brand{font-family:var(--f-disp);font-size:1.32rem;margin-bottom:10px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.kbd{font:700 .66rem var(--f-mono);background:var(--surface2);border:1px solid var(--line2);border-bottom-width:2px;border-radius:4px;padding:2px 7px;color:var(--amber)}
+#toTop{position:fixed;right:22px;bottom:22px;z-index:80;width:48px;height:48px;border-radius:9px;border:1px solid var(--line2);background:var(--grad-btn);color:#2a0d00;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.25s;box-shadow:0 10px 24px -8px rgba(255,107,53,.6)}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,90px);z-index:99;background:linear-gradient(135deg,#253646,#1a2735);border:1px solid var(--terra);color:var(--te-tint);font:700 .82rem var(--f-body);padding:12px 22px;border-radius:9px;box-shadow:0 16px 40px -10px rgba(0,0,0,.8);transition:transform .35s cubic-bezier(.2,.9,.3,1.2);pointer-events:none;max-width:88vw;text-align:center}
+#toast.show{transform:translate(-50%,0)}
+@media (max-width:1180px){
+ .hero{grid-template-columns:1fr;gap:26px}
+ .hero-art svg{width:min(100%,390px)}
+ .mm-wrap,.tc-wrap{grid-template-columns:1fr}
+ .tc-controls{position:static;max-height:none}
+ .mm-panel{flex-direction:row;flex-wrap:wrap}
+ .mm-panel>.card{flex:1;min-width:290px}
+ .grid-2{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+ :root{--head-h:112px}
+ .head-in{flex-wrap:wrap;padding:8px 14px;gap:8px}
+ nav{order:3;width:100%;flex-basis:100%}
+ .brand small{display:none}
+ main{padding:0 14px}
+ section{padding:60px 0 20px}
+ .stat-strip{grid-template-columns:1fr 1fr}
+ .tl-card{grid-template-columns:1fr;gap:6px}
+ .foot-in{grid-template-columns:1fr;gap:26px}
+ .mm-stage{height:58vh}
+ .hero-wm{font-size:3rem;top:-18px}
+ .flow-stage svg{min-width:820px}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+ html{scroll-behavior:auto}
+ .mote-field{display:none}
+}
+@media print{
+ header,#toTop,.bg-chart,.contour,.grain,.mote-field,.hero-art,.mm-stage,.quiz-shell,.no-print,.flow-actions,.tc-controls{display:none!important}
+ body{background:#fff;color:#111}
+ .card,.tbl-wrap,.flow-frame,.tc-stage{background:#fff;border-color:#999;box-shadow:none}
+ section{padding:16px 0}
+}
+</style>
+</head>
+<body data-lang="both">
+
+<div class="bg-chart" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="contour" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header id="siteHead">
+ <div class="head-in">
+  <a class="brand" href="#overview" aria-label="Indian Polity Unit 05 home">
+   <svg viewBox="0 0 44 44" fill="none" aria-hidden="true">
+    <circle cx="22" cy="22" r="19" fill="none" stroke="#14b8a6" stroke-width="1.4" opacity=".5"/>
+    <path d="M22 3 v38M3 22 h38M8 8 L36 36M36 8 L8 36" stroke="#14b8a6" stroke-width="1" opacity=".4"/>
+    <path d="M14 12 Q22 6 30 12 L32 24 Q26 34 18 32 L12 24z" fill="#ff6b35" opacity=".85" stroke="#f5f0e6" stroke-width="1.2"/>
+    <circle cx="22" cy="20" r="2.4" fill="#f5f0e6"/>
+   </svg>
+   <span><b>Territory Chart</b><small>యూనిట్ ౦౫ · భూభాగం</small></span>
+  </a>
+  <nav id="mainNav" aria-label="Sections">
+   <a href="#overview" class="act">Overview</a>
+   <a href="#arts">Articles 1–4</a>
+   <a href="#console">Territory Console</a>
+   <a href="#art2">Admission · Art 2</a>
+   <a href="#art3">Formation · Art 3</a>
+   <a href="#proc">Article 3 Procedure</a>
+   <a href="#alter">Boundaries &amp; Names</a>
+   <a href="#sched">Schedules</a>
+   <a href="#berubari">Berubari &amp; Art 368</a>
+   <a href="#examples">State Formation</a>
+   <a href="#timeline">Timeline</a>
+   <a href="#mindmap">Mind Map</a>
+   <a href="#flows">Image Flows</a>
+   <a href="#lookups">Lookups</a>
+   <a href="#memory">Memory</a>
+   <a href="#quiz">Quiz</a>
+  </nav>
+  <div class="lang-seg" role="group" aria-label="Language mode">
+   <button type="button" data-lang="en" aria-pressed="false">EN</button>
+   <button type="button" data-lang="te" class="te" aria-pressed="false">తెలుగు</button>
+   <button type="button" data-lang="both" aria-pressed="true">Both</button>
+  </div>
+ </div>
+ <div class="progress" id="readProgress"></div>
+</header>
+
+<main>
+<!-- ===== HERO ===== -->
+<section id="overview" style="--acc:var(--terra)">
+ <div class="mote-field" id="moteField" aria-hidden="true"></div>
+ <div class="hero">
+  <div class="hero-wm" id="heroWm" aria-hidden="true">ART. 1–4</div>
+  <div class="hero-copy">
+   <span class="hero-tag staged" style="--sd:.05s"><i></i>UNIT 05 · UNION AND ITS TERRITORY</span>
+   <h1 class="staged" style="--sd:.15s">Union &amp; <span class="grad">Its Territory</span>
+    <span class="te" lang="te">భారత సమాఖ్య మరియు దాని భూభాగం</span>
+   </h1>
+   <p class="hero-sub staged" style="--sd:.3s">
+    <span class="bi"><span class="en"><b>Articles 1–4</b> and the territory of India · <b>admission, establishment and formation</b> of States · <b>alteration of boundaries, names and reorganisation</b> procedure. With a live <b>Territory &amp; Reorganisation Console</b> that routes any territorial action to the correct Article, checks the procedure step by step, and shows why ceding territory needs Article 368 while forming a State needs only Article 3.</span><span class="te" lang="te"><b>ఆర్టికల్స్ 1–4</b>, భారత భూభాగం · రాష్ట్రాల <b>చేర్పు, స్థాపన, ఏర్పాటు</b> · <b>సరిహద్దులు, పేర్లు, పునర్వ్యవస్థీకరణ</b> విధానం. ఏ భూభాగ చర్యనైనా సరైన ఆర్టికల్‌కు నడిపించి, విధానాన్ని దశలవారీగా తనిఖీ చేసి, రాష్ట్ర ఏర్పాటుకు ఆర్టికల్ 3 మాత్రమే కావాలి కానీ భూభాగం అప్పగించడానికి ఆర్టికల్ 368 ఎందుకు కావాలో చూపే ప్రత్యక్ష <b>భూభాగ–పునర్వ్యవస్థీకరణ కన్సోల్</b>.</span></span>
+   </p>
+   <div class="hero-cta staged" style="--sd:.42s">
+    <a class="btn" href="#console"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span class="bi inline"><span class="en">Open Territory Console</span><span class="te" lang="te">భూభాగ కన్సోల్</span></span></a>
+    <a class="btn ghost" href="#proc"><span class="bi inline"><span class="en">Article 3 Procedure</span><span class="te" lang="te">ఆర్టికల్ 3 విధానం</span></span></a>
+    <a class="btn ghost" href="#quiz"><span class="bi inline"><span class="en">Take the Drill</span><span class="te" lang="te">క్విజ్</span></span></a>
+   </div>
+   <div class="stat-strip staged" style="--sd:.55s">
+    <div class="stat" style="--sc:var(--terra)"><b>ART. 1</b><span class="bi"><span class="en">India, that is Bharat — Union of States</span><span class="te" lang="te">ఇండియా, అదే భారత్ — రాష్ట్రాల సమాఖ్య</span></span></div>
+    <div class="stat" style="--sc:var(--teal)"><b>ART. 2</b><span class="bi"><span class="en">Admit / establish new States</span><span class="te" lang="te">కొత్త రాష్ట్రాల చేర్పు / స్థాపన</span></span></div>
+    <div class="stat" style="--sc:var(--amber)"><b>ART. 3</b><span class="bi"><span class="en">Form / alter existing States</span><span class="te" lang="te">ఉన్న రాష్ట్రాల ఏర్పాటు / మార్పు</span></span></div>
+    <div class="stat" style="--sc:var(--crimson)"><b>ART. 368</b><span class="bi"><span class="en">Needed to cede territory (Berubari)</span><span class="te" lang="te">భూభాగం అప్పగించడానికి (బేరూబారి)</span></span></div>
+   </div>
+   <div class="exam-row staged" style="--sd:.68s">
+    <span class="chip">UPSC</span><span class="chip">TGPSC · APPSC</span><span class="chip">SSC</span><span class="chip">Police / Group</span><span class="chip acc">✦ = exam hook</span>
+   </div>
+  </div>
+  <div class="hero-art staged" style="--sd:.35s" id="heroArt">
+   <svg viewBox="0 0 490 570" role="img" aria-label="A schematic territory chart with a landmass divided into states and the Articles 1 to 4 routing actions">
+    <defs>
+     <radialGradient id="gHalo05" cx=".5" cy=".38" r=".6"><stop offset="0" stop-color="#ff6b35" stop-opacity=".24"/><stop offset="1" stop-color="#ff6b35" stop-opacity="0"/></radialGradient>
+     <linearGradient id="gLand05" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c4a3e"/><stop offset="1" stop-color="#1d332c"/></linearGradient>
+     <pattern id="hatch05" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="9" stroke="#fbbf24" stroke-width="2" stroke-opacity=".35"/></pattern>
+    </defs>
+    <circle cx="245" cy="210" r="200" fill="url(#gHalo05)"/>
+    <text x="245" y="52" text-anchor="middle" fill="#eef4f6" font-family="Oswald,sans-serif" font-size="21" font-weight="600" letter-spacing="2">THE TERRITORY OF INDIA</text>
+    <text x="245" y="74" text-anchor="middle" fill="#ffdca8" font-family="Noto Sans Telugu,sans-serif" font-size="12">భారత భూభాగం · ఆర్టికల్స్ 1–4</text>
+    <!-- schematic landmass -->
+    <g class="land-pulse">
+     <path d="M170 130 Q220 96 270 118 L320 160 Q340 220 318 280 L290 330 Q240 366 190 336 L156 280 Q138 210 158 168z" fill="url(#gLand05)" stroke="#f5f0e6" stroke-width="2"/>
+     <path d="M245 108 L245 360M150 235 L340 235" stroke="#f5f0e6" stroke-width="1.2" opacity=".4" stroke-dasharray="4 5"/>
+     <circle cx="205" cy="170" r="4" fill="#ff6b35"/><circle cx="285" cy="165" r="4" fill="#fbbf24"/>
+     <circle cx="195" cy="275" r="4" fill="#14b8a6"/><circle cx="295" cy="285" r="4" fill="#60a5fa"/>
+     <circle cx="245" cy="235" r="5" fill="#f43f5e"/>
+    </g>
+    <text x="245" y="392" text-anchor="middle" fill="#b0c4cc" font-family="Chivo Mono,monospace" font-size="9">STATES · UNION TERRITORIES · ACQUIRED TERRITORIES</text>
+    <!-- action routing -->
+    <g transform="translate(40 410)">
+     <g><rect width="195" height="44" rx="7" fill="#14b8a6" opacity=".16" stroke="#14b8a6" stroke-width="1.6"/><text x="97" y="19" text-anchor="middle" fill="#14b8a6" font-family="Oswald,sans-serif" font-size="13" font-weight="600">ADMIT NEW → ART. 2</text><text x="97" y="35" text-anchor="middle" fill="#ffdca8" font-family="Noto Sans Telugu,sans-serif" font-size="9.5">కొత్తది చేర్పు</text></g>
+     <g transform="translate(215 0)"><rect width="195" height="44" rx="7" fill="#fbbf24" opacity=".16" stroke="#fbbf24" stroke-width="1.6"/><text x="97" y="19" text-anchor="middle" fill="#fbbf24" font-family="Oswald,sans-serif" font-size="13" font-weight="600">FORM / ALTER → ART. 3</text><text x="97" y="35" text-anchor="middle" fill="#ffdca8" font-family="Noto Sans Telugu,sans-serif" font-size="9.5">ఏర్పాటు / మార్పు</text></g>
+    </g>
+    <g transform="translate(40 466)">
+     <rect width="410" height="44" rx="7" fill="#f43f5e" opacity=".16" stroke="#f43f5e" stroke-width="1.6"/>
+     <text x="205" y="19" text-anchor="middle" fill="#f43f5e" font-family="Oswald,sans-serif" font-size="13" font-weight="600">CEDE TO FOREIGN COUNTRY → ARTICLE 368 (BERUBARI)</text>
+     <text x="205" y="35" text-anchor="middle" fill="#ffdca8" font-family="Noto Sans Telugu,sans-serif" font-size="9.5">విదేశానికి అప్పగింత → రాజ్యాంగ సవరణ</text>
+    </g>
+    <text x="245" y="546" text-anchor="middle" fill="#7d95a0" font-family="Chivo Mono,monospace" font-size="10" letter-spacing="1">INDESTRUCTIBLE UNION · DESTRUCTIBLE STATES</text>
+   </svg>
+  </div>
+ </div>
+
+ <div class="sec-head rv" style="margin-top:50px">
+  <span class="kicker">Syllabus Coverage · Unit 05</span>
+  <h2><span class="bi"><span class="en">The three syllabus topics, mapped</span><span class="te" lang="te">మూడు పాఠ్యాంశాలు — మ్యాప్ చేయబడ్డాయి</span></span></h2>
+ </div>
+ <div class="syl-grid" id="sylGrid"></div>
+</section>
+
+<!-- ===== ARTICLES 1-4 ===== -->
+<section id="arts" style="--acc:var(--terra)">
+ <div class="sec-head rv">
+  <span class="kicker">01 · Articles 1–4 and the Territory of India</span>
+  <h2><span class="bi"><span class="en">The four articles that define the Union</span><span class="te" lang="te">సమాఖ్యను నిర్వచించే నాలుగు ఆర్టికల్స్</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Articles 1 to 4 define the name, the territory, and Parliament's power to reshape the map of India. Article 1 declares India as a "Union of States" and lists its territory; Articles 2 and 3 give Parliament the power to admit, establish, form and alter States; Article 4 makes such laws self-executing amendments of the Schedules.</span><span class="te" lang="te">ఆర్టికల్స్ 1 నుంచి 4 భారతదేశం పేరు, భూభాగం, మ్యాప్‌ను మార్చే పార్లమెంటు అధికారాన్ని నిర్వచిస్తాయి. ఆర్టికల్ 1 భారతదేశాన్ని "రాష్ట్రాల సమాఖ్య"గా ప్రకటించి దాని భూభాగాన్ని పేర్కొంటుంది; ఆర్టికల్స్ 2, 3 రాష్ట్రాలను చేర్చడానికి, స్థాపించడానికి, ఏర్పాటు చేయడానికి, మార్చడానికి పార్లమెంటుకు అధికారం ఇస్తాయి; ఆర్టికల్ 4 అలాంటి చట్టాలను షెడ్యూళ్ల స్వయం-అమలు సవరణలుగా చేస్తుంది.</span></span></p>
+ </div>
+ <div class="art-grid" id="artsGrid"></div>
+ <div class="grid-2" style="margin-top:16px">
+  <div class="card panel rv" style="--acc:var(--teal)">
+   <h3 style="color:var(--teal)"><span class="bi"><span class="en">Article 1(3) · Territory of India</span><span class="te" lang="te">ఆర్టికల్ 1(3) · భారత భూభాగం</span></span></h3>
+   <div id="territoryGrid" class="grid-4" style="grid-template-columns:1fr"></div>
+  </div>
+  <div class="card panel rv" style="--d:.1s;--acc:var(--amber)">
+   <h3 style="color:var(--amber)"><span class="bi"><span class="en">"Union" not "Federation"</span><span class="te" lang="te">"సమాఖ్య" కాదు "యూనియన్"</span></span></h3>
+   <div id="unionGrid" class="grid-4" style="grid-template-columns:1fr"></div>
+  </div>
+ </div>
+</section>
+
+<!-- ===== TERRITORY CONSOLE ===== -->
+<section id="console" style="--acc:var(--terra)">
+ <div class="sec-head rv">
+  <span class="kicker">Live Model · Territory &amp; Reorganisation Console</span>
+  <h2><span class="bi"><span class="en">Route the action, verify the procedure</span><span class="te" lang="te">చర్యను నడిపించండి, విధానాన్ని ధృవీకరించండి</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Every control is live. Choose a territorial action, then set the four procedure switches the way you think they should be. The console routes the action to the correct Article, checks each step against the true rule, scores your accuracy, and names the exact step you got wrong. This is the single most-tested confusion in this unit: Article 2 vs Article 3 vs Article 368.</span><span class="te" lang="te">ప్రతి కంట్రోల్ ప్రత్యక్షం. ఒక భూభాగ చర్యను ఎంచుకోండి, తర్వాత మీరు సరైనదని భావించే నాలుగు విధాన స్విచ్‌లను అమర్చండి. కన్సోల్ చర్యను సరైన ఆర్టికల్‌కు నడిపిస్తుంది, ప్రతి దశను నిజమైన నియమంతో తనిఖీ చేస్తుంది, మీ ఖచ్చితత్వాన్ని స్కోరు చేస్తుంది, మీరు తప్పు చేసిన ఖచ్చితమైన దశను పేర్కొంటుంది. ఈ యూనిట్‌లో అత్యధికంగా పరీక్షించే గందరగోళం ఇదే: ఆర్టికల్ 2 vs ఆర్టికల్ 3 vs ఆర్టికల్ 368.</span></span></p>
+ </div>
+ <div class="tc-wrap rv">
+  <div class="card tc-controls">
+   <h3>Live Controls · ప్రత్యక్ష నియంత్రణలు</h3>
+   <div class="ctl"><label>Territorial action · భూభాగ చర్య</label>
+    <select id="cAction">
+     <option value="admit">Admit a new State · కొత్త రాష్ట్రం చేర్పు</option>
+     <option value="form" selected>Form a new State from existing · ఉన్న వాటి నుంచి ఏర్పాటు</option>
+     <option value="boundary">Alter area / boundary · విస్తీర్ణం / సరిహద్దు మార్పు</option>
+     <option value="name">Change a State's name · రాష్ట్ర పేరు మార్పు</option>
+     <option value="cede">Cede territory abroad · విదేశానికి భూభాగం అప్పగింత</option>
+    </select>
+   </div>
+   <div class="sw-row"><span>President's prior recommendation</span><label class="sw"><input type="checkbox" id="tPres" checked><i></i></label></div>
+   <div class="sw-row"><span>Referred to State legislature</span><label class="sw"><input type="checkbox" id="tRefer" checked><i></i></label></div>
+   <div class="sw-row"><span>Simple (ordinary) majority</span><label class="sw"><input type="checkbox" id="tSimple" checked><i></i></label></div>
+   <div class="sw-row"><span>NOT an Article 368 amendment</span><label class="sw"><input type="checkbox" id="tNot368" checked><i></i></label></div>
+   <div class="ctl" style="margin-top:12px"><label>Playback speed · వేగం <output id="oSpeed">1.0×</output></label><input type="range" id="cSpeed" min="0.25" max="4" step="0.25" value="1"></div>
+   <div class="ctl"><label>Layout · అమరిక</label>
+    <select id="cLayout"><option value="flow" selected>Decision flow · నిర్ణయ ప్రవాహం</option><option value="checklist">Procedure checklist · విధాన జాబితా</option><option value="map">Territory map · భూభాగ మ్యాప్</option></select>
+   </div>
+   <div class="ctl"><label>Palette · రంగు పథకం</label>
+    <select id="cTheme"><option value="survey" selected>Survey chart · సర్వే పటం</option><option value="topo">Topo forest · టోపో అడవి</option><option value="paper">Map paper · మ్యాప్ కాగితం</option></select>
+   </div>
+   <div class="sw-row"><span>Labels · లేబుల్స్</span><label class="sw"><input type="checkbox" id="cLabels" checked><i></i></label></div>
+   <div class="sw-row"><span>Procedure steps · విధాన దశలు</span><label class="sw"><input type="checkbox" id="cSteps" checked><i></i></label></div>
+   <div class="sw-row"><span>Map motif · మ్యాప్ చిహ్నం</span><label class="sw"><input type="checkbox" id="cMap" checked><i></i></label></div>
+   <div class="sw-row"><span>Lat-long guides · అక్షాంశ రేఖలు</span><label class="sw"><input type="checkbox" id="cGuides" checked><i></i></label></div>
+   <div class="sw-row"><span>Chart grid · చార్ట్ గ్రిడ్</span><label class="sw"><input type="checkbox" id="cGrid"><i></i></label></div>
+   <div class="sw-row"><span>Loop playback · లూప్</span><label class="sw"><input type="checkbox" id="cLoop"><i></i></label></div>
+   <div class="tc-btns">
+    <button type="button" class="btn sm" id="bPlay">▶ Cycle actions</button>
+    <button type="button" class="btn sm ghost" id="bQuizMe">🎲 Quiz me</button>
+    <button type="button" class="btn sm ghost" id="bReset">↺ Reset</button>
+    <button type="button" class="btn sm ghost" id="bSvg">⬇ SVG</button>
+    <button type="button" class="btn sm ghost" id="bPng">⬇ PNG</button>
+    <button type="button" class="btn sm" id="bReport" style="grid-column:1/-1">⬇ Territory report</button>
+   </div>
+  </div>
+  <div>
+   <div class="tc-stage" id="tcStage">
+    <svg id="tcSvg" viewBox="0 0 1000 800" role="img" aria-label="Territory console routing an action to the correct Article with a procedure checklist and schematic map"></svg>
+    <div class="tc-hud" id="tcHud"></div>
+    <div class="tc-legend" id="tcLegend"></div>
+   </div>
+   <div class="card verdict" id="verdictBox" aria-live="polite"></div>
+  </div>
+ </div>
+ <div class="hook rv" style="margin-top:16px"><span class="bi"><span class="en"><b>Exam core:</b> <b>Article 2</b> admits or establishes States <b>not already part of India</b>. <b>Article 3</b> forms a new State from existing States or alters their area, boundary or name. Both need the <b>President's prior recommendation</b>, a <b>simple majority</b>, and are <b>not</b> Article 368 amendments. But <b>ceding territory to a foreign country</b> requires a <b>constitutional amendment under Article 368</b> (Berubari Union, 1960). State views under Article 3 are <b>not binding</b>.</span><span class="te" lang="te"><b>పరీక్షా కేంద్రం:</b> <b>ఆర్టికల్ 2</b> ఇప్పటికే భారతదేశంలో భాగం కాని రాష్ట్రాలను చేరుస్తుంది లేదా స్థాపిస్తుంది. <b>ఆర్టికల్ 3</b> ఉన్న రాష్ట్రాల నుంచి కొత్త రాష్ట్రాన్ని ఏర్పాటు చేస్తుంది లేదా వాటి విస్తీర్ణం, సరిహద్దు, పేరు మారుస్తుంది. రెండింటికీ <b>రాష్ట్రపతి ముందస్తు సిఫార్సు</b>, <b>సాధారణ మెజారిటీ</b> కావాలి; ఇవి ఆర్టికల్ 368 సవరణలు <b>కావు</b>. కానీ <b>విదేశానికి భూభాగం అప్పగించడానికి</b> <b>ఆర్టికల్ 368 కింద రాజ్యాంగ సవరణ</b> కావాలి (బేరూబారి యూనియన్, 1960). ఆర్టికల్ 3 కింద రాష్ట్ర అభిప్రాయాలు <b>బంధనం కాదు</b>.</span></span></div>
+</section>
+
+<!-- ===== ARTICLE 2 ===== -->
+<section id="art2" style="--acc:var(--teal)">
+ <div class="sec-head rv">
+  <span class="kicker">02 · Article 2 — Admission, Establishment and Formation of States</span>
+  <h2><span class="bi"><span class="en">Bringing new territory into the Union</span><span class="te" lang="te">కొత్త భూభాగాన్ని యూనియన్‌లోకి తీసుకురావడం</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Article 2 empowers Parliament to admit into the Union, or to establish, new States on such terms and conditions as it thinks fit. It deals with territory that is not already part of India — that is, States coming in from outside.</span><span class="te" lang="te">ఆర్టికల్ 2 పార్లమెంటుకు తాను సముచితంగా భావించే షరతులపై కొత్త రాష్ట్రాలను యూనియన్‌లో చేర్చడానికి లేదా స్థాపించడానికి అధికారం ఇస్తుంది. ఇది ఇప్పటికే భారతదేశంలో భాగం కాని భూభాగాన్ని — అంటే బయటి నుంచి వచ్చే రాష్ట్రాలను — చూస్తుంది.</span></span></p>
+ </div>
+ <div class="grid-3" id="art2Grid"></div>
+</section>
+
+<!-- ===== ARTICLE 3 ===== -->
+<section id="art3" style="--acc:var(--amber)">
+ <div class="sec-head rv">
+  <span class="kicker">03 · Article 3 — Formation of New States and Alteration</span>
+  <h2><span class="bi"><span class="en">Reshaping States that are already in the Union</span><span class="te" lang="te">ఇప్పటికే యూనియన్‌లో ఉన్న రాష్ట్రాలను పునర్వ్యవస్థీకరించడం</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Article 3 empowers Parliament to form a new State by separating territory from an existing State, to increase or diminish the area of any State, to alter its boundaries, and to alter its name. This is the article behind every major State reorganisation inside India, including Telangana in 2014.</span><span class="te" lang="te">ఆర్టికల్ 3 పార్లమెంటుకు ఉన్న రాష్ట్రం నుంచి భూభాగాన్ని వేరు చేసి కొత్త రాష్ట్రం ఏర్పాటు చేయడానికి, ఏ రాష్ట్ర విస్తీర్ణం పెంచడానికి లేదా తగ్గించడానికి, దాని సరిహద్దులు మార్చడానికి, దాని పేరు మార్చడానికి అధికారం ఇస్తుంది. భారతదేశంలో ప్రతి పెద్ద రాష్ట్ర పునర్వ్యవస్థీకరణకు — 2014లో తెలంగాణతో సహా — ఈ ఆర్టికలే ఆధారం.</span></span></p>
+ </div>
+ <div class="grid-3" id="art3Grid"></div>
+</section>
+
+<!-- ===== PROCEDURE ===== -->
+<section id="proc" style="--acc:var(--jade)">
+ <div class="sec-head rv">
+  <span class="kicker">04 · The Article 3 Procedure</span>
+  <h2><span class="bi"><span class="en">The six steps Parliament must follow</span><span class="te" lang="te">పార్లమెంటు పాటించాల్సిన ఆరు దశలు</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">A bill under Article 3 can be introduced in either House of Parliament, but only on the prior recommendation of the President. If it affects a State, the President must refer it to that State's legislature for its views within a specified period. Those views are not binding, and the bill passes by a simple majority.</span><span class="te" lang="te">ఆర్టికల్ 3 కింద బిల్లును పార్లమెంటు ఏ సభలోనైనా ప్రవేశపెట్టవచ్చు, కానీ రాష్ట్రపతి ముందస్తు సిఫార్సుపై మాత్రమే. అది ఒక రాష్ట్రాన్ని ప్రభావితం చేస్తే, రాష్ట్రపతి దాన్ని నిర్దిష్ట కాలంలో ఆ రాష్ట్ర శాసనసభకు దాని అభిప్రాయాల కోసం పంపాలి. ఆ అభిప్రాయాలు బంధనం కాదు, బిల్లు సాధారణ మెజారిటీతో ఆమోదమవుతుంది.</span></span></p>
+ </div>
+ <div class="grid-3" id="procGrid"></div>
+</section>
+
+<!-- ===== ALTERATION ===== -->
+<section id="alter" style="--acc:var(--sky)">
+ <div class="sec-head rv">
+  <span class="kicker">05 · Alteration of Boundaries, Names and Reorganisation</span>
+  <h2><span class="bi"><span class="en">Parliament can redraw the map by ordinary law</span><span class="te" lang="te">సాధారణ చట్టంతో పార్లమెంటు మ్యాప్‌ను మళ్లీ గీయగలదు</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Because Article 3 needs only a simple majority and the State's consent is not binding, India's internal map is flexible. Parliament has used this power repeatedly — to reorganise States on language, to carve new States, and to rename them. This flexibility is why India is called an "indestructible Union of destructible States".</span><span class="te" lang="te">ఆర్టికల్ 3కి సాధారణ మెజారిటీ మాత్రమే కావడం, రాష్ట్ర సమ్మతి బంధనం కాకపోవడం వల్ల భారత అంతర్గత మ్యాప్ సరళమైనది. పార్లమెంటు ఈ అధికారాన్ని పదేపదే వాడింది — భాషా ప్రాతిపదికన రాష్ట్రాలను పునర్వ్యవస్థీకరించడానికి, కొత్త రాష్ట్రాలను చెక్కడానికి, వాటి పేర్లు మార్చడానికి. ఈ సరళత వల్లే భారతదేశాన్ని "విచ్ఛిన్నం కాగల రాష్ట్రాల విచ్ఛిన్నం కాని యూనియన్" అంటారు.</span></span></p>
+ </div>
+ <div class="grid-3" id="alterGrid"></div>
+</section>
+
+<!-- ===== SCHEDULES ===== -->
+<section id="sched" style="--acc:var(--cream)">
+ <div class="sec-head rv">
+  <span class="kicker">06 · Article 4 and the Schedules</span>
+  <h2><span class="bi"><span class="en">Which Schedules are amended, and why Article 368 is not needed</span><span class="te" lang="te">ఏ షెడ్యూల్స్ సవరించబడతాయి, ఆర్టికల్ 368 ఎందుకు అవసరం లేదు</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Article 4 provides that laws made under Articles 2 and 3 shall contain provisions for amending the First Schedule (list of States and territories) and the Fourth Schedule (allocation of Rajya Sabha seats) as necessary. Crucially, such laws are deemed not to be constitutional amendments under Article 368 — they pass as ordinary legislation.</span><span class="te" lang="te">ఆర్టికల్ 4, ఆర్టికల్స్ 2, 3 కింద చేసే చట్టాలు అవసరమైనట్లు మొదటి షెడ్యూల్ (రాష్ట్రాలు, భూభాగాల జాబితా), నాల్గవ షెడ్యూల్ (రాజ్యసభ సీట్ల కేటాయింపు)లను సవరించే నిబంధనలను కలిగి ఉండాలని చెబుతుంది. ముఖ్యంగా, అలాంటి చట్టాలు ఆర్టికల్ 368 కింద రాజ్యాంగ సవరణలుగా పరిగణించబడవు — అవి సాధారణ శాసనంగా ఆమోదమవుతాయి.</span></span></p>
+ </div>
+ <div class="grid-2" id="schedGrid"></div>
+</section>
+
+<!-- ===== BERUBARI ===== -->
+<section id="berubari" style="--acc:var(--crimson)">
+ <div class="sec-head rv">
+  <span class="kicker">07 · Berubari Union (1960) and Article 368</span>
+  <h2><span class="bi"><span class="en">Why ceding territory is different</span><span class="te" lang="te">భూభాగం అప్పగించడం ఎందుకు భిన్నం</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">In the Berubari Union case (1960), the Supreme Court held that while Parliament can alter State boundaries under Article 3, it cannot cede Indian territory to a foreign country under that article. Ceding territory requires a constitutional amendment under Article 368. This distinction is a favourite exam point, and it was applied when the India-Bangladesh Land Boundary Agreement was ratified by the 100th Amendment (2015).</span><span class="te" lang="te">బేరూబారి యూనియన్ కేసు (1960)లో, సుప్రీంకోర్టు, పార్లమెంటు ఆర్టికల్ 3 కింద రాష్ట్ర సరిహద్దులను మార్చగలదని, కానీ ఆ ఆర్టికల్ కింద భారత భూభాగాన్ని విదేశానికి అప్పగించలేదని తీర్పు ఇచ్చింది. భూభాగం అప్పగించడానికి ఆర్టికల్ 368 కింద రాజ్యాంగ సవరణ అవసరం. ఈ భేదం ప్రియమైన పరీక్షా అంశం; భారత్-బంగ్లాదేశ్ భూ సరిహద్దు ఒప్పందాన్ని 100వ సవరణ (2015) ద్వారా ఆమోదించినప్పుడు ఇది వర్తించింది.</span></span></p>
+ </div>
+ <div class="grid-3" id="berubariGrid"></div>
+</section>
+
+<!-- ===== EXAMPLES ===== -->
+<section id="examples" style="--acc:var(--jade)">
+ <div class="sec-head rv">
+  <span class="kicker">08 · Examples of State Formation</span>
+  <h2><span class="bi"><span class="en">The Articles in action</span><span class="te" lang="te">ఆచరణలో ఆర్టికల్స్</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Parliament has used these powers many times: to integrate princely States, to reorganise States on language, and to create new States. Learn the year and the constitutional basis of each major example.</span><span class="te" lang="te">పార్లమెంటు ఈ అధికారాలను అనేకసార్లు వాడింది: సంస్థానాలను సమైక్యం చేయడానికి, భాషా ప్రాతిపదికన రాష్ట్రాలను పునర్వ్యవస్థీకరించడానికి, కొత్త రాష్ట్రాలను సృష్టించడానికి. ప్రతి ముఖ్య ఉదాహరణ సంవత్సరం, రాజ్యాంగ ఆధారాన్ని నేర్చుకోండి.</span></span></p>
+ </div>
+ <div class="grid-3" id="examplesGrid"></div>
+</section>
+
+<!-- ===== TIMELINE ===== -->
+<section id="timeline" style="--acc:var(--terra)">
+ <div class="sec-head rv">
+  <span class="kicker">Timeline</span>
+  <h2><span class="bi"><span class="en">Key moments in the making of the Union's map</span><span class="te" lang="te">యూనియన్ మ్యాప్ రూపకల్పనలో ముఖ్య క్షణాలు</span></span></h2>
+ </div>
+ <div class="tl" id="tlWrap"></div>
+</section>
+
+<!-- ===== MIND MAP ===== -->
+<section id="mindmap" style="--acc:var(--teal)">
+ <div class="sec-head rv">
+  <span class="kicker">Interactive Mind Map</span>
+  <h2><span class="bi"><span class="en">One wheel, the whole unit</span><span class="te" lang="te">ఒకే చక్రం — మొత్తం యూనిట్</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Drag to pan · wheel to zoom · click a branch to fold · click a leaf for its exam note. Twelve live controls; export exactly what you shaped.</span><span class="te" lang="te">లాగి తిప్పండి · వీల్‌తో జూమ్ · శాఖను నొక్కితే ముడుచుకుంటుంది · ఆకును నొక్కితే పరీక్షా నోట్.</span></span></p>
+ </div>
+ <div class="mm-wrap rv">
+  <div class="mm-stage">
+   <svg id="mmSvg" viewBox="0 0 1600 1600" role="application" aria-label="Indian Polity Unit 05 mind map"></svg>
+   <div class="mm-hint">drag · pan &nbsp;|&nbsp; wheel · zoom &nbsp;|&nbsp; click · expand</div>
+  </div>
+  <div class="mm-panel">
+   <div class="card mm-controls">
+    <h3>Live Controls</h3>
+    <div class="ctl"><label>Zoom · జూమ్ <output id="oZoom">1.00×</output></label><input type="range" id="cZoom" min="0.45" max="2.4" step="0.01" value="1"></div>
+    <div class="ctl"><label>Spread · వ్యాప్తి <output id="oSpreadMm">280</output></label><input type="range" id="cSpreadMm" min="220" max="344" step="1" value="280"></div>
+    <div class="ctl"><label>Label size · అక్షరాలు <output id="oLabel">13</output></label><input type="range" id="cLabel" min="10" max="19" step="1" value="13"></div>
+    <div class="ctl"><label>Curve · వంపు <output id="oCurve">45</output></label><input type="range" id="cCurve" min="0" max="100" step="1" value="45"></div>
+    <div class="sw-row"><span>Leaves · ఆకులు</span><label class="sw"><input type="checkbox" id="cLeaves" checked><i></i></label></div>
+    <div class="sw-row"><span>✦ exam badges</span><label class="sw"><input type="checkbox" id="cHooks" checked><i></i></label></div>
+    <div class="sw-row"><span>Slow drift · భ్రమణం</span><label class="sw"><input type="checkbox" id="cDrift"><i></i></label></div>
+    <div class="mm-btns">
+     <button type="button" class="btn sm ghost" id="bExpand">Expand all</button>
+     <button type="button" class="btn sm ghost" id="bCollapse">Collapse all</button>
+     <button type="button" class="btn sm ghost" id="bRandom">✦ Random leaf</button>
+     <button type="button" class="btn sm ghost" id="bResetMM">Reset view</button>
+     <button type="button" class="btn sm" id="bExportMM" style="grid-column:1/-1">⬇ Export SVG</button>
+    </div>
+   </div>
+   <div class="card mm-detail" id="mmDetail"></div>
+  </div>
+ </div>
+</section>
+
+<!-- ===== FLOWS ===== -->
+<section id="flows" style="--acc:var(--amber)">
+ <div class="sec-head rv">
+  <span class="kicker">Image Flowcharts</span>
+  <h2><span class="bi"><span class="en">Four diagram images — download as PNG or SVG</span><span class="te" lang="te">నాలుగు చిత్ర పటాలు — PNG లేదా SVG డౌన్‌లోడ్</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Real embedded diagram images: they render instantly, need no internet, and download for your notes. Tap any box for its bilingual exam note.</span><span class="te" lang="te">ఫైల్‌లోనే పొందుపరిచిన నిజమైన చిత్ర పటాలు — తక్షణమే కనిపిస్తాయి, ఇంటర్నెట్ అవసరం లేదు. ఏ బాక్సునైనా నొక్కితే ద్విభాషా పరీక్షా నోట్.</span></span></p>
+ </div>
+
+ <!-- FLOW 1 -->
+ <div class="flow-block rv" style="--fc:#14b8a6">
+  <div class="flow-head">
+   <h3><span class="bi"><span class="en">Image 1 · Article 2 vs Article 3</span><span class="te" lang="te">చిత్రం 1 · ఆర్టికల్ 2 vs ఆర్టికల్ 3</span></span></h3>
+   <div class="flow-actions"><button type="button" class="btn sm" data-png="flowArt23">PNG image</button><button type="button" class="btn sm ghost" data-svg="flowArt23">SVG</button></div>
+  </div>
+  <div class="flow-frame"><div class="flow-stage">
+   <svg id="flowArt23" viewBox="0 0 1240 505" role="img" aria-label="Decision flow distinguishing Article 2 from Article 3">
+    <defs><marker id="aA23" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#14b8a6"/></marker>
+    <pattern id="pA23" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#ff6b35" stroke-opacity=".06"/></pattern></defs>
+    <rect width="1240" height="505" fill="#0e1620"/><rect width="1240" height="505" fill="url(#pA23)"/>
+    <text x="20" y="32" fill="#14b8a6" font-family="Chivo Mono,monospace" font-size="13" font-weight="600" letter-spacing="2">IS THE TERRITORY ALREADY PART OF INDIA?</text>
+    <g stroke="#14b8a6" stroke-width="2.4" fill="none" class="fedge" marker-end="url(#aA23)">
+     <path d="M620 150 L620 200"/>
+     <path d="M560 260 L340 320"/><path d="M680 260 L900 320"/>
+    </g>
+    <g class="fnode" data-k="a1" transform="translate(470,90)"><rect class="fbox" width="300" height="60" rx="30" fill="#14b8a614" stroke="#14b8a6" stroke-width="2.4"/><text x="150" y="26" text-anchor="middle" fill="#eef4f6" font-size="13.5" font-weight="700" font-family="Sora,sans-serif">Is the territory already in India?</text><text x="150" y="46" text-anchor="middle" fill="#ffdca8" font-size="11.5" font-family="Noto Sans Telugu,sans-serif">భూభాగం ఇప్పటికే భారతదేశంలో ఉందా?</text></g>
+    <g class="fnode" data-k="a2" transform="translate(120,320)"><rect class="fbox" width="440" height="130" rx="10" fill="#14b8a614" stroke="#14b8a6" stroke-width="2.8"/><text x="220" y="36" text-anchor="middle" fill="#14b8a6" font-size="16" font-weight="700" font-family="Oswald,sans-serif">NO → ARTICLE 2</text><text x="220" y="60" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">లేదు → ఆర్టికల్ 2</text><text x="220" y="86" text-anchor="middle" fill="#b0c4cc" font-size="11" font-family="Sora,sans-serif">Admit or establish a new State</text><text x="220" y="106" text-anchor="middle" fill="#b0c4cc" font-size="11" font-family="Sora,sans-serif">coming from outside India</text></g>
+    <g class="fnode" data-k="a3" transform="translate(680,320)"><rect class="fbox" width="440" height="130" rx="10" fill="#fbbf2414" stroke="#fbbf24" stroke-width="2.8"/><text x="220" y="36" text-anchor="middle" fill="#fbbf24" font-size="16" font-weight="700" font-family="Oswald,sans-serif">YES → ARTICLE 3</text><text x="220" y="60" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">అవును → ఆర్టికల్ 3</text><text x="220" y="86" text-anchor="middle" fill="#b0c4cc" font-size="11" font-family="Sora,sans-serif">Form / alter States already in the Union</text><text x="220" y="106" text-anchor="middle" fill="#b0c4cc" font-size="11" font-family="Sora,sans-serif">area, boundary or name</text></g>
+    <text x="20" y="482" fill="#b0c4cc" font-size="12" font-family="Sora,sans-serif">✦ Article 2 = external (admission). Article 3 = internal (reorganisation). Never swap them.</text>
+   </svg>
+  </div><div class="flow-cap"><span>IMG-01 · article-2-vs-3 · 1240×505</span><span>external vs internal</span></div></div>
+  <div class="card flow-detail" data-detail="flowArt23"></div>
+ </div>
+
+ <!-- FLOW 2 -->
+ <div class="flow-block rv" style="--fc:#fbbf24">
+  <div class="flow-head">
+   <h3><span class="bi"><span class="en">Image 2 · The Article 3 procedure</span><span class="te" lang="te">చిత్రం 2 · ఆర్టికల్ 3 విధానం</span></span></h3>
+   <div class="flow-actions"><button type="button" class="btn sm" data-png="flowProc">PNG image</button><button type="button" class="btn sm ghost" data-svg="flowProc">SVG</button></div>
+  </div>
+  <div class="flow-frame"><div class="flow-stage">
+   <svg id="flowProc" viewBox="0 0 1000 900" role="img" aria-label="Stepwise procedure for passing a bill under Article 3">
+    <defs><marker id="aPr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#fbbf24"/></marker>
+    <pattern id="pPr2" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#ff6b35" stroke-opacity=".06"/></pattern></defs>
+    <rect width="1000" height="900" fill="#0e1620"/><rect width="1000" height="900" fill="url(#pPr2)"/>
+    <text x="20" y="32" fill="#fbbf24" font-family="Chivo Mono,monospace" font-size="13" font-weight="600" letter-spacing="2">BILL → PRESIDENT → STATE VIEW → PARLIAMENT → SCHEDULES</text>
+    <g stroke="#fbbf24" stroke-width="2.4" fill="none" class="fedge" marker-end="url(#aPr2)">
+     <path d="M420 106 L420 148"/><path d="M420 268 L420 310"/><path d="M420 430 L420 472"/><path d="M420 592 L420 634"/><path d="M420 754 L420 796"/>
+    </g>
+    <g class="fnode" data-k="p0" transform="translate(280,44)"><rect class="fbox" width="280" height="62" rx="31" fill="#ff6b3514" stroke="#ff6b35" stroke-width="2.6"/><text x="140" y="26" text-anchor="middle" fill="#eef4f6" font-size="13.5" font-weight="700" font-family="Sora,sans-serif">Bill introduced in either House</text><text x="140" y="48" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">ఏ సభలోనైనా బిల్లు ప్రవేశపెట్టడం</text></g>
+    <g class="fnode" data-k="p1" transform="translate(280,148)"><rect class="fbox" width="280" height="120" rx="10" fill="#fbbf2414" stroke="#fbbf24" stroke-width="2.8"/><text x="140" y="32" text-anchor="middle" fill="#eef4f6" font-size="13.5" font-weight="700" font-family="Sora,sans-serif">✦ President's prior recommendation</text><text x="140" y="54" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">రాష్ట్రపతి ముందస్తు సిఫార్సు</text><text x="140" y="82" text-anchor="middle" fill="#b0c4cc" font-size="10.5" font-family="Sora,sans-serif">Mandatory before introduction</text><text x="140" y="104" text-anchor="middle" fill="#b0c4cc" font-size="10.5" font-family="Sora,sans-serif">for an Article 3 bill</text></g>
+    <g class="fnode" data-k="p2" transform="translate(280,310)"><rect class="fbox" width="280" height="120" rx="10" fill="#14b8a614" stroke="#14b8a6" stroke-width="2.6"/><text x="140" y="32" text-anchor="middle" fill="#eef4f6" font-size="13.5" font-weight="700" font-family="Sora,sans-serif">Refer to State legislature</text><text x="140" y="54" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">రాష్ట్ర శాసనసభకు పంపడం</text><text x="140" y="82" text-anchor="middle" fill="#b0c4cc" font-size="10.5" font-family="Sora,sans-serif">If it affects a State, views sought</text><text x="140" y="104" text-anchor="middle" fill="#b0c4cc" font-size="10.5" font-family="Sora,sans-serif">within a specified period</text></g>
+    <g class="fnode" data-k="p3" transform="translate(280,472)"><rect class="fbox" width="280" height="120" rx="10" fill="#60a5fa14" stroke="#60a5fa" stroke-width="2.6"/><text x="140" y="32" text-anchor="middle" fill="#eef4f6" font-size="13.5" font-weight="700" font-family="Sora,sans-serif">✦ State views NOT binding</text><text x="140" y="54" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">రాష్ట్ర అభిప్రాయాలు బంధనం కాదు</text><text x="140" y="82" text-anchor="middle" fill="#b0c4cc" font-size="10.5" font-family="Sora,sans-serif">Parliament may accept or reject</text><text x="140" y="104" text-anchor="middle" fill="#b0c4cc" font-size="10.5" font-family="Sora,sans-serif">and pass with simple majority</text></g>
+    <g class="fnode" data-k="p4" transform="translate(280,634)"><rect class="fbox" width="280" height="120" rx="10" fill="#10b98114" stroke="#10b981" stroke-width="2.8"/><text x="140" y="32" text-anchor="middle" fill="#eef4f6" font-size="13.5" font-weight="700" font-family="Sora,sans-serif">Passed by Parliament</text><text x="140" y="54" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">పార్లమెంటు ఆమోదం</text><text x="140" y="82" text-anchor="middle" fill="#b0c4cc" font-size="10.5" font-family="Sora,sans-serif">Simple majority · ordinary law</text><text x="140" y="104" text-anchor="middle" fill="#b0c4cc" font-size="10.5" font-family="Sora,sans-serif">Not an Article 368 amendment</text></g>
+    <g class="fnode" data-k="p5" transform="translate(240,796)"><rect class="fbox" width="360" height="72" rx="10" fill="#f43f5e14" stroke="#f43f5e" stroke-width="3"/><text x="180" y="32" text-anchor="middle" fill="#f43f5e" font-size="14.5" font-weight="700" font-family="Sora,sans-serif">✦ 1st &amp; 4th Schedules amended</text><text x="180" y="56" text-anchor="middle" fill="#ffdca8" font-size="12.5" font-family="Noto Sans Telugu,sans-serif">మొదటి, నాల్గవ షెడ్యూల్స్ సవరణ</text></g>
+   </svg>
+  </div><div class="flow-cap"><span>IMG-02 · article-3-procedure · 1000×900</span><span>6 steps</span></div></div>
+  <div class="card flow-detail" data-detail="flowProc"></div>
+ </div>
+
+ <!-- FLOW 3 -->
+ <div class="flow-block rv" style="--fc:#60a5fa">
+  <div class="flow-head">
+   <h3><span class="bi"><span class="en">Image 3 · Composition of India's territory</span><span class="te" lang="te">చిత్రం 3 · భారత భూభాగ కూర్పు</span></span></h3>
+   <div class="flow-actions"><button type="button" class="btn sm" data-png="flowTerr">PNG image</button><button type="button" class="btn sm ghost" data-svg="flowTerr">SVG</button></div>
+  </div>
+  <div class="flow-frame"><div class="flow-stage">
+   <svg id="flowTerr" viewBox="0 0 1240 640" role="img" aria-label="The three components of India's territory under Article 1(3)">
+    <defs><marker id="aTe3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#60a5fa"/></marker>
+    <pattern id="pTe3" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#ff6b35" stroke-opacity=".06"/></pattern></defs>
+    <rect width="1240" height="640" fill="#0e1620"/><rect width="1240" height="640" fill="url(#pTe3)"/>
+    <text x="20" y="32" fill="#60a5fa" font-family="Chivo Mono,monospace" font-size="13" font-weight="600" letter-spacing="2">ARTICLE 1(3) · TERRITORY OF INDIA</text>
+    <g stroke="#60a5fa" stroke-width="2" fill="none" class="fedge" marker-end="url(#aTe3)">
+     <path d="M620 150 L620 200"/><path d="M620 200 L260 280"/><path d="M620 200 L620 280"/><path d="M620 200 L980 280"/>
+    </g>
+    <g class="fnode" data-k="t0" transform="translate(470,90)"><rect class="fbox" width="300" height="60" rx="30" fill="#ff6b3514" stroke="#ff6b35" stroke-width="2.6"/><text x="150" y="26" text-anchor="middle" fill="#ff6b35" font-size="15" font-weight="700" font-family="Oswald,sans-serif">TERRITORY OF INDIA</text><text x="150" y="46" text-anchor="middle" fill="#ffdca8" font-size="11.5" font-family="Noto Sans Telugu,sans-serif">భారత భూభాగం · ఆర్టికల్ 1(3)</text></g>
+    <g class="fnode" data-k="t1" transform="translate(80,280)"><rect class="fbox" width="360" height="130" rx="10" fill="#fbbf2414" stroke="#fbbf24" stroke-width="2.6"/><text x="180" y="36" text-anchor="middle" fill="#fbbf24" font-size="15" font-weight="700" font-family="Oswald,sans-serif">1 · THE STATES</text><text x="180" y="60" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">రాష్ట్రాలు</text><text x="180" y="88" text-anchor="middle" fill="#b0c4cc" font-size="11" font-family="Sora,sans-serif">Listed in the First Schedule</text><text x="180" y="108" text-anchor="middle" fill="#b0c4cc" font-size="11" font-family="Sora,sans-serif">with full federal membership</text></g>
+    <g class="fnode" data-k="t2" transform="translate(440,280)"><rect class="fbox" width="360" height="130" rx="10" fill="#14b8a614" stroke="#14b8a6" stroke-width="2.6"/><text x="180" y="36" text-anchor="middle" fill="#14b8a6" font-size="15" font-weight="700" font-family="Oswald,sans-serif">2 · UNION TERRITORIES</text><text x="180" y="60" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">కేంద్రపాలిత ప్రాంతాలు</text><text x="180" y="88" text-anchor="middle" fill="#b0c4cc" font-size="11" font-family="Sora,sans-serif">Also in the First Schedule</text><text x="180" y="108" text-anchor="middle" fill="#b0c4cc" font-size="11" font-family="Sora,sans-serif">governed under Part VIII</text></g>
+    <g class="fnode" data-k="t3" transform="translate(800,280)"><rect class="fbox" width="360" height="130" rx="10" fill="#10b98114" stroke="#10b981" stroke-width="2.6"/><text x="180" y="36" text-anchor="middle" fill="#10b981" font-size="15" font-weight="700" font-family="Oswald,sans-serif">3 · ACQUIRED TERRITORIES</text><text x="180" y="60" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">సేకరించిన భూభాగాలు</text><text x="180" y="88" text-anchor="middle" fill="#b0c4cc" font-size="11" font-family="Sora,sans-serif">Territories that may be acquired</text><text x="180" y="108" text-anchor="middle" fill="#b0c4cc" font-size="11" font-family="Sora,sans-serif">by India at any time</text></g>
+    <g class="fnode" data-k="t4" transform="translate(340,470)"><rect class="fbox" width="560" height="110" rx="10" fill="#60a5fa14" stroke="#60a5fa" stroke-width="3"/><text x="280" y="38" text-anchor="middle" fill="#60a5fa" font-size="15" font-weight="700" font-family="Oswald,sans-serif">✦ FIRST SCHEDULE LISTS THEM</text><text x="280" y="62" text-anchor="middle" fill="#ffdca8" font-size="12.5" font-family="Noto Sans Telugu,sans-serif">మొదటి షెడ్యూల్ వీటిని పేర్కొంటుంది</text><text x="280" y="90" text-anchor="middle" fill="#b0c4cc" font-size="11" font-family="Sora,sans-serif">States and UTs with their territories · amended by Article 2/3 laws</text></g>
+    <text x="20" y="612" fill="#b0c4cc" font-size="12" font-family="Sora,sans-serif">✦ Three components make the territory of India — States, Union Territories, and territories that may be acquired.</text>
+   </svg>
+  </div><div class="flow-cap"><span>IMG-03 · territory-composition · 1240×640</span><span>3 components</span></div></div>
+  <div class="card flow-detail" data-detail="flowTerr"></div>
+ </div>
+
+ <!-- FLOW 4 -->
+ <div class="flow-block rv" style="--fc:#f43f5e">
+  <div class="flow-head">
+   <h3><span class="bi"><span class="en">Image 4 · Articles 2/3 vs Article 368</span><span class="te" lang="te">చిత్రం 4 · ఆర్టికల్స్ 2/3 vs ఆర్టికల్ 368</span></span></h3>
+   <div class="flow-actions"><button type="button" class="btn sm" data-png="flowCede">PNG image</button><button type="button" class="btn sm ghost" data-svg="flowCede">SVG</button></div>
+  </div>
+  <div class="flow-frame"><div class="flow-stage">
+   <svg id="flowCede" viewBox="0 0 1240 400" role="img" aria-label="When Articles 2 and 3 apply versus when Article 368 is required">
+    <defs><marker id="aCe4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#f43f5e"/></marker>
+    <pattern id="pCe4" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#ff6b35" stroke-opacity=".06"/></pattern></defs>
+    <rect width="1240" height="400" fill="#0e1620"/><rect width="1240" height="400" fill="url(#pCe4)"/>
+    <text x="20" y="32" fill="#f43f5e" font-family="Chivo Mono,monospace" font-size="13" font-weight="600" letter-spacing="2">INTERNAL RESHAPING → ART 2/3 · CEDING TO FOREIGN → ART 368</text>
+    <g class="fnode" data-k="ce1" transform="translate(40,100)"><rect class="fbox" width="540" height="200" rx="10" fill="#fbbf2414" stroke="#fbbf24" stroke-width="2.6"/><text x="270" y="38" text-anchor="middle" fill="#fbbf24" font-size="16" font-weight="700" font-family="Oswald,sans-serif">ARTICLES 2 &amp; 3 · INTERNAL</text><text x="270" y="62" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">అంతర్గత పునర్వ్యవస్థీకరణ</text>
+     <g font-family="Sora,sans-serif" font-size="11.5" fill="#eef4f6">
+      <text x="30" y="96">✦ Admit, establish, form or alter States</text>
+      <text x="30" y="120">✦ Simple majority · ordinary law</text>
+      <text x="30" y="144">✦ President's prior recommendation</text>
+      <text x="30" y="168">✦ NOT an Article 368 amendment</text>
+     </g></g>
+    <g class="fnode" data-k="ce2" transform="translate(660,100)"><rect class="fbox" width="540" height="200" rx="10" fill="#f43f5e14" stroke="#f43f5e" stroke-width="3"/><text x="270" y="38" text-anchor="middle" fill="#f43f5e" font-size="16" font-weight="700" font-family="Oswald,sans-serif">ARTICLE 368 · CEDING ABROAD</text><text x="270" y="62" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">విదేశానికి భూభాగం అప్పగింత</text>
+     <g font-family="Sora,sans-serif" font-size="11.5" fill="#eef4f6">
+      <text x="30" y="96">✦ Ceding Indian territory to another country</text>
+      <text x="30" y="120">✦ Requires constitutional amendment</text>
+      <text x="30" y="144">✦ Berubari Union (1960) established this</text>
+      <text x="30" y="168">✦ E.g. 100th Amendment (2015) — Bangladesh</text>
+     </g></g>
+    <text x="620" y="200" text-anchor="middle" fill="#ff6b35" font-family="Oswald,sans-serif" font-size="18" font-weight="600">VS</text>
+    <text x="20" y="360" fill="#b0c4cc" font-size="12" font-family="Sora,sans-serif">✦ Redrawing the internal map is easy (simple majority); giving land to another country is hard (Article 368).</text>
+   </svg>
+  </div><div class="flow-cap"><span>IMG-04 · article-2-3-vs-368 · 1240×400</span><span>internal vs cession</span></div></div>
+  <div class="card flow-detail" data-detail="flowCede"></div>
+ </div>
+</section>
+
+<!-- ===== LOOKUPS ===== -->
+<section id="lookups" style="--acc:var(--teal)">
+ <div class="sec-head rv">
+  <span class="kicker">Rapid Revision Lookups</span>
+  <h2><span class="bi"><span class="en">Ten tables. Every fact an examiner loves.</span><span class="te" lang="te">పది పట్టికలు — పరీక్షకు ప్రాణమైన ప్రతి వాస్తవం.</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Search across English &amp; Telugu, switch tabs, export CSV. Exam-trap notes flag the classic confusions.</span><span class="te" lang="te">ఇంగ్లిష్–తెలుగు రెండింటిలోనూ వెతకండి, ట్యాబులు మార్చండి, CSV ఎగుమతి.</span></span></p>
+ </div>
+ <div class="rv">
+  <div class="lk-toolbar">
+   <div class="lk-tabs" id="lkTabs" role="tablist"></div>
+   <div class="lk-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5 5"/></svg><input id="lkSearch" type="text" placeholder="Search facts / వెతకండి…" aria-label="Search lookup tables"></div>
+  </div>
+  <div class="lk-meta"><span class="cnt-txt" id="lkCount"></span><button type="button" class="btn sm ghost" id="lkCsv">⬇ CSV</button></div>
+  <div class="tbl-wrap"><table id="lkTable"><thead></thead><tbody></tbody></table></div>
+  <div class="hook lk-note" id="lkNote"></div>
+ </div>
+</section>
+
+<!-- ===== MEMORY ===== -->
+<section id="memory" style="--acc:var(--amber)">
+ <div class="sec-head rv">
+  <span class="kicker">Memory Hooks · జ్ఞాపక సూత్రాలు</span>
+  <h2><span class="bi"><span class="en">Sixteen shortcuts that lock the facts in</span><span class="te" lang="te">వాస్తవాలను బంధించే 16 షార్ట్‌కట్‌లు</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Read the hook → hide the mapping → recall aloud → reveal. That 20-second loop is active recall.</span><span class="te" lang="te">సూత్రం చదవండి → జాబితా దాచండి → గట్టిగా జ్ఞాపకం చేసుకోండి → సరిచూడండి.</span></span></p>
+ </div>
+ <div class="mn-toolbar rv" id="mnToolbar"></div>
+ <div class="mn-grid" id="mnGrid"></div>
+</section>
+
+<!-- ===== QUIZ ===== -->
+<section id="quiz" style="--acc:var(--jade)">
+ <div class="sec-head rv">
+  <span class="kicker">Exam Drill</span>
+  <h2><span class="bi"><span class="en">Eighteen questions. Instant verdicts.</span><span class="te" lang="te">పద్దెనిమిది ప్రశ్నలు — తక్షణ తీర్పు.</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Keys <span class="kbd">1</span>–<span class="kbd">4</span> answer, <span class="kbd">Enter</span> advances. Best score saved on this device.</span><span class="te" lang="te"><span class="kbd">1</span>–<span class="kbd">4</span> కీలతో సమాధానం, <span class="kbd">Enter</span>తో ముందుకు.</span></span></p>
+ </div>
+ <div class="card quiz-shell rv" id="quizBox" aria-live="polite"></div>
+</section>
+</main>
+
+<footer>
+ <div class="foot-in">
+  <div>
+   <div class="foot-brand">Territory Chart Codex · భూభాగ పట కోడెక్స్</div>
+   <p><span class="bi"><span class="en">Unit 05: Union and Its Territory. Firm anchors: Article 1 declares India a Union of States; Article 2 admits or establishes new States; Article 3 forms or alters existing States with the President's prior recommendation, non-binding State views and a simple majority; Article 4 amends the First and Fourth Schedules without invoking Article 368; and ceding territory to a foreign country requires Article 368 per Berubari Union (1960). The Territory Console is a schematic teaching model, not an official record or geographic map. Verify against the latest official text before the examination.</span><span class="te" lang="te">యూనిట్ 05: భారత సమాఖ్య మరియు దాని భూభాగం. స్థిర ఆధారాలు: ఆర్టికల్ 1 భారతదేశాన్ని రాష్ట్రాల సమాఖ్యగా ప్రకటిస్తుంది; ఆర్టికల్ 2 కొత్త రాష్ట్రాలను చేరుస్తుంది లేదా స్థాపిస్తుంది; ఆర్టికల్ 3 రాష్ట్రపతి ముందస్తు సిఫార్సు, బంధనం కాని రాష్ట్ర అభిప్రాయాలు, సాధారణ మెజారిటీతో ఉన్న రాష్ట్రాలను ఏర్పాటు చేస్తుంది లేదా మారుస్తుంది; ఆర్టికల్ 4 ఆర్టికల్ 368ని ఆశ్రయించకుండా మొదటి, నాల్గవ షెడ్యూల్స్‌ను సవరిస్తుంది; విదేశానికి భూభాగం అప్పగించడానికి బేరూబారి యూనియన్ (1960) ప్రకారం ఆర్టికల్ 368 అవసరం. భూభాగ కన్సోల్ బోధనా నమూనా, అధికారిక రికార్డు లేదా భౌగోళిక మ్యాప్ కాదు. పరీక్షకు ముందు తాజా అధికారిక పాఠ్యంతో ధృవీకరించండి.</span></span></p>
+  </div>
+  <div>
+   <h4>Verify &amp; extend</h4>
+   <ul>
+    <li><a href="https://legislative.gov.in" target="_blank" rel="noopener noreferrer">legislative.gov.in — Constitution</a></li>
+    <li><a href="https://www.indiacode.nic.in" target="_blank" rel="noopener noreferrer">indiacode.nic.in — India Code</a></li>
+    <li><a href="https://www.upsc.gov.in" target="_blank" rel="noopener noreferrer">upsc.gov.in — syllabi &amp; papers</a></li>
+    <li><a href="https://www.mha.gov.in" target="_blank" rel="noopener noreferrer">mha.gov.in — States &amp; UTs</a></li>
+   </ul>
+  </div>
+  <div>
+   <h4>Shortcuts · షార్ట్‌కట్‌లు</h4>
+   <ul>
+    <li><span class="kbd">L</span> — cycle language / భాష</li>
+    <li><span class="kbd">Space</span> — cycle actions</li>
+    <li><span class="kbd">Q</span> — quiz me random</li>
+    <li><span class="kbd">1</span>–<span class="kbd">4</span> — quiz answers</li>
+   </ul>
+  </div>
+ </div>
+</footer>
+
+<button type="button" id="toTop" aria-label="Back to top">↑</button>
+<div id="toast" role="status"></div>
+
+<script>
+"use strict";
+/* ===== helpers ===== */
+const B=(e,t)=>({e,t});
+const bi=(o,inline)=>`<span class="bi${inline?" inline":""}"><span class="en">${o.e}</span><span class="te" lang="te">${o.t}</span></span>`;
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const lang=()=>document.body.dataset.lang;
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),2400);}
+function copyText(txt,msg){const done=()=>toast(msg);const fb=()=>{const ta=document.createElement("textarea");ta.value=txt;ta.style.cssText="position:fixed;opacity:0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done();}catch(e){toast("Copy failed — select manually");}ta.remove();};
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(fb);}else fb();}
+function saveBlob(name,blob){const u=URL.createObjectURL(blob);const a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);}
+function download(name,content,type){saveBlob(name,new Blob([content],{type}));}
+function cardHTML(d){return `<div class="card info-card rv" style="--ic:${d.c}"><h4>${bi(d.t)}</h4><p>${bi(d.b)}</p>${d.tags?`<div class="tags">${d.tags.map(t=>`<span class="chip">${t}</span>`).join("")}</div>`:""}</div>`;}
+
+/* ===== ACTIONS ===== */
+const ACTIONS=[
+ {key:"admit",c:"#14b8a6",art:2,t:B("Admit a new State","కొత్త రాష్ట్రం చేర్పు"),
+  correct:{pres:true,refer:false,simple:true,not368:true},
+  why:B("Article 2 admits or establishes States not already part of India; no existing State is affected, so no referral is needed.","ఆర్టికల్ 2 ఇప్పటికే భారతదేశంలో భాగం కాని రాష్ట్రాలను చేరుస్తుంది లేదా స్థాపిస్తుంది; ఏ ఉన్న రాష్ట్రం ప్రభావితం కాదు, కాబట్టి పంపే అవసరం లేదు.")},
+ {key:"form",c:"#fbbf24",art:3,t:B("Form a new State from existing","ఉన్న వాటి నుంచి కొత్త రాష్ట్రం ఏర్పాటు"),
+  correct:{pres:true,refer:true,simple:true,not368:true},
+  why:B("Article 3 lets Parliament form a new State from existing States; the affected State must be referred to, though its views are not binding.","ఆర్టికల్ 3 పార్లమెంటును ఉన్న రాష్ట్రాల నుంచి కొత్త రాష్ట్రం ఏర్పాటు చేయనిస్తుంది; ప్రభావిత రాష్ట్రానికి పంపాలి, కానీ దాని అభిప్రాయాలు బంధనం కాదు.")},
+ {key:"boundary",c:"#fbbf24",art:3,t:B("Alter area / boundary","విస్తీర్ణం / సరిహద్దు మార్పు"),
+  correct:{pres:true,refer:true,simple:true,not368:true},
+  why:B("Altering the area or boundary of an existing State is an internal change under Article 3, needing the President's recommendation and State referral.","ఉన్న రాష్ట్ర విస్తీర్ణం లేదా సరిహద్దు మార్చడం ఆర్టికల్ 3 కింద అంతర్గత మార్పు; రాష్ట్రపతి సిఫార్సు, రాష్ట్ర పంపకం అవసరం.")},
+ {key:"name",c:"#fbbf24",art:3,t:B("Change a State's name","రాష్ట్ర పేరు మార్పు"),
+  correct:{pres:true,refer:true,simple:true,not368:true},
+  why:B("Renaming a State is covered by Article 3 and follows the same procedure as altering boundaries.","రాష్ట్ర పేరు మార్చడం ఆర్టికల్ 3 కింద వస్తుంది, సరిహద్దు మార్చే అదే విధానాన్ని అనుసరిస్తుంది.")},
+ {key:"cede",c:"#f43f5e",art:368,t:B("Cede territory to a foreign country","విదేశానికి భూభాగం అప్పగింత"),
+  correct:{pres:false,refer:false,simple:false,not368:false},
+  why:B("Per Berubari Union (1960), ceding Indian territory to another country is not covered by Article 3; it requires a constitutional amendment under Article 368.","బేరూబారి యూనియన్ (1960) ప్రకారం, భారత భూభాగాన్ని మరో దేశానికి అప్పగించడం ఆర్టికల్ 3 కింద రాదు; దీనికి ఆర్టికల్ 368 కింద రాజ్యాంగ సవరణ అవసరం.")}
+];
+const STEPS=[
+ {key:"pres",t:B("President's prior recommendation","రాష్ట్రపతి ముందస్తు సిఫార్సు"),c:"#ff6b35"},
+ {key:"refer",t:B("Reference to the affected State legislature","ప్రభావిత రాష్ట్ర శాసనసభకు పంపడం"),c:"#14b8a6"},
+ {key:"simple",t:B("Simple (ordinary) majority","సాధారణ మెజారిటీ"),c:"#60a5fa"},
+ {key:"not368",t:B("Not an Article 368 amendment","ఆర్టికల్ 368 సవరణ కాదు"),c:"#10b981"}
+];
+
+/* ===== SYLLABUS ===== */
+const SYLLABUS=[
+ {n:"A",sc:"var(--terra)",t:B("Articles 1–4 and the territory of India","ఆర్టికల్స్ 1–4, భారత భూభాగం"),k:[B("Article 1 · Union of States","ఆర్టికల్ 1 · రాష్ట్రాల సమాఖ్య"),B("States · Union Territories · acquired territories","రాష్ట్రాలు · కేంద్రపాలిత ప్రాంతాలు · సేకరించిన భూభాగాలు")],go:"#arts",gl:B("Articles 1–4","ఆర్టికల్స్ 1–4")},
+ {n:"B",sc:"var(--teal)",t:B("Admission, establishment and formation of States","రాష్ట్రాల చేర్పు, స్థాపన, ఏర్పాటు"),k:[B("Article 2 · new States from outside","ఆర్టికల్ 2 · బయటి నుంచి కొత్త రాష్ట్రాలు"),B("Article 3 · new States from existing","ఆర్టికల్ 3 · ఉన్న వాటి నుంచి కొత్తవి")],go:"#art2",gl:B("Articles 2 & 3","ఆర్టికల్స్ 2, 3")},
+ {n:"C",sc:"var(--amber)",t:B("Alteration of boundaries, names and reorganisation procedure","సరిహద్దులు, పేర్లు, పునర్వ్యవస్థీకరణ విధానం"),k:[B("Article 3 procedure · First Schedule","ఆర్టికల్ 3 విధానం · మొదటి షెడ్యూల్"),B("Berubari · Article 368 for cession","బేరూబారి · అప్పగింతకు ఆర్టికల్ 368")],go:"#proc",gl:B("Procedure","విధానం")}
+];
+
+/* ===== CONTENT ===== */
+const ARTS=[
+ {c:"var(--terra)",no:"1",nm:B("Name and Territory","పేరు, భూభాగం"),nmt:B("ఆర్టికల్ 1"),
+  b:B("Declares that 'India, that is Bharat, shall be a Union of States'. Article 1(3) says the territory of India comprises the States, the Union Territories, and such other territories as may be acquired.","'ఇండియా, అదే భారత్, రాష్ట్రాల సమాఖ్య అవుతుంది' అని ప్రకటిస్తుంది. ఆర్టికల్ 1(3) భారత భూభాగంలో రాష్ట్రాలు, కేంద్రపాలిత ప్రాంతాలు, సేకరించదగిన ఇతర భూభాగాలు ఉంటాయని చెబుతుంది.")},
+ {c:"var(--teal)",no:"2",nm:B("Admission / Establishment","చేర్పు / స్థాపన"),nmt:B("ఆర్టికల్ 2"),
+  b:B("Parliament may by law admit into the Union, or establish, new States on such terms and conditions as it thinks fit. This covers territory not already part of India.","పార్లమెంటు తాను సముచితంగా భావించే షరతులపై చట్టం ద్వారా కొత్త రాష్ట్రాలను యూనియన్‌లో చేర్చవచ్చు లేదా స్థాపించవచ్చు. ఇది ఇప్పటికే భారతదేశంలో భాగం కాని భూభాగాన్ని కవర్ చేస్తుంది.")},
+ {c:"var(--amber)",no:"3",nm:B("Formation / Alteration","ఏర్పాటు / మార్పు"),nmt:B("ఆర్టికల్ 3"),
+  b:B("Parliament may form a new State from existing States, increase or diminish the area of a State, alter its boundaries, or alter its name.","పార్లమెంటు ఉన్న రాష్ట్రాల నుంచి కొత్త రాష్ట్రం ఏర్పాటు చేయవచ్చు, రాష్ట్ర విస్తీర్ణం పెంచవచ్చు లేదా తగ్గించవచ్చు, సరిహద్దులు మార్చవచ్చు, పేరు మార్చవచ్చు.")},
+ {c:"var(--jade)",no:"4",nm:B("Schedules Amended","షెడ్యూల్స్ సవరణ"),nmt:B("ఆర్టికల్ 4"),
+  b:B("Laws under Articles 2 and 3 shall amend the First and Fourth Schedules as needed, and are deemed NOT to be amendments under Article 368.","ఆర్టికల్స్ 2, 3 కింద చట్టాలు అవసరమైనట్లు మొదటి, నాల్గవ షెడ్యూల్స్‌ను సవరిస్తాయి; అవి ఆర్టికల్ 368 కింద సవరణలుగా పరిగణించబడవు.")}
+];
+const TERRITORY=[
+ {c:"var(--amber)",t:B("(a) The States","(ఎ) రాష్ట్రాలు"),b:B("The constituent units with full federal membership, listed in the First Schedule.","మొదటి షెడ్యూల్‌లో పేర్కొన్న, పూర్తి సమాఖ్య సభ్యత్వం ఉన్న రాష్ట్రాలు."),tags:["✦ First Schedule"]},
+ {c:"var(--teal)",t:B("(b) The Union Territories","(బి) కేంద్రపాలిత ప్రాంతాలు"),b:B("Territories administered by the Union under Part VIII, also listed in the First Schedule.","పార్ట్ VIII కింద యూనియన్ పరిపాలించే, మొదటి షెడ్యూల్‌లో ఉన్న భూభాగాలు."),tags:["✦ Part VIII"]},
+ {c:"var(--jade)",t:B("(c) Territories that may be acquired","(సి) సేకరించదగిన భూభాగాలు"),b:B("Any territory India may acquire in the future also becomes part of the territory of India.","భవిష్యత్తులో భారతదేశం సేకరించే ఏ భూభాగమైనా భారత భూభాగంలో భాగమవుతుంది."),tags:["flexibility"]}
+];
+const UNION=[
+ {c:"var(--amber)",t:B("Why 'Union'","'యూనియన్' ఎందుకు"),b:B("Dr. Ambedkar explained that the Union is not the result of an agreement by the States, and the States have no right to secede from it.","డా. అంబేద్కర్, యూనియన్ రాష్ట్రాల ఒప్పందం ఫలితం కాదని, రాష్ట్రాలకు దాని నుంచి విడిపోయే హక్కు లేదని వివరించారు."),tags:["✦ Ambedkar"]},
+ {c:"var(--terra)",t:B("Indestructible Union","విచ్ఛిన్నం కాని యూనియన్"),b:B("The Union cannot be destroyed, but the States can be reorganised — hence an indestructible Union of destructible States.","యూనియన్‌ను నాశనం చేయలేము, కానీ రాష్ట్రాలను పునర్వ్యవస్థీకరించవచ్చు — అందుకే విచ్ఛిన్నం కాగల రాష్ట్రాల విచ్ఛిన్నం కాని యూనియన్."),tags:["✦ phrase"]},
+ {c:"var(--teal)",t:B("Unlike the USA","అమెరికా మాదిరి కాదు"),b:B("The USA is an indestructible Union of indestructible States; India is an indestructible Union of destructible States.","అమెరికా విచ్ఛిన్నం కాని రాష్ట్రాల విచ్ఛిన్నం కాని యూనియన్; భారతదేశం విచ్ఛిన్నం కాగల రాష్ట్రాల విచ్ఛిన్నం కాని యూనియన్."),tags:["✦ contrast"]}
+];
+const ART2=[
+ {c:"var(--teal)",t:B("External dimension","బాహ్య కోణం"),b:B("Article 2 applies to States that are not already part of India — it brings outside territory into the Union.","ఆర్టికల్ 2 ఇప్పటికే భారతదేశంలో భాగం కాని రాష్ట్రాలకు వర్తిస్తుంది — బాహ్య భూభాగాన్ని యూనియన్‌లోకి తెస్తుంది."),tags:["✦ external"]},
+ {c:"var(--amber)",t:B("'Admit' vs 'Establish'","'చేర్పు' vs 'స్థాపన'"),b:B("To admit means to bring in an existing State; to establish means to create a new one where none existed before.","చేర్పు అంటే ఉన్న రాష్ట్రాన్ని లోపలికి తీసుకురావడం; స్థాపన అంటే ముందు లేనిచోట కొత్తది సృష్టించడం."),tags:["distinction"]},
+ {c:"var(--terra)",t:B("Terms and conditions","షరతులు"),b:B("Parliament may admit or establish new States on such terms and conditions as it thinks fit.","పార్లమెంటు తాను సముచితంగా భావించే షరతులపై కొత్త రాష్ట్రాలను చేర్చవచ్చు లేదా స్థాపించవచ్చు."),tags:["discretion"]},
+ {c:"var(--jade)",t:B("Example","ఉదాహరణ"),b:B("The integration of Sikkim and other territories illustrates admission of new areas into the Union.","సిక్కిం, ఇతర భూభాగాల సమైక్యత యూనియన్‌లో కొత్త ప్రాంతాల చేర్పుకు ఉదాహరణ."),tags:["example"]}
+];
+const ART3=[
+ {c:"var(--amber)",t:B("Five powers under Article 3","ఆర్టికల్ 3 కింద ఐదు అధికారాలు"),b:B("Form a new State; increase the area of a State; diminish the area of a State; alter its boundaries; alter its name.","కొత్త రాష్ట్రం ఏర్పాటు; రాష్ట్ర విస్తీర్ణం పెంపు; రాష్ట్ర విస్తీర్ణం తగ్గింపు; సరిహద్దు మార్పు; పేరు మార్పు."),tags:["✦ five"]},
+ {c:"var(--teal)",t:B("Internal dimension","అంతర్గత కోణం"),b:B("Article 3 applies only to States that are already part of India; it reshapes the internal map.","ఆర్టికల్ 3 ఇప్పటికే భారతదేశంలో భాగమైన రాష్ట్రాలకు మాత్రమే వర్తిస్తుంది; అంతర్గత మ్యాప్‌ను పునర్వ్యవస్థీకరిస్తుంది."),tags:["✦ internal"]},
+ {c:"var(--terra)",t:B("Parliament is supreme","పార్లమెంటు సర్వోన్నతం"),b:B("The consent of the affected State is not binding, so Parliament can reorganise States even against their wishes.","ప్రభావిత రాష్ట్ర సమ్మతి బంధనం కాదు, కాబట్టి పార్లమెంటు రాష్ట్రాల ఇష్టానికి వ్యతిరేకంగా కూడా వాటిని పునర్వ్యవస్థీకరించవచ్చు."),tags:["✦ supremacy"]},
+ {c:"var(--jade)",t:B("Includes Union Territories","కేంద్రపాలిత ప్రాంతాలను కలిగి ఉంటుంది"),b:B("Article 3 also empowers Parliament to alter the boundaries and names of Union Territories without referral.","ఆర్టికల్ 3 పార్లమెంటుకు పంపకం లేకుండా కేంద్రపాలిత ప్రాంతాల సరిహద్దులు, పేర్లు మార్చే అధికారం కూడా ఇస్తుంది."),tags:["UTs"]}
+];
+const PROC=[
+ {c:"var(--terra)",t:B("Step 1 · Introduction","దశ 1 · ప్రవేశపెట్టడం"),b:B("The bill may be introduced in either House of Parliament.","బిల్లును పార్లమెంటు ఏ సభలోనైనా ప్రవేశపెట్టవచ్చు."),tags:["either House"]},
+ {c:"var(--amber)",t:B("Step 2 · President's recommendation","దశ 2 · రాష్ట్రపతి సిఫార్సు"),b:B("It can be introduced only on the prior recommendation of the President.","రాష్ట్రపతి ముందస్తు సిఫార్సుపై మాత్రమే ప్రవేశపెట్టవచ్చు."),tags:["✦ mandatory"]},
+ {c:"var(--teal)",t:B("Step 3 · State referral","దశ 3 · రాష్ట్ర పంపకం"),b:B("If the bill affects a State, the President refers it to that State's legislature for its views within a specified period.","బిల్లు ఒక రాష్ట్రాన్ని ప్రభావితం చేస్తే, రాష్ట్రపతి దాన్ని నిర్దిష్ట కాలంలో ఆ రాష్ట్ర శాసనసభకు దాని అభిప్రాయాల కోసం పంపుతారు."),tags:["✦ if affected"]},
+ {c:"var(--sky)",t:B("Step 4 · Views not binding","దశ 4 · అభిప్రాయాలు బంధనం కాదు"),b:B("The State legislature's views are advisory only; Parliament need not accept them.","రాష్ట్ర శాసనసభ అభిప్రాయాలు సలహా మాత్రమే; పార్లమెంటు వాటిని అంగీకరించాల్సిన అవసరం లేదు."),tags:["✦ not binding"]},
+ {c:"var(--jade)",t:B("Step 5 · Simple majority","దశ 5 · సాధారణ మెజారిటీ"),b:B("The bill passes by a simple majority as ordinary legislation.","బిల్లు సాధారణ శాసనంగా సాధారణ మెజారిటీతో ఆమోదమవుతుంది."),tags:["✦ simple majority"]},
+ {c:"var(--crimson)",t:B("Step 6 · Not Article 368","దశ 6 · ఆర్టికల్ 368 కాదు"),b:B("Such a law is deemed not to be a constitutional amendment under Article 368.","అలాంటి చట్టం ఆర్టికల్ 368 కింద రాజ్యాంగ సవరణగా పరిగణించబడదు."),tags:["✦ Article 4"]}
+];
+const ALTER=[
+ {c:"var(--sky)",t:B("Reorganisation by law","చట్టం ద్వారా పునర్వ్యవస్థీకరణ"),b:B("Because only a simple majority is needed, Parliament has reorganised States many times without a constitutional amendment.","సాధారణ మెజారిటీ మాత్రమే కావడం వల్ల, పార్లమెంటు రాజ్యాంగ సవరణ లేకుండానే రాష్ట్రాలను అనేకసార్లు పునర్వ్యవస్థీకరించింది."),tags:["✦ flexible"]},
+ {c:"var(--amber)",t:B("Linguistic reorganisation","భాషా పునర్వ్యవస్థీకరణ"),b:B("The States Reorganisation Act, 1956 redrew State boundaries largely on linguistic lines.","రాష్ట్రాల పునర్వ్యవస్థీకరణ చట్టం, 1956 రాష్ట్ర సరిహద్దులను ప్రధానంగా భాషా ప్రాతిపదికన మళ్లీ గీసింది."),tags:["✦ 1956"]},
+ {c:"var(--jade)",t:B("Newer States","కొత్త రాష్ట్రాలు"),b:B("Parliament has carved new States such as those created in 2000 and Telangana in 2014, all under Article 3.","పార్లమెంటు 2000లో సృష్టించినవి, 2014లో తెలంగాణ వంటి కొత్త రాష్ట్రాలను ఆర్టికల్ 3 కింద చెక్కింది."),tags:["✦ Article 3"]},
+ {c:"var(--teal)",t:B("Renaming","పేరు మార్పు"),b:B("Changing a State's name also proceeds under Article 3 with the same procedure.","రాష్ట్ర పేరు మార్చడం కూడా అదే విధానంతో ఆర్టికల్ 3 కింద జరుగుతుంది."),tags:["same procedure"]},
+ {c:"var(--terra)",t:B("No right to secede","విడిపోయే హక్కు లేదు"),b:B("States cannot refuse reorganisation or secede; the Union remains intact.","రాష్ట్రాలు పునర్వ్యవస్థీకరణను తిరస్కరించలేవు లేదా విడిపోలేవు; యూనియన్ అలాగే ఉంటుంది."),tags:["✦ integrity"]}
+];
+const SCHED=[
+ {c:"var(--amber)",t:B("First Schedule","మొదటి షెడ్యూల్"),b:B("Lists the States and Union Territories along with their territorial extent. It is amended whenever States are formed or altered.","రాష్ట్రాలు, కేంద్రపాలిత ప్రాంతాలను వాటి భూభాగ విస్తీర్ణంతో పేర్కొంటుంది. రాష్ట్రాలు ఏర్పడినప్పుడు లేదా మారినప్పుడు సవరించబడుతుంది."),tags:["✦ First Schedule"]},
+ {c:"var(--teal)",t:B("Fourth Schedule","నాల్గవ షెడ్యూల్"),b:B("Allocates the seats in the Rajya Sabha to the States and Union Territories. It too is amended under Article 4.","రాజ్యసభలో రాష్ట్రాలు, కేంద్రపాలిత ప్రాంతాలకు సీట్లను కేటాయిస్తుంది. ఇది కూడా ఆర్టికల్ 4 కింద సవరించబడుతుంది."),tags:["✦ Fourth Schedule"]},
+ {c:"var(--jade)",t:B("Article 4 makes it self-executing","ఆర్టికల్ 4 దీన్ని స్వయం-అమలు చేస్తుంది"),b:B("Article 4 says laws under Articles 2 and 3 shall contain the necessary amendments to the First and Fourth Schedules, and such laws are not amendments under Article 368.","ఆర్టికల్ 4, ఆర్టికల్స్ 2, 3 కింద చట్టాలు మొదటి, నాల్గవ షెడ్యూల్స్‌కు అవసరమైన సవరణలను కలిగి ఉండాలని, అలాంటి చట్టాలు ఆర్టికల్ 368 కింద సవరణలు కావని చెబుతుంది."),tags:["✦ Article 4"]},
+ {c:"var(--terra)",t:B("Ordinary legislation","సాధారణ శాసనం"),b:B("Because these laws are not Article 368 amendments, they need only a simple majority in Parliament.","ఈ చట్టాలు ఆర్టికల్ 368 సవరణలు కానందున, పార్లమెంటులో సాధారణ మెజారిటీ మాత్రమే అవసరం."),tags:["✦ simple majority"]}
+];
+const BERUBARI=[
+ {c:"var(--crimson)",t:B("Berubari Union · 1960","బేరూబారి యూనియన్ · 1960"),b:B("The Supreme Court examined whether India could cede territory to Pakistan. It held that Article 3 does not authorise cession of Indian territory to a foreign country.","భారతదేశం పాకిస్తాన్‌కు భూభాగం అప్పగించగలదా అని సుప్రీంకోర్టు పరిశీలించింది. ఆర్టికల్ 3 భారత భూభాగాన్ని విదేశానికి అప్పగించే అధికారం ఇవ్వదని తీర్పు ఇచ్చింది."),tags:["✦ 1960"]},
+ {c:"var(--amber)",t:B("Article 368 required","ఆర్టికల్ 368 అవసరం"),b:B("The Court ruled that ceding Indian territory requires a constitutional amendment under Article 368, not an ordinary law under Article 3.","భారత భూభాగం అప్పగించడానికి ఆర్టికల్ 3 కింద సాధారణ చట్టం కాదు, ఆర్టికల్ 368 కింద రాజ్యాంగ సవరణ అవసరమని కోర్టు తీర్పు ఇచ్చింది."),tags:["✦ Article 368"]},
+ {c:"var(--teal)",t:B("Preamble holding","ప్రవేశిక తీర్పు"),b:B("The same case also held that the Preamble is not a part of the Constitution — a view later reversed in Kesavananda Bharati (1973).","అదే కేసు ప్రవేశిక రాజ్యాంగంలో భాగం కాదని కూడా తీర్పు ఇచ్చింది — ఈ అభిప్రాయం తర్వాత కేశవానంద భారతి (1973)లో మార్చబడింది."),tags:["cross-link"]},
+ {c:"var(--jade)",t:B("100th Amendment · 2015","100వ సవరణ · 2015"),b:B("The India-Bangladesh Land Boundary Agreement was given effect through the 100th Constitutional Amendment Act, 2015, exchanging enclaves and settling the boundary.","భారత్-బంగ్లాదేశ్ భూ సరిహద్దు ఒప్పందాన్ని 100వ రాజ్యాంగ సవరణ చట్టం, 2015 ద్వారా అమలు చేశారు; ఎన్‌క్లేవ్‌లను మార్పిడి చేసి సరిహద్దును పరిష్కరించారు."),tags:["✦ application"]}
+];
+const EXAMPLES=[
+ {c:"var(--teal)",t:B("Sikkim · 1975","సిక్కిం · 1975"),b:B("Sikkim was admitted as a full State of India by the 36th Constitutional Amendment Act, 1975.","సిక్కింను 36వ రాజ్యాంగ సవరణ చట్టం, 1975 ద్వారా భారత పూర్తి రాష్ట్రంగా చేర్చారు."),tags:["✦ 1975"]},
+ {c:"var(--amber)",t:B("States Reorganisation · 1956","రాష్ట్రాల పునర్వ్యవస్థీకరణ · 1956"),b:B("The States Reorganisation Act, 1956 redrew boundaries largely on linguistic lines, implementing the work of the Fazal Ali Commission.","రాష్ట్రాల పునర్వ్యవస్థీకరణ చట్టం, 1956 ఫజల్ అలీ కమిషన్ పనిని అమలు చేస్తూ ప్రధానంగా భాషా ప్రాతిపదికన సరిహద్దులను మళ్లీ గీసింది."),tags:["✦ 1956"]},
+ {c:"var(--jade)",t:B("Three States · 2000","మూడు రాష్ట్రాలు · 2000"),b:B("Chhattisgarh, Uttarakhand and Jharkhand were carved out of existing States in 2000 under Article 3.","2000లో ఆర్టికల్ 3 కింద ఉన్న రాష్ట్రాల నుంచి ఛత్తీస్‌గఢ్, ఉత్తరాఖండ్, జార్ఖండ్‌లను చెక్కారు."),tags:["✦ 2000"]},
+ {c:"var(--terra)",t:B("Telangana · 2014","తెలంగాణ · 2014"),b:B("Telangana was formed under Article 3 through the Andhra Pradesh Reorganisation Act, 2014.","తెలంగాణను ఆర్టికల్ 3 కింద ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 ద్వారా ఏర్పాటు చేశారు."),tags:["✦ 2014"]},
+ {c:"var(--sky)",t:B("Renaming examples","పేరు మార్పు ఉదాహరణలు"),b:B("States have also been renamed over time, each change effected through the Article 3 process.","కాలక్రమేణా రాష్ట్రాల పేర్లు కూడా మార్చబడ్డాయి; ప్రతి మార్పు ఆర్టికల్ 3 ప్రక్రియ ద్వారా అమలైంది."),tags:["renaming"]},
+ {c:"var(--amber)",t:B("Acquired territories","సేకరించిన భూభాగాలు"),b:B("Territories such as Goa, Puducherry and others were acquired and integrated after independence.","గోవా, పుదుచ్చెరి వంటి భూభాగాలు స్వాతంత్ర్యం తర్వాత సేకరించి సమైక్యం చేయబడ్డాయి."),tags:["acquisition"]}
+];
+
+/* ===== TIMELINE ===== */
+const TIMELINE=[
+ {y:"1950",c:"var(--terra)",t:B("Constitution comes into force","రాజ్యాంగం అమల్లోకి"),b:B("Articles 1–4 define the Union and its territory from the commencement of the Republic.","గణరాజ్య ప్రారంభం నుంచి ఆర్టికల్స్ 1–4 యూనియన్, దాని భూభాగాన్ని నిర్వచిస్తాయి."),tags:["✦ 26 Jan 1950"]},
+ {y:"1956",c:"var(--amber)",t:B("States Reorganisation Act","రాష్ట్రాల పునర్వ్యవస్థీకరణ చట్టం"),b:B("Boundaries are redrawn largely on linguistic lines following the Fazal Ali Commission.","ఫజల్ అలీ కమిషన్ తర్వాత సరిహద్దులు ప్రధానంగా భాషా ప్రాతిపదికన మళ్లీ గీయబడతాయి."),tags:["✦ linguistic"]},
+ {y:"1960",c:"var(--crimson)",t:B("Berubari Union case","బేరూబారి యూనియన్ కేసు"),b:B("Supreme Court holds that ceding territory requires Article 368, not Article 3.","భూభాగం అప్పగించడానికి ఆర్టికల్ 3 కాదు, ఆర్టికల్ 368 అవసరమని సుప్రీంకోర్టు తీర్పు ఇస్తుంది."),tags:["✦ Article 368"]},
+ {y:"1975",c:"var(--teal)",t:B("Sikkim becomes a State","సిక్కిం రాష్ట్రం అవుతుంది"),b:B("The 36th Amendment admits Sikkim as a full State of the Union.","36వ సవరణ సిక్కింను యూనియన్ పూర్తి రాష్ట్రంగా చేరుస్తుంది."),tags:["✦ 36th"]},
+ {y:"2000",c:"var(--jade)",t:B("Three new States","మూడు కొత్త రాష్ట్రాలు"),b:B("Chhattisgarh, Uttarakhand and Jharkhand are carved out under Article 3.","ఆర్టికల్ 3 కింద ఛత్తీస్‌గఢ్, ఉత్తరాఖండ్, జార్ఖండ్ చెక్కబడతాయి."),tags:["✦ Article 3"]},
+ {y:"2014",c:"var(--terra)",t:B("Telangana formed","తెలంగాణ ఏర్పాటు"),b:B("The Andhra Pradesh Reorganisation Act creates Telangana under Article 3.","ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం ఆర్టికల్ 3 కింద తెలంగాణను సృష్టిస్తుంది."),tags:["✦ Article 3"]},
+ {y:"2015",c:"var(--crimson)",t:B("100th Amendment","100వ సవరణ"),b:B("The India-Bangladesh Land Boundary Agreement is ratified, applying the Berubari principle.","భారత్-బంగ్లాదేశ్ భూ సరిహద్దు ఒప్పందం ఆమోదించబడుతుంది; బేరూబారి సూత్రం వర్తించబడుతుంది."),tags:["✦ cession"]}
+];
+
+/* ===== MIND MAP ===== */
+const MIND={branches:[
+ {id:"a1",c:"#ff6b35",t:B("Article 1","ఆర్టికల్ 1"),leaves:[
+  {t:B("Union of States","రాష్ట్రాల సమాఖ్య"),d:B("'India, that is Bharat, shall be a Union of States'.","'ఇండియా, అదే భారత్, రాష్ట్రాల సమాఖ్య.'"),h:"✦ Art 1(1)"},
+  {t:B("Territory composition","భూభాగ కూర్పు"),d:B("States, UTs and acquired territories.","రాష్ట్రాలు, కేంద్రపాలిత ప్రాంతాలు, సేకరించిన భూభాగాలు."),h:"✦ Art 1(3)"},
+  {t:B("Not a federation","సమాఖ్య కాదు"),d:B("Chose 'Union' deliberately; no right to secede.","'యూనియన్' ఉద్దేశపూర్వకం; విడిపోయే హక్కు లేదు."),h:"✦ Ambedkar"},
+  {t:B("First Schedule","మొదటి షెడ్యూల్"),d:B("Lists the States and UTs.","రాష్ట్రాలు, కేంద్రపాలిత ప్రాంతాల జాబితా."),h:"✦ Schedule I"}]},
+ {id:"a2",c:"#14b8a6",t:B("Article 2","ఆర్టికల్ 2"),leaves:[
+  {t:B("Admit / establish","చేర్పు / స్థాపన"),d:B("Brings in States not already part of India.","ఇప్పటికే భారతదేశంలో భాగం కాని రాష్ట్రాలను తెస్తుంది."),h:"✦ external"},
+  {t:B("Terms & conditions","షరతులు"),d:B("Parliament decides as it thinks fit.","పార్లమెంటు తాను సముచితంగా భావించినట్లు నిర్ణయిస్తుంది."),h:"discretion"},
+  {t:B("Example","ఉదాహరణ"),d:B("Admission of new territories like Sikkim.","సిక్కిం వంటి కొత్త భూభాగాల చేర్పు."),h:"example"},
+  {t:B("Not internal","అంతర్గతం కాదు"),d:B("Distinct from Article 3.","ఆర్టికల్ 3 కి భిన్నం."),h:"✦ contrast"}]},
+ {id:"a3",c:"#fbbf24",t:B("Article 3","ఆర్టికల్ 3"),leaves:[
+  {t:B("Five powers","ఐదు అధికారాలు"),d:B("Form, increase, diminish, alter boundary, alter name.","ఏర్పాటు, పెంపు, తగ్గింపు, సరిహద్దు మార్పు, పేరు మార్పు."),h:"✦ five"},
+  {t:B("Internal only","అంతర్గతం మాత్రమే"),d:B("Applies to States already in the Union.","ఇప్పటికే యూనియన్‌లో ఉన్న రాష్ట్రాలకు వర్తిస్తుంది."),h:"✦ internal"},
+  {t:B("President's rec.","రాష్ట్రపతి సిఫార్సు"),d:B("Prior recommendation is mandatory.","ముందస్తు సిఫార్సు తప్పనిసరి."),h:"✦ mandatory"},
+  {t:B("State views","రాష్ట్ర అభిప్రాయాలు"),d:B("Sought but not binding.","కోరబడతాయి కానీ బంధనం కాదు."),h:"✦ not binding"}]},
+ {id:"a4",c:"#10b981",t:B("Article 4","ఆర్టికల్ 4"),leaves:[
+  {t:B("Schedules amended","షెడ్యూల్స్ సవరణ"),d:B("First and Fourth Schedules.","మొదటి, నాల్గవ షెడ్యూల్స్."),h:"✦ I & IV"},
+  {t:B("Not Art 368","ఆర్టికల్ 368 కాదు"),d:B("Deemed not to be a constitutional amendment.","రాజ్యాంగ సవరణగా పరిగణించబడదు."),h:"✦ ordinary law"},
+  {t:B("Simple majority","సాధారణ మెజారిటీ"),d:B("Passes as ordinary legislation.","సాధారణ శాసనంగా ఆమోదమవుతుంది."),h:"✦ simple"},
+  {t:B("Supplemental matters","అనుబంధ విషయాలు"),d:B("Incidental and consequential provisions.","ఆకస్మిక, పర్యవసాన నిబంధనలు."),h:"detail"}]},
+ {id:"proc",c:"#60a5fa",t:B("Procedure","విధానం"),leaves:[
+  {t:B("Either House","ఏ సభైనా"),d:B("Bill can start in either House.","బిల్లు ఏ సభలోనైనా ప్రారంభమవ్వచ్చు."),h:"✦ either"},
+  {t:B("President first","ముందు రాష్ట్రపతి"),d:B("Recommendation before introduction.","ప్రవేశపెట్టే ముందు సిఫార్సు."),h:"✦ order"},
+  {t:B("Refer to State","రాష్ట్రానికి పంపడం"),d:B("If a State is affected.","రాష్ట్రం ప్రభావితమైతే."),h:"conditional"},
+  {t:B("Simple majority","సాధారణ మెజారిటీ"),d:B("No special majority needed.","ప్రత్యేక మెజారిటీ అవసరం లేదు."),h:"✦ easy"}]},
+ {id:"art23",c:"#14b8a6",t:B("Art 2 vs Art 3","ఆర్ట్ 2 vs ఆర్ట్ 3"),leaves:[
+  {t:B("Art 2 = external","ఆర్ట్ 2 = బాహ్య"),d:B("Admit States from outside India.","భారతదేశం బయటి నుంచి రాష్ట్రాలను చేర్పు."),h:"✦ outside"},
+  {t:B("Art 3 = internal","ఆర్ట్ 3 = అంతర్గత"),d:B("Reshape States already in India.","ఇప్పటికే భారతదేశంలో ఉన్న రాష్ట్రాలను పునర్వ్యవస్థీకరణ."),h:"✦ inside"},
+  {t:B("Both need President","రెండింటికీ రాష్ట్రపతి"),d:B("Prior recommendation for both.","రెండింటికీ ముందస్తు సిఫార్సు."),h:"✦ common"},
+  {t:B("Never swap","ఎప్పుడూ మార్చవద్దు"),d:B("Most common exam trap.","అత్యంత సాధారణ పరీక్ష ఉచ్చు."),h:"✦ trap"}]},
+ {id:"beru",c:"#f43f5e",t:B("Berubari & 368","బేరూబారి, 368"),leaves:[
+  {t:B("Berubari 1960","బేరూబారి 1960"),d:B("Ceding territory needs Article 368.","భూభాగం అప్పగించడానికి ఆర్టికల్ 368 అవసరం."),h:"✦ 1960"},
+  {t:B("Art 3 not enough","ఆర్ట్ 3 చాలదు"),d:B("Cannot cede Indian land abroad under Art 3.","ఆర్ట్ 3 కింద భారత భూమిని విదేశానికి అప్పగించలేము."),h:"✦ limit"},
+  {t:B("100th Amendment","100వ సవరణ"),d:B("Bangladesh land boundary, 2015.","బంగ్లాదేశ్ భూ సరిహద్దు, 2015."),h:"✦ 2015"},
+  {t:B("Preamble link","ప్రవేశిక అనుసంధానం"),d:B("Same case held Preamble not part of Constitution.","అదే కేసు ప్రవేశిక రాజ్యాంగంలో భాగం కాదని తీర్పు ఇచ్చింది."),h:"cross-link"}]},
+ {id:"examples",c:"#fbbf24",t:B("Examples","ఉదాహరణలు"),leaves:[
+  {t:B("Sikkim 1975","సిక్కిం 1975"),d:B("36th Amendment admitted Sikkim.","36వ సవరణ సిక్కింను చేర్చింది."),h:"✦ admission"},
+  {t:B("2000 trio","2000 త్రయం"),d:B("Chhattisgarh, Uttarakhand, Jharkhand.","ఛత్తీస్‌గఢ్, ఉత్తరాఖండ్, జార్ఖండ్."),h:"✦ Article 3"},
+  {t:B("Telangana 2014","తెలంగాణ 2014"),d:B("AP Reorganisation Act, Article 3.","ఏపీ పునర్వ్యవస్థీకరణ చట్టం, ఆర్టికల్ 3."),h:"✦ Article 3"},
+  {t:B("1956 reorg.","1956 పునర్వ్యవస్థీకరణ"),d:B("Linguistic reorganisation.","భాషా పునర్వ్యవస్థీకరణ."),h:"✦ linguistic"}]},
+ {id:"union",c:"#ff6b35",t:B("Union vs Federation","యూనియన్ vs సమాఖ్య"),leaves:[
+  {t:B("Indestructible Union","విచ్ఛిన్నం కాని యూనియన్"),d:B("The Union cannot be broken.","యూనియన్‌ను విచ్ఛిన్నం చేయలేము."),h:"✦ Union"},
+  {t:B("Destructible States","విచ్ఛిన్నం కాగల రాష్ట్రాలు"),d:B("States can be reorganised.","రాష్ట్రాలను పునర్వ్యవస్థీకరించవచ్చు."),h:"✦ States"},
+  {t:B("USA contrast","అమెరికా వ్యత్యాసం"),d:B("USA: indestructible States too.","అమెరికా: రాష్ట్రాలు కూడా విచ్ఛిన్నం కావు."),h:"✦ USA"},
+  {t:B("No secession","విడిపోవడం లేదు"),d:B("States have no right to secede.","రాష్ట్రాలకు విడిపోయే హక్కు లేదు."),h:"✦ Ambedkar"}]},
+ {id:"confuse",c:"#60a5fa",t:B("Don't Confuse","గందరగోళం వద్దు"),leaves:[
+  {t:B("Art 2 vs Art 3","ఆర్ట్ 2 vs ఆర్ట్ 3"),d:B("External admission vs internal reorganisation.","బాహ్య చేర్పు vs అంతర్గత పునర్వ్యవస్థీకరణ."),h:"✦ pair"},
+  {t:B("Art 3 vs Art 368","ఆర్ట్ 3 vs ఆర్ట్ 368"),d:B("Reshape vs cede abroad.","పునర్వ్యవస్థీకరణ vs విదేశానికి అప్పగింత."),h:"✦ pair"},
+  {t:B("Binding?","బంధనమా?"),d:B("State views are NOT binding.","రాష్ట్ర అభిప్రాయాలు బంధనం కాదు."),h:"✦ trap"},
+  {t:B("Majority","మెజారిటీ"),d:B("Simple, not special.","సాధారణ, ప్రత్యేకం కాదు."),h:"✦ trap"}]},
+ {id:"exam",c:"#10b981",t:B("Exam Essentials","పరీక్షా ముఖ్యాంశాలు"),leaves:[
+  {t:B("Schedules","షెడ్యూల్స్"),d:B("First and Fourth are amended by Art 2/3 laws.","మొదటి, నాల్గవ షెడ్యూల్స్ ఆర్ట్ 2/3 చట్టాలతో సవరించబడతాయి."),h:"✦ I & IV"},
+  {t:B("President's role","రాష్ట్రపతి పాత్ర"),d:B("Prior recommendation mandatory.","ముందస్తు సిఫార్సు తప్పనిసరి."),h:"✦ mandatory"},
+  {t:B("Telangana","తెలంగాణ"),d:B("Formed under Article 3, 2014.","ఆర్టికల్ 3 కింద ఏర్పాటు, 2014."),h:"✦ example"},
+  {t:B("Berubari","బేరూబారి"),d:B("Cession needs Article 368.","అప్పగింతకు ఆర్టికల్ 368 అవసరం."),h:"✦ 1960"}]}
+]};
+
+const FLOW_NOTES={
+ a1:{y:"question",t:B("Already part of India?","ఇప్పటికే భారతదేశంలో భాగమా?"),n:B("The starting question that separates Article 2 from Article 3.","ఆర్టికల్ 2ని ఆర్టికల్ 3 నుంచి వేరు చేసే ప్రారంభ ప్రశ్న.")},
+ a2:{y:"No",t:B("Article 2","ఆర్టికల్ 2"),n:B("Admits or establishes States coming from outside India.","భారతదేశం బయటి నుంచి వచ్చే రాష్ట్రాలను చేరుస్తుంది లేదా స్థాపిస్తుంది.")},
+ a3:{y:"Yes",t:B("Article 3","ఆర్టికల్ 3"),n:B("Forms or alters States already in the Union.","ఇప్పటికే యూనియన్‌లో ఉన్న రాష్ట్రాలను ఏర్పాటు చేస్తుంది లేదా మారుస్తుంది.")},
+ p0:{y:"step 1",t:B("Bill introduction","బిల్లు ప్రవేశపెట్టడం"),n:B("Can be introduced in either House of Parliament.","పార్లమెంటు ఏ సభలోనైనా ప్రవేశపెట్టవచ్చు.")},
+ p1:{y:"step 2",t:B("President's recommendation","రాష్ట్రపతి సిఫార్సు"),n:B("Mandatory prior recommendation before introduction.","ప్రవేశపెట్టే ముందు తప్పనిసరి ముందస్తు సిఫార్సు.")},
+ p2:{y:"step 3",t:B("State referral","రాష్ట్ర పంపకం"),n:B("If a State is affected, its legislature's views are sought.","రాష్ట్రం ప్రభావితమైతే, దాని శాసనసభ అభిప్రాయాలు కోరబడతాయి.")},
+ p3:{y:"step 4",t:B("Views not binding","అభిప్రాయాలు బంధనం కాదు"),n:B("Parliament may accept or reject the State's views.","పార్లమెంటు రాష్ట్ర అభిప్రాయాలను అంగీకరించవచ్చు లేదా తిరస్కరించవచ్చు.")},
+ p4:{y:"step 5",t:B("Simple majority","సాధారణ మెజారిటీ"),n:B("Passes as ordinary legislation, not under Article 368.","సాధారణ శాసనంగా ఆమోదమవుతుంది, ఆర్టికల్ 368 కింద కాదు.")},
+ p5:{y:"step 6",t:B("Schedules amended","షెడ్యూల్స్ సవరణ"),n:B("First and Fourth Schedules are updated.","మొదటి, నాల్గవ షెడ్యూల్స్ నవీకరించబడతాయి.")},
+ t0:{y:"Article 1(3)",t:B("Territory of India","భారత భూభాగం"),n:B("Three components: States, Union Territories and acquired territories.","మూడు భాగాలు: రాష్ట్రాలు, కేంద్రపాలిత ప్రాంతాలు, సేకరించిన భూభాగాలు.")},
+ t1:{y:"(a)",t:B("The States","రాష్ట్రాలు"),n:B("Full federal members listed in the First Schedule.","మొదటి షెడ్యూల్‌లో పేర్కొన్న పూర్తి సమాఖ్య సభ్యులు.")},
+ t2:{y:"(b)",t:B("Union Territories","కేంద్రపాలిత ప్రాంతాలు"),n:B("Administered by the Union under Part VIII.","పార్ట్ VIII కింద యూనియన్ పరిపాలించేవి.")},
+ t3:{y:"(c)",t:B("Acquired territories","సేకరించిన భూభాగాలు"),n:B("Territories India may acquire at any time.","భారతదేశం ఎప్పుడైనా సేకరించదగిన భూభాగాలు.")},
+ t4:{y:"First Schedule",t:B("First Schedule lists them","మొదటి షెడ్యూల్ వీటిని పేర్కొంటుంది"),n:B("Amended whenever States are formed or altered.","రాష్ట్రాలు ఏర్పడినప్పుడు లేదా మారినప్పుడు సవరించబడుతుంది.")},
+ ce1:{y:"Articles 2 & 3",t:B("Internal reshaping","అంతర్గత పునర్వ్యవస్థీకరణ"),n:B("Simple majority, President's recommendation, not Article 368.","సాధారణ మెజారిటీ, రాష్ట్రపతి సిఫార్సు, ఆర్టికల్ 368 కాదు.")},
+ ce2:{y:"Article 368",t:B("Ceding abroad","విదేశానికి అప్పగింత"),n:B("Requires constitutional amendment per Berubari (1960).","బేరూబారి (1960) ప్రకారం రాజ్యాంగ సవరణ అవసరం.")}
+};
+
+/* ===== TABLES ===== */
+const TABLES=[
+ {id:"articles",title:B("Articles 1–4","ఆర్టికల్స్ 1–4"),cols:[B("Article","ఆర్టికల్"),B("Subject","విషయం"),B("Key point","ముఖ్య అంశం")],rows:[
+  [B("Article 1","ఆర్టికల్ 1"),B("Name and territory","పేరు, భూభాగం"),B("'India, that is Bharat, a Union of States'","'ఇండియా, అదే భారత్, రాష్ట్రాల సమాఖ్య'")],
+  [B("Article 2","ఆర్టికల్ 2"),B("Admission / establishment","చేర్పు / స్థాపన"),B("New States from outside India","భారతదేశం బయటి నుంచి కొత్త రాష్ట్రాలు")],
+  [B("Article 3","ఆర్టికల్ 3"),B("Formation / alteration","ఏర్పాటు / మార్పు"),B("New States from existing; area, boundary, name","ఉన్న వాటి నుంచి కొత్తవి; విస్తీర్ణం, సరిహద్దు, పేరు")],
+  [B("Article 4","ఆర్టికల్ 4"),B("Schedules amended","షెడ్యూల్స్ సవరణ"),B("1st & 4th Schedules; not Article 368","మొదటి, నాల్గవ షెడ్యూల్స్; ఆర్టికల్ 368 కాదు")]
+ ],note:B("✦ Learn the one-line role of each article; 2 = external, 3 = internal, 4 = schedules.","✦ ప్రతి ఆర్టికల్ ఒక్క-వరుస పాత్రను నేర్చుకోండి; 2 = బాహ్య, 3 = అంతర్గత, 4 = షెడ్యూల్స్.")},
+ {id:"art23",title:B("Article 2 vs Article 3","ఆర్టికల్ 2 vs ఆర్టికల్ 3"),cols:[B("Aspect","అంశం"),B("Article 2","ఆర్టికల్ 2"),B("Article 3","ఆర్టికల్ 3")],rows:[
+  [B("Scope","పరిధి"),B("External","బాహ్య"),B("Internal","అంతర్గత")],
+  [B("Territory","భూభాగం"),B("Not already part of India","ఇప్పటికే భారతదేశంలో భాగం కానిది"),B("Already part of India","ఇప్పటికే భారతదేశంలో భాగమైనది")],
+  [B("Action","చర్య"),B("Admit or establish","చేర్పు లేదా స్థాపన"),B("Form, alter area/boundary/name","ఏర్పాటు, విస్తీర్ణం/సరిహద్దు/పేరు మార్పు")],
+  [B("President's rec.","రాష్ట్రపతి సిఫార్సు"),B("Required","అవసరం"),B("Required","అవసరం")],
+  [B("Majority","మెజారిటీ"),B("Simple","సాధారణ"),B("Simple","సాధారణ")]
+ ],note:B("✦ The single most common trap: Article 2 is external, Article 3 is internal.","✦ అత్యంత సాధారణ ఉచ్చు: ఆర్టికల్ 2 బాహ్య, ఆర్టికల్ 3 అంతర్గత.")},
+ {id:"procedure",title:B("Article 3 Procedure","ఆర్టికల్ 3 విధానం"),cols:[B("Step","దశ"),B("Requirement","అవసరం"),B("Binding?","బంధనమా?")],rows:[
+  [B("Introduction","ప్రవేశపెట్టడం"),B("Either House of Parliament","పార్లమెంటు ఏ సభైనా"),B("—","—")],
+  [B("Recommendation","సిఫార్సు"),B("President's prior recommendation","రాష్ట్రపతి ముందస్తు సిఫార్సు"),B("Mandatory","తప్పనిసరి")],
+  [B("State referral","రాష్ట్ర పంపకం"),B("If a State is affected","రాష్ట్రం ప్రభావితమైతే"),B("Views sought","అభిప్రాయాలు కోరబడతాయి")],
+  [B("State views","రాష్ట్ర అభిప్రాయాలు"),B("Within specified period","నిర్దిష్ట కాలంలో"),B("Not binding","బంధనం కాదు")],
+  [B("Passage","ఆమోదం"),B("Simple majority","సాధారణ మెజారిటీ"),B("—","—")],
+  [B("Schedules","షెడ్యూల్స్"),B("1st & 4th amended","మొదటి, నాల్గవ సవరణ"),B("Automatic under Art 4","ఆర్ట్ 4 కింద స్వయంచాలకం")]
+ ],note:B("✦ Six-step chain: introduction → President → State → views → simple majority → schedules.","✦ ఆరు-దశల గొలుసు: ప్రవేశపెట్టడం → రాష్ట్రపతి → రాష్ట్రం → అభిప్రాయాలు → సాధారణ మెజారిటీ → షెడ్యూల్స్.")},
+ {id:"schedules",title:B("Schedules Amended","సవరించబడే షెడ్యూల్స్"),cols:[B("Schedule","షెడ్యూల్"),B("Contains","కలిగి ఉంటుంది"),B("Why amended","ఎందుకు సవరించబడుతుంది")],rows:[
+  [B("First Schedule","మొదటి షెడ్యూల్"),B("States and UTs with territories","భూభాగాలతో రాష్ట్రాలు, కేంద్రపాలిత ప్రాంతాలు"),B("Changes when States are formed or altered","రాష్ట్రాలు ఏర్పడినప్పుడు లేదా మారినప్పుడు మారుతుంది")],
+  [B("Fourth Schedule","నాల్గవ షెడ్యూల్"),B("Rajya Sabha seat allocation","రాజ్యసభ సీట్ల కేటాయింపు"),B("Changes when States are formed or altered","రాష్ట్రాలు ఏర్పడినప్పుడు లేదా మారినప్పుడు మారుతుంది")]
+ ],note:B("✦ Articles 2 and 3 laws amend the First and Fourth Schedules via Article 4.","✦ ఆర్టికల్స్ 2, 3 చట్టాలు ఆర్టికల్ 4 ద్వారా మొదటి, నాల్గవ షెడ్యూల్స్‌ను సవరిస్తాయి.")},
+ {id:"examples",title:B("State Formation Examples","రాష్ట్ర ఏర్పాటు ఉదాహరణలు"),cols:[B("Example","ఉదాహరణ"),B("Year","సంవత్సరం"),B("Basis","ఆధారం")],rows:[
+  [B("States Reorganisation","రాష్ట్రాల పునర్వ్యవస్థీకరణ"),B("1956","1956"),B("Linguistic · Article 3","భాషాపరం · ఆర్టికల్ 3")],
+  [B("Sikkim","సిక్కిం"),B("1975","1975"),B("36th Amendment · admission","36వ సవరణ · చేర్పు")],
+  [B("Chhattisgarh, Uttarakhand, Jharkhand","ఛత్తీస్‌గఢ్, ఉత్తరాఖండ్, జార్ఖండ్"),B("2000","2000"),B("Article 3","ఆర్టికల్ 3")],
+  [B("Telangana","తెలంగాణ"),B("2014","2014"),B("AP Reorganisation Act · Article 3","ఏపీ పునర్వ్యవస్థీకరణ చట్టం · ఆర్టికల్ 3")],
+  [B("India-Bangladesh boundary","భారత్-బంగ్లాదేశ్ సరిహద్దు"),B("2015","2015"),B("100th Amendment · Article 368","100వ సవరణ · ఆర్టికల్ 368")]
+ ],note:B("✦ Internal formation uses Article 3; ceding territory abroad uses Article 368.","✦ అంతర్గత ఏర్పాటు ఆర్టికల్ 3 వాడుతుంది; విదేశానికి భూభాగం అప్పగింత ఆర్టికల్ 368 వాడుతుంది.")},
+ {id:"berubari",title:B("Berubari & Article 368","బేరూబారి, ఆర్టికల్ 368"),cols:[B("Point","అంశం"),B("Detail","వివరం")],rows:[
+  [B("Case","కేసు"),B("Berubari Union (1960)","బేరూబారి యూనియన్ (1960)")],
+  [B("Question","ప్రశ్న"),B("Can India cede territory under Article 3?","ఆర్టికల్ 3 కింద భారతదేశం భూభాగం అప్పగించగలదా?")],
+  [B("Held","తీర్పు"),B("No — cession requires Article 368","లేదు — అప్పగింతకు ఆర్టికల్ 368 అవసరం")],
+  [B("Preamble holding","ప్రవేశిక తీర్పు"),B("Also said Preamble is not part of Constitution","ప్రవేశిక రాజ్యాంగంలో భాగం కాదని కూడా చెప్పింది")],
+  [B("Later applied","తర్వాత వర్తింపు"),B("100th Amendment, 2015 (Bangladesh)","100వ సవరణ, 2015 (బంగ్లాదేశ్)")]
+ ],note:B("✦ Berubari covers two exam favourites: cession needs Article 368, and the Preamble holding (later reversed).","✦ బేరూబారి రెండు పరీక్షా ప్రియాలను కవర్ చేస్తుంది: అప్పగింతకు ఆర్టికల్ 368, ప్రవేశిక తీర్పు (తర్వాత మార్చబడింది).")},
+ {id:"territory",title:B("Territory of India","భారత భూభాగం"),cols:[B("Component","భాగం"),B("Description","వివరణ"),B("Article","ఆర్టికల్")],rows:[
+  [B("States","రాష్ట్రాలు"),B("Full federal members in the First Schedule","మొదటి షెడ్యూల్‌లో పూర్తి సమాఖ్య సభ్యులు"),B("Art 1(3)(a)","ఆర్ట్ 1(3)(ఎ)")],
+  [B("Union Territories","కేంద్రపాలిత ప్రాంతాలు"),B("Administered by the Union, Part VIII","యూనియన్ పరిపాలన, పార్ట్ VIII"),B("Art 1(3)(b)","ఆర్ట్ 1(3)(బి)")],
+  [B("Acquired territories","సేకరించిన భూభాగాలు"),B("Territories India may acquire","భారతదేశం సేకరించదగిన భూభాగాలు"),B("Art 1(3)(c)","ఆర్ట్ 1(3)(సి)")]
+ ],note:B("✦ The three components of the territory of India under Article 1(3).","✦ ఆర్టికల్ 1(3) కింద భారత భూభాగం మూడు భాగాలు.")},
+ {id:"union",title:B("Union vs Federation","యూనియన్ vs సమాఖ్య"),cols:[B("Aspect","అంశం"),B("India","భారతదేశం"),B("USA","అమెరికా")],rows:[
+  [B("Union","యూనియన్"),B("Indestructible","విచ్ఛిన్నం కానిది"),B("Indestructible","విచ్ఛిన్నం కానిది")],
+  [B("States","రాష్ట్రాలు"),B("Destructible (can be reorganised)","విచ్ఛిన్నం కాగలవి (పునర్వ్యవస్థీకరించవచ్చు)"),B("Indestructible","విచ్ఛిన్నం కానివి")],
+  [B("Result","ఫలితం"),B("Indestructible Union of destructible States","విచ్ఛిన్నం కాగల రాష్ట్రాల విచ్ఛిన్నం కాని యూనియన్"),B("Indestructible Union of indestructible States","విచ్ఛిన్నం కాని రాష్ట్రాల విచ్ఛిన్నం కాని యూనియన్")],
+  [B("Secession","విడిపోవడం"),B("No right to secede","విడిపోయే హక్కు లేదు"),B("No right to secede","విడిపోయే హక్కు లేదు")]
+ ],note:B("✦ The phrase 'indestructible Union of destructible States' is a classic one-liner.","✦ 'విచ్ఛిన్నం కాగల రాష్ట్రాల విచ్ఛిన్నం కాని యూనియన్' అనేది సాధారణ ఒక్క-వరుస సమాధానం.")},
+ {id:"traps",title:B("Exam Traps","పరీక్ష ఉచ్చులు"),cols:[B("Trap","ఉచ్చు"),B("Correct reading","సరైన చదవడం")],rows:[
+  [B("Admit new State?","కొత్త రాష్ట్రం చేర్పు?"),B("Article 2","ఆర్టికల్ 2")],
+  [B("Form new State from existing?","ఉన్న దాని నుంచి కొత్త రాష్ట్రం?"),B("Article 3","ఆర్టికల్ 3")],
+  [B("Change a State's name?","రాష్ట్ర పేరు మార్పు?"),B("Article 3","ఆర్టికల్ 3")],
+  [B("Are State views binding?","రాష్ట్ర అభిప్రాయాలు బంధనమా?"),B("No","కాదు")],
+  [B("Majority for Article 3 bill?","ఆర్టికల్ 3 బిల్లుకు మెజారిటీ?"),B("Simple","సాధారణ")],
+  [B("Schedules amended by Art 2/3?","ఆర్ట్ 2/3 సవరించే షెడ్యూల్స్?"),B("First and Fourth","మొదటి, నాల్గవ")],
+  [B("Is it an Art 368 amendment?","ఇది ఆర్ట్ 368 సవరణా?"),B("No (for Art 2/3 laws)","కాదు (ఆర్ట్ 2/3 చట్టాలకు)")],
+  [B("Cede territory abroad?","విదేశానికి భూభాగం అప్పగింత?"),B("Article 368","ఆర్టికల్ 368")]
+ ],note:B("✦ These traps cover most one-mark questions from this unit.","✦ ఈ ఉచ్చులు ఈ యూనిట్ ఎక్కువ ఒక్క-మార్కు ప్రశ్నలను కవర్ చేస్తాయి.")},
+ {id:"quick",title:B("Quick Recall","త్వరిత జ్ఞాపకం"),cols:[B("Prompt","ప్రశ్న"),B("Answer","సమాధానం")],rows:[
+  [B("Article 1","ఆర్టికల్ 1"),B("Union of States","రాష్ట్రాల సమాఖ్య")],
+  [B("Article 2","ఆర్టికల్ 2"),B("Admit / establish","చేర్పు / స్థాపన")],
+  [B("Article 3","ఆర్టికల్ 3"),B("Form / alter","ఏర్పాటు / మార్పు")],
+  [B("Article 4","ఆర్టికల్ 4"),B("Schedules I & IV","షెడ్యూల్స్ I, IV")],
+  [B("Berubari","బేరూబారి"),B("Cession needs Art 368","అప్పగింతకు ఆర్ట్ 368")],
+  [B("Sikkim","సిక్కిం"),B("1975 · 36th Amendment","1975 · 36వ సవరణ")],
+  [B("Telangana","తెలంగాణ"),B("2014 · Article 3","2014 · ఆర్టికల్ 3")]
+ ],note:B("✦ Rapid-fire pairings for last-minute revision.","✦ చివరి నిమిష పునశ్చరణ కోసం వేగవంతమైన జంటలు.")}
+];
+
+/* ===== MNEMONICS ===== */
+const MNEMONICS=[
+ {theme:"seq",c:"var(--terra)",t:B("The four articles","నాలుగు ఆర్టికల్స్"),hook:B("“One names, Two admits, Three alters, Four schedules.”","" + "“ఒకటి పేరు పెడుతుంది, రెండు చేరుస్తుంది, మూడు మారుస్తుంది, నాలుగు షెడ్యూల్స్.”"),map:[["Art 1","Name & territory","పేరు, భూభాగం"],["Art 2","Admit / establish","చేర్పు / స్థాపన"],["Art 3","Form / alter","ఏర్పాటు / మార్పు"],["Art 4","Schedules I & IV","షెడ్యూల్స్ I, IV"]]},
+ {theme:"trap",c:"var(--teal)",t:B("Art 2 vs Art 3","ఆర్ట్ 2 vs ఆర్ట్ 3"),hook:B("“Two brings in from outside; Three reshapes what is inside.”","" + "“రెండు బయటి నుంచి తెస్తుంది; మూడు లోపల ఉన్నదాన్ని మారుస్తుంది.”"),map:[["Art 2","External admission","బాహ్య చేర్పు"],["Art 3","Internal reorganisation","అంతర్గత పునర్వ్యవస్థీకరణ"],["Never swap","Most common trap","అత్యంత సాధారణ ఉచ్చు"]]},
+ {theme:"seq",c:"var(--amber)",t:B("Article 3 procedure","ఆర్టికల్ 3 విధానం"),hook:B("“Bill, President, State, vote — views don't bind.”","" + "“బిల్లు, రాష్ట్రపతి, రాష్ట్రం, ఓటు — అభిప్రాయాలు బంధించవు.”"),map:[["1","Introduced in either House","ఏ సభలోనైనా ప్రవేశపెట్టడం"],["2","President's prior recommendation","రాష్ట్రపతి ముందస్తు సిఫార్సు"],["3","Referred to State legislature","రాష్ట్ర శాసనసభకు పంపడం"],["4","Simple majority; views not binding","సాధారణ మెజారిటీ; అభిప్రాయాలు బంధనం కాదు"]]},
+ {theme:"core",c:"var(--jade)",t:B("The schedules","షెడ్యూల్స్"),hook:B("“First lists land, Fourth lists seats.”","" + "“మొదటి భూమిని పేర్కొంటుంది, నాల్గవ సీట్లను పేర్కొంటుంది.”"),map:[["First","States & UTs and territories","రాష్ట్రాలు, కేంద్రపాలిత ప్రాంతాలు, భూభాగాలు"],["Fourth","Rajya Sabha seat allocation","రాజ్యసభ సీట్ల కేటాయింపు"],["Amended by","Article 4","ఆర్టికల్ 4"]]},
+ {theme:"core",c:"var(--crimson)",t:B("Berubari rule","బేరూబారి నియమం"),hook:B("“Reshape inside by three, give away outside by three-six-eight.”","" + "“లోపల మూడింటి ద్వారా మార్చండి, బయటికి మూడు-వందల-అరవై ఎనిమిది ద్వారా ఇవ్వండి.”"),map:[["Article 3","Internal reorganisation","అంతర్గత పునర్వ్యవస్థీకరణ"],["Article 368","Ceding to foreign country","విదేశానికి అప్పగింత"],["Case","Berubari Union 1960","బేరూబారి యూనియన్ 1960"]]},
+ {theme:"date",c:"var(--teal)",t:B("Sikkim and the trio","సిక్కిం, త్రయం"),hook:B("“Seventy-five Sikkim, two-thousand the three.”","" + "“డెభ్భై ఐదులో సిక్కిం, రెండు వేలలో మూడు.”"),map:[["1975","Sikkim · 36th Amendment","సిక్కిం · 36వ సవరణ"],["2000","Chhattisgarh · Uttarakhand · Jharkhand","ఛత్తీస్‌గఢ్ · ఉత్తరాఖండ్ · జార్ఖండ్"],["2014","Telangana","తెలంగాణ"]]},
+ {theme:"core",c:"var(--amber)",t:B("Union phrase","యూనియన్ పదబంధం"),hook:B("“Indestructible Union of destructible States.”","“విచ్ఛిన్నం కాగల రాష్ట్రాల విచ్ఛిన్నం కాని యూనియన్.”"),map:[["Union","Indestructible","యూనియన్ విచ్ఛిన్నం కానిది"],["States","Destructible / reorganisable","రాష్ట్రాలు విచ్ఛిన్నం కాగలవి / పునర్వ్యవస్థీకరించదగినవి"],["USA","Indestructible States too","అమెరికాలో రాష్ట్రాలు కూడా విచ్ఛిన్నం కావు"]]},
+ {theme:"trap",c:"var(--terra)",t:B("Views are not binding","అభిప్రాయాలు బంధనం కాదు"),hook:B("“Ask the State, but don't obey it.”","" + "“రాష్ట్రాన్ని అడగండి, కానీ దానికి లోబడకండి.”"),map:[["Refer","Mandatory if affected","ప్రభావితమైతే తప్పనిసరి"],["Views","Advisory only","సలహా మాత్రమే"],["Parliament","May accept or reject","అంగీకరించవచ్చు లేదా తిరస్కరించవచ్చు"]]},
+ {theme:"core",c:"var(--jade)",t:B("Why not Article 368?","ఆర్టికల్ 368 ఎందుకు కాదు?"),hook:B("“Ordinary law, simple majority — that is the trick.”","" + "“సాధారణ చట్టం, సాధారణ మెజారిటీ — అదే ట్రిక్.”"),map:[["Art 2/3 laws","Not Article 368 amendments","ఆర్ట్ 2/3 చట్టాలు ఆర్ట్ 368 సవరణలు కావు"],["Article 4","Makes them self-executing","ఆర్టికల్ 4 వాటిని స్వయం-అమలు చేస్తుంది"],["Majority","Simple only","సాధారణం మాత్రమే"]]},
+ {theme:"core",c:"var(--sky)",t:B("Territory trio","భూభాగ త్రయం"),hook:B("“States, territories, and what we may acquire.”","" + "“రాష్ట్రాలు, ప్రాంతాలు, మనం సేకరించదగినవి.”"),map:[["(a)","The States","రాష్ట్రాలు"],["(b)","The Union Territories","కేంద్రపాలిత ప్రాంతాలు"],["(c)","Territories that may be acquired","సేకరించదగిన భూభాగాలు"]]},
+ {theme:"trap",c:"var(--crimson)",t:B("President vs Governor","రాష్ట్రపతి vs గవర్నర్"),hook:B("“Recommendation from the President, not the Governor.”","" + "“సిఫార్సు రాష్ట్రపతి నుంచి, గవర్నర్ కాదు.”"),map:[["Art 3 bill","President's prior recommendation","రాష్ట్రపతి ముందస్తు సిఫార్సు"],["Not Governor","Governor has no role here","గవర్నర్‌కు ఇక్కడ పాత్ర లేదు"]]},
+ {theme:"seq",c:"var(--amber)",t:B("Telangana route","తెలంగాణ మార్గం"),hook:B("“Article three, two-thousand-fourteen, AP Reorganisation Act.”","" + "“ఆర్టికల్ మూడు, రెండు వేల పద్నాలుగు, ఏపీ పునర్వ్యవస్థీకరణ చట్టం.”"),map:[["Basis","Article 3","ఆర్టికల్ 3"],["Law","AP Reorganisation Act 2014","ఏపీ పునర్వ్యవస్థీకరణ చట్టం 2014"],["Formed","2 June 2014","2 జూన్ 2014"]]},
+ {theme:"core",c:"var(--teal)",t:B("Ambedkar's reason","అంబేద్కర్ కారణం"),hook:B("“Not an agreement, and no exit door.”","" + "“ఒప్పందం కాదు, నిష్క్రమణ ద్వారం లేదు.”"),map:[["Union","Not the result of State agreement","రాష్ట్రాల ఒప్పందం ఫలితం కాదు"],["Secession","No right to secede","విడిపోయే హక్కు లేదు"],["Why 'Union'","Deliberate word choice","ఉద్దేశపూర్వక పద ఎంపిక"]]},
+ {theme:"date",c:"var(--terra)",t:B("Full year chant","పూర్తి సంవత్సర జపం"),hook:B("“Fifty-six reorg, seventy-five Sikkim, two-thousand three, twenty-fourteen Telangana.”","" + "“యాభై ఆరు పునర్వ్యవస్థీకరణ, డెభ్భై ఐదు సిక్కిం, రెండు వేల మూడు, ఇరవై పద్నాలుగు తెలంగాణ.”"),map:[["1956","Linguistic reorganisation","భాషా పునర్వ్యవస్థీకరణ"],["1975","Sikkim","సిక్కిం"],["2000","Three new States","మూడు కొత్త రాష్ట్రాలు"],["2014","Telangana","తెలంగాణ"]]},
+ {theme:"trap",c:"var(--jade)",t:B("Simple not special","సాధారణ ప్రత్యేకం కాదు"),hook:B("“Article three needs no special number.”","" + "“ఆర్టికల్ మూడికి ప్రత్యేక సంఖ్య అవసరం లేదు.”"),map:[["Majority","Simple, ordinary","సాధారణ, మామూలు"],["Not","Special majority of Art 368","ఆర్ట్ 368 ప్రత్యేక మెజారిటీ కాదు"],["Result","Easy to reshape the map","మ్యాప్ మార్చడం సులభం"]]},
+ {theme:"core",c:"var(--crimson)",t:B("100th Amendment","100వ సవరణ"),hook:B("“A hundred to settle the Bangladesh boundary.”","" + "“బంగ్లాదేశ్ సరిహద్దు పరిష్కారానికి వంద.”"),map:[["Year","2015","2015"],["Purpose","India-Bangladesh land boundary","భారత్-బంగ్లాదేశ్ భూ సరిహద్దు"],["Basis","Article 368 · Berubari","ఆర్టికల్ 368 · బేరూబారి"]]}
+];
+
+/* ===== QUIZ ===== */
+const QUIZ=[
+ {tag:B("Article 1","ఆర్టికల్ 1"),q:B("'India, that is Bharat, shall be a Union of States' is stated in…","'ఇండియా, అదే భారత్, రాష్ట్రాల సమాఖ్య అవుతుంది' అని ఏ ఆర్టికల్‌లో ఉంది?"),o:[B("Article 1","ఆర్టికల్ 1"),B("Article 2","ఆర్టికల్ 2"),B("Article 3","ఆర్టికల్ 3"),B("Article 4","ఆర్టికల్ 4")],a:0,w:B("Article 1 declares India as a Union of States and describes its territory.","ఆర్టికల్ 1 భారతదేశాన్ని రాష్ట్రాల సమాఖ్యగా ప్రకటించి దాని భూభాగాన్ని వివరిస్తుంది.")},
+ {tag:B("Article 2","ఆర్టికల్ 2"),q:B("Which Article deals with the admission or establishment of new States?","కొత్త రాష్ట్రాల చేర్పు లేదా స్థాపన ఏ ఆర్టికల్ చూస్తుంది?"),o:[B("Article 1","ఆర్టికల్ 1"),B("Article 2","ఆర్టికల్ 2"),B("Article 3","ఆర్టికల్ 3"),B("Article 4","ఆర్టికల్ 4")],a:1,w:B("Article 2 empowers Parliament to admit or establish new States (from outside India).","ఆర్టికల్ 2 పార్లమెంటుకు కొత్త రాష్ట్రాలను (భారతదేశం బయటి నుంచి) చేర్చడానికి లేదా స్థాపించడానికి అధికారం ఇస్తుంది.")},
+ {tag:B("Article 3","ఆర్టికల్ 3"),q:B("Which Article deals with the formation of new States from existing States?","ఉన్న రాష్ట్రాల నుంచి కొత్త రాష్ట్రాల ఏర్పాటు ఏ ఆర్టికల్ చూస్తుంది?"),o:[B("Article 4","ఆర్టికల్ 4"),B("Article 368","ఆర్టికల్ 368"),B("Article 3","ఆర్టికల్ 3"),B("Article 2","ఆర్టికల్ 2")],a:2,w:B("Article 3 deals with forming new States from existing States and altering their area, boundary or name.","ఆర్టికల్ 3 ఉన్న రాష్ట్రాల నుంచి కొత్త రాష్ట్రాల ఏర్పాటు, వాటి విస్తీర్ణం, సరిహద్దు, పేరు మార్పు చూస్తుంది.")},
+ {tag:B("Article 3","ఆర్టికల్ 3"),q:B("Alteration of a State's boundaries or name is done under…","రాష్ట్ర సరిహద్దులు లేదా పేరు మార్పు దీని కింద జరుగుతుంది…"),o:[B("Article 2","ఆర్టికల్ 2"),B("Article 1","ఆర్టికల్ 1"),B("Article 370","ఆర్టికల్ 370"),B("Article 3","ఆర్టికల్ 3")],a:3,w:B("Altering boundaries or names of existing States is an Article 3 matter.","ఉన్న రాష్ట్రాల సరిహద్దులు లేదా పేర్లు మార్చడం ఆర్టికల్ 3 విషయం.")},
+ {tag:B("Article 4","ఆర్టికల్ 4"),q:B("Laws made under Articles 2 and 3 amend which Schedules?","ఆర్టికల్స్ 2, 3 కింద చేసే చట్టాలు ఏ షెడ్యూల్స్‌ను సవరిస్తాయి?"),o:[B("Third and Sixth Schedules","మూడవ, ఆరవ షెడ్యూల్స్"),B("First and Fourth Schedules","మొదటి, నాల్గవ షెడ్యూల్స్"),B("Second and Fifth Schedules","రెండవ, ఐదవ షెడ్యూల్స్"),B("Seventh and Ninth Schedules","ఏడవ, తొమ్మిదవ షెడ్యూల్స్")],a:1,w:B("Article 4 provides that such laws amend the First Schedule (States) and Fourth Schedule (Rajya Sabha seats).","ఆర్టికల్ 4 అలాంటి చట్టాలు మొదటి షెడ్యూల్ (రాష్ట్రాలు), నాల్గవ షెడ్యూల్ (రాజ్యసభ సీట్లు)లను సవరిస్తాయని చెబుతుంది.")},
+ {tag:B("Article 4","ఆర్టికల్ 4"),q:B("Are laws under Articles 2 and 3 considered amendments under Article 368?","ఆర్టికల్స్ 2, 3 కింద చట్టాలు ఆర్టికల్ 368 కింద సవరణలుగా పరిగణించబడతాయా?"),o:[B("Only in emergencies","అత్యవసర పరిస్థితుల్లో మాత్రమే"),B("Only for renaming","పేరు మార్పుకు మాత్రమే"),B("No","కాదు"),B("Yes","అవును")],a:2,w:B("Article 4 deems such laws NOT to be amendments under Article 368.","ఆర్టికల్ 4 అలాంటి చట్టాలు ఆర్టికల్ 368 కింద సవరణలు కాదని భావిస్తుంది.")},
+ {tag:B("Procedure","విధానం"),q:B("A bill under Article 3 requires the prior recommendation of…","ఆర్టికల్ 3 కింద బిల్లుకు ముందస్తు సిఫార్సు ఎవరిది అవసరం?"),o:[B("The President","రాష్ట్రపతి"),B("The Governor","గవర్నర్"),B("The Prime Minister","ప్రధానమంత్రి"),B("The Speaker","స్పీకర్")],a:0,w:B("An Article 3 bill can be introduced only on the prior recommendation of the President.","ఆర్టికల్ 3 బిల్లు రాష్ట్రపతి ముందస్తు సిఫార్సుపై మాత్రమే ప్రవేశపెట్టవచ్చు.")},
+ {tag:B("Procedure","విధానం"),q:B("The views of a State legislature under Article 3 are…","ఆర్టికల్ 3 కింద రాష్ట్ర శాసనసభ అభిప్రాయాలు…"),o:[B("Binding on Parliament","పార్లమెంటుపై బంధనం"),B("Required to be unanimous","ఏకగ్రీవం కావాలి"),B("Irrelevant entirely","పూర్తిగా అప్రస్తుతం"),B("Not binding on Parliament","పార్లమెంటుపై బంధనం కాదు")],a:3,w:B("The State's views are advisory only; Parliament may accept or reject them.","రాష్ట్ర అభిప్రాయాలు సలహా మాత్రమే; పార్లమెంటు వాటిని అంగీకరించవచ్చు లేదా తిరస్కరించవచ్చు.")},
+ {tag:B("Berubari","బేరూబారి"),q:B("Ceding Indian territory to a foreign country requires…","భారత భూభాగాన్ని విదేశానికి అప్పగించడానికి ఏమి అవసరం?"),o:[B("No legal process","చట్టపరమైన ప్రక్రియ అవసరం లేదు"),B("A constitutional amendment under Article 368","ఆర్టికల్ 368 కింద రాజ్యాంగ సవరణ"),B("An ordinary law under Article 3","ఆర్టికల్ 3 కింద సాధారణ చట్టం"),B("A Presidential order only","రాష్ట్రపతి ఉత్తర్వు మాత్రమే")],a:1,w:B("Per Berubari Union (1960), ceding territory requires Article 368, not Article 3.","బేరూబారి యూనియన్ (1960) ప్రకారం, భూభాగం అప్పగించడానికి ఆర్టికల్ 3 కాదు, ఆర్టికల్ 368 అవసరం.")},
+ {tag:B("Berubari","బేరూబారి"),q:B("Which case held that ceding territory requires Article 368?","భూభాగం అప్పగించడానికి ఆర్టికల్ 368 అవసరమని ఏ కేసు తీర్పు ఇచ్చింది?"),o:[B("Maneka Gandhi (1978)","మేనకా గాంధీ (1978)"),B("Minerva Mills (1980)","మినర్వా మిల్స్ (1980)"),B("Berubari Union (1960)","బేరూబారి యూనియన్ (1960)"),B("Kesavananda Bharati (1973)","కేశవానంద భారతి (1973)")],a:2,w:B("The Berubari Union case (1960) established that ceding territory needs Article 368.","బేరూబారి యూనియన్ కేసు (1960) భూభాగం అప్పగించడానికి ఆర్టికల్ 368 అవసరమని స్థాపించింది.")},
+ {tag:B("Doctrine","సిద్ధాంతం"),q:B("India is best described as…","భారతదేశాన్ని ఉత్తమంగా ఇలా వర్ణించవచ్చు…"),o:[B("An indestructible Union of destructible States","విచ్ఛిన్నం కాగల రాష్ట్రాల విచ్ఛిన్నం కాని యూనియన్"),B("An indestructible Union of indestructible States","విచ్ఛిన్నం కాని రాష్ట్రాల విచ్ఛిన్నం కాని యూనియన్"),B("A destructible Union of destructible States","విచ్ఛిన్నం కాగల రాష్ట్రాల విచ్ఛిన్నం కాగల యూనియన్"),B("A confederation of States","రాష్ట్రాల సమాఖ్య కూటమి")],a:0,w:B("India is an indestructible Union of destructible States — the Union cannot be broken but States can be reorganised.","భారతదేశం విచ్ఛిన్నం కాగల రాష్ట్రాల విచ్ఛిన్నం కాని యూనియన్ — యూనియన్‌ను విచ్ఛిన్నం చేయలేము కానీ రాష్ట్రాలను పునర్వ్యవస్థీకరించవచ్చు.")},
+ {tag:B("Doctrine","సిద్ధాంతం"),q:B("The word 'Union' was preferred over 'Federation' because…","'సమాఖ్య' (ఫెడరేషన్) కంటే 'యూనియన్' అనే పదాన్ని ఎంచుకోవడానికి కారణం…"),o:[B("India has no States","భారతదేశానికి రాష్ట్రాలు లేవు"),B("It is a British term","ఇది బ్రిటిష్ పదం"),B("It means a unitary state","దాని అర్థం ఏకాత్మక రాష్ట్రం"),B("States have no right to secede and it is not an agreement","రాష్ట్రాలకు విడిపోయే హక్కు లేదు, అది ఒప్పందం కాదు")],a:3,w:B("Dr. Ambedkar explained that the Union is not the result of an agreement and States cannot secede.","డా. అంబేద్కర్ యూనియన్ ఒప్పందం ఫలితం కాదని, రాష్ట్రాలు విడిపోలేవని వివరించారు.")},
+ {tag:B("Example","ఉదాహరణ"),q:B("Sikkim became a full State of India in…","సిక్కిం భారత పూర్తి రాష్ట్రం అయిన సంవత్సరం…"),o:[B("1956","1956"),B("2000","2000"),B("1975","1975"),B("1947","1947")],a:2,w:B("Sikkim was admitted as a State by the 36th Constitutional Amendment Act, 1975.","సిక్కింను 36వ రాజ్యాంగ సవరణ చట్టం, 1975 ద్వారా రాష్ట్రంగా చేర్చారు.")},
+ {tag:B("Example","ఉదాహరణ"),q:B("Chhattisgarh, Uttarakhand and Jharkhand were created in…","ఛత్తీస్‌గఢ్, ఉత్తరాఖండ్, జార్ఖండ్ సృష్టించబడిన సంవత్సరం…"),o:[B("1966","1966"),B("2000","2000"),B("1956","1956"),B("2014","2014")],a:1,w:B("These three States were carved out of existing States in 2000 under Article 3.","ఈ మూడు రాష్ట్రాలు 2000లో ఆర్టికల్ 3 కింద ఉన్న రాష్ట్రాల నుంచి చెక్కబడ్డాయి.")},
+ {tag:B("Example","ఉదాహరణ"),q:B("Telangana was formed under which Article?","తెలంగాణ ఏ ఆర్టికల్ కింద ఏర్పడింది?"),o:[B("Article 2","ఆర్టికల్ 2"),B("Article 368","ఆర్టికల్ 368"),B("Article 370","ఆర్టికల్ 370"),B("Article 3","ఆర్టికల్ 3")],a:3,w:B("Telangana was formed under Article 3 through the Andhra Pradesh Reorganisation Act, 2014.","తెలంగాణ ఆర్టికల్ 3 కింద ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 ద్వారా ఏర్పడింది.")},
+ {tag:B("Schedule","షెడ్యూల్"),q:B("The First Schedule of the Constitution contains…","రాజ్యాంగ మొదటి షెడ్యూల్‌లో ఏమి ఉంటుంది?"),o:[B("List of States and their territories","రాష్ట్రాల జాబితా, వాటి భూభాగాలు"),B("Allocation of Rajya Sabha seats","రాజ్యసభ సీట్ల కేటాయింపు"),B("Forms of oaths","ప్రమాణ స్వీకార పత్రాలు"),B("Anti-defection provisions","పార్టీ ఫిరాయింపుల నిబంధనలు")],a:0,w:B("The First Schedule lists the States and Union Territories with their territorial extent.","మొదటి షెడ్యూల్ రాష్ట్రాలు, కేంద్రపాలిత ప్రాంతాలను వాటి భూభాగ విస్తీర్ణంతో పేర్కొంటుంది.")},
+ {tag:B("Schedule","షెడ్యూల్"),q:B("The Fourth Schedule deals with…","నాల్గవ షెడ్యూల్ దేనికి సంబంధించినది?"),o:[B("Official languages","అధికార భాషలు"),B("Allocation of Rajya Sabha seats","రాజ్యసభ సీట్ల కేటాయింపు"),B("List of States","రాష్ట్రాల జాబితా"),B("Union and State Lists","యూనియన్, రాష్ట్ర జాబితాలు")],a:1,w:B("The Fourth Schedule allocates Rajya Sabha seats to the States and Union Territories.","నాల్గవ షెడ్యూల్ రాష్ట్రాలు, కేంద్రపాలిత ప్రాంతాలకు రాజ్యసభ సీట్లను కేటాయిస్తుంది.")},
+ {tag:B("Majority","మెజారిటీ"),q:B("What majority is needed to pass a bill under Article 3?","ఆర్టికల్ 3 కింద బిల్లు ఆమోదానికి ఏ మెజారిటీ కావాలి?"),o:[B("Two-thirds of total membership","మొత్తం సభ్యత్వంలో మూడింట రెండు వంతులు"),B("Unanimous consent","ఏకగ్రీవ సమ్మతి"),B("Simple majority","సాధారణ మెజారిటీ"),B("Special majority","ప్రత్యేక మెజారిటీ")],a:2,w:B("An Article 3 bill passes by a simple majority as ordinary legislation.","ఆర్టికల్ 3 బిల్లు సాధారణ శాసనంగా సాధారణ మెజారిటీతో ఆమోదమవుతుంది.")}
+];
+/* ===== LANGUAGE ===== */
+function setLang(l){document.body.dataset.lang=l;store.set("ipu05-lang",l);
+ $$(".lang-seg button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===l)));
+ document.dispatchEvent(new CustomEvent("langchange"));}
+$$(".lang-seg button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+setLang(store.get("ipu05-lang","both"));
+
+/* ===== RENDER ===== */
+$("#sylGrid").innerHTML=SYLLABUS.map((s,i)=>`<div class="card syl rv" style="--sc:${s.sc};--d:${(i%4)*0.04}s"><span class="num">TOPIC ${s.n}</span><h3>${bi(s.t)}</h3><ul>${s.k.map(k=>`<li>${bi(k)}</li>`).join("")}</ul><a class="go" href="${s.go}">→ ${bi(s.gl,true)}</a></div>`).join("");
+$("#artsGrid").innerHTML=ARTS.map(a=>`<div class="card art-card rv" style="--ac:${a.c}"><div class="no">${a.no}</div><div class="nm">${bi(a.nm)}</div><div class="nmte" lang="te">${a.nmt.t}</div><p>${bi(a.b)}</p></div>`).join("");
+$("#territoryGrid").innerHTML=TERRITORY.map(cardHTML).join("");
+$("#unionGrid").innerHTML=UNION.map(cardHTML).join("");
+$("#art2Grid").innerHTML=ART2.map(cardHTML).join("");
+$("#art3Grid").innerHTML=ART3.map(cardHTML).join("");
+$("#procGrid").innerHTML=PROC.map(cardHTML).join("");
+$("#alterGrid").innerHTML=ALTER.map(cardHTML).join("");
+$("#schedGrid").innerHTML=SCHED.map(cardHTML).join("");
+$("#berubariGrid").innerHTML=BERUBARI.map(cardHTML).join("");
+$("#examplesGrid").innerHTML=EXAMPLES.map(cardHTML).join("");
+$("#tlWrap").innerHTML=TIMELINE.map((n,i)=>`<div class="tl-node rv" style="--ec:${n.c};--d:${(i%4)*0.05}s"><div class="card tl-card"><div class="tl-year">${n.y}<small>${bi(B("Milestone","మైలురాయి"))}</small></div><div class="tl-body"><h3>${bi(n.t)}</h3><p>${bi(n.b)}</p><div class="tl-tags">${n.tags.map(t=>`<span class="chip">${t}</span>`).join("")}</div></div></div></div>`).join("");
+
+/* ===== TERRITORY CONSOLE ===== */
+const Territory=(()=>{
+ const NS="http://www.w3.org/2000/svg",svg=$("#tcSvg");
+ const THEME={
+  survey:{stage:"#0e1620",sheet:"#131e2a",sheet2:"#1a2735",edge:"#ff6b35",ink:"#eef4f6",sub:"#ffdca8",dim:"#7d95a0",
+   terra:"#ff6b35",teal:"#14b8a6",amber:"#fbbf24",jade:"#10b981",crimson:"#f43f5e",sky:"#60a5fa",land:"#1d332c",water:"#0e1620",track:"#253646",grid:"#14b8a6"},
+  topo:{stage:"#0a140e",sheet:"#13211a",sheet2:"#182a20",edge:"#10b981",ink:"#ecfdf5",sub:"#ffdca8",dim:"#7d9585",
+   terra:"#f97316",teal:"#2dd4bf",amber:"#fbbf24",jade:"#84cc16",crimson:"#f43f5e",sky:"#60a5fa",land:"#1d3a2a",water:"#0a140e",track:"#25362a",grid:"#84cc16"},
+  paper:{stage:"#f2ead8",sheet:"#faf4e4",sheet2:"#efe5cc",edge:"#c2410c",ink:"#3a2f1f",sub:"#8a5a12",dim:"#a0937a",
+   terra:"#c2410c",teal:"#0f766e",amber:"#a16207",jade:"#15803d",crimson:"#be123c",sky:"#1d4ed8",land:"#e0d4b0",water:"#f2ead8",track:"#e5d9bd",grid:"#0f766e"}
+ };
+ const S={action:"form",pres:true,refer:true,simple:true,not368:true,speed:1,layout:"flow",theme:"survey",
+  labels:true,steps:true,map:true,guides:true,grid:false,loop:false,playing:false,hl:0};
+ let raf=null,last=0,acc=0;
+ const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e;};
+ const T=()=>THEME[S.theme];
+ const act=()=>ACTIONS.find(a=>a.key===S.action)||ACTIONS[1];
+ const user=()=>({pres:S.pres,refer:S.refer,simple:S.simple,not368:S.not368});
+ function score(){
+  const c=act().correct,u=user();let n=0;
+  STEPS.forEach(s=>{if(u[s.key]===c[s.key])n++;});
+  return n;
+ }
+ function accuracy(){return Math.round(score()/STEPS.length*100);}
+ function phaseOf(){
+  const sc=score(),a=act();
+  if(sc===STEPS.length)return{cls:"yes",t:B("CORRECT PROCEDURE","సరైన విధానం"),d:B(`The '${a.t.e}' action is routed to Article ${a.art}, and every procedure step matches the constitutional rule. ${a.why.e}`,`'${a.t.t}' చర్య ఆర్టికల్ ${a.art}కు నడిపించబడింది, ప్రతి విధాన దశ రాజ్యాంగ నియమానికి సరిపోలింది. ${a.why.t}`)};
+  if(sc>=2)return{cls:"mid",t:B("PARTIALLY CORRECT","పాక్షికంగా సరైనది"),d:B(`Some steps match but not all. Review the checklist below to see which procedure rule you missed for Article ${a.art}.`, `కొన్ని దశలు సరిపోలాయి కానీ అన్నీ కాదు. ఆర్టికల్ ${a.art}కి మీరు తప్పిన విధాన నియమాన్ని చూడటానికి కింద జాబితాను సమీక్షించండి.`)};
+  return{cls:"no",t:B("PROCEDURE ERROR","విధాన లోపం"),d:B(`Most steps are wrong for this action. '${a.t.e}' belongs to Article ${a.art}. Study the correct rule below.`,`ఈ చర్యకు ఎక్కువ దశలు తప్పు. '${a.t.t}' ఆర్టికల్ ${a.art}కి చెందుతుంది. కింద సరైన నియమాన్ని అధ్యయనం చేయండి.`)};
+ }
+ function build(){
+  const t=T();
+  svg.innerHTML="";
+  el("rect",{x:0,y:0,width:1000,height:800,fill:t.stage});
+  const root=el("g",{});
+  if(S.grid){
+   const g=el("g",{opacity:".14"},root);
+   for(let x=0;x<=1000;x+=50)el("line",{x1:x,y1:0,x2:x,y2:800,stroke:t.grid,"stroke-width":.6},g);
+   for(let y=0;y<=800;y+=50)el("line",{x1:0,y1:y,x2:1000,y2:y,stroke:t.grid,"stroke-width":.6},g);
+  }
+  const h1=el("text",{x:500,y:44,"text-anchor":"middle",fill:t.ink,"font-size":"24","font-weight":"600","font-family":"Oswald,sans-serif","letter-spacing":"1.5"},root);
+  h1.textContent="TERRITORY ROUTER · ARTICLE "+act().art;
+  const h2=el("text",{x:500,y:68,"text-anchor":"middle",fill:t.sub,"font-size":"13","font-family":"'Noto Sans Telugu',sans-serif"},root);
+  h2.textContent="భూభాగ నడిపింపు · చర్య: "+act().t.t+" · ఖచ్చితత్వం "+accuracy()+"%";
+  if(S.layout==="flow")renderFlow(root,t);
+  else if(S.layout==="checklist")renderChecklist(root,t);
+  else renderMap(root,t);
+  renderStrip(root,t);
+  paintHud();paintLegend(t);paintVerdict();
+ }
+ function renderFlow(root,t){
+  const a=act();
+  const col=a.art===2?t.teal:a.art===3?t.amber:t.crimson;
+  // action box
+  el("rect",{x:80,y:140,width:300,height:120,rx:10,fill:t.sheet,stroke:col,"stroke-width":2.6},root);
+  const at=el("text",{x:230,y:185,"text-anchor":"middle",fill:t.ink,"font-size":"15","font-weight":"700","font-family":"Sora,sans-serif"},root);
+  at.textContent=a.t.e;
+  const at2=el("text",{x:230,y:208,"text-anchor":"middle",fill:t.sub,"font-size":"12","font-family":"'Noto Sans Telugu',sans-serif"},root);
+  at2.textContent=a.t.t;
+  const at3=el("text",{x:230,y:234,"text-anchor":"middle",fill:t.dim,"font-size":"10.5","font-family":"Chivo Mono,monospace"},root);
+  at3.textContent="ACTION";
+  // arrow
+  el("path",{d:"M380 200 L470 200",fill:"none",stroke:col,"stroke-width":2.4,class:"fedge"},root);
+  // article box
+  el("circle",{cx:560,cy:200,r:70,fill:col,opacity:".16"},root);
+  el("circle",{cx:560,cy:200,r:58,fill:t.sheet,stroke:col,"stroke-width":3},root);
+  const art1=el("text",{x:560,y:190,"text-anchor":"middle",fill:col,"font-size":"13","font-weight":"600","font-family":"Chivo Mono,monospace"},root);
+  art1.textContent="ARTICLE";
+  const art2=el("text",{x:560,y:222,"text-anchor":"middle",fill:t.ink,"font-size":"30","font-weight":"700","font-family":"Oswald,sans-serif"},root);
+  art2.textContent=String(a.art);
+  // arrow to procedure
+  if(S.steps){
+   el("path",{d:"M630 200 L700 200",fill:"none",stroke:col,"stroke-width":2.4,class:"fedge"},root);
+   // procedure steps
+   const c=a.correct,u=user();
+   STEPS.forEach((s,i)=>{
+    const y=130+i*48;
+    const ok=u[s.key]===c[s.key];
+    el("rect",{x:700,y,width:240,height:40,rx:7,fill:ok?t.jade:t.crimson,opacity:".16",stroke:ok?t.jade:t.crimson,"stroke-width":1.6},root);
+    if(S.labels){
+     const st=el("text",{x:712,y:y+25,fill:ok?t.jade:t.crimson,"font-size":"13","font-weight":"700","font-family":"Chivo Mono,monospace"},root);
+     st.textContent=ok?"✔":"✘";
+     const st2=el("text",{x:734,y:y+25,fill:t.ink,"font-size":"10","font-family":"Sora,sans-serif"},root);
+     st2.textContent=s.t.e.length>34?s.t.e.slice(0,33)+"…":s.t.e;
+    }
+   });
+  }
+  // map motif
+  if(S.map){
+   const mx=230,my=460;
+   el("path",{d:"M"+(mx-120)+" "+(my-60)+" Q"+mx+" "+(my-110)+" "+(mx+120)+" "+(my-60)+" L"+(mx+140)+" "+(my+40)+" Q"+mx+" "+(my+110)+" "+(mx-140)+" "+(my+40)+"z",fill:t.land,stroke:t.edge,"stroke-width":2,opacity:".85"},root);
+   if(S.guides){
+    el("line",{x1:mx-130,y1:my,x2:mx+130,y2:my,stroke:t.edge,"stroke-width":.9,opacity:".3","stroke-dasharray":"4 5"},root);
+    el("line",{x1:mx,y1:my-90,x2:mx,y2:my+80,stroke:t.edge,"stroke-width":.9,opacity:".3","stroke-dasharray":"4 5"},root);
+   }
+   // highlight depending on action
+   if(a.key==="form"||a.key==="boundary"){
+    el("path",{d:"M"+(mx-40)+" "+(my-40)+" L"+(mx+40)+" "+(my-20)+" L"+(mx+20)+" "+(my+50)+" L"+(mx-60)+" "+(my+30)+"z",fill:"none",stroke:a.art===3?t.amber:t.crimson,"stroke-width":2.4,"stroke-dasharray":"6 4"},root);
+   } else if(a.key==="admit"){
+    el("circle",{cx:mx+150,cy:my-20,r:26,fill:t.teal,opacity:".4"},root);
+    el("circle",{cx:mx+150,cy:my-20,r:26,fill:"none",stroke:t.teal,"stroke-width":2,"stroke-dasharray":"5 4"},root);
+    const nt=el("text",{x:mx+150,y:my-16,"text-anchor":"middle",fill:t.teal,"font-size":"10","font-family":"Chivo Mono,monospace"},root);
+    nt.textContent="NEW";
+   } else if(a.key==="cede"){
+    el("path",{d:"M"+(mx+60)+" "+(my-50)+" L"+(mx+130)+" "+(my-70)+" L"+(mx+120)+" "+(my-20)+"z",fill:t.crimson,opacity:".5"},root);
+    const ct=el("text",{x:mx+95,y:my-78,"text-anchor":"middle",fill:t.crimson,"font-size":"10","font-family":"Chivo Mono,monospace"},root);
+    ct.textContent="→ ABROAD";
+   } else if(a.key==="name"){
+    const nmt=el("text",{x:mx,y:my+4,"text-anchor":"middle",fill:t.amber,"font-size":"14","font-weight":"700","font-family":"Oswald,sans-serif"},root);
+    nmt.textContent="RENAMED";
+   }
+  }
+  // why note
+  const wt=el("text",{x:560,y:640,"text-anchor":"middle",fill:t.dim,"font-size":"11.5","font-family":"Sora,sans-serif"},root);
+  wt.textContent=a.why.e.length>80?a.why.e.slice(0,79)+"…":a.why.e;
+ }
+ function renderChecklist(root,t){
+  const a=act(),c=a.correct,u=user();
+  const x0=120,y0=130,rh=110;
+  STEPS.forEach((s,i)=>{
+   const y=y0+i*rh;
+   const ok=u[s.key]===c[s.key];
+   el("rect",{x:x0,y,width:760,height:rh-20,rx:10,fill:t.sheet,stroke:ok?t.jade:t.crimson,"stroke-width":ok?2.2:2.6},root);
+   el("circle",{cx:x0+40,cy:y+(rh-20)/2,r:22,fill:ok?t.jade:t.crimson,opacity:ok?".25":".2"},root);
+   const mk=el("text",{x:x0+40,y:y+(rh-20)/2+8,"text-anchor":"middle",fill:ok?t.jade:t.crimson,"font-size":"22","font-weight":"700","font-family":"Chivo Mono,monospace"},root);
+   mk.textContent=ok?"✔":"✘";
+   const st=el("text",{x:x0+84,y:y+34,fill:t.ink,"font-size":"15","font-weight":"700","font-family":"Sora,sans-serif"},root);
+   st.textContent=s.t.e;
+   const st2=el("text",{x:x0+84,y:y+56,fill:t.sub,"font-size":"12","font-family":"'Noto Sans Telugu',sans-serif"},root);
+   st2.textContent=s.t.t;
+   const st3=el("text",{x:x0+84,y:y+78,fill:ok?t.jade:t.crimson,"font-size":"11","font-family":"Chivo Mono,monospace"},root);
+   st3.textContent=ok?"matches the rule · నియమానికి సరిపోలింది":"does NOT match · సరిపోలదు";
+  });
+ }
+ function renderMap(root,t){
+  const cx=500,cy=400;
+  // schematic landmass
+  el("path",{d:"M320 180 Q420 120 540 160 L660 220 Q720 340 680 460 L620 560 Q500 640 380 580 L300 470 Q260 320 300 230z",fill:t.land,stroke:t.edge,"stroke-width":2.4,opacity:".9"},root);
+  // internal boundaries
+  el("path",{d:"M420 160 Q460 300 440 460 M540 160 Q560 320 560 560 M300 340 Q460 360 660 340",fill:"none",stroke:t.edge,"stroke-width":1.2,opacity:".5","stroke-dasharray":"3 5"},root);
+  // state markers
+  const pts=[[380,250,"#ff6b35"],[520,230,"#fbbf24"],[460,360,"#f43f5e"],[360,420,"#14b8a6"],[580,420,"#60a5fa"],[460,520,"#10b981"]];
+  pts.forEach(p=>{el("circle",{cx:p[0],cy:p[1],r:9,fill:p[2],opacity:".85",stroke:t.stage,"stroke-width":2},root);});
+  if(S.guides){
+   for(let i=0;i<5;i++){
+    el("line",{x1:250,y1:180+i*90,x2:750,y2:180+i*90,stroke:t.grid,"stroke-width":.6,opacity:".18"},root);
+   }
+  }
+  const a=act();
+  const note=el("text",{x:500,y:690,"text-anchor":"middle",fill:t.sub,"font-size":"13","font-family":"'Noto Sans Telugu',sans-serif"},root);
+  note.textContent="చర్య: "+a.t.t+" · ఆర్టికల్ "+a.art;
+  const note2=el("text",{x:500,y:716,"text-anchor":"middle",fill:t.dim,"font-size":"11","font-family":"Sora,sans-serif"},root);
+  note2.textContent="Schematic territory model · not a geographic map · స్కీమాటిక్ భూభాగ నమూనా";
+ }
+ function renderStrip(root,t){
+  const y=730,x0=70,w=860;
+  const items=[[B("Action","చర్య"),act().t.e.split(" ")[0],t.edge],
+   [B("Article","ఆర్టికల్"),String(act().art),act().art===2?t.teal:act().art===3?t.amber:t.crimson],
+   [B("Accuracy","ఖచ్చితత్వం"),accuracy()+"%",accuracy()===100?t.jade:accuracy()>=50?t.amber:t.crimson],
+   [B("Steps right","సరైన దశలు"),score()+"/4",score()===4?t.jade:score()>=2?t.amber:t.crimson]];
+  const bw=(w-3*16)/4;
+  items.forEach(([label,v,col],i)=>{
+   const x=x0+i*(bw+16);
+   el("rect",{x,y,width:bw,height:56,rx:9,fill:col,opacity:".14",stroke:col,"stroke-width":1.8},root);
+   const t1=el("text",{x:x+14,y:y+24,fill:col,"font-size":"16","font-family":"Chivo Mono,monospace","font-weight":"700"},root);
+   t1.textContent=v.length>14?v.slice(0,13)+"…":v;
+   const t2=el("text",{x:x+14,y:y+42,fill:t.dim,"font-size":"10","font-family":"Sora,sans-serif"},root);
+   t2.textContent=label.e+" · "+label.t;
+  });
+ }
+ function paintHud(){
+  const ph=phaseOf();
+  $("#tcHud").innerHTML=`<span class="hud-pill">${act().t.e.toUpperCase().slice(0,20)}</span>`+
+   `<span class="hud-pill cool">ART. ${act().art}</span>`+
+   `<span class="hud-pill ${score()===4?"ok":"hot"}">${accuracy()}%</span>`+
+   `<span class="hud-pill ${ph.cls==="yes"?"ok":ph.cls==="no"?"hot":""}">${ph.t.e}</span>`;
+ }
+ function paintLegend(t){
+  $("#tcLegend").innerHTML=ACTIONS.map(a=>`<span><i style="background:${a.c};opacity:${S.action===a.key?1:.4}"></i>Art ${a.art} · ${a.t.e.split(" ")[0]}</span>`).join("");
+ }
+ function paintVerdict(){
+  const ph=phaseOf(),a=act(),c=a.correct,u=user();
+  const checks=STEPS.map(s=>{
+   const ok=u[s.key]===c[s.key];
+   const truth=c[s.key];
+   const txt=ok?s.t: (truth?B(`${s.t.e} — required here`,`${s.t.t} — ఇక్కడ అవసరం`):B(`${s.t.e} — not applicable here`,`${s.t.t} — ఇక్కడ వర్తించదు`));
+   return {ok,t:txt};
+  });
+  $("#verdictBox").innerHTML=`
+   <div class="v-top"><span class="v-badge ${ph.cls}">${ph.t.e}<span class="te">${ph.t.t}</span></span>
+    <span class="v-num">${a.t.e} · Article ${a.art} · ${score()}/4 steps right</span></div>
+   <div class="v-grid">
+    <div class="v-cell" style="--vc:${a.art===2?"var(--teal)":a.art===3?"var(--amber)":"var(--crimson)"}"><b>Art ${a.art}</b><span>${bi(B("Correct Article","సరైన ఆర్టికల్"),true)}</span></div>
+    <div class="v-cell" style="--vc:var(--jade)"><b>${score()}/4</b><span>${bi(B("Steps correct","సరైన దశలు"),true)}</span></div>
+    <div class="v-cell" style="--vc:var(--terra)"><b>${accuracy()}%</b><span>${bi(B("Accuracy","ఖచ్చితత్వం"),true)}</span></div>
+    <div class="v-cell" style="--vc:var(--sky)"><b>${a.art===368?"368":"2/3"}</b><span>${bi(B("Route","మార్గం"),true)}</span></div>
+   </div>
+   <div class="v-meter"><i style="width:${accuracy()}%;background:${score()===4?"var(--jade)":score()>=2?"var(--amber)":"var(--crimson)"}"></i></div>
+   <ul class="v-checks">${checks.map(c=>`<li class="${c.ok?"pass":"fail"}"><span class="mk">${c.ok?"✔":"✘"}</span><span>${bi(c.t)}</span></li>`).join("")}</ul>
+   <p class="v-note"><b>${bi(B("Why: ","ఎందుకు: "),true)}</b>${bi(a.why)}</p>
+   <div class="hook" style="margin-top:12px">${bi(ph.d)}</div>`;
+ }
+ function sync(){
+  $("#cAction").value=S.action;$("#tPres").checked=S.pres;$("#tRefer").checked=S.refer;
+  $("#tSimple").checked=S.simple;$("#tNot368").checked=S.not368;$("#cSpeed").value=S.speed;
+  $("#cLayout").value=S.layout;$("#cTheme").value=S.theme;
+  $("#cLabels").checked=S.labels;$("#cSteps").checked=S.steps;$("#cMap").checked=S.map;
+  $("#cGuides").checked=S.guides;$("#cGrid").checked=S.grid;$("#cLoop").checked=S.loop;
+  $("#oSpeed").textContent=S.speed.toFixed(2)+"×";
+ }
+ function loop(ts){
+  if(!S.playing){raf=null;return;}
+  if(!last)last=ts;const dt=ts-last;last=ts;acc+=dt;
+  if(acc>=900/S.speed){acc=0;
+   const idx=ACTIONS.findIndex(a=>a.key===S.action);
+   S.action=ACTIONS[(idx+1)%ACTIONS.length].key;
+   // auto-set correct toggles to demo
+   const c=ACTIONS[(idx+1)%ACTIONS.length].correct;
+   S.pres=c.pres;S.refer=c.refer;S.simple=c.simple;S.not368=c.not368;
+   sync();build();
+   if(idx===ACTIONS.length-1&&!S.loop)stop();
+  }
+  raf=requestAnimationFrame(loop);
+ }
+ function play(){if(S.playing)return;S.playing=true;last=0;acc=0;$("#bPlay").textContent="❚❚ Pause";raf=requestAnimationFrame(loop);}
+ function stop(){S.playing=false;$("#bPlay").textContent="▶ Cycle actions";if(raf){cancelAnimationFrame(raf);raf=null;}}
+ function quizMe(){
+  stop();
+  const a=ACTIONS[Math.floor(Math.random()*ACTIONS.length)];
+  S.action=a.key;
+  // randomize user answers
+  S.pres=Math.random()<.5;S.refer=Math.random()<.5;S.simple=Math.random()<.5;S.not368=Math.random()<.5;
+  sync();build();toast("Quiz: set the correct procedure · సరైన విధానాన్ని అమర్చండి");
+ }
+ function bind(){
+  $("#cAction").addEventListener("change",e=>{stop();S.action=e.target.value;build();});
+  const tw=(id,key)=>$(id).addEventListener("change",e=>{S[key]=e.target.checked;build();});
+  tw("#tPres","pres");tw("#tRefer","refer");tw("#tSimple","simple");tw("#tNot368","not368");
+  $("#cSpeed").addEventListener("input",e=>{S.speed=+e.target.value;sync();});
+  $("#cLayout").addEventListener("change",e=>{S.layout=e.target.value;build();});
+  $("#cTheme").addEventListener("change",e=>{S.theme=e.target.value;build();});
+  [["#cLabels","labels"],["#cSteps","steps"],["#cMap","map"],["#cGuides","guides"],["#cGrid","grid"],["#cLoop","loop"]]
+   .forEach(([id,key])=>$(id).addEventListener("change",e=>{S[key]=e.target.checked;build();}));
+  $("#bPlay").addEventListener("click",()=>S.playing?stop():play());
+  $("#bQuizMe").addEventListener("click",quizMe);
+  $("#bReset").addEventListener("click",()=>{stop();Object.assign(S,{action:"form",pres:true,refer:true,simple:true,not368:true,speed:1,layout:"flow",theme:"survey",labels:true,steps:true,map:true,guides:true,grid:false,loop:false});sync();build();toast("Reset · రీసెట్");});
+  const clone=()=>{const c=svg.cloneNode(true);c.setAttribute("xmlns",NS);c.setAttribute("width",1000);c.setAttribute("height",800);return c;};
+  $("#bSvg").addEventListener("click",()=>{download(`territory-console-${S.action}.svg`,new XMLSerializer().serializeToString(clone()),"image/svg+xml;charset=utf-8");toast("Console SVG saved · SVG భద్రం");});
+  $("#bPng").addEventListener("click",()=>{
+   const url=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(clone())],{type:"image/svg+xml;charset=utf-8"}));
+   const img=new Image();toast("Rendering PNG…");
+   img.onload=()=>{try{const cv=document.createElement("canvas");cv.width=2000;cv.height=1600;
+    const x=cv.getContext("2d");x.fillStyle=T().stage;x.fillRect(0,0,2000,1600);x.drawImage(img,0,0,2000,1600);
+    cv.toBlob(b=>{if(b){saveBlob(`territory-console-${S.action}.png`,b);toast("PNG saved · చిత్రం భద్రం");}else toast("PNG unavailable — use SVG");},"image/png");
+    }catch(err){toast("PNG blocked — use SVG");}URL.revokeObjectURL(url);};
+   img.onerror=()=>{URL.revokeObjectURL(url);toast("PNG failed — use SVG");};img.src=url;});
+  $("#bReport").addEventListener("click",()=>{
+   const a=act(),ph=phaseOf();
+   const txt=["INDIAN POLITY · TERRITORY & REORGANISATION REPORT","భారత రాజ్యాంగం · భూభాగం, పునర్వ్యవస్థీకరణ నివేదిక","",
+    `Action: ${a.t.e} / ${a.t.t}`,`Correct Article: ${a.art}`,`Accuracy: ${accuracy()}% (${score()}/4 steps)`,"",
+    "Correct procedure for this action:",
+    `  President's prior recommendation: ${a.correct.pres?"required":"not applicable"}`,
+    `  Reference to State legislature: ${a.correct.refer?"required":"not applicable"}`,
+    `  Majority: ${a.correct.simple?"simple":"special"}`,
+    `  Article 368 amendment: ${a.correct.not368?"not needed":"needed"}`,"",
+    a.why.e,a.why.t,"","Fixed anchors:",
+    "Article 1: India, that is Bharat, a Union of States.",
+    "Article 2: admit or establish new States (external).",
+    "Article 3: form or alter existing States (internal).",
+    "Article 4: amends First and Fourth Schedules; not Article 368.",
+    "Article 3 procedure: President's prior recommendation, State referral, views not binding, simple majority.",
+    "Berubari Union (1960): ceding territory to a foreign country requires Article 368.",
+    "Examples: Sikkim 1975 (36th Amendment); Chhattisgarh/Uttarakhand/Jharkhand 2000; Telangana 2014; 100th Amendment 2015 (Bangladesh).",
+    "Schematic teaching model — not an official record or geographic map."].join("\n");
+   download(`territory-report-${S.action}.txt`,txt,"text/plain;charset=utf-8");toast("Report exported · నివేదిక ఎగుమతి");});
+  document.addEventListener("keydown",e=>{
+   if(e.ctrlKey||e.metaKey||e.altKey)return;
+   if(e.target&&typeof e.target.matches==="function"&&e.target.matches("input,textarea,select"))return;
+   const r=$("#console").getBoundingClientRect();
+   if(!(r.top<innerHeight&&r.bottom>0))return;
+   if(e.code==="Space"){e.preventDefault();S.playing?stop():play();}
+   else if(e.key.toLowerCase()==="q"){e.preventDefault();quizMe();}});
+ }
+ sync();bind();build();
+ document.addEventListener("langchange",build);
+ return {stop};
+})();
+
+/* ===== MIND MAP ===== */
+(()=>{
+ const svg=$("#mmSvg"),NS="http://www.w3.org/2000/svg",CX=800,CY=800;
+ const st={zoom:1,panX:0,panY:0,spread:280,label:13,curve:45,leaves:true,hooks:true,drift:false,theta:0,open:MIND.branches.map(()=>true),sel:null};
+ const meas=document.createElement("canvas").getContext("2d");
+ const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e;};
+ let gRoot,branchRefs=[],leafRefs=[],raf=null;
+ function build(){
+  svg.innerHTML="";
+  const defs=el("defs",{});
+  const g=el("radialGradient",{id:"core05",cx:".4",cy:".35",r:".85"},defs);
+  el("stop",{offset:"0","stop-color":"#ff6b35"},g);el("stop",{offset:".5","stop-color":"#fbbf24"},g);el("stop",{offset:"1","stop-color":"#14b8a6"},g);
+  el("rect",{class:"mm-bg",x:-4000,y:-4000,width:9600,height:9600,fill:"transparent"});
+  gRoot=el("g",{});const gE=el("g",{},gRoot),gN=el("g",{},gRoot);
+  const core=el("g",{class:"mm-core"},gN);
+  el("circle",{cx:CX,cy:CY,r:104,fill:"none",stroke:"#ff6b35","stroke-width":1.6,class:"mm-pulse"},core);
+  el("circle",{cx:CX,cy:CY,r:88,fill:"url(#core05)",stroke:"#0a1016","stroke-width":2.5},core);
+  const t1=el("text",{x:CX,y:CY-14,"text-anchor":"middle",fill:"#14100a","font-weight":"600","font-size":"20","font-family":"Oswald,sans-serif","letter-spacing":"1"},core);t1.textContent="ARTICLES 1–4";
+  const t2=el("text",{x:CX,y:CY+12,"text-anchor":"middle",fill:"#2a1500","font-weight":"700","font-size":"15","font-family":"'Noto Sans Telugu',sans-serif"},core);t2.textContent="యూనియన్, భూభాగం";
+  const t3=el("text",{x:CX,y:CY+40,"text-anchor":"middle",fill:"#14100a","font-size":"11","font-family":"'Chivo Mono',monospace","letter-spacing":"3"},core);t3.textContent="UNIT · 05";
+  core.style.cursor="pointer";core.addEventListener("click",()=>select(null));
+  branchRefs=[];leafRefs=[];
+  MIND.branches.forEach((br,i)=>{
+   const edge=el("path",{fill:"none",stroke:br.c,"stroke-width":2.2,opacity:.5},gE);
+   const bg=el("g",{class:"mm-branch"},gN);
+   const rect=el("rect",{rx:8,fill:br.c,stroke:"#0a1016","stroke-width":2},bg);
+   const b1=el("text",{"text-anchor":"middle",fill:"#0a1016","font-weight":"700","font-family":"Sora,'Noto Sans Telugu',sans-serif"},bg);
+   const b2=el("text",{"text-anchor":"middle",fill:"#14100a","font-weight":"600","font-family":"'Noto Sans Telugu','Nirmala UI',sans-serif"},bg);
+   const cnt=el("text",{"text-anchor":"middle",fill:"#b0c4cc","font-size":"10","font-family":"'Chivo Mono',monospace"},bg);
+   bg.addEventListener("click",ev=>{ev.stopPropagation();st.open[i]=!st.open[i];layout();});
+   const leaves=br.leaves.map((lf,j)=>{
+    const le=el("path",{fill:"none",stroke:br.c,"stroke-width":1.3,opacity:".45"},gE);
+    const lg=el("g",{class:"mm-leaf"},gN);
+    const dot=el("circle",{r:4.4,fill:br.c,stroke:"#0a1016","stroke-width":1.5},lg);
+    const l1=el("text",{fill:"#eef4f6","font-family":"Sora,sans-serif"},lg);
+    const l2=el("text",{fill:"#ffdca8","font-family":"'Noto Sans Telugu','Nirmala UI',sans-serif"},lg);
+    const star=el("text",{fill:"#fbbf24","font-size":"11"},lg);star.textContent="✦";
+    lg.addEventListener("click",ev=>{ev.stopPropagation();select({b:i,l:j});});
+    return {le,lg,dot,l1,l2,star,data:lf};
+   });
+   branchRefs.push({edge,rect,b1,b2,cnt,data:br,leaves});leafRefs.push(leaves);
+  });
+  layout();
+ }
+ const tw=(s,sz,te)=>{meas.font=`700 ${sz}px ${te?"'Noto Sans Telugu'":"Sora"},sans-serif`;return meas.measureText(s).width;};
+ function layout(){
+  const L=lang(),both=L==="both",fs=st.label,R=st.spread,R2=R+186,n=MIND.branches.length;
+  branchRefs.forEach((b,i)=>{
+   const ang=(-90+i*360/n)*Math.PI/180,bx=CX+R*Math.cos(ang),by=CY+R*Math.sin(ang);
+   const en=b.data.t.e,te=b.data.t.t;
+   const w=Math.max(both?Math.max(tw(en,fs+2),tw(te,fs+2)):tw(L==="te"?te:en,fs+2,L==="te"),106)+30;
+   const h=both?fs*2+26:fs+22;
+   b.rect.setAttribute("x",bx-w/2);b.rect.setAttribute("y",by-h/2);b.rect.setAttribute("width",w);b.rect.setAttribute("height",h);
+   b.b1.setAttribute("font-size",fs+2);b.b2.setAttribute("font-size",fs+1);
+   if(L==="te"){b.b1.textContent="";b.b2.textContent=te;b.b2.setAttribute("x",bx);b.b2.setAttribute("y",by+fs/2+1);}
+   else{b.b1.textContent=en;b.b1.setAttribute("x",bx);b.b1.setAttribute("y",both?by-3:by+fs/2);
+    b.b2.textContent=both?te:"";b.b2.setAttribute("x",bx);b.b2.setAttribute("y",by+fs+8);}
+   b.cnt.setAttribute("x",bx);b.cnt.setAttribute("y",by+h/2+13);b.cnt.textContent=st.open[i]?"− fold −":"+ "+b.leaves.length+" +";
+   const bulge=st.curve/100*44,mx=CX+(R*.5)*Math.cos(ang)-bulge*Math.sin(ang),my=CY+(R*.5)*Math.sin(ang)+bulge*Math.cos(ang);
+   b.edge.setAttribute("d",`M${CX+92*Math.cos(ang)} ${CY+92*Math.sin(ang)} Q${mx} ${my} ${bx-(w/2+4)*Math.cos(ang)} ${by-(h/2+4)*Math.sin(ang)}`);
+   const m=b.leaves.length;
+   const gap=Math.min(10.8,(360/n)*0.72/Math.max(1,m-1));
+   b.leaves.forEach((lf,j)=>{
+    const show=st.open[i]&&st.leaves;lf.lg.style.display=show?"":"none";lf.le.style.display=show?"":"none";if(!show)return;
+    const la=ang+((j-(m-1)/2)*gap)*Math.PI/180,lx=CX+R2*Math.cos(la),ly=CY+R2*Math.sin(la);
+    lf.pos={x:lx,y:ly};lf.dot.setAttribute("cx",lx);lf.dot.setAttribute("cy",ly);
+    const right=Math.cos(la)>=0,dx=right?12:-12,anc=right?"start":"end";
+    lf.l1.setAttribute("font-size",fs);lf.l2.setAttribute("font-size",fs-1);
+    lf.l1.setAttribute("text-anchor",anc);lf.l2.setAttribute("text-anchor",anc);
+    if(L==="te"){lf.l1.textContent="";lf.l2.textContent=lf.data.t.t;lf.l2.setAttribute("x",lx+dx);lf.l2.setAttribute("y",ly+fs/2);}
+    else{lf.l1.textContent=lf.data.t.e;lf.l1.setAttribute("x",lx+dx);lf.l1.setAttribute("y",both?ly-2:ly+fs/2);
+     lf.l2.textContent=both?lf.data.t.t:"";lf.l2.setAttribute("x",lx+dx);lf.l2.setAttribute("y",ly+fs+4);}
+    lf.star.setAttribute("x",right?lx+dx+tw(L==="te"?lf.data.t.t:lf.data.t.e,fs,L==="te")+6:lx+dx-12);
+    lf.star.setAttribute("y",ly-(both?6:0)+4);lf.star.style.display=st.hooks?"":"none";
+    const lm=(R+R2)/2,lb=st.curve/100*18;
+    lf.le.setAttribute("d",`M${bx+(w/2)*Math.cos(la)} ${by+(h/2)*Math.sin(la)} Q${CX+lm*Math.cos(la)-lb*Math.sin(la)} ${CY+lm*Math.sin(la)+lb*Math.cos(la)} ${lx-8*Math.cos(la)} ${ly-8*Math.sin(la)}`);
+    lf.lg.classList.toggle("sel",!!st.sel&&st.sel.b===i&&st.sel.l===j);
+   });
+  });
+  apply();
+ }
+ function apply(){gRoot.setAttribute("transform",`translate(${CX+st.panX} ${CY+st.panY}) rotate(${st.theta}) scale(${st.zoom}) translate(${-CX} ${-CY})`);
+  $("#oZoom").textContent=st.zoom.toFixed(2)+"×";$("#cZoom").value=st.zoom;}
+ function select(sel){st.sel=sel;const d=$("#mmDetail");
+  if(!sel){d.style.setProperty("--dc","#ff6b35");
+   d.innerHTML=`<span class="d-tag">CORE · కేంద్రం</span><h4>${bi(B("Unit 05 · Union & Its Territory","యూనిట్ 05 · సమాఖ్య, భూభాగం"))}</h4><p>${bi(B("Eleven branches cover the whole unit. Click a leaf for its exam note; fold branches to self-test.","పదకొండు శాఖలు మొత్తం యూనిట్‌ను కవర్ చేస్తాయి. ఆకును నొక్కితే పరీక్షా నోట్; శాఖలు ముడిచి స్వీయ పరీక్ష."))}</p><div class="hook">${bi(B("Fold → recall → unfold → verify.","ముడుచు → జ్ఞాపకం → విప్పు → సరిచూడు."))}</div>`;
+  }else{const br=MIND.branches[sel.b],lf=br.leaves[sel.l];d.style.setProperty("--dc",br.c);
+   d.innerHTML=`<span class="d-tag" style="color:${br.c}">${br.t.e} · ${br.t.t}</span><h4>${bi(lf.t)}</h4><p>${bi(lf.d)}</p><div class="hook">${bi(B(lf.h,lf.h))}</div>`;}
+  layout();}
+ let drag=null;
+ svg.addEventListener("pointerdown",e=>{if(e.target.closest(".mm-branch,.mm-leaf,.mm-core"))return;drag={x:e.clientX,y:e.clientY,px:st.panX,py:st.panY};svg.classList.add("dragging");svg.setPointerCapture(e.pointerId);});
+ svg.addEventListener("pointermove",e=>{if(!drag)return;const r=svg.getBoundingClientRect(),k=1600/Math.min(r.width,r.height);st.panX=drag.px+(e.clientX-drag.x)*k;st.panY=drag.py+(e.clientY-drag.y)*k;apply();});
+ const end=()=>{drag=null;svg.classList.remove("dragging");};
+ svg.addEventListener("pointerup",end);svg.addEventListener("pointercancel",end);
+ const pt=e=>{const r=svg.getBoundingClientRect(),s=Math.min(r.width,r.height);return{x:(e.clientX-r.left-(r.width-s)/2)/s*1600,y:(e.clientY-r.top-(r.height-s)/2)/s*1600};};
+ svg.addEventListener("wheel",e=>{e.preventDefault();const p=pt(e),z=Math.min(2.4,Math.max(.45,st.zoom*Math.exp(-e.deltaY*.0012)));
+  st.panX=p.x-CX-(z/st.zoom)*(p.x-CX-st.panX);st.panY=p.y-CY-(z/st.zoom)*(p.y-CY-st.panY);st.zoom=z;apply();},{passive:false});
+ const setZ=z=>{st.panX*=z/st.zoom;st.panY*=z/st.zoom;st.zoom=z;apply();};
+ function loop(){if(!st.drift){raf=null;return;}st.theta=(st.theta+.02)%360;apply();raf=requestAnimationFrame(loop);}
+ $("#cZoom").addEventListener("input",e=>setZ(+e.target.value));
+ $("#cSpreadMm").addEventListener("input",e=>{st.spread=+e.target.value;$("#oSpreadMm").textContent=st.spread;layout();});
+ $("#cLabel").addEventListener("input",e=>{st.label=+e.target.value;$("#oLabel").textContent=st.label;layout();});
+ $("#cCurve").addEventListener("input",e=>{st.curve=+e.target.value;$("#oCurve").textContent=st.curve;layout();});
+ $("#cLeaves").addEventListener("change",e=>{st.leaves=e.target.checked;layout();});
+ $("#cHooks").addEventListener("change",e=>{st.hooks=e.target.checked;layout();});
+ $("#cDrift").addEventListener("change",e=>{st.drift=e.target.checked;if(st.drift&&!raf)raf=requestAnimationFrame(loop);if(!st.drift){st.theta=0;apply();}});
+ $("#bExpand").addEventListener("click",()=>{st.open=st.open.map(()=>true);layout();toast("Expanded · విప్పబడ్డాయి");});
+ $("#bCollapse").addEventListener("click",()=>{st.open=st.open.map(()=>false);layout();toast("Folded — recall each branch");});
+ $("#bRandom").addEventListener("click",()=>{const b=Math.floor(Math.random()*MIND.branches.length);st.open[b]=true;
+  const l=Math.floor(Math.random()*MIND.branches[b].leaves.length);select({b,l});
+  const p=leafRefs[b][l].pos;if(p){st.panX=-st.zoom*(p.x-CX);st.panY=-st.zoom*(p.y-CY);apply();}toast("Random recall ✦");});
+ $("#bResetMM").addEventListener("click",()=>{Object.assign(st,{zoom:1,panX:0,panY:0,theta:0,spread:280,label:13,curve:45,leaves:true,hooks:true,drift:false});
+  $("#cSpreadMm").value=280;$("#cLabel").value=13;$("#cCurve").value=45;$("#oSpreadMm").textContent=280;$("#oLabel").textContent=13;$("#oCurve").textContent=45;
+  $("#cLeaves").checked=true;$("#cHooks").checked=true;$("#cDrift").checked=false;
+  st.open=st.open.map(()=>true);select(null);layout();toast("View reset · రీసెట్");});
+ $("#bExportMM").addEventListener("click",()=>{const c=svg.cloneNode(true);c.setAttribute("xmlns",NS);
+  const bg=document.createElementNS(NS,"rect");bg.setAttribute("x",-4000);bg.setAttribute("y",-4000);bg.setAttribute("width",9600);bg.setAttribute("height",9600);bg.setAttribute("fill","#0e1620");
+  c.insertBefore(bg,c.firstChild.nextSibling);download("indian-polity-unit05-mindmap.svg",new XMLSerializer().serializeToString(c),"image/svg+xml");toast("Mind map exported");});
+ document.addEventListener("langchange",layout);
+ build();select(null);
+})();
+
+/* ===== FLOW EXPORT + NOTES ===== */
+(()=>{
+ const NS="http://www.w3.org/2000/svg";
+ const prep=svg=>{const vb=svg.viewBox.baseVal,c=svg.cloneNode(true);
+  c.setAttribute("xmlns",NS);c.setAttribute("xmlns:xlink","http://www.w3.org/1999/xlink");
+  c.setAttribute("width",vb.width);c.setAttribute("height",vb.height);
+  c.querySelectorAll(".fnode").forEach(n=>n.classList.remove("sel"));
+  const bg=document.createElementNS(NS,"rect");bg.setAttribute("x",vb.x);bg.setAttribute("y",vb.y);
+  bg.setAttribute("width",vb.width);bg.setAttribute("height",vb.height);bg.setAttribute("fill","#0e1620");
+  c.insertBefore(bg,c.firstChild);return {c,w:vb.width,h:vb.height};};
+ const exSVG=id=>{const s=document.getElementById(id);if(!s)return;const {c}=prep(s);
+  download(`indian-polity-unit05-${id}.svg`,new XMLSerializer().serializeToString(c),"image/svg+xml;charset=utf-8");toast("SVG saved");};
+ const exPNG=id=>{const s=document.getElementById(id);if(!s)return;const {c,w,h}=prep(s);
+  const scale=Math.min(2,Math.max(1,2400/w));
+  const url=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(c)],{type:"image/svg+xml;charset=utf-8"}));
+  const img=new Image();toast("Rendering PNG…");
+  img.onload=()=>{try{const cv=document.createElement("canvas");cv.width=Math.round(w*scale);cv.height=Math.round(h*scale);
+   const x=cv.getContext("2d");x.fillStyle="#0e1620";x.fillRect(0,0,cv.width,cv.height);x.drawImage(img,0,0,cv.width,cv.height);
+   cv.toBlob(b=>{if(b){saveBlob(`indian-polity-unit05-${id}.png`,b);toast("PNG saved");}else{exSVG(id);toast("PNG unavailable — SVG saved");}},"image/png");
+   }catch(err){exSVG(id);toast("PNG blocked — SVG saved");}URL.revokeObjectURL(url);};
+  img.onerror=()=>{URL.revokeObjectURL(url);exSVG(id);toast("PNG failed — SVG saved");};img.src=url;};
+ $$(".fnode").forEach(g=>{g.setAttribute("tabindex","0");g.setAttribute("role","button");
+  const n=FLOW_NOTES[g.dataset.k];if(n)g.setAttribute("aria-label",n.t.e+" — "+n.y);
+  const act=()=>{if(!n)return;const svg=g.ownerSVGElement;
+   svg.querySelectorAll(".fnode").forEach(x=>x.classList.remove("sel"));g.classList.add("sel");
+   const box=document.querySelector(`[data-detail="${svg.id}"]`);
+   if(box){box.classList.add("show");box.innerHTML=`<span class="fyear">${n.y}</span><h4>${bi(n.t)}</h4><p>${bi(n.n)}</p>`;}};
+  g.addEventListener("click",act);
+  g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();act();}});});
+ $$("[data-svg]").forEach(b=>b.addEventListener("click",()=>exSVG(b.dataset.svg)));
+ $$("[data-png]").forEach(b=>b.addEventListener("click",()=>exPNG(b.dataset.png)));
+})();
+
+/* ===== LOOKUPS ===== */
+(()=>{
+ let cur=0,q="";const tabs=$("#lkTabs"),th=$("#lkTable thead"),tb=$("#lkTable tbody");
+ const rt=r=>r.map(c=>(c.e+" "+c.t).toLowerCase()).join(" ");
+ function tabsHTML(){tabs.innerHTML=TABLES.map((t,i)=>`<button type="button" role="tab" class="${i===cur?"act":""}" data-i="${i}" aria-selected="${i===cur}">${bi(t.title,true)}<span class="cnt">${t.rows.length}</span></button>`).join("");}
+ function paint(){const t=TABLES[cur];
+  th.innerHTML=`<tr>${t.cols.map(c=>`<th>${bi(c)}</th>`).join("")}</tr>`;
+  const rows=t.rows.filter(r=>!q||rt(r).includes(q));
+  tb.innerHTML=rows.length?rows.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("")
+   :`<tr><td colspan="${t.cols.length}" style="text-align:center;color:var(--dim);padding:26px">No match · ఫలితం లేదు — "${esc(q)}"</td></tr>`;
+  $("#lkCount").textContent=`${t.title.e} · ${rows.length}/${t.rows.length} rows`;
+  $("#lkNote").innerHTML=bi(t.note);tabsHTML();}
+ tabs.addEventListener("click",e=>{const b=e.target.closest("button[data-i]");if(!b)return;cur=+b.dataset.i;paint();});
+ $("#lkSearch").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();paint();});
+ $("#lkCsv").addEventListener("click",()=>{const t=TABLES[cur],qs=s=>{let v=String(s);if(/^[=+\-@\t\r]/.test(v))v="'"+v;return `"${v.replace(/"/g,'""')}"`;};
+  const rows=t.rows.filter(r=>!q||rt(r).includes(q));
+  const csv=[t.cols.map(c=>qs(c.e+" / "+c.t)).join(",")].concat(rows.map(r=>r.map(c=>qs(c.e+" / "+c.t)).join(","))).join("\n");
+  download(`indian-polity-unit05-${t.id}.csv`,"\uFEFF"+csv,"text/csv;charset=utf-8");toast("CSV downloaded");});
+ paint();
+})();
+
+/* ===== MNEMONICS ===== */
+(()=>{
+ const themes={all:B("All","అన్నీ"),seq:B("Sequence","క్రమం"),core:B("Core lesson","కేంద్ర పాఠం"),trap:B("Traps","ఉచ్చులు"),date:B("Dates","తేదీలు")};
+ let f="all";const bar=$("#mnToolbar"),grid=$("#mnGrid");
+ function barHTML(){bar.innerHTML=Object.keys(themes).map(k=>`<button type="button" class="mn-filter ${k===f?"act":""}" data-f="${k}">${bi(themes[k],true)}</button>`).join("")
+  +`<span style="flex:1"></span><button type="button" class="btn sm ghost" id="mnHide">🙈 Hide all</button><button type="button" class="btn sm ghost" id="mnShow">👁 Show all</button><button type="button" class="btn sm ghost no-print" id="mnPrint">🖨 Print</button>`;
+  bar.querySelectorAll("[data-f]").forEach(b=>b.addEventListener("click",()=>{f=b.dataset.f;barHTML();gridHTML();}));
+  $("#mnHide").addEventListener("click",()=>{grid.querySelectorAll(".mn-card").forEach(c=>c.classList.add("testing"));toast("Recall aloud, then reveal");});
+  $("#mnShow").addEventListener("click",()=>grid.querySelectorAll(".mn-card").forEach(c=>c.classList.remove("testing")));
+  $("#mnPrint").addEventListener("click",()=>window.print());}
+ function gridHTML(){const list=MNEMONICS.map((m,i)=>({m,i})).filter(x=>f==="all"||x.m.theme===f);
+  grid.innerHTML=list.map(({m,i})=>`<div class="card mn-card rv on" style="--mc:${m.c}" data-i="${i}"><span class="mn-theme">${m.theme.toUpperCase()} · HOOK ${String(i+1).padStart(2,"0")}</span><h3>${bi(m.t)}</h3><div class="mn-hook">${bi(m.hook)}</div><ul class="mn-map">${m.map.map(r=>`<li><span class="k">${r[0]}</span><span>${bi(B(r[1],r[2]))}</span></li>`).join("")}</ul><div class="mn-reveal"><button type="button" class="btn sm" data-reveal>Tap to reveal · చూపించు</button></div><div class="mn-foot"><button type="button" class="btn sm ghost" data-test>🙈 Self-test</button><button type="button" class="btn sm ghost" data-copy>⧉ Copy</button></div></div>`).join("");}
+ grid.addEventListener("click",e=>{const c=e.target.closest(".mn-card");if(!c)return;const m=MNEMONICS[+c.dataset.i];
+  if(e.target.closest("[data-test]"))c.classList.toggle("testing");
+  else if(e.target.closest("[data-reveal]"))c.classList.remove("testing");
+  else if(e.target.closest("[data-copy]"))copyText(m.hook.e+"\n"+m.hook.t+"\n"+m.map.map(r=>r[0]+" = "+r[1]+" · "+r[2]).join("\n"),"Hook copied");});
+ barHTML();gridHTML();
+ document.addEventListener("langchange",()=>{barHTML();gridHTML();});
+})();
+
+/* ===== QUIZ ===== */
+(()=>{
+ const box=$("#quizBox"),N=QUIZ.length;let order=[],idx=0,score=0,answered=false,missed=[],state="start",shuffle=true;
+ const KEY="ipu05-best";const best=()=>{const v=parseInt(store.get(KEY,0),10);return Number.isFinite(v)?Math.max(0,Math.min(N,v)):0;};
+ function start(){state="start";
+  box.innerHTML=`<div class="qz-start"><div class="big">🗺️</div><h3>${bi(B("Unit 05 Exam Drill","యూనిట్ 05 పరీక్షా సాధన"))}</h3><p>${bi(B("18 bilingual MCQs on the Union and Its Territory, Articles 1–4, the Article 3 procedure and the Berubari doctrine. Instant verdicts, explanations, and a review of everything you miss.","యూనియన్, దాని భూభాగం, ఆర్టికల్స్ 1–4, ఆర్టికల్ 3 విధానం, బేరూబారి సిద్ధాంతంపై 18 ద్విభాషా ఎంసీక్యూలు. తక్షణ ఫలితం, వివరణలు, తప్పినవాటి సమీక్ష."))}</p><div class="qz-best">✦ BEST · ఉత్తమం: ${best()}/${N}</div><label class="qz-shuffle"><span>${bi(B("Shuffle questions","ప్రశ్నలు షఫుల్"),true)}</span><span class="sw"><input type="checkbox" id="qzShuffle" ${shuffle?"checked":""}><i></i></span></label><br><button type="button" class="btn" id="qzGo">▶ ${bi(B("Start the drill","ప్రారంభించు"),true)}</button></div>`;
+  $("#qzShuffle").addEventListener("change",e=>shuffle=e.target.checked);$("#qzGo").addEventListener("click",begin);}
+ function begin(){order=QUIZ.map((_,i)=>i);
+  if(shuffle)for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}
+  idx=0;score=0;missed=[];state="q";render();}
+ function render(){answered=false;const q=QUIZ[order[idx]];
+  box.innerHTML=`<div class="qz-top"><span class="qz-count">Q ${idx+1} / ${N}</span><span class="chip acc">${bi(q.tag,true)}</span><span class="qz-count">SCORE ${score}</span></div><div class="qz-bar"><i style="width:${idx/N*100}%"></i></div><div class="qz-q">${bi(q.q)}</div><div class="qz-opts">${q.o.map((o,i)=>`<button type="button" class="qz-opt" data-o="${i}"><span class="abc">${"ABCD"[i]}</span><span>${bi(o)}</span></button>`).join("")}</div><div class="qz-why" id="qzWhy"></div><div class="qz-nav"><button type="button" class="btn" id="qzNext" style="display:none">${bi(B(idx===N-1?"See result →":"Next →",idx===N-1?"ఫలితం →":"తదుపరి →"),true)}</button></div>`;
+  requestAnimationFrame(()=>{const b=box.querySelector(".qz-bar i");if(b)b.style.width=((idx+1)/N*100)+"%";});
+  $("#qzNext").addEventListener("click",next);}
+ function answer(i){if(state!=="q"||answered)return;answered=true;const q=QUIZ[order[idx]];
+  box.querySelectorAll(".qz-opt").forEach((b,j)=>{b.disabled=true;
+   if(j===q.a)b.classList.add("correct");else if(j===i)b.classList.add("wrong");else b.classList.add("dim");});
+  if(i===q.a)score++;else missed.push(order[idx]);
+  const w=$("#qzWhy");w.innerHTML=`<b>${i===q.a?"✔ "+bi(B("Correct!","సరైనది!"),true):"✘ "+bi(B("Not quite.","కాదు."),true)}</b><br>${bi(q.w)}`;w.classList.add("show");
+  const nx=$("#qzNext");nx.style.display="inline-flex";nx.focus();
+  box.querySelector(".qz-top .qz-count:last-child").textContent="SCORE "+score;}
+ function next(){if(!answered)return;if(idx<N-1){idx++;render();}else result();}
+ function result(){state="result";if(score>best())store.set(KEY,score);
+  const p=score/N,C=2*Math.PI*74;
+  const grade=p>=.9?B("Excellent! 🏆","అద్భుతం! 🏆"):p>=.65?B("Good progress ⭐","మంచి పురోగతి ⭐"):p>=.4?B("Keep drilling 💪","సాధన కొనసాగించు 💪"):B("Back to the lookups 📖","పట్టికలకు తిరిగి వెళ్లండి 📖");
+  box.innerHTML=`<div class="qz-result"><div class="qz-ring"><svg width="170" height="170" viewBox="0 0 170 170"><circle cx="85" cy="85" r="74" fill="none" stroke="#253646" stroke-width="12"/><circle id="qzArc" cx="85" cy="85" r="74" fill="none" stroke="url(#qg05)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C}" style="transition:stroke-dashoffset 1.2s cubic-bezier(.2,.7,.2,1)"/><defs><linearGradient id="qg05" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b35"/><stop offset="1" stop-color="#10b981"/></linearGradient></defs></svg><div class="val">${score}<small>/${N}</small></div></div><div class="qz-grade">${bi(grade)}</div><p>${bi(B(`Best on this device: ${Math.max(score,best())}/${N}. ${missed.length?"Review your misses below, then run it again.":"Flawless — run a shuffled round to lock it in."}`,`ఉత్తమం: ${Math.max(score,best())}/${N}. ${missed.length?"కింద తప్పినవి సమీక్షించండి.":"పూర్తి స్కోరు — షఫుల్ రౌండ్ చేయండి."}`))}</p>${missed.length?`<div class="qz-review">${missed.map(mi=>{const q=QUIZ[mi];return `<div class="qz-rev"><div>${bi(q.q)}</div><div class="ans">✔ ${bi(q.o[q.a])}</div></div>`;}).join("")}</div>`:""}<div class="qz-actions"><button type="button" class="btn" id="qzAgain">↻ ${bi(B("Restart","మళ్లీ"),true)}</button><a class="btn ghost" href="#console">${bi(B("Back to the Console","కన్సోల్‌కు"),true)}</a></div></div>`;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{const a=$("#qzArc");if(a)a.style.strokeDashoffset=C*(1-p);}));
+  $("#qzAgain").addEventListener("click",begin);}
+ box.addEventListener("click",e=>{const b=e.target.closest(".qz-opt");if(b)answer(+b.dataset.o);});
+ document.addEventListener("keydown",e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;if(e.target&&typeof e.target.matches==="function"&&e.target.matches("input,textarea,select"))return;
+  if(state==="q"){if(["1","2","3","4"].includes(e.key))answer(+e.key-1);
+   else if(e.key==="Enter"&&answered){e.preventDefault();next();}}});
+ start();
+})();
+
+/* ===== AMBIENT & CHROME ===== */
+(()=>{
+ const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ if(!reduce){const f=$("#moteField"),cols=["#ff6b35","#fbbf24","#14b8a6","#10b981","#60a5fa","#f43f5e"];
+  for(let i=0;i<20;i++){const p=document.createElement("i");p.className="mote";const s=3+Math.random()*6;
+   p.style.cssText=`left:${Math.random()*100}%;width:${s}px;height:${s}px;background:${cols[i%6]};box-shadow:0 0 8px ${cols[i%6]};animation-duration:${15+Math.random()*15}s;animation-delay:${-Math.random()*25}s;opacity:${.2+Math.random()*.35}`;f.appendChild(p);}}
+ const rv=$$(".rv");
+ if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("on");io.unobserve(en.target);}}),{threshold:.1});rv.forEach(e=>io.observe(e));}
+ else rv.forEach(e=>e.classList.add("on"));
+ const links=$$("#mainNav a"),secs=links.map(a=>$(a.getAttribute("href")));
+ if("IntersectionObserver" in window){const spy=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle("act",a.getAttribute("href")==="#"+en.target.id));});},{rootMargin:"-38% 0px -55% 0px"});secs.forEach(s=>s&&spy.observe(s));}
+ const head=$("#siteHead"),prog=$("#readProgress"),top=$("#toTop"),art=$("#heroArt svg"),wm=$("#heroWm");let tick=false;
+ function onScroll(){if(tick)return;tick=true;requestAnimationFrame(()=>{const y=scrollY,max=document.documentElement.scrollHeight-innerHeight;
+  prog.style.width=(max>0?y/max*100:0)+"%";head.classList.toggle("scrolled",y>10);top.classList.toggle("show",y>700);
+  if(!reduce&&y<innerHeight*1.2){if(art)art.style.transform=`translateY(${y*.08}px)`;if(wm)wm.style.transform=`translateY(${y*.05}px)`;}tick=false;});}
+ addEventListener("scroll",onScroll,{passive:true});onScroll();
+ top.addEventListener("click",()=>scrollTo({top:0,behavior:reduce?"auto":"smooth"}));
+ document.addEventListener("keydown",e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;if(e.target&&typeof e.target.matches==="function"&&e.target.matches("input,textarea,select"))return;
+  if(e.key.toLowerCase()==="l"){const seq=["both","en","te"],c=document.body.dataset.lang;setLang(seq[(seq.indexOf(c)+1)%3]);toast("Language · భాష: "+document.body.dataset.lang.toUpperCase());}});
+ addEventListener("beforeunload",()=>{try{Territory.stop();}catch(e){}});
+})();
+</script>
+</body>
+</html>

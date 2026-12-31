@@ -1,0 +1,1823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="no-referrer">
+<title>Indian Polity · Unit 13 · Constitutionalism, Rule of Law &amp; Separation of Powers · రాజ్యాంగవాదం</title>
+<meta name="description" content="Bilingual English–Telugu interactive exam codex for Indian Polity Unit 13: Constitutionalism, Rule of Law and Separation of Powers — constitutional supremacy and limited government, the legislative, executive and judicial functions, checks and balances, accountability and due process. Live Tripartite Balance Console, mind map, flowcharts, lookup tables, mnemonics and quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Assistant:wght@400;500;600;700;800&family=Spline+Sans+Mono:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== UNIT 13 · TRIpartite TWILIGHT · deep violet / justice gold / legislative amber / executive blue / judicial green ===== */
+:root{
+  --bg:#0e0a18; --bg2:#130e20; --surface:#181128; --surface2:#1f1732; --overlay:#2b2044; --scrim:rgba(6,4,12,.86);
+  --ink:#f2eef8; --muted:#c4b8d8; --dim:#8a7d9a;
+  --line:rgba(217,164,65,.2); --line2:rgba(217,164,65,.42);
+  --gold:#d9a441; --amber:#e8834a; --blue:#5b8fd9; --green:#7ec95b; --teal:#3fc9a8; --rose:#d95a6e; --violet:#9d6fe0;
+  --leg:#e8834a; --exe:#5b8fd9; --jud:#7ec95b;
+  --success:#7ec95b; --warning:#d9a441; --danger:#d95a6e; --info:#5b8fd9;
+  --te-tint:#ffdca8;
+  --grad-hero:linear-gradient(112deg,#d9a441 0%,#e8834a 16%,#f2eef8 32%,#7ec95b 50%,#3fc9a8 68%,#5b8fd9 84%,#9d6fe0 100%);
+  --grad-btn:linear-gradient(135deg,#d9a441,#b5822a 50%,#e8834a);
+  --shadow:0 20px 52px -20px rgba(0,0,0,.9);
+  --r:10px;
+  --f-disp:"Prata",Georgia,serif;
+  --f-body:"Assistant","Noto Sans Telugu",system-ui,sans-serif;
+  --f-te:"Noto Sans Telugu","Nirmala UI","Gautami",sans-serif;
+  --f-mono:"Spline Sans Mono",ui-monospace,monospace;
+  --head-h:84px;
+  --dc:#d9a441;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--gold);color:#241500}
+::-webkit-scrollbar{width:13px;height:13px}
+::-webkit-scrollbar-track{background:#130e20;border-radius:7px;border:1px solid rgba(217,164,65,.14)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--gold),var(--violet));border-radius:7px;border:2px solid #130e20}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,var(--green),var(--blue))}
+::-webkit-scrollbar-corner{background:#130e20}
+*{scrollbar-width:thin;scrollbar-color:#d9a441 #130e20}
+.te{font-family:var(--f-te)}
+body[data-lang="en"] .te,body[data-lang="en"] .svg-te{display:none!important}
+body[data-lang="te"] .en,body[data-lang="te"] .svg-en{display:none!important}
+body[data-lang="both"] .bi .te{display:block;font-size:.9em;color:var(--te-tint);line-height:1.65;margin-top:2px;font-weight:500}
+body[data-lang="both"] .bi.inline .te{display:inline;margin-left:.55em}
+body[data-lang="te"] .bi .te{font-size:1em;color:inherit}
+body[data-lang="te"]{font-family:var(--f-te)}
+body[data-lang="te"] h1,body[data-lang="te"] h2,body[data-lang="te"] h3{font-family:var(--f-te)}
+.bg-twilight{position:fixed;inset:0;z-index:-3;overflow:hidden;pointer-events:none}
+.bg-twilight i{position:absolute;border-radius:50%;filter:blur(125px);opacity:.18;will-change:transform}
+.bg-twilight i:nth-child(1){width:58vw;height:58vw;left:-16vw;top:-20vw;background:radial-gradient(circle,#d9a441,transparent 66%);animation:t1 52s ease-in-out infinite alternate}
+.bg-twilight i:nth-child(2){width:52vw;height:52vw;right:-16vw;top:22vh;background:radial-gradient(circle,#5b8fd9,transparent 66%);opacity:.14;animation:t2 60s ease-in-out infinite alternate}
+.bg-twilight i:nth-child(3){width:56vw;height:56vw;left:20vw;bottom:-26vw;background:radial-gradient(circle,#9d6fe0,transparent 66%);opacity:.13;animation:t3 66s ease-in-out infinite alternate}
+@keyframes t1{to{transform:translate(9vw,7vh) scale(1.14)}}
+@keyframes t2{to{transform:translate(-8vw,-9vh) scale(.9)}}
+@keyframes t3{to{transform:translate(-6vw,-6vh) scale(1.1)}}
+.scalesbg{position:fixed;inset:-8%;z-index:-2;pointer-events:none;opacity:.3;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='340' viewBox='0 0 340 340'%3E%3Cg fill='none' stroke-width='1'%3E%3Cpath d='M170 60 v140M120 100 h100' stroke='%23d9a441' stroke-opacity='.1'/%3E%3Cpath d='M120 100 l-20 50 a24 12 0 0 0 40 0z' stroke='%23d9a441' stroke-opacity='.09'/%3E%3Cpath d='M220 100 l-20 50 a24 12 0 0 0 40 0z' stroke='%23d9a441' stroke-opacity='.09'/%3E%3Ccircle cx='170' cy='220' r='10' stroke='%23d9a441' stroke-opacity='.1'/%3E%3Cpath d='M60 280 h220' stroke='%239d6fe0' stroke-opacity='.07'/%3E%3C/g%3E%3C/svg%3E");
+ animation:scalesDrift 160s linear infinite}
+@keyframes scalesDrift{to{transform:translate(-340px,-340px)}}
+.grain{position:fixed;inset:-50%;z-index:-1;pointer-events:none;opacity:.055;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E");animation:gr 9s steps(6) infinite}
+@keyframes gr{0%{transform:translate(0,0)}25%{transform:translate(-2%,3%)}50%{transform:translate(3%,-2%)}75%{transform:translate(-3%,-3%)}100%{transform:translate(2%,2%)}}
+header{position:fixed;top:0;left:0;right:0;z-index:90;background:rgba(14,10,24,.93);backdrop-filter:blur(13px);border-bottom:1px solid var(--line2);transition:box-shadow .3s}
+header.scrolled{box-shadow:0 12px 34px -14px rgba(0,0,0,.9)}
+.head-in{max-width:1480px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.brand svg{width:44px;height:44px}
+.brand b{font-family:var(--f-disp);font-size:1.06rem;letter-spacing:.01em;display:block;line-height:1.05}
+.brand small{font-family:var(--f-te);color:var(--gold);font-size:.72rem;letter-spacing:.03em}
+nav{display:flex;gap:2px;overflow-x:auto;flex:1;padding:4px 2px;scrollbar-width:none}
+nav::-webkit-scrollbar{height:6px}
+nav::-webkit-scrollbar-thumb{background:var(--gold);border:0;border-radius:6px}
+nav a{color:var(--muted);text-decoration:none;font-size:.74rem;font-weight:600;padding:7px 10px;border-radius:6px;white-space:nowrap;transition:.18s;border:1px solid transparent}
+nav a:hover{color:var(--ink);background:var(--surface2)}
+nav a.act{color:#241500;background:var(--grad-btn);box-shadow:0 4px 14px -4px rgba(217,164,65,.6);font-weight:700}
+.lang-seg{display:flex;background:var(--surface);border:1px solid var(--line2);border-radius:8px;padding:3px;gap:2px;flex-shrink:0}
+.lang-seg button{border:0;background:transparent;color:var(--muted);font:700 .74rem var(--f-body);padding:6px 10px;border-radius:5px;cursor:pointer;transition:.18s}
+.lang-seg button.te{font-family:var(--f-te)}
+.lang-seg button[aria-pressed="true"]{background:var(--grad-btn);color:#241500}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--grad-hero);width:0%;transition:width .1s linear}
+main{max-width:1480px;margin:0 auto;padding:0 22px}
+section{padding:82px 0 30px;scroll-margin-top:calc(var(--head-h) + 14px);position:relative}
+.sec-head{margin-bottom:26px}
+.kicker{font:700 .68rem var(--f-mono);letter-spacing:.22em;text-transform:uppercase;color:var(--acc,var(--gold));display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:28px;height:3px;background:var(--acc,var(--gold));box-shadow:0 0 10px var(--acc,var(--gold))}
+.sec-head h2{font-family:var(--f-disp);font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.07;margin-top:10px}
+.sec-head h2 .te{font-weight:700;font-family:var(--f-te);font-size:.8em}
+.sec-head p.lede{color:var(--muted);max-width:980px;margin-top:12px;font-size:.95rem}
+.sec-head::after{content:"";display:block;width:100%;height:2px;margin-top:16px;background:repeating-linear-gradient(90deg,var(--acc,var(--gold)) 0 12px,transparent 12px 24px);opacity:.35}
+.card{background:linear-gradient(160deg,var(--surface),var(--bg2));border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.chip{display:inline-flex;align-items:center;gap:6px;font:700 .7rem var(--f-body);padding:4px 10px;border-radius:99px;border:1px solid var(--line2);color:var(--te-tint);background:rgba(217,164,65,.07)}
+.chip.acc{border-color:var(--acc,var(--gold));color:var(--acc,var(--gold));background:rgba(217,164,65,.12)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:700 .84rem var(--f-body);padding:11px 19px;border-radius:8px;background:var(--grad-btn);color:#241500;transition:.18s;box-shadow:0 8px 22px -8px rgba(217,164,65,.6);text-decoration:none}
+.btn:hover{transform:translateY(-2px);box-shadow:0 13px 28px -8px rgba(157,111,224,.5)}
+.btn:active{transform:translateY(0)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line2);box-shadow:none}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.btn.sm{padding:7px 12px;font-size:.73rem;border-radius:7px}
+.btn svg{width:15px;height:15px;flex-shrink:0}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.hook{display:flex;gap:9px;align-items:flex-start;background:rgba(217,164,65,.09);border:1px dashed rgba(217,164,65,.45);border-radius:8px;padding:10px 13px;font-size:.82rem;color:var(--te-tint)}
+.hook b{color:var(--gold)}
+.hook::before{content:"✦";color:var(--gold);flex-shrink:0;font-size:.9rem;line-height:1.5}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.on{opacity:1;transform:none}
+#overview{padding-top:calc(var(--head-h) + 48px)}
+.hero{display:grid;grid-template-columns:1.06fr .94fr;gap:42px;align-items:center;position:relative}
+.hero-wm{position:absolute;right:-14px;top:-60px;font:400 clamp(3.6rem,9vw,7.2rem)/1 var(--f-disp);color:rgba(217,164,65,.1);pointer-events:none;user-select:none;z-index:0;white-space:nowrap}
+.hero-copy{position:relative;z-index:2}
+.hero-tag{display:inline-flex;align-items:center;gap:9px;font:700 .68rem var(--f-mono);letter-spacing:.16em;color:var(--gold);border:1px solid var(--line2);padding:7px 14px;border-radius:99px;background:rgba(217,164,65,.08);text-transform:uppercase}
+.hero-tag i{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 12px var(--teal);animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.22}}
+h1{font-family:var(--f-disp);font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.04;margin:18px 0 6px}
+h1 .grad{background:var(--grad-hero);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 .te{display:block;font-weight:700;font-size:.46em;color:var(--te-tint);margin-top:13px;line-height:1.4;font-family:var(--f-te)}
+body[data-lang="te"] h1 .te{font-size:1em;color:var(--ink)}
+.hero-sub{color:var(--muted);max-width:690px;font-size:.96rem;margin:14px 0 22px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.stat-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.stat{background:linear-gradient(160deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:10px;padding:13px 14px;position:relative;overflow:hidden}
+.stat::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--sc,var(--gold))}
+.stat b{font:600 .9rem var(--f-mono);color:var(--sc,var(--gold));display:block}
+.stat span{font-size:.68rem;color:var(--muted);display:block;margin-top:3px;line-height:1.4}
+.exam-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.hero-art{position:relative;z-index:1;display:flex;justify-content:center}
+.hero-art svg{width:min(100%,490px);height:auto;filter:drop-shadow(0 24px 52px rgba(217,164,65,.22))}
+.beam-sway{transform-box:fill-box;transform-origin:center;animation:bms 5s ease-in-out infinite}
+@keyframes bms{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+.glowp{animation:gp 3.4s ease-in-out infinite}
+@keyframes gp{0%,100%{opacity:.8}50%{opacity:1}}
+.draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:dw 3s .3s ease forwards}
+@keyframes dw{to{stroke-dashoffset:0}}
+.spark-field{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.spark{position:absolute;bottom:-14px;border-radius:50%;opacity:.5;animation:rise linear infinite;will-change:transform}
+@keyframes rise{0%{transform:translate(0,4vh) scale(1);opacity:.6}50%{transform:translate(20px,-52vh) scale(.8);opacity:.4}100%{transform:translate(-12px,-112vh) scale(.4);opacity:0}}
+.staged{opacity:0;transform:translateY(20px);animation:stg .78s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:var(--sd,0s)}
+@keyframes stg{to{opacity:1;transform:none}}
+.syl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(292px,1fr));gap:13px}
+.syl{padding:16px;transition:.2s;border-top:3px solid var(--sc,var(--gold))}
+.syl:hover{transform:translateY(-4px);border-color:var(--line2)}
+.syl .num{font:700 .72rem var(--f-mono);color:var(--sc,var(--gold));letter-spacing:.12em}
+.syl h3{font-family:var(--f-disp);font-size:.98rem;margin:8px 0 9px;line-height:1.36}
+.syl ul{list-style:none;display:flex;flex-direction:column;gap:5px;margin-bottom:11px}
+.syl li{font-size:.77rem;color:var(--muted);padding-left:15px;position:relative}
+.syl li::before{content:"◆";position:absolute;left:0;top:2px;font-size:.5rem;color:var(--sc,var(--gold))}
+.syl a.go{font:700 .71rem var(--f-mono);color:var(--sc,var(--gold));text-decoration:none;display:inline-flex;gap:5px;letter-spacing:.04em}
+.syl a.go:hover{text-decoration:underline}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:15px}
+.grid-4{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:13px}
+.panel{padding:22px}
+.panel h3{font-family:var(--f-disp);font-size:1.24rem;margin-bottom:12px;color:var(--acc,var(--gold))}
+.panel h3 .te{font-family:var(--f-te);font-size:.85em}
+.info-card{padding:17px;border-left:3px solid var(--ic,var(--gold));transition:.2s}
+.info-card:hover{transform:translateY(-3px);border-color:var(--line2)}
+.info-card h4{font-family:var(--f-disp);font-size:.95rem;margin-bottom:7px;color:var(--ic,var(--gold))}
+.info-card p{font-size:.8rem;color:var(--muted)}
+.info-card .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.info-card .tags .chip{font-size:.6rem;padding:3px 8px}
+/* organ cards */
+.organ-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.organ-card{padding:20px;border-top:6px solid var(--oc,var(--gold));box-shadow:var(--shadow);transition:.2s}
+.organ-card:hover{transform:translate(-2px,-3px)}
+.organ-card .nm{font-family:var(--f-disp);font-size:1.2rem;color:var(--oc,var(--gold))}
+.organ-card .nmte{font-family:var(--f-te);font-size:.9rem;color:var(--te-tint);margin-top:2px;font-weight:600}
+.organ-card .func{font:600 .72rem var(--f-mono);color:var(--oc,var(--gold));margin-top:8px;display:block;letter-spacing:.04em}
+.organ-card p{font-size:.79rem;color:var(--muted);margin-top:9px}
+/* check cards */
+.check-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.check-card{padding:17px;border-left:5px solid var(--cc,var(--gold));box-shadow:var(--shadow)}
+.check-card .nm{font-family:var(--f-disp);font-size:1rem;color:var(--cc,var(--gold))}
+.check-card .arts{font:600 .66rem var(--f-mono);color:var(--dim);margin-top:4px;display:block}
+.check-card .nmte{font-family:var(--f-te);font-size:.86rem;color:var(--te-tint);margin-top:2px;font-weight:600}
+.check-card p{font-size:.78rem;color:var(--muted);margin-top:8px}
+/* ===== TRIPARTITE BALANCE CONSOLE ===== */
+.tb-wrap{display:grid;grid-template-columns:382px 1fr;gap:18px;align-items:start}
+.tb-controls{padding:18px;position:sticky;top:calc(var(--head-h) + 14px);max-height:calc(100vh - var(--head-h) - 34px);overflow-y:auto}
+.tb-controls h3{font:700 .7rem var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.tb-controls h3::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--teal);box-shadow:0 0 10px var(--teal);animation:blink 1.6s infinite}
+.ctl{margin-bottom:12px}
+.ctl label{display:flex;justify-content:space-between;font:700 .73rem var(--f-body);color:var(--muted);margin-bottom:6px;gap:8px}
+.ctl label output{color:var(--gold);font-family:var(--f-mono)}
+select{width:100%;font:700 .8rem var(--f-body);padding:9px 11px;border-radius:8px;border:1px solid var(--line2);background:var(--surface2);color:var(--ink);cursor:pointer}
+input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:8px;border-radius:5px;background:linear-gradient(90deg,var(--overlay),var(--gold) 50%,var(--violet));cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:19px;height:19px;border-radius:50%;background:var(--ink);border:3px solid var(--gold);box-shadow:0 0 10px rgba(217,164,65,.6);cursor:grab}
+input[type=range]::-moz-range-thumb{width:15px;height:15px;border-radius:50%;background:var(--ink);border:3px solid var(--gold);cursor:grab}
+.sw-row{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-top:1px dashed var(--line);gap:10px}
+.sw-row>span{font:700 .74rem var(--f-body);color:var(--muted)}
+.sw{position:relative;width:44px;height:24px;flex-shrink:0;cursor:pointer}
+.sw input{opacity:0;width:100%;height:100%;position:absolute;cursor:pointer;margin:0}
+.sw i{position:absolute;inset:0;border-radius:99px;background:var(--overlay);border:1px solid var(--line2);transition:.2s;pointer-events:none}
+.sw i::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:var(--dim);transition:.2s}
+.sw input:checked + i{background:rgba(126,201,91,.28);border-color:var(--success)}
+.sw input:checked + i::after{left:23px;background:var(--success);box-shadow:0 0 8px var(--success)}
+.organ-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;margin-bottom:10px}
+.organ-btn{border:1.5px solid var(--line2);background:transparent;color:var(--dim);font:700 .62rem var(--f-body);padding:8px 4px;border-radius:6px;cursor:pointer;transition:.16s;text-align:center}
+.organ-btn.on{color:#0e0a18;font-weight:800}
+.tb-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.tb-btns .btn{justify-content:center;padding:9px 6px;font-size:.7rem}
+.tb-stage{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line2);background:radial-gradient(ellipse at 50% 40%,#241c38 0%,#130e20 62%,#08060f 100%);min-height:440px}
+.tb-stage svg{display:block;width:100%;height:auto}
+.tb-hud{position:absolute;left:14px;top:12px;display:flex;gap:8px;flex-wrap:wrap;pointer-events:none;z-index:2}
+.hud-pill{font:700 .62rem var(--f-mono);letter-spacing:.04em;padding:5px 10px;border-radius:5px;background:rgba(6,4,12,.9);border:1px solid var(--line2);color:var(--gold);text-transform:uppercase}
+.hud-pill.ok{color:var(--green);border-color:rgba(126,201,91,.5)}
+.hud-pill.hot{color:var(--rose);border-color:rgba(217,90,110,.5)}
+.hud-pill.cool{color:var(--blue);border-color:rgba(91,143,217,.5)}
+.hud-pill.warm{color:var(--gold);border-color:rgba(217,164,65,.5)}
+.tb-legend{position:absolute;right:14px;bottom:12px;display:flex;flex-direction:column;gap:4px;pointer-events:none;font:600 .58rem var(--f-mono);color:var(--muted);background:rgba(6,4,12,.88);padding:8px 11px;border-radius:8px;border:1px solid var(--line);max-width:220px}
+.tb-legend span{display:flex;align-items:center;gap:7px}
+.tb-legend i{width:11px;height:11px;border-radius:3px;display:block;flex-shrink:0}
+.verdict{margin-top:14px;padding:20px 22px;border-left:4px solid var(--gold);position:relative;overflow:hidden}
+.verdict::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad-hero)}
+.v-top{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.v-badge{display:inline-flex;align-items:center;gap:9px;font:400 1.06rem var(--f-disp);padding:10px 18px;border-radius:8px;border:2px solid}
+.v-badge.yes{color:var(--green);border-color:var(--green);background:rgba(126,201,91,.12)}
+.v-badge.mid{color:var(--gold);border-color:var(--gold);background:rgba(217,164,65,.12)}
+.v-badge.no{color:var(--rose);border-color:var(--rose);background:rgba(217,90,110,.1)}
+.v-badge.cool{color:var(--blue);border-color:var(--blue);background:rgba(91,143,217,.12)}
+.v-badge .te{font-size:.64em;display:block;font-weight:600;font-family:var(--f-te)}
+.v-num{font:600 .75rem var(--f-mono);color:var(--muted)}
+.v-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));gap:10px;margin-top:12px}
+.v-cell{background:var(--surface2);border:1px solid var(--line);border-radius:8px;padding:10px 12px;border-left:3px solid var(--vc,var(--gold))}
+.v-cell b{display:block;font:600 .94rem var(--f-mono);color:var(--vc,var(--gold))}
+.v-cell span{font-size:.67rem;color:var(--muted);display:block;margin-top:2px}
+.v-meter{height:12px;border-radius:6px;background:var(--overlay);overflow:hidden;margin-top:14px;border:1px solid var(--line);display:flex}
+.v-meter i{display:block;height:100%;transition:width .45s cubic-bezier(.2,.7,.2,1)}
+.v-checks{list-style:none;display:flex;flex-direction:column;gap:6px;margin-top:14px}
+.v-checks li{display:flex;gap:9px;align-items:flex-start;font-size:.8rem;padding:8px 12px;border-radius:8px;background:var(--surface2);border:1px solid var(--line)}
+.v-checks li.pass{border-color:rgba(126,201,91,.4);background:rgba(126,201,91,.08)}
+.v-checks li .mk{font:700 .76rem var(--f-mono);flex-shrink:0;width:20px;text-align:center}
+.v-checks li.pass .mk{color:var(--success)}
+.v-checks li.fail .mk{color:var(--danger)}
+.v-note{margin-top:12px;font-size:.85rem;color:var(--muted)}
+/* mind map */
+.mm-wrap{display:grid;grid-template-columns:1fr 330px;gap:18px;align-items:start}
+.mm-stage{position:relative;border-radius:var(--r);overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#241c38 0%,#130e20 62%,#08060f 100%);border:1px solid var(--line);height:clamp(470px,66vh,760px)}
+.mm-stage svg{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+.mm-stage svg.dragging{cursor:grabbing}
+.mm-hint{position:absolute;left:14px;bottom:12px;font:600 .62rem var(--f-mono);color:var(--dim);background:rgba(14,10,24,.88);padding:5px 11px;border-radius:6px;border:1px solid var(--line);pointer-events:none}
+.mm-panel{display:flex;flex-direction:column;gap:14px}
+.mm-controls{padding:18px}
+.mm-controls h3{font:700 .7rem var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.mm-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.mm-btns .btn{justify-content:center;padding:8px 6px;font-size:.68rem}
+.mm-detail{padding:18px;min-height:190px}
+.mm-detail .d-tag{font:700 .62rem var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dc,var(--gold))}
+.mm-detail h4{font-family:var(--f-disp);font-size:1.04rem;margin:8px 0}
+.mm-detail p{font-size:.83rem;color:var(--muted)}
+.mm-detail .hook{margin-top:12px;font-size:.76rem}
+.mm-branch{cursor:pointer}
+.mm-branch:hover rect{filter:brightness(1.18)}
+.mm-leaf{cursor:pointer}
+.mm-leaf:hover text{fill:#fff}
+.mm-leaf.sel text{fill:#fff;font-weight:700}
+.mm-pulse{transform-box:fill-box;transform-origin:center;animation:pls 3.4s ease-in-out infinite}
+@keyframes pls{0%,100%{opacity:.42;transform:scale(1)}50%{opacity:.09;transform:scale(1.13)}}
+/* flows */
+.flow-block{margin-bottom:34px}
+.flow-head{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+.flow-head h3{font-family:var(--f-disp);font-size:1.2rem;line-height:1.18}
+.flow-head h3 .te{font-family:var(--f-te);font-size:.85em}
+.flow-actions{display:flex;gap:8px;flex-wrap:wrap}
+.flow-frame{position:relative;border-radius:var(--r);border:1px solid var(--line2);background:linear-gradient(160deg,#1f1732,#100c1a);padding:8px;box-shadow:var(--shadow)}
+.flow-frame::before,.flow-frame::after{content:"";position:absolute;width:20px;height:20px;border:3px solid var(--fc,var(--gold));opacity:.85;pointer-events:none}
+.flow-frame::before{left:-1px;top:-1px;border-right:0;border-bottom:0}
+.flow-frame::after{right:-1px;bottom:-1px;border-left:0;border-top:0}
+.flow-stage{overflow-x:auto;border-radius:8px}
+.flow-stage svg{display:block;width:100%;height:auto;min-width:900px}
+.flow-cap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 10px 2px;font:600 .62rem var(--f-mono);color:var(--dim)}
+.fnode{cursor:pointer}
+.fnode .fbox{transition:filter .16s,stroke-width .16s}
+.fnode:hover .fbox{filter:brightness(1.3)}
+.fnode.sel .fbox{stroke-width:3.6;filter:brightness(1.35)}
+.fnode text{pointer-events:none;user-select:none}
+.fedge{stroke-dasharray:9 6;animation:fd 1.5s linear infinite}
+@keyframes fd{to{stroke-dashoffset:-15}}
+.flow-detail{margin-top:12px;padding:16px 20px;border-left:4px solid var(--fc,var(--gold));display:none}
+.flow-detail.show{display:block;animation:stg .4s ease}
+.flow-detail h4{font-family:var(--f-disp);font-size:1rem;margin-bottom:6px}
+.flow-detail p{font-size:.85rem;color:var(--muted)}
+.flow-detail .fyear{font:700 .7rem var(--f-mono);color:var(--fc,var(--gold));letter-spacing:.08em}
+/* lookups */
+.lk-toolbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.lk-tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;flex:1;min-width:260px}
+.lk-tabs button{border:1px solid var(--line);background:var(--surface);color:var(--muted);font:700 .71rem var(--f-body);padding:8px 12px;border-radius:6px;cursor:pointer;white-space:nowrap;transition:.18s}
+.lk-tabs button:hover{color:var(--ink);border-color:var(--line2)}
+.lk-tabs button.act{background:rgba(63,201,168,.16);color:var(--teal);border-color:var(--teal)}
+.lk-tabs button .cnt{font-family:var(--f-mono);font-size:.62rem;opacity:.85;margin-left:5px}
+.lk-search{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line2);border-radius:8px;padding:8px 13px;min-width:230px}
+.lk-search svg{width:15px;height:15px;color:var(--teal);flex-shrink:0}
+.lk-search input{background:transparent;border:0;color:var(--ink);font:500 .82rem var(--f-body);width:100%;outline:none}
+.lk-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.lk-meta .cnt-txt{font:700 .7rem var(--f-mono);color:var(--dim)}
+.tbl-wrap{overflow:auto;max-height:580px;border:1px solid var(--line);border-radius:9px;background:var(--bg2)}
+table{width:100%;border-collapse:collapse;font-size:.83rem;min-width:660px}
+thead th{position:sticky;top:0;z-index:2;background:linear-gradient(180deg,#2b2044,#1f1732);color:var(--gold);font:700 .7rem var(--f-mono);text-align:left;padding:12px 14px;border-bottom:2px solid var(--line2)}
+tbody td{padding:11px 14px;border-bottom:1px solid rgba(217,164,65,.08);vertical-align:top;color:var(--muted)}
+tbody td:first-child{color:var(--ink);font-weight:700}
+tbody tr:hover{background:rgba(217,164,65,.08)}
+tbody tr:nth-child(even){background:rgba(255,255,255,.014)}
+.lk-note{margin-top:12px}
+/* mnemonics */
+.mn-toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:20px}
+.mn-filter{border:1px solid var(--line2);background:transparent;color:var(--muted);font:700 .7rem var(--f-body);padding:7px 13px;border-radius:99px;cursor:pointer;transition:.18s}
+.mn-filter.act{background:linear-gradient(135deg,rgba(217,164,65,.24),rgba(126,201,91,.16));color:var(--gold);border-color:var(--gold)}
+.mn-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
+.mn-card{padding:19px;position:relative;overflow:hidden;border-top:3px solid var(--mc,var(--gold));display:flex;flex-direction:column}
+.mn-card .mn-theme{font:700 .6rem var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mc,var(--gold))}
+.mn-card h3{font-family:var(--f-disp);font-size:.94rem;margin:7px 0 12px}
+.mn-hook{background:linear-gradient(135deg,rgba(217,164,65,.1),rgba(91,143,217,.08));border:1px solid var(--line2);border-radius:8px;padding:13px 15px;font:400 1.04rem var(--f-disp);color:var(--gold);line-height:1.3;margin-bottom:12px}
+.mn-hook .te{font-family:var(--f-te);font-weight:600;color:var(--te-tint);font-size:.9em}
+.mn-map{list-style:none;display:flex;flex-direction:column;gap:5px;transition:filter .32s;flex:1}
+.mn-map li{display:flex;gap:9px;font-size:.78rem;color:var(--muted);align-items:flex-start}
+.mn-map .k{font:700 .63rem var(--f-mono);color:#0e0a18;background:var(--mc,var(--gold));border-radius:4px;padding:1px 7px;flex-shrink:0;min-width:34px;text-align:center;margin-top:2px}
+.mn-card.testing .mn-map{filter:blur(9px);pointer-events:none;user-select:none}
+.mn-reveal{position:absolute;inset:auto 0 62px;display:none;justify-content:center;z-index:3}
+.mn-card.testing .mn-reveal{display:flex}
+.mn-foot{display:flex;gap:8px;margin-top:14px}
+.mn-foot .btn{flex:1;justify-content:center}
+/* quiz */
+.quiz-shell{max-width:880px;margin:0 auto;padding:26px;position:relative;overflow:hidden}
+.quiz-shell::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad-hero)}
+.qz-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.qz-count{font:600 .76rem var(--f-mono);color:var(--gold)}
+.qz-bar{height:9px;background:var(--surface2);border-radius:5px;overflow:hidden;margin-bottom:22px;border:1px solid var(--line)}
+.qz-bar i{display:block;height:100%;background:var(--grad-hero);transition:width .4s ease}
+.qz-q{font-family:var(--f-disp);font-size:1.04rem;line-height:1.5;margin-bottom:20px}
+.qz-opts{display:flex;flex-direction:column;gap:10px}
+.qz-opt{display:flex;gap:13px;align-items:flex-start;text-align:left;background:var(--surface2);border:1px solid var(--line);color:var(--ink);border-radius:9px;padding:13px 16px;cursor:pointer;font:500 .88rem var(--f-body);transition:.16s;width:100%}
+.qz-opt:hover:not(:disabled){border-color:var(--gold);transform:translateX(4px)}
+.qz-opt .abc{font:700 .74rem var(--f-mono);width:27px;height:27px;flex-shrink:0;display:grid;place-items:center;border-radius:5px;background:rgba(217,164,65,.14);border:1px solid var(--line2);color:var(--gold)}
+.qz-opt.correct{border-color:var(--success);background:rgba(126,201,91,.13);animation:pop .32s ease}
+.qz-opt.correct .abc{background:var(--success);color:#12200a;border-color:var(--success)}
+.qz-opt.wrong{border-color:var(--danger);background:rgba(217,90,110,.12);animation:shk .4s ease}
+.qz-opt.wrong .abc{background:var(--danger);color:#fff;border-color:var(--danger)}
+.qz-opt:disabled{cursor:default}
+.qz-opt.dim{opacity:.45}
+@keyframes pop{50%{transform:scale(1.02)}}
+@keyframes shk{20%,60%{transform:translateX(-5px)}40%,80%{transform:translateX(5px)}}
+.qz-why{margin-top:16px;padding:14px 17px;border-radius:9px;font-size:.84rem;display:none;border:1px solid var(--line2);background:rgba(91,143,217,.1);color:var(--muted)}
+.qz-why.show{display:block;animation:stg .4s ease}
+.qz-why b{color:var(--info)}
+.qz-nav{display:flex;justify-content:flex-end;margin-top:18px}
+.qz-start{text-align:center;padding:16px 6px}
+.qz-start .big{font-size:3rem;line-height:1;margin-bottom:12px}
+.qz-start h3{font-family:var(--f-disp);font-size:1.6rem;margin-bottom:10px}
+.qz-start h3 .te{font-family:var(--f-te);font-size:.86em}
+.qz-start p{color:var(--muted);font-size:.9rem;max-width:600px;margin:0 auto 18px}
+.qz-best{font:600 .76rem var(--f-mono);color:var(--gold);margin-bottom:20px}
+.qz-shuffle{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;font:700 .8rem var(--f-body);color:var(--muted)}
+.qz-result{text-align:center;padding:10px}
+.qz-ring{width:170px;height:170px;margin:0 auto 14px;position:relative}
+.qz-ring svg{transform:rotate(-90deg)}
+.qz-ring .val{position:absolute;inset:0;display:grid;place-items:center;font:600 2rem var(--f-mono);color:var(--gold)}
+.qz-ring .val small{font-size:.85rem;color:var(--dim)}
+.qz-grade{font-family:var(--f-disp);font-size:1.5rem;color:var(--gold);margin-bottom:6px}
+.qz-grade .te{font-family:var(--f-te);font-size:.86em}
+.qz-result p{color:var(--muted);font-size:.88rem;margin-bottom:16px}
+.qz-review{text-align:left;margin:18px 0;display:flex;flex-direction:column;gap:9px;max-height:300px;overflow:auto;padding-right:6px}
+.qz-rev{background:var(--surface2);border:1px solid var(--line);border-left:4px solid var(--danger);border-radius:8px;padding:11px 14px;font-size:.8rem}
+.qz-rev .ans{color:var(--success);font-weight:700;margin-top:4px}
+.qz-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+/* timeline */
+.tl{position:relative;padding-left:34px}
+.tl::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--gold),var(--amber),var(--blue),var(--green),var(--teal))}
+.tl-node{position:relative;margin-bottom:15px}
+.tl-node::before{content:"";position:absolute;left:-30px;top:20px;width:14px;height:14px;border-radius:50%;background:var(--ec,var(--gold));border:3px solid var(--bg);box-shadow:0 0 0 2px var(--ec,var(--gold)),0 0 12px var(--ec,var(--gold))}
+.tl-card{padding:15px 19px;display:grid;grid-template-columns:178px 1fr;gap:16px;border-left:3px solid var(--ec,var(--gold))}
+.tl-year{font:600 .88rem var(--f-mono);color:var(--ec,var(--gold));line-height:1.3}
+.tl-year small{display:block;font:700 .6rem var(--f-mono);color:var(--dim);letter-spacing:.08em;text-transform:uppercase;margin-top:4px}
+.tl-body h3{font-family:var(--f-disp);font-size:.96rem;margin-bottom:5px}
+.tl-body p{font-size:.83rem;color:var(--muted)}
+.tl-tags{display:flex;gap:6px;margin-top:9px;flex-wrap:wrap}
+.tl-tags .chip{font-size:.6rem;padding:3px 8px}
+footer{margin-top:82px;border-top:1px solid var(--line);background:linear-gradient(180deg,transparent,rgba(217,164,65,.05))}
+.foot-in{max-width:1480px;margin:0 auto;padding:40px 22px 54px;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:34px}
+footer h4{font:700 .7rem var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+footer p,footer li{font-size:.8rem;color:var(--muted)}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+footer a{color:var(--teal);text-decoration:none}
+footer a:hover{text-decoration:underline}
+.foot-brand{font-family:var(--f-disp);font-size:1.32rem;margin-bottom:10px}
+.kbd{font:700 .66rem var(--f-mono);background:var(--surface2);border:1px solid var(--line2);border-bottom-width:2px;border-radius:4px;padding:2px 7px;color:var(--gold)}
+#toTop{position:fixed;right:22px;bottom:22px;z-index:80;width:48px;height:48px;border-radius:9px;border:1px solid var(--line2);background:var(--grad-btn);color:#241500;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.25s;box-shadow:0 10px 24px -8px rgba(217,164,65,.6)}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,90px);z-index:99;background:linear-gradient(135deg,#2b2044,#1f1732);border:1px solid var(--gold);color:var(--te-tint);font:700 .82rem var(--f-body);padding:12px 22px;border-radius:9px;box-shadow:0 16px 40px -10px rgba(0,0,0,.8);transition:transform .35s cubic-bezier(.2,.9,.3,1.2);pointer-events:none;max-width:88vw;text-align:center}
+#toast.show{transform:translate(-50%,0)}
+@media (max-width:1180px){
+ .hero{grid-template-columns:1fr;gap:26px}
+ .hero-art svg{width:min(100%,390px)}
+ .mm-wrap,.tb-wrap{grid-template-columns:1fr}
+ .tb-controls{position:static;max-height:none}
+ .mm-panel{flex-direction:row;flex-wrap:wrap}
+ .mm-panel>.card{flex:1;min-width:290px}
+ .grid-2{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+ :root{--head-h:112px}
+ .head-in{flex-wrap:wrap;padding:8px 14px;gap:8px}
+ nav{order:3;width:100%;flex-basis:100%}
+ .brand small{display:none}
+ main{padding:0 14px}
+ section{padding:60px 0 20px}
+ .stat-strip{grid-template-columns:1fr 1fr}
+ .tl-card{grid-template-columns:1fr;gap:6px}
+ .foot-in{grid-template-columns:1fr;gap:26px}
+ .mm-stage{height:58vh}
+ .hero-wm{font-size:3rem;top:-18px}
+ .flow-stage svg{min-width:820px}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+ html{scroll-behavior:auto}
+ .spark-field{display:none}
+}
+@media print{
+ header,#toTop,.bg-twilight,.scalesbg,.grain,.spark-field,.hero-art,.mm-stage,.quiz-shell,.no-print,.flow-actions,.tb-controls{display:none!important}
+ body{background:#fff;color:#111}
+ .card,.tbl-wrap,.flow-frame,.tb-stage{background:#fff;border-color:#999;box-shadow:none}
+ section{padding:16px 0}
+}
+</style>
+</head>
+<body data-lang="both">
+
+<div class="bg-twilight" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="scalesbg" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header id="siteHead">
+ <div class="head-in">
+  <a class="brand" href="#overview" aria-label="Indian Polity Unit 13 home">
+   <svg viewBox="0 0 44 44" fill="none" aria-hidden="true">
+    <path d="M22 6 v30" stroke="#d9a441" stroke-width="2"/>
+    <path d="M8 12 h28" stroke="#d9a441" stroke-width="2"/>
+    <path d="M8 12 l-4 10 h8zM36 12 l-4 10 h8z" fill="#d9a441"/>
+    <path d="M4 22 a6 3 0 0 0 8 0M32 22 a6 3 0 0 0 8 0" stroke="#d9a441" stroke-width="1.4" fill="none"/>
+    <path d="M15 36 h14" stroke="#5b8fd9" stroke-width="2"/>
+   </svg>
+   <span><b>TRIPARTITE BALANCE</b><small class="te" lang="te">యూనిట్ ౧౩ · రాజ్యాంగవాదం</small></span>
+  </a>
+  <nav id="mainNav" aria-label="Sections">
+   <a href="#overview" class="act">Overview</a>
+   <a href="#console">Balance Console</a>
+   <a href="#supremacy">Supremacy</a>
+   <a href="#ruleoflaw">Rule of Law</a>
+   <a href="#separation">Separation</a>
+   <a href="#checks">Checks &amp; Balances</a>
+   <a href="#dueprocess">Due Process</a>
+   <a href="#cases">Landmark Cases</a>
+   <a href="#timeline">Timeline</a>
+   <a href="#mindmap">Mind Map</a>
+   <a href="#flows">Image Flows</a>
+   <a href="#lookups">Lookups</a>
+   <a href="#memory">Memory</a>
+   <a href="#quiz">Quiz</a>
+  </nav>
+  <div class="lang-seg" role="group" aria-label="Language mode">
+   <button type="button" data-lang="en" aria-pressed="false">EN</button>
+   <button type="button" data-lang="te" class="te" aria-pressed="false">తెలుగు</button>
+   <button type="button" data-lang="both" aria-pressed="true">Both</button>
+  </div>
+ </div>
+ <div class="progress" id="readProgress"></div>
+</header>
+
+<main>
+<!-- ===== HERO ===== -->
+<section id="overview" style="--acc:var(--gold)">
+ <div class="spark-field" id="sparkField" aria-hidden="true"></div>
+ <div class="hero">
+  <div class="hero-wm" id="heroWm" aria-hidden="true">RULE OF LAW</div>
+  <div class="hero-copy">
+   <span class="hero-tag staged" style="--sd:.05s"><i></i>UNIT 13 · CONSTITUTIONALISM · RULE OF LAW · SEPARATION OF POWERS</span>
+   <h1 class="staged" style="--sd:.15s">Constitutionalism, Rule of Law &amp; <span class="grad">Separation of Powers</span>
+    <span class="te" lang="te">రాజ్యాంగవాదం, చట్టపాలన, అధికార విభజన</span>
+   </h1>
+   <p class="hero-sub staged" style="--sd:.3s">
+    <span class="bi"><span class="en"><b>Constitutional supremacy and limited government</b> · the <b>legislative, executive and judicial</b> functions · <b>checks and balances, accountability and due process</b>. With a live <b>Tripartite Balance Console</b> that takes a situation of imbalance and shows which check restores it, which Article applies, and how the rule of law holds the three organs in balance.</span><span class="te" lang="te"><b>రాజ్యాంగ ఆధిపత్యం, పరిమిత ప్రభుత్వం</b> · <b>శాసన, కార్యనిర్వాహక, న్యాయ</b> విధులు · <b>నియంత్రణలు, సమతుల్యాలు, జవాబుదారీతనం, న్యాయప్రక్రియ</b>. అసమతుల్య పరిస్థితిని తీసుకుని ఏ నియంత్రణ దాన్ని పునరుద్ధరిస్తుందో, ఏ ఆర్టికల్ వర్తిస్తుందో, చట్టపాలన మూడు అవయవాలను ఎలా సమతుల్యంలో ఉంచుతుందో చూపే ప్రత్యక్ష <b>త్రిసమతుల్య కన్సోల్</b>.</span></span>
+   </p>
+   <div class="hero-cta staged" style="--sd:.42s">
+    <a class="btn" href="#console"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v18M4 8h16M4 8l-2.5 6a3.5 3.5 0 0 0 5 0zM20 8l-2.5 6a3.5 3.5 0 0 0 5 0z"/></svg><span class="bi inline"><span class="en">Open Balance Console</span><span class="te" lang="te">సమతుల్య కన్సోల్</span></span></a>
+    <a class="btn ghost" href="#checks"><span class="bi inline"><span class="en">Checks &amp; Balances</span><span class="te" lang="te">నియంత్రణలు</span></span></a>
+    <a class="btn ghost" href="#quiz"><span class="bi inline"><span class="en">Take the Drill</span><span class="te" lang="te">క్విజ్</span></span></a>
+   </div>
+   <div class="stat-strip staged" style="--sd:.55s">
+    <div class="stat" style="--sc:var(--amber)"><b>LEGISLATURE</b><span class="bi"><span class="en">Makes the law</span><span class="te" lang="te">చట్టం చేస్తుంది</span></span></div>
+    <div class="stat" style="--sc:var(--blue)"><b>EXECUTIVE</b><span class="bi"><span class="en">Enforces the law</span><span class="te" lang="te">చట్టం అమలు చేస్తుంది</span></span></div>
+    <div class="stat" style="--sc:var(--green)"><b>JUDICIARY</b><span class="bi"><span class="en">Interprets the law</span><span class="te" lang="te">చట్టం వ్యాఖ్యానిస్తుంది</span></span></div>
+    <div class="stat" style="--sc:var(--gold)"><b>RULE OF LAW</b><span class="bi"><span class="en">Holds all three in balance</span><span class="te" lang="te">మూడింటినీ సమతుల్యంలో ఉంచుతుంది</span></span></div>
+   </div>
+   <div class="exam-row staged" style="--sd:.68s">
+    <span class="chip">UPSC</span><span class="chip">TGPSC · APPSC</span><span class="chip">SSC</span><span class="chip">Police / Group</span><span class="chip acc">✦ = exam hook</span>
+   </div>
+  </div>
+  <div class="hero-art staged" style="--sd:.35s" id="heroArt">
+   <svg viewBox="0 0 490 570" role="img" aria-label="Three organs of the State held in balance by the rule of law">
+    <defs>
+     <radialGradient id="gHalo13" cx=".5" cy=".38" r=".6"><stop offset="0" stop-color="#d9a441" stop-opacity=".24"/><stop offset="1" stop-color="#d9a441" stop-opacity="0"/></radialGradient>
+    </defs>
+    <circle cx="245" cy="230" r="205" fill="url(#gHalo13)"/>
+    <text x="245" y="52" text-anchor="middle" fill="#f2eef8" font-family="Prata,serif" font-size="21">THE TRIPARTITE BALANCE</text>
+    <text class="svg-te" x="245" y="74" text-anchor="middle" fill="#ffdca8" font-family="Noto Sans Telugu,sans-serif" font-size="12">త్రిసమతుల్యం · చట్టపాలన</text>
+    <!-- connecting triangle -->
+    <path d="M245 130 L140 330 L350 330z" fill="none" stroke="#d9a441" stroke-width="1.4" stroke-dasharray="5 6" opacity=".5"/>
+    <!-- rule of law center -->
+    <g class="glowp">
+     <circle cx="245" cy="263" r="52" fill="#181128" stroke="#d9a441" stroke-width="2.4"/>
+     <text x="245" y="255" text-anchor="middle" fill="#d9a441" font-family="Prata,serif" font-size="13">RULE OF</text>
+     <text x="245" y="274" text-anchor="middle" fill="#d9a441" font-family="Prata,serif" font-size="15">LAW</text>
+     <text class="svg-te" x="245" y="292" text-anchor="middle" fill="#ffdca8" font-family="Noto Sans Telugu,sans-serif" font-size="9.5">చట్టపాలన</text>
+    </g>
+    <!-- three organs -->
+    <g>
+     <circle cx="245" cy="130" r="46" fill="#e8834a" opacity=".16" stroke="#e8834a" stroke-width="2"/>
+     <text x="245" y="126" text-anchor="middle" fill="#e8834a" font-family="Assistant,sans-serif" font-size="12" font-weight="800">LEGISLATURE</text>
+     <text class="svg-te" x="245" y="142" text-anchor="middle" fill="#ffdca8" font-family="Noto Sans Telugu,sans-serif" font-size="9.5">శాసనవ్యవస్థ</text>
+     <circle cx="140" cy="330" r="46" fill="#5b8fd9" opacity=".16" stroke="#5b8fd9" stroke-width="2"/>
+     <text x="140" y="326" text-anchor="middle" fill="#5b8fd9" font-family="Assistant,sans-serif" font-size="12" font-weight="800">EXECUTIVE</text>
+     <text class="svg-te" x="140" y="342" text-anchor="middle" fill="#ffdca8" font-family="Noto Sans Telugu,sans-serif" font-size="9.5">కార్యనిర్వాహకం</text>
+     <circle cx="350" cy="330" r="46" fill="#7ec95b" opacity=".16" stroke="#7ec95b" stroke-width="2"/>
+     <text x="350" y="326" text-anchor="middle" fill="#7ec95b" font-family="Assistant,sans-serif" font-size="12" font-weight="800">JUDICIARY</text>
+     <text class="svg-te" x="350" y="342" text-anchor="middle" fill="#ffdca8" font-family="Noto Sans Telugu,sans-serif" font-size="9.5">న్యాయవ్యవస్థ</text>
+    </g>
+    <!-- check arrows -->
+    <g stroke-width="1.8" fill="none" opacity=".8">
+     <path d="M220 168 L160 292" stroke="#d95a6e" marker-end="url(#arw13)"/>
+     <path d="M330 292 L270 168" stroke="#3fc9a8" marker-end="url(#arw13)"/>
+     <path d="M186 340 L304 340" stroke="#9d6fe0" marker-end="url(#arw13)"/>
+    </g>
+    <defs><marker id="arw13" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#d9a441"/></marker></defs>
+    <g transform="translate(70 420)">
+     <rect width="350" height="40" rx="8" fill="#7ec95b" opacity=".14" stroke="#7ec95b" stroke-width="2"/>
+     <text x="175" y="17" text-anchor="middle" fill="#7ec95b" font-family="Assistant,sans-serif" font-size="13" font-weight="800">CHECKS &amp; BALANCES · DUE PROCESS</text>
+     <text class="svg-te" x="175" y="33" text-anchor="middle" fill="#ffdca8" font-family="Noto Sans Telugu,sans-serif" font-size="10.5">నియంత్రణలు · సమతుల్యాలు · న్యాయప్రక్రియ</text>
+    </g>
+    <text x="245" y="546" text-anchor="middle" fill="#8a7d9a" font-family="Spline Sans Mono,monospace" font-size="10" letter-spacing="1">LIMITED GOVERNMENT · CONSTITUTIONAL SUPREMACY</text>
+   </svg>
+  </div>
+ </div>
+
+ <div class="sec-head rv" style="margin-top:50px">
+  <span class="kicker">Syllabus Coverage · Unit 13</span>
+  <h2><span class="bi"><span class="en">The three syllabus topics, mapped</span><span class="te" lang="te">మూడు పాఠ్యాంశాలు — మ్యాప్ చేయబడ్డాయి</span></span></h2>
+ </div>
+ <div class="syl-grid" id="sylGrid"></div>
+</section>
+
+<!-- ===== SUPREMACY ===== -->
+<section id="supremacy" style="--acc:var(--gold)">
+ <div class="sec-head rv">
+  <span class="kicker">01 · Constitutional Supremacy and Limited Government</span>
+  <h2><span class="bi"><span class="en">The Constitution above all</span><span class="te" lang="te">రాజ్యాంగమే సర్వోన్నతం</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Constitutionalism means government by law, not by men. The Constitution is supreme; every organ derives its power from it and must act within its limits. Article 13 makes any law that violates Fundamental Rights void, and judicial review enforces this supremacy.</span><span class="te" lang="te">రాజ్యాంగవాదం అంటే వ్యక్తుల పాలన కాదు, చట్టం పాలన. రాజ్యాంగం సర్వోన్నతం; ప్రతి అవయవం దాని నుంచి అధికారం పొంది, దాని పరిధిలోనే పనిచేయాలి. ఆర్టికల్ 13 ప్రాథమిక హక్కులను ఉల్లంఘించే ఏ చట్టాన్నైనా చెల్లనిది చేస్తుంది; న్యాయ సమీక్ష ఈ ఆధిపత్యాన్ని అమలు చేస్తుంది.</span></span></p>
+ </div>
+ <div class="grid-3" id="supremacyGrid"></div>
+</section>
+
+<!-- ===== TRIPARTITE BALANCE CONSOLE ===== -->
+<section id="console" style="--acc:var(--gold)">
+ <div class="sec-head rv">
+  <span class="kicker">Live Model · Tripartite Balance Console</span>
+  <h2><span class="bi"><span class="en">Restore the balance, one check at a time</span><span class="te" lang="te">ఒక్కో నియంత్రణగా సమతుల్యం పునరుద్ధరించండి</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Every control is live. Choose a situation where one organ oversteps, and the console routes it to the constitutional check that restores balance — judicial review, due process, a barred discussion or a power of contempt — and names the Article behind it. Slide the rule-of-law dial to see how strong each safeguard is.</span><span class="te" lang="te">ప్రతి కంట్రోల్ ప్రత్యక్షం. ఒక అవయవం పరిధి మీరిన పరిస్థితిని ఎంచుకోండి; సమతుల్యాన్ని పునరుద్ధరించే రాజ్యాంగ నియంత్రణకు — న్యాయ సమీక్ష, న్యాయప్రక్రియ, నిషిద్ధ చర్చ లేదా ధిక్కార అధికారం — కన్సోల్ నడిపించి, దాని వెనుక ఉన్న ఆర్టికల్‌ను పేర్కొంటుంది. ప్రతి రక్షణ ఎంత బలంగా ఉందో చూడటానికి చట్టపాలన డయల్‌ను జరపండి.</span></span></p>
+ </div>
+ <div class="tb-wrap rv">
+  <div class="card tb-controls">
+   <h3><span class="bi inline"><span class="en">Live Controls</span><span class="te" lang="te">ప్రత్యక్ష నియంత్రణలు</span></span></h3>
+   <div class="ctl"><label><span class="bi inline"><span class="en">Imbalance situation</span><span class="te" lang="te">అసమతుల్య పరిస్థితి</span></span></label>
+    <select id="cScenario"></select>
+   </div>
+   <div class="ctl" style="margin-bottom:6px"><label style="margin-bottom:2px"><span class="bi inline"><span class="en">Show organs</span><span class="te" lang="te">అవయవాలు చూపించు</span></span></label></div>
+   <div class="organ-row" id="organRow"></div>
+   <div class="ctl"><label><span class="bi inline"><span class="en">Rule-of-law strength</span><span class="te" lang="te">చట్టపాలన బలం</span></span> <output id="oRule">80</output></label><input type="range" id="cRule" min="0" max="100" step="1" value="80"></div>
+   <div class="ctl"><label><span class="bi inline"><span class="en">Playback speed</span><span class="te" lang="te">వేగం</span></span> <output id="oSpeed">1.0×</output></label><input type="range" id="cSpeed" min="0.25" max="4" step="0.25" value="1"></div>
+   <div class="sw-row"><span><span class="bi inline"><span class="en">Labels</span><span class="te" lang="te">లేబుల్స్</span></span></span><label class="sw"><input type="checkbox" id="cLabels" checked><i></i></label></div>
+   <div class="sw-row"><span><span class="bi inline"><span class="en">Show reasoning</span><span class="te" lang="te">కారణం చూపించు</span></span></span><label class="sw"><input type="checkbox" id="cWhy" checked><i></i></label></div>
+   <div class="sw-row"><span><span class="bi inline"><span class="en">Balance meter</span><span class="te" lang="te">సమతుల్య మీటర్</span></span></span><label class="sw"><input type="checkbox" id="cMeter" checked><i></i></label></div>
+   <div class="sw-row"><span><span class="bi inline"><span class="en">Chart grid</span><span class="te" lang="te">గ్రిడ్</span></span></span><label class="sw"><input type="checkbox" id="cGrid"><i></i></label></div>
+   <div class="sw-row"><span><span class="bi inline"><span class="en">Loop playback</span><span class="te" lang="te">లూప్</span></span></span><label class="sw"><input type="checkbox" id="cLoop"><i></i></label></div>
+   <div class="ctl"><label><span class="bi inline"><span class="en">Layout</span><span class="te" lang="te">అమరిక</span></span></label>
+    <select id="cLayout"><option value="balance" selected>Organ balance</option><option value="checks">Checks matrix</option><option value="rule">Rule of law</option></select>
+   </div>
+   <div class="ctl"><label><span class="bi inline"><span class="en">Palette</span><span class="te" lang="te">రంగు పథకం</span></span></label>
+    <select id="cTheme"><option value="twilight" selected>Twilight court</option><option value="midnight">Midnight bench</option><option value="dawn">Golden dawn</option></select>
+   </div>
+   <div class="tb-btns">
+    <button type="button" class="btn sm" id="bPlay">▶ Cycle situations</button>
+    <button type="button" class="btn sm ghost" id="bRandom">🎲 Random</button>
+    <button type="button" class="btn sm ghost" id="bReset">↺ Reset</button>
+    <button type="button" class="btn sm ghost" id="bSvg">⬇ SVG</button>
+    <button type="button" class="btn sm ghost" id="bPng">⬇ PNG</button>
+    <button type="button" class="btn sm" id="bReport" style="grid-column:1/-1">⬇ Balance report</button>
+   </div>
+  </div>
+  <div>
+   <div class="tb-stage" id="tbStage">
+    <svg id="tbSvg" viewBox="0 0 1000 800" role="img" aria-label="Tripartite balance console routing an imbalance to the correct constitutional check"></svg>
+    <div class="tb-hud" id="tbHud"></div>
+    <div class="tb-legend" id="tbLegend"></div>
+   </div>
+   <div class="card verdict" id="verdictBox" aria-live="polite"></div>
+  </div>
+ </div>
+ <div class="hook rv" style="margin-top:16px"><span class="bi"><span class="en"><b>Exam core:</b> <b>Article 13</b> voids laws that violate Fundamental Rights. <b>Articles 32 and 226</b> give judicial review. <b>Article 50</b> separates the judiciary from the executive. <b>Articles 121 and 211</b> bar legislatures from discussing judges' conduct; <b>Articles 122 and 212</b> bar courts from questioning proceedings. <b>Article 21</b> demands fair procedure — due process read in by <b>Maneka Gandhi (1978)</b>.</span><span class="te" lang="te"><b>పరీక్షా కేంద్రం:</b> <b>ఆర్టికల్ 13</b> ప్రాథమిక హక్కులను ఉల్లంఘించే చట్టాలను చెల్లనిది చేస్తుంది. <b>ఆర్టికల్స్ 32, 226</b> న్యాయ సమీక్ష ఇస్తాయి. <b>ఆర్టికల్ 50</b> కార్యనిర్వాహకం నుంచి న్యాయవ్యవస్థను వేరు చేస్తుంది. <b>ఆర్టికల్స్ 121, 211</b> న్యాయమూర్తుల ప్రవర్తనపై శాసనసభల చర్చను నిషేధిస్తాయి; <b>ఆర్టికల్స్ 122, 212</b> కార్యకలాపాలను ప్రశ్నించడాన్ని కోర్టులకు నిషేధిస్తాయి. <b>ఆర్టికల్ 21</b> న్యాయసమ్మత ప్రక్రియ కోరుతుంది — <b>మేనకా గాంధీ (1978)</b> ద్వారా చదివిన న్యాయప్రక్రియ.</span></span></div>
+</section>
+
+<!-- ===== RULE OF LAW ===== -->
+<section id="ruleoflaw" style="--acc:var(--teal)">
+ <div class="sec-head rv">
+  <span class="kicker">02 · The Rule of Law</span>
+  <h2><span class="bi"><span class="en">Dicey's three principles, India's adaptation</span><span class="te" lang="te">డైసీ మూడు సూత్రాలు, భారత అనుసరణ</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">The rule of law, associated with A.V. Dicey, has three pillars: the supremacy of law, equality before law, and the predominance of a legal spirit. In India, Article 14 guarantees equality before law, and the Supreme Court has held the rule of law to be part of the basic structure.</span><span class="te" lang="te">ఎ.వి. డైసీతో అనుబంధం ఉన్న చట్టపాలనకు మూడు స్తంభాలు ఉన్నాయి: చట్ట ఆధిపత్యం, చట్టం ముందు సమానత్వం, న్యాయ స్ఫూర్తి ఆధిక్యత. భారతదేశంలో ఆర్టికల్ 14 చట్టం ముందు సమానత్వాన్ని హామీ ఇస్తుంది; సుప్రీంకోర్టు చట్టపాలనను మౌలిక స్వరూపంలో భాగంగా పేర్కొంది.</span></span></p>
+ </div>
+ <div class="grid-3" id="ruleGrid"></div>
+</section>
+
+<!-- ===== SEPARATION ===== -->
+<section id="separation" style="--acc:var(--amber)">
+ <div class="sec-head rv">
+  <span class="kicker">03 · Separation of Powers — The Three Organs</span>
+  <h2><span class="bi"><span class="en">Distinct functions, shared restraints</span><span class="te" lang="te">విభిన్న విధులు, ఉమ్మడి నియంత్రణలు</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">The Constitution distributes power among three organs — the legislature makes laws, the executive enforces them, and the judiciary interprets them. India follows a broad separation with checks and balances rather than a rigid, watertight division.</span><span class="te" lang="te">రాజ్యాంగం అధికారాన్ని మూడు అవయవాల మధ్య పంపిణీ చేస్తుంది — శాసనసభ చట్టాలు చేస్తుంది, కార్యనిర్వాహకం అమలు చేస్తుంది, న్యాయవ్యవస్థ వ్యాఖ్యానిస్తుంది. భారతదేశం కఠినమైన, జలబిగుసంబంధ విభజన కాకుండా, నియంత్రణలు–సమతుల్యాలతో విస్తృత విభజనను అనుసరిస్తుంది.</span></span></p>
+ </div>
+ <div class="organ-grid" id="organGrid"></div>
+</section>
+
+<!-- ===== CHECKS ===== -->
+<section id="checks" style="--acc:var(--rose)">
+ <div class="sec-head rv">
+  <span class="kicker">04 · Checks and Balances</span>
+  <h2><span class="bi"><span class="en">How each organ keeps the others in line</span><span class="te" lang="te">ఒక అవయవం మిగతా వాటిని ఎలా నియంత్రిస్తుంది</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Separation without checks leads to conflict; checks without separation lead to tyranny. The Constitution gives each organ a way to limit the others — judicial review, parliamentary control, amendment power, appointment and removal — so that no single organ can dominate.</span><span class="te" lang="te">నియంత్రణలు లేని విభజన ఘర్షణకు దారితీస్తుంది; విభజన లేని నియంత్రణలు నిరంకుశత్వానికి దారితీస్తాయి. ఏ ఒక్క అవయవం ఆధిపత్యం చేయకుండా, ఒకదానినొకటి పరిమితం చేసే మార్గాన్ని రాజ్యాంగం ప్రతి అవయవానికి ఇస్తుంది — న్యాయ సమీక్ష, పార్లమెంటరీ నియంత్రణ, సవరణ అధికారం, నియామకం, తొలగింపు.</span></span></p>
+ </div>
+ <div class="check-grid" id="checksGrid"></div>
+</section>
+
+<!-- ===== DUE PROCESS ===== -->
+<section id="dueprocess" style="--acc:var(--green)">
+ <div class="sec-head rv">
+  <span class="kicker">05 · Due Process and Personal Liberty</span>
+  <h2><span class="bi"><span class="en">From procedure established to due process</span><span class="te" lang="te">స్థాపిత ప్రక్రియ నుంచి న్యాయప్రక్రియ వరకు</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Article 21 originally used the phrase "procedure established by law," borrowed from Japan. In A.K. Gopalan (1950) this was read narrowly. In Maneka Gandhi (1978) the Supreme Court held that the procedure must be fair, just and reasonable — effectively reading due process into Article 21.</span><span class="te" lang="te">ఆర్టికల్ 21 అసలు జపాన్ నుంచి అరువు తెచ్చుకున్న "చట్టం ద్వారా స్థాపించబడిన ప్రక్రియ" అనే పదబంధాన్ని వాడింది. ఎ.కె. గోపాలన్ (1950)లో దీన్ని సంకుచితంగా చదివారు. మేనకా గాంధీ (1978)లో సుప్రీంకోర్టు ఆ ప్రక్రియ న్యాయసమ్మతం, సహేతుకం కావాలని తీర్పు ఇచ్చింది — వాస్తవంగా ఆర్టికల్ 21లో న్యాయప్రక్రియను చదివింది.</span></span></p>
+ </div>
+ <div class="grid-3" id="dueGrid"></div>
+</section>
+
+<!-- ===== CASES ===== -->
+<section id="cases" style="--acc:var(--violet)">
+ <div class="sec-head rv">
+  <span class="kicker">06 · Landmark Judgments</span>
+  <h2><span class="bi"><span class="en">The cases that built these doctrines</span><span class="te" lang="te">ఈ సిద్ధాంతాలను నిర్మించిన కేసులు</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Match each doctrine to the case that established or refined it. These judgments define how supremacy, rule of law, separation of powers and due process operate in India.</span><span class="te" lang="te">ప్రతి సిద్ధాంతాన్ని దాన్ని స్థాపించిన లేదా మెరుగుపరిచిన కేసుతో జత చేయండి. ఈ తీర్పులు భారతదేశంలో ఆధిపత్యం, చట్టపాలన, అధికార విభజన, న్యాయప్రక్రియ ఎలా పనిచేస్తాయో నిర్వచిస్తాయి.</span></span></p>
+ </div>
+ <div class="check-grid" id="casesGrid"></div>
+</section>
+
+<!-- ===== TIMELINE ===== -->
+<section id="timeline" style="--acc:var(--gold)">
+ <div class="sec-head rv">
+  <span class="kicker">Timeline</span>
+  <h2><span class="bi"><span class="en">How these ideas took shape</span><span class="te" lang="te">ఈ ఆలోచనలు ఎలా రూపుదిద్దుకున్నాయి</span></span></h2>
+ </div>
+ <div class="tl" id="tlWrap"></div>
+</section>
+
+<!-- ===== MIND MAP ===== -->
+<section id="mindmap" style="--acc:var(--blue)">
+ <div class="sec-head rv">
+  <span class="kicker">Interactive Mind Map</span>
+  <h2><span class="bi"><span class="en">One wheel, the whole doctrine of limited power</span><span class="te" lang="te">ఒకే చక్రం — పరిమిత అధికార సిద్ధాంతమంతా</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Drag to pan · wheel to zoom · click a branch to fold · click a leaf for its exam note. Twelve live controls; export exactly what you shaped.</span><span class="te" lang="te">లాగి తిప్పండి · వీల్‌తో జూమ్ · శాఖను నొక్కితే ముడుచుకుంటుంది · ఆకును నొక్కితే పరీక్షా నోట్.</span></span></p>
+ </div>
+ <div class="mm-wrap rv">
+  <div class="mm-stage">
+   <svg id="mmSvg" viewBox="0 0 1600 1600" role="application" aria-label="Indian Polity Unit 13 mind map"></svg>
+   <div class="mm-hint">drag · pan &nbsp;|&nbsp; wheel · zoom &nbsp;|&nbsp; click · expand</div>
+  </div>
+  <div class="mm-panel">
+   <div class="card mm-controls">
+    <h3>Live Controls</h3>
+    <div class="ctl"><label><span class="bi inline"><span class="en">Zoom</span><span class="te" lang="te">జూమ్</span></span> <output id="oZoom">1.00×</output></label><input type="range" id="cZoom" min="0.45" max="2.4" step="0.01" value="1"></div>
+    <div class="ctl"><label><span class="bi inline"><span class="en">Spread</span><span class="te" lang="te">వ్యాప్తి</span></span> <output id="oSpreadMm">280</output></label><input type="range" id="cSpreadMm" min="220" max="344" step="1" value="280"></div>
+    <div class="ctl"><label><span class="bi inline"><span class="en">Label size</span><span class="te" lang="te">అక్షరాలు</span></span> <output id="oLabel">13</output></label><input type="range" id="cLabel" min="10" max="19" step="1" value="13"></div>
+    <div class="ctl"><label><span class="bi inline"><span class="en">Curve</span><span class="te" lang="te">వంపు</span></span> <output id="oCurve">45</output></label><input type="range" id="cCurve" min="0" max="100" step="1" value="45"></div>
+    <div class="sw-row"><span><span class="bi inline"><span class="en">Leaves</span><span class="te" lang="te">ఆకులు</span></span></span><label class="sw"><input type="checkbox" id="cLeaves" checked><i></i></label></div>
+    <div class="sw-row"><span>✦ exam badges</span><label class="sw"><input type="checkbox" id="cHooks" checked><i></i></label></div>
+    <div class="sw-row"><span><span class="bi inline"><span class="en">Slow drift</span><span class="te" lang="te">భ్రమణం</span></span></span><label class="sw"><input type="checkbox" id="cDrift"><i></i></label></div>
+    <div class="mm-btns">
+     <button type="button" class="btn sm ghost" id="bExpand">Expand all</button>
+     <button type="button" class="btn sm ghost" id="bCollapse">Collapse all</button>
+     <button type="button" class="btn sm ghost" id="bRandomMM">✦ Random leaf</button>
+     <button type="button" class="btn sm ghost" id="bResetMM">Reset view</button>
+     <button type="button" class="btn sm" id="bExportMM" style="grid-column:1/-1">⬇ Export SVG</button>
+    </div>
+   </div>
+   <div class="card mm-detail" id="mmDetail"></div>
+  </div>
+ </div>
+</section>
+
+<!-- ===== FLOWS ===== -->
+<section id="flows" style="--acc:var(--amber)">
+ <div class="sec-head rv">
+  <span class="kicker">Image Flowcharts</span>
+  <h2><span class="bi"><span class="en">Four diagram images — download as PNG or SVG</span><span class="te" lang="te">నాలుగు చిత్ర పటాలు — PNG లేదా SVG డౌన్‌లోడ్</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Real embedded diagram images: they render instantly, need no internet, and download for your notes. Tap any box for its bilingual exam note.</span><span class="te" lang="te">ఫైల్‌లోనే పొందుపరిచిన నిజమైన చిత్ర పటాలు — తక్షణమే కనిపిస్తాయి, ఇంటర్నెట్ అవసరం లేదు. ఏ బాక్సునైనా నొక్కితే ద్విభాషా పరీక్షా నోట్.</span></span></p>
+ </div>
+
+ <!-- FLOW 1 -->
+ <div class="flow-block rv" style="--fc:#e8834a">
+  <div class="flow-head">
+   <h3><span class="bi"><span class="en">Image 1 · The three organs</span><span class="te" lang="te">చిత్రం 1 · మూడు అవయవాలు</span></span></h3>
+   <div class="flow-actions"><button type="button" class="btn sm" data-png="flowOrgans">PNG image</button><button type="button" class="btn sm ghost" data-svg="flowOrgans">SVG</button></div>
+  </div>
+  <div class="flow-frame"><div class="flow-stage">
+   <svg id="flowOrgans" viewBox="0 0 1240 480" role="img" aria-label="The three organs of the State and their functions">
+    <defs><marker id="aOg1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e8834a"/></marker>
+    <pattern id="pOg1" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#d9a441" stroke-opacity=".06"/></pattern></defs>
+    <rect width="1240" height="480" fill="#130e20"/><rect width="1240" height="480" fill="url(#pOg1)"/>
+    <text x="20" y="32" fill="#e8834a" font-family="Spline Sans Mono,monospace" font-size="13" font-weight="700" letter-spacing="2">SEPARATION OF POWERS · THREE ORGANS</text>
+    <g stroke="#e8834a" stroke-width="2.4" fill="none" class="fedge" marker-end="url(#aOg1)">
+     <path d="M620 130 L620 180"/><path d="M620 180 L260 260"/><path d="M620 180 L620 260"/><path d="M620 180 L980 260"/>
+    </g>
+    <g class="fnode" data-k="o0" transform="translate(470,70)"><rect class="fbox" width="300" height="60" rx="30" fill="#d9a44114" stroke="#d9a441" stroke-width="2.4"/><text x="150" y="26" text-anchor="middle" fill="#f2eef8" font-size="14" font-weight="700" font-family="Assistant,sans-serif">CONSTITUTION · SUPREME LAW</text><text class="svg-te" x="150" y="46" text-anchor="middle" fill="#ffdca8" font-size="11.5" font-family="Noto Sans Telugu,sans-serif">రాజ్యాంగం · సర్వోన్నత చట్టం</text></g>
+    <g class="fnode" data-k="o1" transform="translate(80,260)"><rect class="fbox" width="360" height="170" rx="10" fill="#e8834a12" stroke="#e8834a" stroke-width="2.6"/><text x="180" y="36" text-anchor="middle" fill="#e8834a" font-size="16" font-weight="700" font-family="Prata,serif">LEGISLATURE</text><text class="svg-te" x="180" y="58" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">శాసనవ్యవస్థ</text>
+     <g font-family="Assistant,sans-serif" font-size="12" fill="#f2eef8"><text x="24" y="92">Function · Makes laws</text><text x="24" y="118">Parliament &amp; State Legislatures</text><text class="svg-te" x="24" y="144" fill="#c4b8d8">విధి · చట్టాలు చేస్తుంది</text></g></g>
+    <g class="fnode" data-k="o2" transform="translate(440,260)"><rect class="fbox" width="360" height="170" rx="10" fill="#5b8fd912" stroke="#5b8fd9" stroke-width="2.6"/><text x="180" y="36" text-anchor="middle" fill="#5b8fd9" font-size="16" font-weight="700" font-family="Prata,serif">EXECUTIVE</text><text class="svg-te" x="180" y="58" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">కార్యనిర్వాహకం</text>
+     <g font-family="Assistant,sans-serif" font-size="12" fill="#f2eef8"><text x="24" y="92">Function · Enforces laws</text><text x="24" y="118">President, Governor, Ministers</text><text class="svg-te" x="24" y="144" fill="#c4b8d8">విధి · చట్టాలు అమలు చేస్తుంది</text></g></g>
+    <g class="fnode" data-k="o3" transform="translate(800,260)"><rect class="fbox" width="360" height="170" rx="10" fill="#7ec95b12" stroke="#7ec95b" stroke-width="2.6"/><text x="180" y="36" text-anchor="middle" fill="#7ec95b" font-size="16" font-weight="700" font-family="Prata,serif">JUDICIARY</text><text class="svg-te" x="180" y="58" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">న్యాయవ్యవస్థ</text>
+     <g font-family="Assistant,sans-serif" font-size="12" fill="#f2eef8"><text x="24" y="92">Function · Interprets laws</text><text x="24" y="118">Supreme Court, High Courts</text><text class="svg-te" x="24" y="144" fill="#c4b8d8">విధి · చట్టాలు వ్యాఖ్యానిస్తుంది</text></g></g>
+    <text x="20" y="456" fill="#c4b8d8" font-size="12" font-family="Assistant,sans-serif">✦ India has a broad separation with checks and balances, not a rigid division.</text>
+   </svg>
+  </div><div class="flow-cap"><span>IMG-01 · three-organs · 1240×480</span><span>make · enforce · interpret</span></div></div>
+  <div class="card flow-detail" data-detail="flowOrgans"></div>
+ </div>
+
+ <!-- FLOW 2 -->
+ <div class="flow-block rv" style="--fc:#3fc9a8">
+  <div class="flow-head">
+   <h3><span class="bi"><span class="en">Image 2 · Dicey's Rule of Law</span><span class="te" lang="te">చిత్రం 2 · డైసీ చట్టపాలన</span></span></h3>
+   <div class="flow-actions"><button type="button" class="btn sm" data-png="flowDicey">PNG image</button><button type="button" class="btn sm ghost" data-svg="flowDicey">SVG</button></div>
+  </div>
+  <div class="flow-frame"><div class="flow-stage">
+   <svg id="flowDicey" viewBox="0 0 1240 640" role="img" aria-label="Dicey's three principles of the rule of law">
+    <defs><marker id="aDi2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3fc9a8"/></marker>
+    <pattern id="pDi2" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#3fc9a8" stroke-opacity=".06"/></pattern></defs>
+    <rect width="1240" height="640" fill="#130e20"/><rect width="1240" height="640" fill="url(#pDi2)"/>
+    <text x="20" y="32" fill="#3fc9a8" font-family="Spline Sans Mono,monospace" font-size="13" font-weight="700" letter-spacing="2">DICEY'S RULE OF LAW · THREE PILLARS</text>
+    <g class="fnode" data-k="d0" transform="translate(470,80)"><rect class="fbox" width="300" height="70" rx="12" fill="#3fc9a814" stroke="#3fc9a8" stroke-width="2.6"/><text x="150" y="32" text-anchor="middle" fill="#3fc9a8" font-size="17" font-weight="700" font-family="Prata,serif">RULE OF LAW</text><text class="svg-te" x="150" y="54" text-anchor="middle" fill="#ffdca8" font-size="11.5" font-family="Noto Sans Telugu,sans-serif">చట్టపాలన · ఎ.వి. డైసీ</text></g>
+    <g stroke="#3fc9a8" stroke-width="2" fill="none" class="fedge" marker-end="url(#aDi2)">
+     <path d="M620 150 L620 200"/><path d="M620 200 L230 280"/><path d="M620 200 L620 280"/><path d="M620 200 L1010 280"/>
+    </g>
+    <g class="fnode" data-k="d1" transform="translate(60,280)"><rect class="fbox" width="340" height="180" rx="10" fill="#d9a44112" stroke="#d9a441" stroke-width="2.4"/><text x="170" y="34" text-anchor="middle" fill="#d9a441" font-size="15" font-weight="700" font-family="Prata,serif">SUPREMACY OF LAW</text><text class="svg-te" x="170" y="56" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">చట్ట ఆధిపత్యం</text>
+     <g font-family="Assistant,sans-serif" font-size="12" fill="#f2eef8"><text x="18" y="92">No arbitrary power; every person is</text><text x="18" y="116">governed by law, not by whim.</text><text class="svg-te" x="18" y="146" fill="#c4b8d8">ఏకపక్ష అధికారం లేదు; చట్టం పాలిస్తుంది</text></g></g>
+    <g class="fnode" data-k="d2" transform="translate(450,280)"><rect class="fbox" width="340" height="180" rx="10" fill="#5b8fd912" stroke="#5b8fd9" stroke-width="2.4"/><text x="170" y="34" text-anchor="middle" fill="#5b8fd9" font-size="15" font-weight="700" font-family="Prata,serif">EQUALITY BEFORE LAW</text><text class="svg-te" x="170" y="56" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">చట్టం ముందు సమానత్వం</text>
+     <g font-family="Assistant,sans-serif" font-size="12" fill="#f2eef8"><text x="18" y="92">All are subject to the same law,</text><text x="18" y="116">whatever their rank. Art 14 in India.</text><text class="svg-te" x="18" y="146" fill="#c4b8d8">అందరూ ఒకే చట్టానికి లోబడతారు · ఆర్ట్ 14</text></g></g>
+    <g class="fnode" data-k="d3" transform="translate(840,280)"><rect class="fbox" width="340" height="180" rx="10" fill="#7ec95b12" stroke="#7ec95b" stroke-width="2.4"/><text x="170" y="34" text-anchor="middle" fill="#7ec95b" font-size="13.5" font-weight="700" font-family="Prata,serif">PREDOMINANCE OF LEGAL SPIRIT</text><text class="svg-te" x="170" y="56" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">న్యాయ స్ఫూర్తి ఆధిక్యత</text>
+     <g font-family="Assistant,sans-serif" font-size="12" fill="#f2eef8"><text x="18" y="92">Rights arise from judicial decisions.</text><text x="18" y="116">In India, rights come from the Constitution.</text><text class="svg-te" x="18" y="146" fill="#c4b8d8">భారతదేశంలో హక్కులు రాజ్యాంగం నుంచి వస్తాయి</text></g></g>
+    <g class="fnode" data-k="d4" transform="translate(340,500)"><rect class="fbox" width="560" height="90" rx="10" fill="#9d6fe014" stroke="#9d6fe0" stroke-width="2.8"/><text x="280" y="36" text-anchor="middle" fill="#9d6fe0" font-size="14" font-weight="700" font-family="Prata,serif">✦ RULE OF LAW IS PART OF THE BASIC STRUCTURE</text><text class="svg-te" x="280" y="60" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">చట్టపాలన మౌలిక స్వరూపంలో భాగం · కేశవానంద భారతి</text></g>
+    <text x="20" y="616" fill="#c4b8d8" font-size="12" font-family="Assistant,sans-serif">✦ Dicey's third pillar is modified in India: rights flow from the Constitution, not only from courts.</text>
+   </svg>
+  </div><div class="flow-cap"><span>IMG-02 · dicey-rule-of-law · 1240×640</span><span>3 pillars</span></div></div>
+  <div class="card flow-detail" data-detail="flowDicey"></div>
+ </div>
+
+ <!-- FLOW 3 -->
+ <div class="flow-block rv" style="--fc:#d95a6e">
+  <div class="flow-head">
+   <h3><span class="bi"><span class="en">Image 3 · Checks and balances between organs</span><span class="te" lang="te">చిత్రం 3 · అవయవాల మధ్య నియంత్రణలు, సమతుల్యాలు</span></span></h3>
+   <div class="flow-actions"><button type="button" class="btn sm" data-png="flowChecks">PNG image</button><button type="button" class="btn sm ghost" data-svg="flowChecks">SVG</button></div>
+  </div>
+  <div class="flow-frame"><div class="flow-stage">
+   <svg id="flowChecks" viewBox="0 0 1000 900" role="img" aria-label="Checks each organ exercises over the others">
+    <defs><marker id="aCk3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d95a6e"/></marker>
+    <pattern id="pCk3" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#d95a6e" stroke-opacity=".06"/></pattern></defs>
+    <rect width="1000" height="900" fill="#130e20"/><rect width="1000" height="900" fill="url(#pCk3)"/>
+    <text x="20" y="32" fill="#d95a6e" font-family="Spline Sans Mono,monospace" font-size="13" font-weight="700" letter-spacing="2">CHECKS AND BALANCES</text>
+    <g stroke="#d95a6e" stroke-width="2.4" fill="none" class="fedge" marker-end="url(#aCk3)">
+     <path d="M500 106 L500 148"/><path d="M500 268 L500 310"/><path d="M500 430 L500 472"/><path d="M500 592 L500 634"/><path d="M500 754 L500 796"/>
+    </g>
+    <g class="fnode" data-k="k0" transform="translate(360,44)"><rect class="fbox" width="280" height="62" rx="31" fill="#d9a44114" stroke="#d9a441" stroke-width="2.4"/><text x="140" y="26" text-anchor="middle" fill="#f2eef8" font-size="13.5" font-weight="700" font-family="Assistant,sans-serif">Each organ checks the others</text><text class="svg-te" x="140" y="48" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">ప్రతి అవయవం ఇతరులను నియంత్రిస్తుంది</text></g>
+    <g class="fnode" data-k="k1" transform="translate(360,148)"><rect class="fbox" width="280" height="120" rx="10" fill="#7ec95b12" stroke="#7ec95b" stroke-width="2.6"/><text x="140" y="32" text-anchor="middle" fill="#f2eef8" font-size="13.5" font-weight="700" font-family="Assistant,sans-serif">Judiciary checks Legislature</text><text class="svg-te" x="140" y="54" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">న్యాయవ్యవస్థ శాసనసభను నియంత్రిస్తుంది</text><text x="140" y="82" text-anchor="middle" fill="#c4b8d8" font-size="10.5" font-family="Assistant,sans-serif">Judicial review strikes down</text><text x="140" y="104" text-anchor="middle" fill="#c4b8d8" font-size="10.5" font-family="Assistant,sans-serif">unconstitutional laws · Arts 13, 32</text></g>
+    <g class="fnode" data-k="k2" transform="translate(360,310)"><rect class="fbox" width="280" height="120" rx="10" fill="#e8834a12" stroke="#e8834a" stroke-width="2.6"/><text x="140" y="32" text-anchor="middle" fill="#f2eef8" font-size="13.5" font-weight="700" font-family="Assistant,sans-serif">Legislature checks Executive</text><text class="svg-te" x="140" y="54" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">శాసనసభ కార్యనిర్వాహకాన్ని నియంత్రిస్తుంది</text><text x="140" y="82" text-anchor="middle" fill="#c4b8d8" font-size="10.5" font-family="Assistant,sans-serif">Questions, motions, committees,</text><text x="140" y="104" text-anchor="middle" fill="#c4b8d8" font-size="10.5" font-family="Assistant,sans-serif">collective responsibility · Art 75</text></g>
+    <g class="fnode" data-k="k3" transform="translate(360,472)"><rect class="fbox" width="280" height="120" rx="10" fill="#5b8fd912" stroke="#5b8fd9" stroke-width="2.6"/><text x="140" y="32" text-anchor="middle" fill="#f2eef8" font-size="13.5" font-weight="700" font-family="Assistant,sans-serif">Executive aids Judiciary</text><text class="svg-te" x="140" y="54" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">కార్యనిర్వాహకం న్యాయవ్యవస్థకు సహాయం</text><text x="140" y="82" text-anchor="middle" fill="#c4b8d8" font-size="10.5" font-family="Assistant,sans-serif">Appoints judges through collegium</text><text x="140" y="104" text-anchor="middle" fill="#c4b8d8" font-size="10.5" font-family="Assistant,sans-serif">process · Arts 124, 217</text></g>
+    <g class="fnode" data-k="k4" transform="translate(360,634)"><rect class="fbox" width="280" height="120" rx="10" fill="#9d6fe012" stroke="#9d6fe0" stroke-width="2.6"/><text x="140" y="32" text-anchor="middle" fill="#f2eef8" font-size="13.5" font-weight="700" font-family="Assistant,sans-serif">Legislature checks Judiciary</text><text class="svg-te" x="140" y="54" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">శాసనసభ న్యాయవ్యవస్థను నియంత్రిస్తుంది</text><text x="140" y="82" text-anchor="middle" fill="#c4b8d8" font-size="10.5" font-family="Assistant,sans-serif">Impeachment of judges ·</text><text x="140" y="104" text-anchor="middle" fill="#c4b8d8" font-size="10.5" font-family="Assistant,sans-serif">Art 124(4); amendment power · Art 368</text></g>
+    <g class="fnode" data-k="k5" transform="translate(320,796)"><rect class="fbox" width="360" height="72" rx="9" fill="#3fc9a814" stroke="#3fc9a8" stroke-width="3"/><text x="180" y="32" text-anchor="middle" fill="#3fc9a8" font-size="14.5" font-weight="700" font-family="Assistant,sans-serif">✦ No organ becomes supreme</text><text class="svg-te" x="180" y="56" text-anchor="middle" fill="#ffdca8" font-size="12.5" font-family="Noto Sans Telugu,sans-serif">ఏ అవయవం సర్వోన్నతం కాదు</text></g>
+   </svg>
+  </div><div class="flow-cap"><span>IMG-03 · checks-balances · 1000×900</span><span>mutual limits</span></div></div>
+  <div class="card flow-detail" data-detail="flowChecks"></div>
+ </div>
+
+ <!-- FLOW 4 -->
+ <div class="flow-block rv" style="--fc:#5b8fd9">
+  <div class="flow-head">
+   <h3><span class="bi"><span class="en">Image 4 · The due process evolution</span><span class="te" lang="te">చిత్రం 4 · న్యాయప్రక్రియ పరిణామం</span></span></h3>
+   <div class="flow-actions"><button type="button" class="btn sm" data-png="flowDue">PNG image</button><button type="button" class="btn sm ghost" data-svg="flowDue">SVG</button></div>
+  </div>
+  <div class="flow-frame"><div class="flow-stage">
+   <svg id="flowDue" viewBox="0 0 1240 400" role="img" aria-label="Evolution from procedure established by law to due process">
+    <defs><marker id="aDu4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5b8fd9"/></marker>
+    <pattern id="pDu4" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#5b8fd9" stroke-opacity=".06"/></pattern></defs>
+    <rect width="1240" height="400" fill="#130e20"/><rect width="1240" height="400" fill="url(#pDu4)"/>
+    <text x="20" y="32" fill="#5b8fd9" font-family="Spline Sans Mono,monospace" font-size="13" font-weight="700" letter-spacing="2">PROCEDURE ESTABLISHED BY LAW → DUE PROCESS</text>
+    <g stroke="#5b8fd9" stroke-width="2.6" fill="none" class="fedge" marker-end="url(#aDu4)">
+     <path d="M400 165 L460 165"/><path d="M780 165 L840 165"/>
+    </g>
+    <g class="fnode" data-k="u1" transform="translate(40,105)"><rect class="fbox" width="360" height="130" rx="10" fill="#d95a6e12" stroke="#d95a6e" stroke-width="2.8"/><text x="180" y="34" text-anchor="middle" fill="#d95a6e" font-size="15" font-weight="700" font-family="Prata,serif">A.K. GOPALAN · 1950</text><text class="svg-te" x="180" y="56" text-anchor="middle" fill="#ffdca8" font-size="11.5" font-family="Noto Sans Telugu,sans-serif">ఎ.కె. గోపాలన్</text><text x="180" y="84" text-anchor="middle" fill="#c4b8d8" font-size="10.5" font-family="Assistant,sans-serif">Narrow reading · any procedure</text><text x="180" y="104" text-anchor="middle" fill="#c4b8d8" font-size="10.5" font-family="Assistant,sans-serif">established by law is enough</text></g>
+    <g class="fnode" data-k="u2" transform="translate(460,105)"><rect class="fbox" width="320" height="130" rx="10" fill="#d9a44112" stroke="#d9a441" stroke-width="2.6"/><text x="160" y="34" text-anchor="middle" fill="#d9a441" font-size="15" font-weight="700" font-family="Prata,serif">ARTICLE 21</text><text class="svg-te" x="160" y="56" text-anchor="middle" fill="#ffdca8" font-size="11.5" font-family="Noto Sans Telugu,sans-serif">ఆర్టికల్ 21</text><text x="160" y="84" text-anchor="middle" fill="#c4b8d8" font-size="10.5" font-family="Assistant,sans-serif">Life &amp; personal liberty except</text><text x="160" y="104" text-anchor="middle" fill="#c4b8d8" font-size="10.5" font-family="Assistant,sans-serif">by procedure established by law</text></g>
+    <g class="fnode" data-k="u3" transform="translate(840,105)"><rect class="fbox" width="360" height="130" rx="10" fill="#7ec95b14" stroke="#7ec95b" stroke-width="3"/><text x="180" y="34" text-anchor="middle" fill="#7ec95b" font-size="15" font-weight="700" font-family="Prata,serif">✦ MANEKA GANDHI · 1978</text><text class="svg-te" x="180" y="56" text-anchor="middle" fill="#ffdca8" font-size="11.5" font-family="Noto Sans Telugu,sans-serif">మేనకా గాంధీ</text><text x="180" y="84" text-anchor="middle" fill="#c4b8d8" font-size="10.5" font-family="Assistant,sans-serif">Procedure must be just, fair</text><text x="180" y="104" text-anchor="middle" fill="#c4b8d8" font-size="10.5" font-family="Assistant,sans-serif">and reasonable · due process read in</text></g>
+    <g class="fnode" data-k="u4" transform="translate(340,272)"><rect class="fbox" width="560" height="70" rx="9" fill="#3fc9a812" stroke="#3fc9a8" stroke-width="2.6"/><text x="280" y="30" text-anchor="middle" fill="#3fc9a8" font-size="13.5" font-weight="700" font-family="Assistant,sans-serif">✦ Article 22 adds safeguards on arrest and detention</text><text class="svg-te" x="280" y="52" text-anchor="middle" fill="#ffdca8" font-size="11.5" font-family="Noto Sans Telugu,sans-serif">ఆర్టికల్ 22 అరెస్టు, నిర్బంధంపై రక్షణలు జోడిస్తుంది</text></g>
+    <text x="20" y="378" fill="#c4b8d8" font-size="12" font-family="Assistant,sans-serif">✦ The phrase 'procedure established by law' is borrowed from Japan; due process is American.</text>
+   </svg>
+  </div><div class="flow-cap"><span>IMG-04 · due-process-evolution · 1240×400</span><span>1950 → 1978</span></div></div>
+  <div class="card flow-detail" data-detail="flowDue"></div>
+ </div>
+</section>
+
+<!-- ===== LOOKUPS ===== -->
+<section id="lookups" style="--acc:var(--teal)">
+ <div class="sec-head rv">
+  <span class="kicker">Rapid Revision Lookups</span>
+  <h2><span class="bi"><span class="en">Eleven tables. Every fact an examiner loves.</span><span class="te" lang="te">పదకొండు పట్టికలు — పరీక్షకు ప్రాణమైన ప్రతి వాస్తవం.</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Search across English &amp; Telugu, switch tabs, export CSV. Exam-trap notes flag the classic confusions.</span><span class="te" lang="te">ఇంగ్లిష్–తెలుగు రెండింటిలోనూ వెతకండి, ట్యాబులు మార్చండి, CSV ఎగుమతి.</span></span></p>
+ </div>
+ <div class="rv">
+  <div class="lk-toolbar">
+   <div class="lk-tabs" id="lkTabs" role="tablist"></div>
+   <div class="lk-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5 5"/></svg><input id="lkSearch" type="text" placeholder="Search facts / వెతకండి…" aria-label="Search lookup tables"></div>
+  </div>
+  <div class="lk-meta"><span class="cnt-txt" id="lkCount"></span><button type="button" class="btn sm ghost" id="lkCsv">⬇ CSV</button></div>
+  <div class="tbl-wrap"><table id="lkTable"><thead></thead><tbody></tbody></table></div>
+  <div class="hook lk-note" id="lkNote"></div>
+ </div>
+</section>
+
+<!-- ===== MEMORY ===== -->
+<section id="memory" style="--acc:var(--amber)">
+ <div class="sec-head rv">
+  <span class="kicker"><span class="bi inline"><span class="en">Memory Hooks</span><span class="te" lang="te">జ్ఞాపక సూత్రాలు</span></span></span>
+  <h2><span class="bi"><span class="en">Sixteen shortcuts that lock the facts in</span><span class="te" lang="te">వాస్తవాలను బంధించే 16 షార్ట్‌కట్‌లు</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Read the hook → hide the mapping → recall aloud → reveal. That 20-second loop is active recall.</span><span class="te" lang="te">సూత్రం చదవండి → జాబితా దాచండి → గట్టిగా జ్ఞాపకం చేసుకోండి → సరిచూడండి.</span></span></p>
+ </div>
+ <div class="mn-toolbar rv" id="mnToolbar"></div>
+ <div class="mn-grid" id="mnGrid"></div>
+</section>
+
+<!-- ===== QUIZ ===== -->
+<section id="quiz" style="--acc:var(--green)">
+ <div class="sec-head rv">
+  <span class="kicker">Exam Drill</span>
+  <h2><span class="bi"><span class="en">Eighteen questions. Instant verdicts.</span><span class="te" lang="te">పద్దెనిమిది ప్రశ్నలు — తక్షణ తీర్పు.</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Keys <span class="kbd">1</span>–<span class="kbd">4</span> answer, <span class="kbd">Enter</span> advances. Best score saved on this device.</span><span class="te" lang="te"><span class="kbd">1</span>–<span class="kbd">4</span> కీలతో సమాధానం, <span class="kbd">Enter</span>తో ముందుకు.</span></span></p>
+ </div>
+ <div class="card quiz-shell rv" id="quizBox" aria-live="polite"></div>
+</section>
+</main>
+
+<footer>
+ <div class="foot-in">
+  <div>
+   <div class="foot-brand"><span class="bi inline"><span class="en">TRIPARTITE BALANCE CODEX</span><span class="te" lang="te">త్రిసమతుల్య కోడెక్స్</span></span></div>
+   <p><span class="bi"><span class="en">Unit 13: Constitutionalism, Rule of Law and Separation of Powers. Firm anchors: the Constitution is supreme and Article 13 voids laws violating Fundamental Rights; Articles 32 and 226 give judicial review; Article 50 separates the judiciary from the executive; Articles 121 and 211 bar legislatures from discussing judges' conduct while Articles 122 and 212 bar courts from questioning proceedings; Article 21 was expanded into due process by Maneka Gandhi (1978); and the rule of law is part of the basic structure. The Tripartite Balance Console is a schematic teaching model, not an official record. Verify against the latest official text before the examination.</span><span class="te" lang="te">యూనిట్ 13: రాజ్యాంగవాదం, చట్టపాలన, అధికార విభజన. స్థిర ఆధారాలు: రాజ్యాంగం సర్వోన్నతం; ఆర్టికల్ 13 ప్రాథమిక హక్కులను ఉల్లంఘించే చట్టాలను చెల్లనిది చేస్తుంది; ఆర్టికల్స్ 32, 226 న్యాయ సమీక్ష ఇస్తాయి; ఆర్టికల్ 50 కార్యనిర్వాహకం నుంచి న్యాయవ్యవస్థను వేరు చేస్తుంది; ఆర్టికల్స్ 121, 211 న్యాయమూర్తుల ప్రవర్తనపై శాసనసభల చర్చను నిషేధిస్తాయి; ఆర్టికల్స్ 122, 212 కార్యకలాపాలను ప్రశ్నించడాన్ని కోర్టులకు నిషేధిస్తాయి; ఆర్టికల్ 21ని మేనకా గాంధీ (1978) న్యాయప్రక్రియగా విస్తరించింది; చట్టపాలన మౌలిక స్వరూపంలో భాగం. త్రిసమతుల్య కన్సోల్ బోధనా నమూనా, అధికారిక రికార్డు కాదు. పరీక్షకు ముందు తాజా అధికారిక పాఠ్యంతో ధృవీకరించండి.</span></span></p>
+  </div>
+  <div>
+   <h4>Verify &amp; extend</h4>
+   <ul>
+    <li><a href="https://legislative.gov.in" target="_blank" rel="noopener noreferrer">legislative.gov.in — Constitution</a></li>
+    <li><a href="https://www.indiacode.nic.in" target="_blank" rel="noopener noreferrer">indiacode.nic.in — India Code</a></li>
+    <li><a href="https://main.sci.gov.in" target="_blank" rel="noopener noreferrer">sci.gov.in — Supreme Court</a></li>
+    <li><a href="https://www.upsc.gov.in" target="_blank" rel="noopener noreferrer">upsc.gov.in — syllabi &amp; papers</a></li>
+   </ul>
+  </div>
+  <div>
+   <h4><span class="bi inline"><span class="en">Shortcuts</span><span class="te" lang="te">షార్ట్‌కట్‌లు</span></span></h4>
+   <ul>
+    <li><span class="kbd">L</span> — <span class="bi inline"><span class="en">cycle language</span><span class="te" lang="te">భాష మార్చండి</span></span></li>
+    <li><span class="kbd">Space</span> — cycle situations</li>
+    <li><span class="kbd">←</span> <span class="kbd">→</span> — step one situation</li>
+    <li><span class="kbd">1</span>–<span class="kbd">4</span> — quiz answers</li>
+   </ul>
+  </div>
+ </div>
+</footer>
+
+<button type="button" id="toTop" aria-label="Back to top">↑</button>
+<div id="toast" role="status"></div>
+
+<script>
+"use strict";
+/* ===== helpers ===== */
+const B=(e,t)=>({e,t});
+const bi=(o,inline)=>`<span class="bi${inline?" inline":""}"><span class="en">${o.e}</span><span class="te" lang="te">${o.t}</span></span>`;
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const lang=()=>document.body.dataset.lang;
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),2400);}
+function copyText(txt,msg){const done=()=>toast(msg);const fb=()=>{const ta=document.createElement("textarea");ta.value=txt;ta.style.cssText="position:fixed;opacity:0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done();}catch(e){toast("Copy failed — select manually");}ta.remove();};
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(fb);}else fb();}
+function saveBlob(name,blob){const u=URL.createObjectURL(blob);const a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);}
+function download(name,content,type){saveBlob(name,new Blob([content],{type}));}
+function cardHTML(d){return `<div class="card info-card rv" style="--ic:${d.c}"><h4>${bi(d.t)}</h4><p>${bi(d.b)}</p>${d.tags?`<div class="tags">${d.tags.map(t=>`<span class="chip">${t}</span>`).join("")}</div>`:""}</div>`;}
+
+/* ===== ORGANS & CHECKS ===== */
+const ORGS=[
+ {key:"legislative",c:"#e8834a",t:B("Legislature","శాసనవ్యవస్థ"),func:B("Makes laws","చట్టాలు చేస్తుంది"),who:B("Parliament & State Legislatures","పార్లమెంటు, రాష్ట్ర శాసనసభలు"),
+  d:B("The law-making organ. It enacts, amends and repeals laws, controls the purse and holds the executive to account.","చట్టనిర్మాణ అవయవం. చట్టాలను రూపొందించి, సవరించి, రద్దు చేస్తుంది; ధనాన్ని నియంత్రించి, కార్యనిర్వాహకాన్ని జవాబుదారీగా ఉంచుతుంది.")},
+ {key:"executive",c:"#5b8fd9",t:B("Executive","కార్యనిర్వాహకం"),func:B("Enforces laws","చట్టాలను అమలు చేస్తుంది"),who:B("President, Governor, Ministers","రాష్ట్రపతి, గవర్నర్, మంత్రులు"),
+  d:B("The law-enforcing organ. It implements laws, runs administration and conducts policy, subject to legislative control and judicial review.","చట్టాలను అమలు చేసే అవయవం. చట్టాలను అమలు చేసి, పరిపాలన నడిపి, విధానాలు చేపడుతుంది; శాసన నియంత్రణ, న్యాయ సమీక్షకు లోబడి.")},
+ {key:"judiciary",c:"#7ec95b",t:B("Judiciary","న్యాయవ్యవస్థ"),func:B("Interprets laws","చట్టాలను వ్యాఖ్యానిస్తుంది"),who:B("Supreme Court & High Courts","సుప్రీంకోర్టు, హైకోర్టులు"),
+  d:B("The law-interpreting organ. It adjudicates disputes, protects rights through judicial review and guards the Constitution.","చట్టాలను వ్యాఖ్యానించే అవయవం. వివాదాలను తీర్చి, న్యాయ సమీక్ష ద్వారా హక్కులను రక్షించి, రాజ్యాంగాన్ని కాపాడుతుంది.")}
+];
+const ORGMAP={};ORGS.forEach(o=>ORGMAP[o.key]=o);
+const CHECKS=[
+ {key:"judicialreview",org:"judiciary",c:"#7ec95b",t:B("Judicial Review","న్యాయ సమీక్ష"),arts:"Arts 13 · 32 · 226",
+  d:B("Courts strike down laws or executive actions that violate the Constitution.","రాజ్యాంగాన్ని ఉల్లంఘించే చట్టాలు లేదా కార్యనిర్వాహక చర్యలను కోర్టులు కొట్టివేస్తాయి.")},
+ {key:"dueprocess21",org:"judiciary",c:"#3fc9a8",t:B("Due Process · Art 21","న్యాయప్రక్రియ · ఆర్ట్ 21"),arts:"Art 21",
+  d:B("Deprivation of life or liberty must follow a just, fair and reasonable procedure.","జీవితం లేదా స్వేచ్ఛను కోల్పోవడం న్యాయసమ్మత, సహేతుక ప్రక్రియను అనుసరించాలి.")},
+ {key:"dueprocess22",org:"judiciary",c:"#3fc9a8",t:B("Arrest Safeguards · Art 22","అరెస్టు రక్షణలు · ఆర్ట్ 22"),arts:"Art 22",
+  d:B("An arrested person must be told the grounds, allowed a lawyer and produced before a magistrate within 24 hours.","అరెస్టయిన వ్యక్తికి కారణాలు తెలిపి, న్యాయవాదిని అనుమతించి, 24 గంటల్లో మేజిస్ట్రేట్ ముందు హాజరుపరచాలి.")},
+ {key:"accountability",org:"legislative",c:"#e8834a",t:B("Collective Responsibility · Art 75","సామూహిక బాధ్యత · ఆర్ట్ 75"),arts:"Art 75",
+  d:B("The Council of Ministers is collectively responsible to the Lok Sabha and can be removed by a no-confidence motion.","మంత్రిమండలి లోక్‌సభకు సామూహికంగా బాధ్యత వహిస్తుంది; అవిశ్వాస తీర్మానంతో తొలగించవచ్చు.")},
+ {key:"impeachment",org:"legislative",c:"#e8834a",t:B("Impeachment of Judges","న్యాయమూర్తుల అభిశంసన"),arts:"Art 124(4) · 217",
+  d:B("Parliament may remove judges of the higher judiciary on proved misbehaviour or incapacity.","నిరూపిత అప్రవర్తన లేదా అసమర్థతపై పార్లమెంటు ఉన్నత న్యాయవ్యవస్థ న్యాయమూర్తులను తొలగించవచ్చు.")},
+ {key:"amendment",org:"legislative",c:"#e8834a",t:B("Amending Power · Art 368","సవరణ అధికారం · ఆర్ట్ 368"),arts:"Art 368",
+  d:B("Parliament may amend the Constitution, a check on judicial interpretation, but subject to the basic structure.","పార్లమెంటు రాజ్యాంగాన్ని సవరించవచ్చు — న్యాయ వ్యాఖ్యానంపై నియంత్రణ — కానీ మౌలిక స్వరూపానికి లోబడి.")},
+ {key:"appointment",org:"executive",c:"#5b8fd9",t:B("Appointment of Judges","న్యాయమూర్తుల నియామకం"),arts:"Arts 124 · 217",
+  d:B("Judges of the higher judiciary are appointed by the executive through the collegium process.","ఉన్నత న్యాయవ్యవస్థ న్యాయమూర్తులను కాలేజియం ప్రక్రియ ద్వారా కార్యనిర్వాహకం నియమిస్తుంది.")},
+ {key:"ordinance",org:"executive",c:"#5b8fd9",t:B("Ordinance Power","ఆర్డినెన్స్ అధికారం"),arts:"Arts 123 · 213",
+  d:B("The President or Governor may promulgate ordinances when the legislature is not in session — an executive check with legislative function.","శాసనసభ సమావేశంలో లేనప్పుడు రాష్ట్రపతి లేదా గవర్నర్ ఆర్డినెన్సులు జారీ చేయవచ్చు.")},
+ {key:"contempt",org:"judiciary",c:"#7ec95b",t:B("Contempt Power","ధిక్కార అధికారం"),arts:"Art 129 · 215",
+  d:B("Courts can punish contempt to ensure their orders are obeyed.","తమ ఉత్తర్వులు పాటించబడేలా కోర్టులు ధిక్కారానికి శిక్షించవచ్చు.")},
+ {key:"art121",org:"legislative",c:"#9d6fe0",t:B("No Discussion of Judges · Art 121","న్యాయమూర్తులపై చర్చ నిషేధం · ఆర్ట్ 121"),arts:"Art 121 · 211",
+  d:B("The conduct of a judge cannot be discussed in Parliament or a State legislature except on a motion for removal.","తొలగింపు తీర్మానం తప్ప పార్లమెంటు లేదా రాష్ట్ర శాసనసభలో న్యాయమూర్తి ప్రవర్తనపై చర్చించకూడదు.")},
+ {key:"art122",org:"judiciary",c:"#9d6fe0",t:B("No Court Inquiry · Art 122","కోర్టు విచారణ లేదు · ఆర్ట్ 122"),arts:"Art 122 · 212",
+  d:B("Courts cannot inquire into the proceedings of Parliament or a State legislature.","పార్లమెంటు లేదా రాష్ట్ర శాసనసభ కార్యకలాపాలపై కోర్టులు విచారణ చేయలేవు.")}
+];
+const CHECKMAP={};CHECKS.forEach(c=>CHECKMAP[c.key]=c);
+const SCENARIOS=[
+ {key:"lawviolfr",t:B("Legislature passes a law violating Fundamental Rights","శాసనసభ ప్రాథమిక హక్కులను ఉల్లంఘించే చట్టం చేస్తుంది"),check:"judicialreview",out:B("Struck down by judicial review","న్యాయ సమీక్ష ద్వారా రద్దు"),cls:"no",
+  note:B("Under Articles 13, 32 and 226, the courts strike down any law that violates Fundamental Rights.","ఆర్టికల్స్ 13, 32, 226 కింద, ప్రాథమిక హక్కులను ఉల్లంఘించే ఏ చట్టాన్నైనా కోర్టులు కొట్టివేస్తాయి.")},
+ {key:"arrestnoground",t:B("A person is arrested without being told the grounds","వ్యక్తికి కారణాలు తెలపకుండా అరెస్టు చేశారు"),check:"dueprocess22",out:B("Art 22 safeguards apply","ఆర్ట్ 22 రక్షణలు వర్తిస్తాయి"),cls:"cool",
+  note:B("Article 22 requires that an arrested person be informed of the grounds and allowed legal counsel.","అరెస్టయిన వ్యక్తికి కారణాలు తెలిపి, న్యాయ సహాయం అనుమతించాలని ఆర్టికల్ 22 కోరుతుంది.")},
+ {key:"unfairproc",t:B("A person is detained under an unfair procedure","వ్యక్తిని అన్యాయ ప్రక్రియ కింద నిర్బంధించారు"),check:"dueprocess21",out:B("Art 21 requires fair procedure","ఆర్ట్ 21 న్యాయసమ్మత ప్రక్రియ కోరుతుంది"),cls:"cool",
+  note:B("After Maneka Gandhi, Article 21 demands a procedure that is just, fair and reasonable, not any procedure on the statute book.","మేనకా గాంధీ తర్వాత, ఆర్టికల్ 21 చట్టపట్టికపై ఏదైనా ప్రక్రియ కాదు, న్యాయసమ్మత, సహేతుక ప్రక్రియను కోరుతుంది.")},
+ {key:"judgdiscuss",t:B("Parliament debates a judge's conduct casually","పార్లమెంటు న్యాయమూర్తి ప్రవర్తనపై యథేచ్ఛగా చర్చిస్తుంది"),check:"art121",out:B("Barred by Art 121","ఆర్ట్ 121 నిషేధిస్తుంది"),cls:"no",
+  note:B("Article 121 bars discussion of a judge's conduct in Parliament except on a motion for removal.","తొలగింపు తీర్మానం తప్ప పార్లమెంటులో న్యాయమూర్తి ప్రవర్తనపై చర్చను ఆర్టికల్ 121 నిషేధిస్తుంది.")},
+ {key:"courtparliament",t:B("A court tries to question internal proceedings of Parliament","కోర్టు పార్లమెంటు అంతర్గత కార్యకలాపాలను ప్రశ్నించడానికి ప్రయత్నిస్తుంది"),check:"art122",out:B("Barred by Art 122","ఆర్ట్ 122 నిషేధిస్తుంది"),cls:"no",
+  note:B("Article 122 bars courts from inquiring into the proceedings of Parliament.","పార్లమెంటు కార్యకలాపాలపై విచారణ చేయకుండా ఆర్టికల్ 122 కోర్టులను నిషేధిస్తుంది.")},
+ {key:"execignore",t:B("The executive ignores a court order","కార్యనిర్వాహకం కోర్టు ఉత్తర్వును నిర్లక్ష్యం చేస్తుంది"),check:"contempt",out:B("Contempt proceedings","ధిక్కార చర్యలు"),cls:"no",
+  note:B("Courts can punish contempt to compel obedience to their orders, checking executive non-compliance.","కోర్టు ఉత్తర్వులకు లోబడేలా చేయడానికి కోర్టులు ధిక్కారానికి శిక్షించవచ్చు.")},
+ {key:"ordinance",t:B("Parliament is not in session and an urgent law is needed","పార్లమెంటు సమావేశంలో లేదు, అత్యవసర చట్టం కావాలి"),check:"ordinance",out:B("Ordinance under Art 123","ఆర్ట్ 123 కింద ఆర్డినెన్స్"),cls:"cool",
+  note:B("The President may promulgate an ordinance under Article 123, which must later be approved by Parliament.","ఆర్టికల్ 123 కింద రాష్ట్రపతి ఆర్డినెన్స్ జారీ చేయవచ్చు; దాన్ని తర్వాత పార్లమెంటు ఆమోదించాలి.")},
+ {key:"minrefuse",t:B("The Council of Ministers loses the House's confidence","మంత్రిమండలి సభ విశ్వాసాన్ని కోల్పోతుంది"),check:"accountability",out:B("No-confidence removes it","అవిశ్వాసం తొలగిస్తుంది"),cls:"no",
+  note:B("Under Article 75 the Council of Ministers is collectively responsible to the Lok Sabha and must resign on losing confidence.","ఆర్టికల్ 75 కింద మంత్రిమండలి లోక్‌సభకు సామూహికంగా బాధ్యత వహిస్తుంది; విశ్వాసం కోల్పోతే రాజీనామా చేయాలి.")},
+ {key:"delegation",t:B("Legislature hands essential law-making to the executive","శాసనసభ ముఖ్యమైన చట్టనిర్మాణాన్ని కార్యనిర్వాహకానికి అప్పగిస్తుంది"),check:"judicialreview",out:B("Excessive delegation struck down","అతి ప్రతినిధిత చట్టం రద్దు"),cls:"no",
+  note:B("Courts strike down excessive delegation that abdicates essential legislative functions.","ముఖ్యమైన శాసన విధులను వదిలివేసే అతి ప్రతినిధిత చట్టాన్ని కోర్టులు కొట్టివేస్తాయి.")},
+ {key:"remjudge",t:B("A Supreme Court judge is to be removed for misbehaviour","సుప్రీంకోర్టు న్యాయమూర్తిని అప్రవర్తనపై తొలగించాలి"),check:"impeachment",out:B("Impeachment under Art 124(4)","ఆర్ట్ 124(4) కింద అభిశంసన"),cls:"no",
+  note:B("Judges can be removed only by impeachment in Parliament on proved misbehaviour or incapacity.","నిరూపిత అప్రవర్తన లేదా అసమర్థతపై పార్లమెంటు అభిశంసన ద్వారా మాత్రమే న్యాయమూర్తులను తొలగించవచ్చు.")}
+];
+
+/* ===== SYLLABUS ===== */
+const SYLLABUS=[
+ {n:"A",sc:"var(--gold)",t:B("Constitutional supremacy and limited government","రాజ్యాంగ ఆధిపత్యం, పరిమిత ప్రభుత్వం"),k:[B("The Constitution is the supreme law","రాజ్యాంగం సర్వోన్నత చట్టం"),B("Article 13 voids rights-violating laws","ఆర్టికల్ 13 హక్కుల ఉల్లంఘన చట్టాలను రద్దు చేస్తుంది")],go:"#supremacy",gl:B("Supremacy","ఆధిపత్యం")},
+ {n:"B",sc:"var(--amber)",t:B("Legislative, executive and judicial functions","శాసన, కార్యనిర్వాహక, న్యాయ విధులు"),k:[B("Make, enforce and interpret laws","చట్టాలు చేయడం, అమలు, వ్యాఖ్యానం"),B("Broad separation with checks","నియంత్రణలతో విస్తృత విభజన")],go:"#separation",gl:B("Separation","విభజన")},
+ {n:"C",sc:"var(--green)",t:B("Checks and balances, accountability and due process","నియంత్రణలు, సమతుల్యాలు, జవాబుదారీతనం, న్యాయప్రక్రియ"),k:[B("Each organ limits the others","ఒక అవయవం మిగతా వాటిని పరిమితం చేస్తుంది"),B("Due process under Article 21","ఆర్టికల్ 21 కింద న్యాయప్రక్రియ")],go:"#checks",gl:B("Checks & Due Process","నియంత్రణలు, న్యాయప్రక్రియ")}
+];
+
+/* ===== CONTENT ===== */
+const SUPREMACY=[
+ {c:"var(--gold)",t:B("The Constitution is supreme","రాజ్యాంగం సర్వోన్నతం"),b:B("Every organ derives its authority from the Constitution and must act within its limits.","ప్రతి అవయవం రాజ్యాంగం నుంచి అధికారం పొంది, దాని పరిధిలోనే పనిచేయాలి."),tags:["✦ supremacy"]},
+ {c:"var(--rose)",t:B("Article 13 · voiding power","ఆర్టికల్ 13 · రద్దు అధికారం"),b:B("Any law that takes away or abridges Fundamental Rights is void to that extent.","ప్రాథమిక హక్కులను హరించే లేదా తగ్గించే ఏ చట్టమైనా ఆ మేరకు చెల్లనిది."),tags:["✦ Article 13"]},
+ {c:"var(--teal)",t:B("Limited government","పరిమిత ప్రభుత్వం"),b:B("Constitutionalism limits state power so that no authority is arbitrary or absolute.","రాజ్యాంగవాదం రాష్ట్ర అధికారాన్ని పరిమితం చేస్తుంది; ఏ అధికారమూ ఏకపక్షం కాదు, అపరిమితం కాదు."),tags:["✦ constitutionalism"]},
+ {c:"var(--blue)",t:B("Judicial review enforces it","న్యాయ సమీక్ష అమలు చేస్తుంది"),b:B("Courts test laws and executive acts against the Constitution under Articles 32 and 226.","కోర్టులు ఆర్టికల్స్ 32, 226 కింద చట్టాలు, కార్యనిర్వాహక చర్యలను రాజ్యాంగంతో పరీక్షిస్తాయి."),tags:["✦ Arts 32 · 226"]},
+ {c:"var(--violet)",t:B("Government of laws","చట్టాల ప్రభుత్వం"),b:B("The rule of law means government by law, not by the will of individuals.","చట్టపాలన అంటే వ్యక్తుల ఇష్టంతో కాదు, చట్టంతో పాలన."),tags:["rule of law"]},
+ {c:"var(--green)",t:B("Accountability","జవాబుదారీతనం"),b:B("Limited government requires every organ to answer for its actions to the people and the law.","పరిమిత ప్రభుత్వానికి ప్రతి అవయవం ప్రజలకు, చట్టానికి తన చర్యలకు జవాబుదారీగా ఉండాలి."),tags:["accountability"]}
+];
+const RULEOFLAW=[
+ {c:"var(--teal)",t:B("Supremacy of law","చట్ట ఆధిపత్యం"),b:B("No one is above the law; every person is governed by established law, not arbitrary power.","ఎవరూ చట్టానికి అతీతులు కాదు; ప్రతి వ్యక్తి ఏకపక్ష అధికారంతో కాదు, స్థాపిత చట్టంతో పాలించబడతారు."),tags:["✦ Dicey 1"]},
+ {c:"var(--blue)",t:B("Equality before law","చట్టం ముందు సమానత్వం"),b:B("All are subject to the same law regardless of rank; Article 14 guarantees this in India.","హోదాతో సంబంధం లేకుండా అందరూ ఒకే చట్టానికి లోబడతారు; భారతదేశంలో ఆర్టికల్ 14 దీన్ని హామీ ఇస్తుంది."),tags:["✦ Dicey 2 · Art 14"]},
+ {c:"var(--green)",t:B("Predominance of legal spirit","న్యాయ స్ఫూర్తి ఆధిక్యత"),b:B("Dicey saw rights as arising from judicial decisions; in India rights flow from the Constitution itself.","డైసీ హక్కులు న్యాయ నిర్ణయాల నుంచి ఉద్భవిస్తాయని చూశారు; భారతదేశంలో హక్కులు రాజ్యాంగం నుంచే వస్తాయి."),tags:["✦ Dicey 3 · adapted"]},
+ {c:"var(--gold)",t:B("A basic feature","ఒక మౌలిక లక్షణం"),b:B("The Supreme Court has held the rule of law to be part of the basic structure of the Constitution.","సుప్రీంకోర్టు చట్టపాలనను రాజ్యాంగ మౌలిక స్వరూపంలో భాగంగా పేర్కొంది."),tags:["✦ basic structure"]},
+ {c:"var(--rose)",t:B("No arbitrary power","ఏకపక్ష అధికారం లేదు"),b:B("State action must have legal authority and follow fair procedure; arbitrariness violates equality.","రాష్ట్ర చర్యకు చట్టపరమైన అధికారం ఉండాలి, న్యాయసమ్మత ప్రక్రియను అనుసరించాలి; ఏకపక్షత్వం సమానత్వాన్ని ఉల్లంఘిస్తుంది."),tags:["✦ Art 14"]},
+ {c:"var(--violet)",t:B("Exception for officials","అధికారులకు మినహాయింపు"),b:B("In India, certain officials like the President and Governors enjoy immunities, a qualification of Dicey's second principle.","భారతదేశంలో రాష్ట్రపతి, గవర్నర్ల వంటి కొంతమంది అధికారులు మినహాయింపులు పొందుతారు; ఇది డైసీ రెండవ సూత్రానికి ఒక అర్హత."),tags:["qualification"]}
+];
+const CHECKSLIST=CHECKS;
+const DUEPROCESS=[
+ {c:"var(--green)",t:B("Procedure established by law","చట్టం ద్వారా స్థాపించబడిన ప్రక్రియ"),b:B("Article 21 originally allowed deprivation of liberty only by a procedure established by law, a phrase borrowed from Japan.","ఆర్టికల్ 21 అసలు చట్టం ద్వారా స్థాపించబడిన ప్రక్రియ ద్వారా మాత్రమే స్వేచ్ఛను కోల్పోవడాన్ని అనుమతించింది; జపాన్ నుంచి అరువు తెచ్చుకున్న పదబంధం."),tags:["✦ Art 21 · Japan"]},
+ {c:"var(--rose)",t:B("A.K. Gopalan · 1950","ఎ.కె. గోపాలన్ · 1950"),b:B("Read the phrase narrowly: any procedure enacted by law was sufficient.","ఈ పదబంధాన్ని సంకుచితంగా చదివింది: చట్టం ద్వారా రూపొందించిన ఏ ప్రక్రియైనా చాలు."),tags:["✦ narrow"]},
+ {c:"var(--teal)",t:B("Maneka Gandhi · 1978","మేనకా గాంధీ · 1978"),b:B("Held that the procedure must be fair, just and reasonable, effectively reading due process into Article 21.","ప్రక్రియ న్యాయసమ్మతం, సహేతుకం కావాలని తీర్పు ఇచ్చింది; వాస్తవంగా ఆర్టికల్ 21లో న్యాయప్రక్రియను చదివింది."),tags:["✦ due process"]},
+ {c:"var(--blue)",t:B("Article 22 safeguards","ఆర్టికల్ 22 రక్షణలు"),b:B("Guarantees rights on arrest: information of grounds, access to counsel, and production before a magistrate within 24 hours.","అరెస్టుపై హక్కులను హామీ ఇస్తుంది: కారణాల సమాచారం, న్యాయవాది ప్రాప్యత, 24 గంటల్లో మేజిస్ట్రేట్ ముందు హాజరు."),tags:["✦ Art 22"]},
+ {c:"var(--gold)",t:B("Due process today","నేడు న్యాయప్రక్రియ"),b:B("Indian courts now require that any procedure depriving liberty be reasonable, fair and just.","స్వేచ్ఛను కోల్పోయే ఏ ప్రక్రియైనా సహేతుకం, న్యాయసమ్మతం కావాలని భారత కోర్టులు ఇప్పుడు కోరుతాయి."),tags:["✦ settled"]}
+];
+const CASES=[
+ {c:"var(--teal)",nm:B("A.K. Gopalan · 1950","ఎ.కె. గోపాలన్ · 1950"),arts:"Article 21",
+  d:B("Gave a narrow reading of 'procedure established by law', later widened by Maneka Gandhi.","'చట్టం ద్వారా స్థాపించబడిన ప్రక్రియ'కు సంకుచిత వ్యాఖ్యానం ఇచ్చింది; తర్వాత మేనకా గాంధీ విస్తరించింది.")},
+ {c:"var(--gold)",nm:B("Kesavananda Bharati · 1973","కేశవానంద భారతి · 1973"),arts:"Article 368",
+  d:B("Laid down the basic structure doctrine and affirmed the rule of law as a basic feature.","మౌలిక స్వరూప సిద్ధాంతాన్ని ప్రతిపాదించింది; చట్టపాలనను మౌలిక లక్షణంగా ధృవీకరించింది.")},
+ {c:"var(--green)",nm:B("Maneka Gandhi · 1978","మేనకా గాంధీ · 1978"),arts:"Article 21",
+  d:B("Read due process into Article 21: the procedure must be just, fair and reasonable.","ఆర్టికల్ 21లో న్యాయప్రక్రియను చదివింది: ప్రక్రియ న్యాయసమ్మతం, సహేతుకం కావాలి.")},
+ {c:"var(--rose)",nm:B("ADM Jabalpur · 1976","ఏడీఎం జబల్‌పూర్ · 1976"),arts:"Article 21",
+  d:B("Held during the Emergency that Article 21 could be suspended — nullified in effect by the 44th Amendment (1978) and formally overruled in K.S. Puttaswamy (2017).","అత్యవసర సమయంలో ఆర్టికల్ 21ని నిలిపివేయవచ్చని తీర్పు ఇచ్చింది — 44వ సవరణ (1978) ద్వారా ప్రభావశూన్యమై, కె.ఎస్. పుట్టస్వామి (2017)లో అధికారికంగా రద్దు చేయబడింది.")},
+ {c:"var(--blue)",nm:B("S.R. Bommai · 1994","ఎస్.ఆర్. బొమ్మై · 1994"),arts:"Article 356",
+  d:B("Held secularism and federalism as basic features and limited the misuse of President's Rule.","లౌకికత్వం, సమాఖ్యవాదాలను మౌలిక లక్షణాలుగా పేర్కొంది; రాష్ట్రపతి పాలన దుర్వినియోగాన్ని పరిమితం చేసింది.")},
+ {c:"var(--violet)",nm:B("I.R. Coelho · 2007","ఐ.ఆర్. కోయెల్హో · 2007"),arts:"Ninth Schedule",
+  d:B("Held that laws in the Ninth Schedule added after 24 April 1973 are open to basic-structure review.","24 ఏప్రిల్ 1973 తర్వాత తొమ్మిదవ షెడ్యూల్‌లో చేర్చిన చట్టాలు మౌలిక స్వరూప సమీక్షకు తెరవబడతాయని తీర్పు ఇచ్చింది.")}
+];
+const TIMELINE=[
+ {y:"1950",c:"var(--gold)",t:B("Constitution commences","రాజ్యాంగం అమల్లోకి"),b:B("Articles 13, 21, 50 and the structure of the three organs take effect.","ఆర్టికల్స్ 13, 21, 50, మూడు అవయవాల నిర్మాణం అమల్లోకి వస్తాయి."),tags:["✦ commencement"]},
+ {y:"1950",c:"var(--rose)",t:B("A.K. Gopalan","ఎ.కె. గోపాలన్"),b:B("Narrow reading of 'procedure established by law'.","'చట్టం ద్వారా స్థాపించబడిన ప్రక్రియ'కు సంకుచిత వ్యాఖ్యానం."),tags:["✦ Art 21"]},
+ {y:"1973",c:"var(--gold)",t:B("Kesavananda Bharati","కేశవానంద భారతి"),b:B("Basic Structure doctrine; rule of law affirmed as a basic feature.","మౌలిక స్వరూప సిద్ధాంతం; చట్టపాలన మౌలిక లక్షణంగా ధృవీకరణ."),tags:["✦ doctrine"]},
+ {y:"1976",c:"var(--rose)",t:B("ADM Jabalpur","ఏడీఎం జబల్‌పూర్"),b:B("During the Emergency, the Court holds Article 21 can be suspended.","అత్యవసర సమయంలో ఆర్టికల్ 21ని నిలిపివేయవచ్చని కోర్టు తీర్పు ఇస్తుంది."),tags:["Emergency"]},
+ {y:"1978",c:"var(--green)",t:B("Maneka Gandhi","మేనకా గాంధీ"),b:B("Due process is read into Article 21; procedure must be fair and reasonable.","ఆర్టికల్ 21లో న్యాయప్రక్రియ చదవబడుతుంది; ప్రక్రియ న్యాయసమ్మతం, సహేతుకం కావాలి."),tags:["✦ due process"]},
+ {y:"1978",c:"var(--teal)",t:B("44th Amendment","44వ సవరణ"),b:B("Protects Articles 20 and 21 from suspension even in an Emergency.","అత్యవసరంలోనూ ఆర్టికల్స్ 20, 21లను నిలిపివేత నుంచి రక్షిస్తుంది."),tags:["✦ 44th"]},
+ {y:"2007",c:"var(--violet)",t:B("I.R. Coelho","ఐ.ఆర్. కోయెల్హో"),b:B("Ninth Schedule laws after 1973 are open to basic-structure review.","1973 తర్వాత తొమ్మిదవ షెడ్యూల్ చట్టాలు మౌలిక స్వరూప సమీక్షకు తెరవబడతాయి."),tags:["✦ Coelho"]}
+];
+
+/* ===== MIND MAP ===== */
+const MIND={branches:[
+ {id:"suprem",c:"#d9a441",t:B("Constitutional Supremacy","రాజ్యాంగ ఆధిపత్యం"),leaves:[
+  {t:B("Supreme law","సర్వోన్నత చట్టం"),d:B("All organs derive power from it.","అన్ని అవయవాలు దాని నుంచి అధికారం పొందుతాయి."),h:"✦ supremacy"},
+  {t:B("Art 13","ఆర్ట్ 13"),d:B("Laws violating FRs are void.","ప్రాథమిక హక్కులను ఉల్లంఘించే చట్టాలు చెల్లవు."),h:"✦ Art 13"},
+  {t:B("Limited govt","పరిమిత ప్రభుత్వం"),d:B("Power is constrained by law.","అధికారం చట్టంతో పరిమితం."),h:"✦ limit"},
+  {t:B("Judicial review","న్యాయ సమీక్ష"),d:B("Enforces supremacy.","ఆధిపత్యాన్ని అమలు చేస్తుంది."),h:"✦ Arts 32 · 226"}]},
+ {id:"rule",c:"#3fc9a8",t:B("Rule of Law","చట్టపాలన"),leaves:[
+  {t:B("Dicey","డైసీ"),d:B("Associated with A.V. Dicey.","ఎ.వి. డైసీతో అనుబంధం."),h:"✦ Dicey"},
+  {t:B("Supremacy of law","చట్ట ఆధిపత్యం"),d:B("No arbitrary power.","ఏకపక్ష అధికారం లేదు."),h:"✦ pillar 1"},
+  {t:B("Equality before law","చట్టం ముందు సమానత్వం"),d:B("Art 14.","ఆర్టికల్ 14."),h:"✦ pillar 2"},
+  {t:B("Basic feature","మౌలిక లక్షణం"),d:B("Part of basic structure.","మౌలిక స్వరూపంలో భాగం."),h:"✦ Kesavananda"}]},
+ {id:"separ",c:"#e8834a",t:B("Separation of Powers","అధికార విభజన"),leaves:[
+  {t:B("Legislature","శాసనవ్యవస్థ"),d:B("Makes laws.","చట్టాలు చేస్తుంది."),h:"✦ organ"},
+  {t:B("Executive","కార్యనిర్వాహకం"),d:B("Enforces laws.","చట్టాలు అమలు చేస్తుంది."),h:"✦ organ"},
+  {t:B("Judiciary","న్యాయవ్యవస్థ"),d:B("Interprets laws.","చట్టాలు వ్యాఖ్యానిస్తుంది."),h:"✦ organ"},
+  {t:B("Broad separation","విస్తృత విభజన"),d:B("Not rigid like the USA.","అమెరికా మాదిరి కఠినం కాదు."),h:"✦ Indian model"}]},
+ {id:"checks",c:"#d95a6e",t:B("Checks & Balances","నియంత్రణలు, సమతుల్యాలు"),leaves:[
+  {t:B("Judicial review","న్యాయ సమీక్ష"),d:B("Judiciary over Legislature/Executive.","న్యాయవ్యవస్థ శాసన/కార్యనిర్వాహకాలపై."),h:"✦ check"},
+  {t:B("Parliamentary control","పార్లమెంటరీ నియంత్రణ"),d:B("Legislature over Executive.","శాసనసభ కార్యనిర్వాహకంపై."),h:"✦ Art 75"},
+  {t:B("Impeachment","అభిశంసన"),d:B("Legislature removes judges.","శాసనసభ న్యాయమూర్తులను తొలగిస్తుంది."),h:"✦ Art 124(4)"},
+  {t:B("Appointment","నియామకం"),d:B("Executive appoints judges.","కార్యనిర్వాహకం న్యాయమూర్తులను నియమిస్తుంది."),h:"✦ collegium"}]},
+ {id:"due",c:"#3fc9a8",t:B("Due Process","న్యాయప్రక్రియ"),leaves:[
+  {t:B("Art 21","ఆర్ట్ 21"),d:B("Life and personal liberty.","జీవితం, వ్యక్తిగత స్వేచ్ఛ."),h:"✦ Art 21"},
+  {t:B("Gopalan 1950","గోపాలన్ 1950"),d:B("Narrow reading.","సంకుచిత వ్యాఖ్యానం."),h:"✦ narrow"},
+  {t:B("Maneka 1978","మేనకా 1978"),d:B("Fair, just, reasonable procedure.","న్యాయసమ్మత, సహేతుక ప్రక్రియ."),h:"✦ due process"},
+  {t:B("Art 22","ఆర్ట్ 22"),d:B("Arrest safeguards.","అరెస్టు రక్షణలు."),h:"✦ Art 22"}]},
+ {id:"art50",c:"#7ec95b",t:B("Article 50","ఆర్టికల్ 50"),leaves:[
+  {t:B("Separate judiciary","న్యాయవ్యవస్థ విభజన"),d:B("From the executive.","కార్యనిర్వాహకం నుంచి."),h:"✦ Art 50"},
+  {t:B("DPSP","ఆదేశిక సూత్రం"),d:B("A directive principle.","ఒక ఆదేశిక సూత్రం."),h:"✦ DPSP"},
+  {t:B("Independence","స్వాతంత్ర్యం"),d:B("Ensures judicial independence.","న్యాయ స్వాతంత్ర్యాన్ని నిర్ధారిస్తుంది."),h:"independence"}]},
+ {id:"art121",c:"#9d6fe0",t:B("Articles 121 & 211","ఆర్టికల్స్ 121, 211"),leaves:[
+  {t:B("No discussion","చర్చ లేదు"),d:B("Judges' conduct not debated.","న్యాయమూర్తుల ప్రవర్తనపై చర్చ లేదు."),h:"✦ Art 121"},
+  {t:B("Exception","మినహాయింపు"),d:B("Removal motion only.","తొలగింపు తీర్మానం మాత్రమే."),h:"except removal"},
+  {t:B("211","ఆర్ట్ 211"),d:B("Same bar in State legislatures.","రాష్ట్ర శాసనసభల్లో అదే నిషేధం."),h:"✦ State"}]},
+ {id:"art122",c:"#5b8fd9",t:B("Articles 122 & 212","ఆర్టికల్స్ 122, 212"),leaves:[
+  {t:B("No court inquiry","కోర్టు విచారణ లేదు"),d:B("Courts cannot question proceedings.","కోర్టులు కార్యకలాపాలను ప్రశ్నించలేవు."),h:"✦ Art 122"},
+  {t:B("212","ఆర్ట్ 212"),d:B("Same for State legislatures.","రాష్ట్ర శాసనసభలకు అదే."),h:"✦ State"},
+  {t:B("Autonomy","స్వయంప్రతిపత్తి"),d:B("Houses regulate their own procedure.","సభలు తమ ప్రక్రియను తామే నియంత్రిస్తాయి."),h:"autonomy"}]},
+ {id:"ordin",c:"#5b8fd9",t:B("Ordinance Power","ఆర్డినెన్స్ అధికారం"),leaves:[
+  {t:B("Art 123","ఆర్ట్ 123"),d:B("President's ordinance power.","రాష్ట్రపతి ఆర్డినెన్స్ అధికారం."),h:"✦ Art 123"},
+  {t:B("Art 213","ఆర్ట్ 213"),d:B("Governor's ordinance power.","గవర్నర్ ఆర్డినెన్స్ అధికారం."),h:"✦ Art 213"},
+  {t:B("Legislative act","శాసన చర్య"),d:B("Executive performs legislative function.","కార్యనిర్వాహకం శాసన విధిని నిర్వహిస్తుంది."),h:"✦ overlap"}]},
+ {id:"cases",c:"#c05a3a",t:B("Landmark Cases","చారిత్రక కేసులు"),leaves:[
+  {t:B("Gopalan 1950","గోపాలన్ 1950"),d:B("Narrow due process.","సంకుచిత న్యాయప్రక్రియ."),h:"✦ 1950"},
+  {t:B("Kesavananda 1973","కేశవానంద 1973"),d:B("Basic structure.","మౌలిక స్వరూపం."),h:"✦ 1973"},
+  {t:B("Maneka 1978","మేనకా 1978"),d:B("Due process read in.","న్యాయప్రక్రియ చదవబడింది."),h:"✦ 1978"},
+  {t:B("Coelho 2007","కోయెల్హో 2007"),d:B("9th Schedule reviewable.","తొమ్మిదవ షెడ్యూల్ సమీక్షకు లోబడుతుంది."),h:"✦ 2007"}]},
+ {id:"confuse",c:"#e8834a",t:B("Don't Confuse","గందరగోళం వద్దు"),leaves:[
+  {t:B("121 vs 122","121 vs 122"),d:B("Bar on discussion vs bar on inquiry.","చర్చ నిషేధం vs విచారణ నిషేధం."),h:"✦ pair"},
+  {t:B("32 vs 226","32 vs 226"),d:B("SC vs HC judicial review.","ఎస్సీ vs హెచ్సీ న్యాయ సమీక్ష."),h:"✦ pair"},
+  {t:B("Due process vs procedure","న్యాయప్రక్రియ vs ప్రక్రియ"),d:B("Maneka vs Gopalan.","మేనకా vs గోపాలన్."),h:"✦ pair"},
+  {t:B("Separation vs checks","విభజన vs నియంత్రణలు"),d:B("Distinct organs vs mutual limits.","విభిన్న అవయవాలు vs పరస్పర పరిమితులు."),h:"✦ pair"}]},
+ {id:"exam",c:"#d9a441",t:B("Exam Essentials","పరీక్షా ముఖ్యాంశాలు"),leaves:[
+  {t:B("Art 13","ఆర్ట్ 13"),d:B("Voids rights-violating laws.","హక్కుల ఉల్లంఘన చట్టాలను రద్దు చేస్తుంది."),h:"✦ Art 13"},
+  {t:B("Art 50","ఆర్ట్ 50"),d:B("Separates judiciary from executive.","న్యాయవ్యవస్థను కార్యనిర్వాహకం నుంచి వేరు చేస్తుంది."),h:"✦ Art 50"},
+  {t:B("Dicey","డైసీ"),d:B("Three pillars of rule of law.","చట్టపాలన మూడు స్తంభాలు."),h:"✦ Dicey"},
+  {t:B("Maneka Gandhi","మేనకా గాంధీ"),d:B("Due process case.","న్యాయప్రక్రియ కేసు."),h:"✦ 1978"}]}
+]};
+
+const FLOW_NOTES={
+ o0:{y:"supreme",t:B("The Constitution","రాజ్యాంగం"),n:B("The supreme law from which all three organs derive power.","మూడు అవయవాలు అధికారం పొందే సర్వోన్నత చట్టం.")},
+ o1:{y:"organ",t:B("Legislature","శాసనవ్యవస్థ"),n:B("Makes laws.","చట్టాలు చేస్తుంది.")},
+ o2:{y:"organ",t:B("Executive","కార్యనిర్వాహకం"),n:B("Enforces laws.","చట్టాలు అమలు చేస్తుంది.")},
+ o3:{y:"organ",t:B("Judiciary","న్యాయవ్యవస్థ"),n:B("Interprets laws.","చట్టాలు వ్యాఖ్యానిస్తుంది.")},
+ d0:{y:"Dicey",t:B("Rule of Law","చట్టపాలన"),n:B("The doctrine associated with A.V. Dicey.","ఎ.వి. డైసీతో అనుబంధం ఉన్న సిద్ధాంతం.")},
+ d1:{y:"pillar 1",t:B("Supremacy of law","చట్ట ఆధిపత్యం"),n:B("No arbitrary power; everyone is governed by law.","ఏకపక్ష అధికారం లేదు; అందరూ చట్టంతో పాలించబడతారు.")},
+ d2:{y:"pillar 2",t:B("Equality before law","చట్టం ముందు సమానత్వం"),n:B("All subject to the same law; Article 14 in India.","అందరూ ఒకే చట్టానికి లోబడతారు; భారతదేశంలో ఆర్టికల్ 14.")},
+ d3:{y:"pillar 3",t:B("Legal spirit","న్యాయ స్ఫూర్తి"),n:B("In India, rights flow from the Constitution.","భారతదేశంలో హక్కులు రాజ్యాంగం నుంచి వస్తాయి.")},
+ d4:{y:"basic",t:B("Basic structure","మౌలిక స్వరూపం"),n:B("The rule of law is part of the basic structure.","చట్టపాలన మౌలిక స్వరూపంలో భాగం.")},
+ k0:{y:"checks",t:B("Mutual limits","పరస్పర పరిమితులు"),n:B("Each organ checks the others so none becomes supreme.","ఏ అవయవం సర్వోన్నతం కాకుండా ఒకదానినొకటి నియంత్రిస్తాయి.")},
+ k1:{y:"check",t:B("Judiciary over Legislature","న్యాయవ్యవస్థ శాసనసభపై"),n:B("Judicial review strikes down unconstitutional laws.","న్యాయ సమీక్ష రాజ్యాంగ విరుద్ధ చట్టాలను కొట్టివేస్తుంది.")},
+ k2:{y:"check",t:B("Legislature over Executive","శాసనసభ కార్యనిర్వాహకంపై"),n:B("Questions, motions and collective responsibility.","ప్రశ్నలు, తీర్మానాలు, సామూహిక బాధ్యత.")},
+ k3:{y:"check",t:B("Executive aids Judiciary","కార్యనిర్వాహకం న్యాయవ్యవస్థకు"),n:B("Appoints judges through the collegium process.","కాలేజియం ప్రక్రియ ద్వారా న్యాయమూర్తులను నియమిస్తుంది.")},
+ k4:{y:"check",t:B("Legislature over Judiciary","శాసనసభ న్యాయవ్యవస్థపై"),n:B("Impeachment of judges and amendment power.","న్యాయమూర్తుల అభిశంసన, సవరణ అధికారం.")},
+ k5:{y:"result",t:B("No organ supreme","ఏ అవయవం సర్వోన్నతం కాదు"),n:B("Balance prevents tyranny.","సమతుల్యం నిరంకుశత్వాన్ని నివారిస్తుంది.")},
+ u1:{y:"1950",t:B("A.K. Gopalan","ఎ.కె. గోపాలన్"),n:B("Narrow reading of procedure established by law.","చట్టం ద్వారా స్థాపించబడిన ప్రక్రియకు సంకుచిత వ్యాఖ్యానం.")},
+ u2:{y:"Art 21",t:B("Article 21","ఆర్టికల్ 21"),n:B("Life and personal liberty.","జీవితం, వ్యక్తిగత స్వేచ్ఛ.")},
+ u3:{y:"1978",t:B("Maneka Gandhi","మేనకా గాంధీ"),n:B("Procedure must be just, fair and reasonable.","ప్రక్రియ న్యాయసమ్మతం, సహేతుకం కావాలి.")},
+ u4:{y:"Art 22",t:B("Arrest safeguards","అరెస్టు రక్షణలు"),n:B("Rights on arrest and detention.","అరెస్టు, నిర్బంధంపై హక్కులు.")}
+};
+
+/* ===== TABLES ===== */
+const TABLES=[
+ {id:"register",title:B("Core Concepts","కేంద్ర భావనలు"),cols:[B("Concept","భావన"),B("Meaning","అర్థం")],rows:[
+  [B("Constitutionalism","రాజ్యాంగవాదం"),B("Government limited by fundamental law","మౌలిక చట్టంతో పరిమిత ప్రభుత్వం")],
+  [B("Constitutional supremacy","రాజ్యాంగ ఆధిపత్యం"),B("The Constitution is the highest law","రాజ్యాంగం అత్యున్నత చట్టం")],
+  [B("Rule of law","చట్టపాలన"),B("All are governed by law, not arbitrary power","అందరూ చట్టంతో పాలించబడతారు, ఏకపక్ష అధికారంతో కాదు")],
+  [B("Separation of powers","అధికార విభజన"),B("Division among legislature, executive, judiciary","శాసన, కార్యనిర్వాహక, న్యాయవ్యవస్థల మధ్య విభజన")],
+  [B("Checks and balances","నియంత్రణలు, సమతుల్యాలు"),B("Each organ limits the others","ఒక అవయవం మిగతా వాటిని పరిమితం చేస్తుంది")],
+  [B("Due process","న్యాయప్రక్రియ"),B("Fair, just and reasonable procedure","న్యాయసమ్మత, సహేతుక ప్రక్రియ")]
+ ],note:B("✦ The six ideas that make up this unit.","✦ ఈ యూనిట్‌ను ఏర్పరిచే ఆరు ఆలోచనలు.")},
+ {id:"dicey",title:B("Dicey's Rule of Law","డైసీ చట్టపాలన"),cols:[B("Pillar","స్తంభం"),B("Meaning","అర్థం"),B("In India","భారతదేశంలో")],rows:[
+  [B("1 · Supremacy of law","1 · చట్ట ఆధిపత్యం"),B("No arbitrary power","ఏకపక్ష అధికారం లేదు"),B("Articles 13, 14","ఆర్టికల్స్ 13, 14")],
+  [B("2 · Equality before law","2 · చట్టం ముందు సమానత్వం"),B("All subject to same law","అందరూ ఒకే చట్టానికి లోబడతారు"),B("Article 14","ఆర్టికల్ 14")],
+  [B("3 · Predominance of legal spirit","3 · న్యాయ స్ఫూర్తి ఆధిక్యత"),B("Rights from courts","హక్కులు కోర్టుల నుంచి"),B("Rights from the Constitution","హక్కులు రాజ్యాంగం నుంచి")]
+ ],note:B("✦ The third pillar is adapted: in India rights come from the Constitution, not only from courts.","✦ మూడవ స్తంభం అనుగుణం: భారతదేశంలో హక్కులు రాజ్యాంగం నుంచి వస్తాయి, కోర్టుల నుంచి మాత్రమే కాదు.")},
+ {id:"organs",title:B("The Three Organs","మూడు అవయవాలు"),cols:[B("Organ","అవయవం"),B("Function","విధి"),B("In India","భారతదేశంలో")],rows:[
+  [B("Legislature","శాసనవ్యవస్థ"),B("Makes laws","చట్టాలు చేస్తుంది"),B("Parliament · State Legislatures","పార్లమెంటు · రాష్ట్ర శాసనసభలు")],
+  [B("Executive","కార్యనిర్వాహకం"),B("Enforces laws","చట్టాలు అమలు చేస్తుంది"),B("President, Governor, Ministers","రాష్ట్రపతి, గవర్నర్, మంత్రులు")],
+  [B("Judiciary","న్యాయవ్యవస్థ"),B("Interprets laws","చట్టాలు వ్యాఖ్యానిస్తుంది"),B("Supreme Court · High Courts","సుప్రీంకోర్టు · హైకోర్టులు")]
+ ],note:B("✦ Make · enforce · interpret — the three functions.","✦ చేయడం · అమలు చేయడం · వ్యాఖ్యానించడం — మూడు విధులు.")},
+ {id:"checks",title:B("Checks and Balances","నియంత్రణలు, సమతుల్యాలు"),cols:[B("Checking organ","నియంత్రించే అవయవం"),B("Checked organ","నియంత్రించబడే అవయవం"),B("Mechanism","విధానం")],rows:[
+  [B("Judiciary","న్యాయవ్యవస్థ"),B("Legislature / Executive","శాసనసభ / కార్యనిర్వాహకం"),B("Judicial review · Arts 13, 32, 226","న్యాయ సమీక్ష · ఆర్ట్స్ 13, 32, 226")],
+  [B("Legislature","శాసనవ్యవస్థ"),B("Executive","కార్యనిర్వాహకం"),B("Questions, motions, no-confidence · Art 75","ప్రశ్నలు, తీర్మానాలు, అవిశ్వాసం · ఆర్ట్ 75")],
+  [B("Legislature","శాసనవ్యవస్థ"),B("Judiciary","న్యాయవ్యవస్థ"),B("Impeachment · Art 124(4); amendment · Art 368","అభిశంసన · ఆర్ట్ 124(4); సవరణ · ఆర్ట్ 368")],
+  [B("Executive","కార్యనిర్వాహకం"),B("Judiciary","న్యాయవ్యవస్థ"),B("Appointment of judges · Arts 124, 217","న్యాయమూర్తుల నియామకం · ఆర్ట్స్ 124, 217")],
+  [B("Executive","కార్యనిర్వాహకం"),B("Legislature","శాసనసభ"),B("Ordinance power · Arts 123, 213","ఆర్డినెన్స్ అధికారం · ఆర్ట్స్ 123, 213")]
+ ],note:B("✦ Learn each check with its article.","✦ ప్రతి నియంత్రణను దాని ఆర్టికల్‌తో నేర్చుకోండి.")},
+ {id:"articles",title:B("Key Articles","ముఖ్య ఆర్టికల్స్"),cols:[B("Article","ఆర్టికల్"),B("Provision","నిబంధన")],rows:[
+  [B("13","13"),B("Laws violating Fundamental Rights are void","ప్రాథమిక హక్కులను ఉల్లంఘించే చట్టాలు చెల్లవు")],
+  [B("32","32"),B("Right to move Supreme Court for enforcement","అమలు కోసం సుప్రీంకోర్టును ఆశ్రయించే హక్కు")],
+  [B("50","50"),B("Separate the judiciary from the executive","న్యాయవ్యవస్థను కార్యనిర్వాహకం నుంచి వేరు చేయడం")],
+  [B("121","121"),B("No discussion of SC or HC judges' conduct in Parliament","పార్లమెంటులో ఎస్సీ లేదా హెచ్సీ న్యాయమూర్తుల ప్రవర్తనపై చర్చ లేదు")],
+  [B("122","122"),B("Courts cannot inquire into Parliament's proceedings","పార్లమెంటు కార్యకలాపాలపై కోర్టులు విచారణ చేయలేవు")],
+  [B("211","211"),B("No discussion of judges' conduct in State legislatures","రాష్ట్ర శాసనసభల్లో న్యాయమూర్తుల ప్రవర్తనపై చర్చ లేదు")],
+  [B("212","212"),B("Courts cannot inquire into State legislature proceedings","రాష్ట్ర శాసనసభ కార్యకలాపాలపై కోర్టులు విచారణ చేయలేవు")]
+ ],note:B("✦ These seven Articles are the verification points of this unit.","✦ ఈ ఏడు ఆర్టికల్స్ ఈ యూనిట్ ధృవీకరణ అంశాలు.")},
+ {id:"dueprocess",title:B("Due Process","న్యాయప్రక్రియ"),cols:[B("Stage","దశ"),B("Position","స్థానం")],rows:[
+  [B("Original Art 21","అసలు ఆర్ట్ 21"),B("Procedure established by law (Japan)","చట్టం ద్వారా స్థాపించబడిన ప్రక్రియ (జపాన్)")],
+  [B("A.K. Gopalan 1950","ఎ.కె. గోపాలన్ 1950"),B("Narrow: any enacted procedure sufficed","సంకుచితం: ఏ చట్టబద్ధ ప్రక్రియైనా చాలు")],
+  [B("Maneka Gandhi 1978","మేనకా గాంధీ 1978"),B("Wide: procedure must be just, fair, reasonable","విస్తృతం: ప్రక్రియ న్యాయసమ్మతం, సహేతుకం కావాలి")],
+  [B("Article 22","ఆర్టికల్ 22"),B("Safeguards on arrest and detention","అరెస్టు, నిర్బంధంపై రక్షణలు")]
+ ],note:B("✦ The shift from 'procedure established' to 'due process' is the key story.","✦ 'స్థాపిత ప్రక్రియ' నుంచి 'న్యాయప్రక్రియ'కి మార్పే కీలక కథ.")},
+ {id:"cases",title:B("Landmark Cases","చారిత్రక కేసులు"),cols:[B("Case","కేసు"),B("Year","సంవత్సరం"),B("Holding","తీర్పు")],rows:[
+  [B("A.K. Gopalan","ఎ.కె. గోపాలన్"),B("1950","1950"),B("Narrow reading of Art 21","ఆర్ట్ 21కి సంకుచిత వ్యాఖ్యానం")],
+  [B("Kesavananda Bharati","కేశవానంద భారతి"),B("1973","1973"),B("Basic structure; rule of law basic","మౌలిక స్వరూపం; చట్టపాలన మౌలికం")],
+  [B("ADM Jabalpur","ఏడీఎం జబల్‌పూర్"),B("1976","1976"),B("Art 21 suspendable (overruled in Puttaswamy 2017)","ఆర్ట్ 21 నిలిపివేయదగినది (పుట్టస్వామి 2017లో రద్దు)")],
+  [B("Maneka Gandhi","మేనకా గాంధీ"),B("1978","1978"),B("Due process read into Art 21","ఆర్ట్ 21లో న్యాయప్రక్రియ చదవబడింది")],
+  [B("S.R. Bommai","ఎస్.ఆర్. బొమ్మై"),B("1994","1994"),B("Secularism, federalism basic","లౌకికత్వం, సమాఖ్యవాదం మౌలికం")],
+  [B("I.R. Coelho","ఐ.ఆర్. కోయెల్హో"),B("2007","2007"),B("9th Schedule reviewable post-1973","1973 తర్వాత తొమ్మిదవ షెడ్యూల్ సమీక్షకు లోబడుతుంది")]
+ ],note:B("✦ Match each case to the doctrine it shaped.","✦ ప్రతి కేసును అది రూపొందించిన సిద్ధాంతంతో జత చేయండి.")},
+ {id:"compare",title:B("India vs USA Separation","భారత్ vs అమెరికా విభజన"),cols:[B("Aspect","అంశం"),B("India","భారతదేశం"),B("USA","అమెరికా")],rows:[
+  [B("Model","నమూనా"),B("Broad separation with overlap","అతివ్యాప్తితో విస్తృత విభజన"),B("Strict, watertight separation","కఠిన, జలబిగుసంబంధ విభజన")],
+  [B("Executive","కార్యనిర్వాహకం"),B("Part of legislature (PM from House)","శాసనసభలో భాగం (పీఎం సభ నుంచి)"),B("Separate from legislature","శాసనసభకు వేరు")],
+  [B("Head","అధిపతి"),B("President (nominal) + PM (real)","రాష్ట్రపతి (నామమాత్ర) + పీఎం (వాస్తవ)"),B("President (both)","రాష్ట్రపతి (రెండూ)")]
+ ],note:B("✦ India's parliamentary system blends the organs more than the US presidential system.","✦ భారత పార్లమెంటరీ వ్యవస్థ అమెరికా అధ్యక్ష వ్యవస్థ కంటే అవయవాలను ఎక్కువ కలుపుతుంది.")},
+ {id:"account",title:B("Accountability","జవాబుదారీతనం"),cols:[B("Mechanism","విధానం"),B("Detail","వివరం")],rows:[
+  [B("Collective responsibility","సామూహిక బాధ్యత"),B("Council of Ministers answerable to Lok Sabha · Art 75","మంత్రిమండలి లోక్‌సభకు జవాబుదారీ · ఆర్ట్ 75")],
+  [B("Parliamentary questions","పార్లమెంటరీ ప్రశ్నలు"),B("Ministers answer questions","మంత్రులు ప్రశ్నలకు సమాధానం ఇస్తారు")],
+  [B("Committees","కమిటీలు"),B("Scrutinise executive action","కార్యనిర్వాహక చర్యను పరిశీలిస్తాయి")],
+  [B("CAG audit","సీఏజీ ఆడిట్"),B("Audits public expenditure · Arts 148–151","ప్రజా వ్యయాన్ని ఆడిట్ చేస్తుంది · ఆర్ట్స్ 148–151")]
+ ],note:B("✦ Accountability is how separation stays responsible.","✦ జవాబుదారీతనం వల్లే విభజన బాధ్యతాయుతంగా ఉంటుంది.")},
+ {id:"traps",title:B("Exam Traps","పరీక్ష ఉచ్చులు"),cols:[B("Trap","ఉచ్చు"),B("Correct reading","సరైన చదవడం")],rows:[
+  [B("Laws violating FRs void under?","ప్రాథమిక హక్కుల ఉల్లంఘన చట్టాలు ఏ ఆర్టికల్ కింద చెల్లవు?"),B("Article 13","ఆర్టికల్ 13")],
+  [B("Rule of law thinker?","చట్టపాలన ఆలోచనాపరుడు?"),B("A.V. Dicey","ఎ.వి. డైసీ")],
+  [B("Separate judiciary from executive?","న్యాయవ్యవస్థను కార్యనిర్వాహకం నుంచి వేరు?"),B("Article 50","ఆర్టికల్ 50")],
+  [B("No discussion of judges in Parliament?","పార్లమెంటులో న్యాయమూర్తులపై చర్చ లేదు?"),B("Article 121","ఆర్టికల్ 121")],
+  [B("Courts can't question proceedings?","కోర్టులు కార్యకలాపాలను ప్రశ్నించలేవు?"),B("Article 122","ఆర్టికల్ 122")],
+  [B("Due process case?","న్యాయప్రక్రియ కేసు?"),B("Maneka Gandhi 1978","మేనకా గాంధీ 1978")],
+  [B("'Procedure established by law' from?","'చట్టం ద్వారా స్థాపించబడిన ప్రక్రియ' ఎక్కడి నుంచి?"),B("Japan","జపాన్")],
+  [B("Ordinance power of President?","రాష్ట్రపతి ఆర్డినెన్స్ అధికారం?"),B("Article 123","ఆర్టికల్ 123")],
+  [B("Collective responsibility?","సామూహిక బాధ్యత?"),B("Article 75","ఆర్టికల్ 75")]
+ ],note:B("✦ These traps cover most one-mark questions from this unit.","✦ ఈ ఉచ్చులు ఈ యూనిట్ ఎక్కువ ఒక్క-మార్కు ప్రశ్నలను కవర్ చేస్తాయి.")},
+ {id:"quick",title:B("Quick Recall","త్వరిత జ్ఞాపకం"),cols:[B("Prompt","ప్రశ్న"),B("Answer","సమాధానం")],rows:[
+  [B("Rule of law","చట్టపాలన"),B("Dicey · 3 pillars","డైసీ · 3 స్తంభాలు")],
+  [B("Separate judiciary","న్యాయవ్యవస్థ విభజన"),B("Art 50","ఆర్ట్ 50")],
+  [B("Due process","న్యాయప్రక్రియ"),B("Maneka Gandhi 1978","మేనకా గాంధీ 1978")],
+  [B("Judicial review","న్యాయ సమీక్ష"),B("Arts 13, 32, 226","ఆర్ట్స్ 13, 32, 226")],
+  [B("No judge discussion","న్యాయమూర్తి చర్చ లేదు"),B("Arts 121, 211","ఆర్ట్స్ 121, 211")],
+  [B("No court inquiry","కోర్టు విచారణ లేదు"),B("Arts 122, 212","ఆర్ట్స్ 122, 212")]
+ ],note:B("✦ Rapid-fire pairings for last-minute revision.","✦ చివరి నిమిష పునశ్చరణ కోసం వేగవంతమైన జంటలు.")}
+];
+
+/* ===== MNEMONICS ===== */
+const MNEMONICS=[
+ {theme:"core",c:"var(--gold)",t:B("Three organs chant","మూడు అవయవాల జపం"),hook:B("“Legislature makes, Executive enforces, Judiciary interprets.”","“శాసనవ్యవస్థ చేస్తుంది, కార్యనిర్వాహకం అమలు చేస్తుంది, న్యాయవ్యవస్థ వ్యాఖ్యానిస్తుంది.”"),map:[["Legislature","Makes laws","చట్టాలు చేస్తుంది"],["Executive","Enforces laws","చట్టాలు అమలు చేస్తుంది"],["Judiciary","Interprets laws","చట్టాలు వ్యాఖ్యానిస్తుంది"]]},
+ {theme:"core",c:"var(--teal)",t:B("Dicey's three pillars","డైసీ మూడు స్తంభాలు"),hook:B("“Supremacy, equality, legal spirit.”","“ఆధిపత్యం, సమానత్వం, న్యాయ స్ఫూర్తి.”"),map:[["1","Supremacy of law","చట్ట ఆధిపత్యం"],["2","Equality before law","చట్టం ముందు సమానత్వం"],["3","Predominance of legal spirit","న్యాయ స్ఫూర్తి ఆధిక్యత"]]},
+ {theme:"trap",c:"var(--blue)",t:B("Equality's article","సమానత్వ ఆర్టికల్"),hook:B("“Fourteen carries equality before law.”","“పద్నాలుగు చట్టం ముందు సమానత్వాన్ని మోస్తుంది.”"),map:[["Art 14","Equality before law","చట్టం ముందు సమానత్వం"],["Dicey 2","Second pillar","రెండవ స్తంభం"]]},
+ {theme:"core",c:"var(--rose)",t:B("Article 13 voids","ఆర్టికల్ 13 రద్దు చేస్తుంది"),hook:B("“Thirteen kills laws that hurt rights.”","“పదమూడు హక్కులను హాని చేసే చట్టాలను చంపుతుంది.”"),map:[["Art 13","Voids rights-violating laws","హక్కుల ఉల్లంఘన చట్టాలను రద్దు చేస్తుంది"],["Effect","Unconstitutional law is void","రాజ్యాంగ విరుద్ధ చట్టం చెల్లనిది"]]},
+ {theme:"trap",c:"var(--green)",t:B("Article 50 separates","ఆర్టికల్ 50 వేరు చేస్తుంది"),hook:B("“Fifty parts the judge from the officer.”","“యాభై న్యాయమూర్తిని అధికారి నుంచి వేరు చేస్తుంది.”"),map:[["Art 50","Separate judiciary from executive","న్యాయవ్యవస్థను కార్యనిర్వాహకం నుంచి వేరు"],["Part","DPSP","ఆదేశిక సూత్రం"]]},
+ {theme:"trap",c:"var(--violet)",t:B("121 vs 122","121 vs 122"),hook:B("“One-two-one bars talk of judges; one-two-two bars courts from proceedings.”","“ఒకటి-రెండు-ఒకటి న్యాయమూర్తుల చర్చను నిషేధిస్తుంది; ఒకటి-రెండు-రెండు కోర్టులను కార్యకలాపాల నుంచి నిషేధిస్తుంది.”"),map:[["121/211","No discussion of judges","న్యాయమూర్తులపై చర్చ లేదు"],["122/212","No court inquiry into proceedings","కార్యకలాపాలపై కోర్టు విచారణ లేదు"]]},
+ {theme:"seq",c:"var(--teal)",t:B("Due process journey","న్యాయప్రక్రియ ప్రయాణం"),hook:B("“Gopalan was narrow, Maneka made it fair.”","“గోపాలన్ సంకుచితం, మేనకా న్యాయసమ్మతం చేసింది.”"),map:[["1950","Gopalan — narrow","గోపాలన్ — సంకుచితం"],["1978","Maneka — fair, just, reasonable","మేనకా — న్యాయసమ్మతం, సహేతుకం"]]},
+ {theme:"trap",c:"var(--gold)",t:B("Source of procedure","ప్రక్రియ మూలం"),hook:B("“Procedure established by law came from Japan; due process from America.”","“చట్టం ద్వారా స్థాపించబడిన ప్రక్రియ జపాన్ నుంచి; న్యాయప్రక్రియ అమెరికా నుంచి.”"),map:[["Japan","Procedure established by law","చట్టం ద్వారా స్థాపించబడిన ప్రక్రియ"],["USA","Due process of law","చట్ట న్యాయప్రక్రియ"]]},
+ {theme:"core",c:"var(--amber)",t:B("Checks chant","నియంత్రణల జపం"),hook:B("“Courts review, Houses question, Parliament removes, President appoints.”","“కోర్టులు సమీక్షిస్తాయి, సభలు ప్రశ్నిస్తాయి, పార్లమెంటు తొలగిస్తుంది, రాష్ట్రపతి నియమిస్తారు.”"),map:[["Judiciary","Judicial review","న్యాయ సమీక్ష"],["Legislature","Questions · impeachment","ప్రశ్నలు · అభిశంసన"],["Executive","Appointment · ordinance","నియామకం · ఆర్డినెన్స్"]]},
+ {theme:"trap",c:"var(--blue)",t:B("Ordinance articles","ఆర్డినెన్స్ ఆర్టికల్స్"),hook:B("“One-twenty-three Union, two-thirteen State.”","“ఒకటి-ఇరవై మూడు యూనియన్, రెండు-పదమూడు రాష్ట్రం.”"),map:[["123","President's ordinance","రాష్ట్రపతి ఆర్డినెన్స్"],["213","Governor's ordinance","గవర్నర్ ఆర్డినెన్స్"]]},
+ {theme:"core",c:"var(--rose)",t:B("Collective responsibility","సామూహిక బాధ్యత"),hook:B("“Seventy-five holds the ministers together.”","“డెభ్భై ఐదు మంత్రులను కలిసి ఉంచుతుంది.”"),map:[["Art 75","Collective responsibility to Lok Sabha","లోక్‌సభకు సామూహిక బాధ్యత"],["Tool","No-confidence motion","అవిశ్వాస తీర్మానం"]]},
+ {theme:"trap",c:"var(--green)",t:B("Impeachment article","అభిశంసన ఆర్టికల్"),hook:B("“One-twenty-four-four removes a judge.”","“ఒకటి-ఇరవై నాలుగు-నాలుగు న్యాయమూర్తిని తొలగిస్తుంది.”"),map:[["Art 124(4)","Removal of SC judges","ఎస్సీ న్యాయమూర్తుల తొలగింపు"],["Grounds","Proved misbehaviour or incapacity","నిరూపిత అప్రవర్తన లేదా అసమర్థత"]]},
+ {theme:"core",c:"var(--gold)",t:B("Rule of law is basic","చట్టపాలన మౌలికం"),hook:B("“Kesavananda kept the rule of law unbreakable.”","“కేశవానంద చట్టపాలనను విచ్ఛిన్నం కానిదిగా ఉంచారు.”"),map:[["Kesavananda","Basic structure","మౌలిక స్వరూపం"],["Rule of law","A basic feature","ఒక మౌలిక లక్షణం"]]},
+ {theme:"date",c:"var(--violet)",t:B("ADM Jabalpur warning","ఏడీఎం జబల్‌పూర్ హెచ్చరిక"),hook:B("“Seventy-six was the dark night; forty-four restored the light.”","“డెభ్భై ఆరు చీకటి రాత్రి; నలభై నాలుగు వెలుగును తిరిగి తెచ్చింది.”"),map:[["1976","ADM Jabalpur — Art 21 suspendable","ఏడీఎం జబల్‌పూర్ — ఆర్ట్ 21 నిలిపివేయదగినది"],["1978","44th Amendment protects 20, 21","44వ సవరణ 20, 21లను రక్షిస్తుంది"]]},
+ {theme:"seq",c:"var(--amber)",t:B("Limited government","పరిమిత ప్రభుత్వం"),hook:B("“Constitutionalism ties the hands of power.”","“రాజ్యాంగవాదం అధికారం చేతులను కడుతుంది.”"),map:[["Supremacy","Constitution above all","రాజ్యాంగం అన్నింటికీ పైనే"],["Checks","Each organ limits others","ఒక అవయవం మిగతా వాటిని పరిమితం చేస్తుంది"],["Rights","Fundamental rights limit State","ప్రాథమిక హక్కులు రాష్ట్రాన్ని పరిమితం చేస్తాయి"]]},
+ {theme:"core",c:"var(--teal)",t:B("Accountability tools","జవాబుదారీతన సాధనాలు"),hook:B("“Questions, committees, audit — keep the executive honest.”","“ప్రశ్నలు, కమిటీలు, ఆడిట్ — కార్యనిర్వాహకాన్ని నిజాయితీగా ఉంచుతాయి.”"),map:[["Questions","In Parliament","పార్లమెంటులో"],["Committees","Scrutiny","పరిశీలన"],["CAG","Audit · Arts 148–151","ఆడిట్ · ఆర్ట్స్ 148–151"]]}
+];
+
+/* ===== QUIZ ===== */
+const QUIZ=[
+ {tag:B("Article 13","ఆర్టికల్ 13"),q:B("Which Article declares laws inconsistent with Fundamental Rights as void?","ప్రాథమిక హక్కులతో అసంగతమైన చట్టాలను చెల్లనివిగా ఏ ఆర్టికల్ ప్రకటిస్తుంది?"),o:[B("Article 13","ఆర్టికల్ 13"),B("Article 32","ఆర్టికల్ 32"),B("Article 21","ఆర్టికల్ 21"),B("Article 14","ఆర్టికల్ 14")],a:0,w:B("Article 13 declares that laws inconsistent with Fundamental Rights shall be void.","ఆర్టికల్ 13 ప్రాథమిక హక్కులతో అసంగతమైన చట్టాలు చెల్లనివని ప్రకటిస్తుంది.")},
+ {tag:B("Rule of Law","చట్టపాలన"),q:B("The concept of the Rule of Law is most associated with…","చట్టపాలన భావన ఎవరితో ఎక్కువగా అనుసంధానమై ఉంది?"),o:[B("John Locke","జాన్ లాక్"),B("A.V. Dicey","ఎ.వి. డైసీ"),B("Montesquieu","మాంటెస్క్యూ"),B("Walter Bagehot","వాల్టర్ బాజెహాట్")],a:1,w:B("The Rule of Law is associated with A.V. Dicey, who set out its three principles.","చట్టపాలన ఎ.వి. డైసీతో అనుసంధానమై ఉంది; ఆయన దాని మూడు సూత్రాలను వివరించారు.")},
+ {tag:B("Rule of Law","చట్టపాలన"),q:B("Which of the following is a principle of Dicey's Rule of Law?","క్రింది వాటిలో డైసీ చట్టపాలన సూత్రం ఏది?"),o:[B("Federalism","సమాఖ్యవాదం"),B("Separation of powers","అధికార విభజన"),B("Equality before law","చట్టం ముందు సమానత్వం"),B("Parliamentary sovereignty","పార్లమెంటరీ సర్వోన్నత్యం")],a:2,w:B("Dicey's three principles are supremacy of law, equality before law, and predominance of a legal spirit.","డైసీ మూడు సూత్రాలు: చట్ట ఆధిపత్యం, చట్టం ముందు సమానత్వం, న్యాయ స్ఫూర్తి ఆధిక్యత.")},
+ {tag:B("Separation","విభజన"),q:B("Separation of the judiciary from the executive is directed under…","కార్యనిర్వాహకం నుంచి న్యాయవ్యవస్థ విభజన ఏ ఆర్టికల్ కింద ఆదేశించబడింది?"),o:[B("Article 39","ఆర్టికల్ 39"),B("Article 44","ఆర్టికల్ 44"),B("Article 51","ఆర్టికల్ 51"),B("Article 50","ఆర్టికల్ 50")],a:3,w:B("Article 50 directs the State to separate the judiciary from the executive.","ఆర్టికల్ 50 రాష్ట్రాన్ని కార్యనిర్వాహకం నుంచి న్యాయవ్యవస్థను వేరు చేయమని ఆదేశిస్తుంది.")},
+ {tag:B("Articles 121/211","ఆర్టికల్స్ 121/211"),q:B("Discussion on the conduct of a judge in Parliament is barred under…","పార్లమెంటులో న్యాయమూర్తి ప్రవర్తనపై చర్చ ఏ ఆర్టికల్ కింద నిషేధించబడింది?"),o:[B("Article 122","ఆర్టికల్ 122"),B("Article 121","ఆర్టికల్ 121"),B("Article 123","ఆర్టికల్ 123"),B("Article 124","ఆర్టికల్ 124")],a:1,w:B("Article 121 bars discussion of a Supreme Court or High Court judge's conduct in Parliament except on a removal motion.","తొలగింపు తీర్మానం తప్ప పార్లమెంటులో సుప్రీంకోర్టు లేదా హైకోర్టు న్యాయమూర్తి ప్రవర్తనపై చర్చను ఆర్టికల్ 121 నిషేధిస్తుంది.")},
+ {tag:B("Articles 122/212","ఆర్టికల్స్ 122/212"),q:B("Courts cannot inquire into the proceedings of Parliament under…","పార్లమెంటు కార్యకలాపాలపై కోర్టులు విచారణ చేయలేనిది ఏ ఆర్టికల్ కింద?"),o:[B("Article 123","ఆర్టికల్ 123"),B("Article 121","ఆర్టికల్ 121"),B("Article 122","ఆర్టికల్ 122"),B("Article 120","ఆర్టికల్ 120")],a:2,w:B("Article 122 bars courts from inquiring into the proceedings of Parliament.","పార్లమెంటు కార్యకలాపాలపై కోర్టులు విచారణ చేయకుండా ఆర్టికల్ 122 నిషేధిస్తుంది.")},
+ {tag:B("Due Process","న్యాయప్రక్రియ"),q:B("Due process of law in India is read into…","భారతదేశంలో చట్ట న్యాయప్రక్రియ ఏ ఆర్టికల్‌లో చదవబడుతుంది?"),o:[B("Article 32","ఆర్టికల్ 32"),B("Article 14","ఆర్టికల్ 14"),B("Article 19","ఆర్టికల్ 19"),B("Article 21","ఆర్టికల్ 21")],a:3,w:B("Due process is read into Article 21, especially after the Maneka Gandhi case.","న్యాయప్రక్రియ ఆర్టికల్ 21లో చదవబడుతుంది; ముఖ్యంగా మేనకా గాంధీ కేసు తర్వాత.")},
+ {tag:B("Case","కేసు"),q:B("Which case established the due process interpretation of Article 21?","ఆర్టికల్ 21కి న్యాయప్రక్రియ వ్యాఖ్యానాన్ని ఏ కేసు స్థాపించింది?"),o:[B("Maneka Gandhi case","మేనకా గాంధీ కేసు"),B("A.K. Gopalan case","ఎ.కె. గోపాలన్ కేసు"),B("Kesavananda Bharati case","కేశవానంద భారతి కేసు"),B("Minerva Mills case","మినర్వా మిల్స్ కేసు")],a:0,w:B("Maneka Gandhi (1978) held that the procedure under Article 21 must be just, fair and reasonable.","మేనకా గాంధీ (1978) ఆర్టికల్ 21 కింద ప్రక్రియ న్యాయసమ్మతం, సహేతుకం కావాలని తీర్పు ఇచ్చింది.")},
+ {tag:B("Case","కేసు"),q:B("The rule of law was held to be part of the basic structure in…","చట్టపాలన మౌలిక స్వరూపంలో భాగమని ఏ కేసులో పేర్కొనబడింది?"),o:[B("Golaknath case","గోలక్‌నాథ్ కేసు"),B("Kesavananda Bharati case","కేశవానంద భారతి కేసు"),B("Shankari Prasad case","శంకరీ ప్రసాద్ కేసు"),B("Berubari case","బేరూబారి కేసు")],a:1,w:B("Kesavananda Bharati (1973) affirmed the rule of law as part of the basic structure.","కేశవానంద భారతి (1973) చట్టపాలనను మౌలిక స్వరూపంలో భాగంగా ధృవీకరించింది.")},
+ {tag:B("Ordinance","ఆర్డినెన్స్"),q:B("The ordinance-making power of the President is under…","రాష్ట్రపతి ఆర్డినెన్స్ జారీ అధికారం ఏ ఆర్టికల్ కింద ఉంది?"),o:[B("Article 124","ఆర్టికల్ 124"),B("Article 122","ఆర్టికల్ 122"),B("Article 123","ఆర్టికల్ 123"),B("Article 121","ఆర్టికల్ 121")],a:2,w:B("Article 123 gives the President the power to promulgate ordinances when Parliament is not in session.","పార్లమెంటు సమావేశంలో లేనప్పుడు ఆర్డినెన్సులు జారీ చేసే అధికారాన్ని ఆర్టికల్ 123 రాష్ట్రపతికి ఇస్తుంది.")},
+ {tag:B("Accountability","జవాబుదారీతనం"),q:B("Collective responsibility of the Council of Ministers is provided under…","మంత్రిమండలి సామూహిక బాధ్యత ఏ ఆర్టికల్ కింద ఉంది?"),o:[B("Article 78","ఆర్టికల్ 78"),B("Article 74","ఆర్టికల్ 74"),B("Article 76","ఆర్టికల్ 76"),B("Article 75","ఆర్టికల్ 75")],a:3,w:B("Article 75 provides that the Council of Ministers is collectively responsible to the Lok Sabha.","మంత్రిమండలి లోక్‌సభకు సామూహికంగా బాధ్యత వహిస్తుందని ఆర్టికల్ 75 అందిస్తుంది.")},
+ {tag:B("Judicial Review","న్యాయ సమీక్ష"),q:B("Judicial review in India is exercised under…","భారతదేశంలో న్యాయ సమీక్ష ఏ ఆర్టికల్స్ కింద వినియోగించబడుతుంది?"),o:[B("Articles 13, 32 and 226","ఆర్టికల్స్ 13, 32, 226"),B("Articles 52 and 53","ఆర్టికల్స్ 52, 53"),B("Articles 74 and 75","ఆర్టికల్స్ 74, 75"),B("Articles 123 and 213","ఆర్టికల్స్ 123, 213")],a:0,w:B("Judicial review flows from Articles 13, 32 and 226.","న్యాయ సమీక్ష ఆర్టికల్స్ 13, 32, 226 నుంచి వస్తుంది.")},
+ {tag:B("Dicey","డైసీ"),q:B("Which of the following is NOT one of Dicey's principles of the rule of law?","క్రింది వాటిలో డైసీ చట్టపాలన సూత్రాలలో ఏది లేదు?"),o:[B("Supremacy of law","చట్ట ఆధిపత్యం"),B("Separation of powers","అధికార విభజన"),B("Equality before law","చట్టం ముందు సమానత్వం"),B("Predominance of legal spirit","న్యాయ స్ఫూర్తి ఆధిక్యత")],a:1,w:B("Dicey's three principles are supremacy of law, equality before law, and predominance of legal spirit; separation of powers is a distinct idea.","డైసీ మూడు సూత్రాలు: చట్ట ఆధిపత్యం, చట్టం ముందు సమానత్వం, న్యాయ స్ఫూర్తి ఆధిక్యత; అధికార విభజన వేరే ఆలోచన.")},
+ {tag:B("Source","మూలం"),q:B("The phrase 'procedure established by law' is borrowed from…","'చట్టం ద్వారా స్థాపించబడిన ప్రక్రియ' అనే పదబంధం ఎక్కడి నుంచి అరువు తెచ్చుకోబడింది?"),o:[B("Britain","బ్రిటన్"),B("USA","అమెరికా"),B("Japan","జపాన్"),B("Canada","కెనడా")],a:2,w:B("The phrase 'procedure established by law' in Article 21 is borrowed from Japan.","ఆర్టికల్ 21లోని 'చట్టం ద్వారా స్థాపించబడిన ప్రక్రియ' పదబంధం జపాన్ నుంచి అరువు తెచ్చుకోబడింది.")},
+ {tag:B("Case","కేసు"),q:B("Which case gave a narrow interpretation of Article 21?","ఆర్టికల్ 21కి సంకుచిత వ్యాఖ్యానం ఏ కేసు ఇచ్చింది?"),o:[B("Kesavananda Bharati case","కేశవానంద భారతి కేసు"),B("Maneka Gandhi case","మేనకా గాంధీ కేసు"),B("Puttaswamy case","పుట్టస్వామి కేసు"),B("A.K. Gopalan case","ఎ.కె. గోపాలన్ కేసు")],a:3,w:B("A.K. Gopalan (1950) gave a narrow reading of 'procedure established by law'.","ఎ.కె. గోపాలన్ (1950) 'చట్టం ద్వారా స్థాపించబడిన ప్రక్రియ'కు సంకుచిత వ్యాఖ్యానం ఇచ్చింది.")},
+ {tag:B("Concept","భావన"),q:B("Checks and balances means…","నియంత్రణలు, సమతుల్యాలు అంటే…"),o:[B("Each organ limits the powers of the others","ఒక అవయవం మిగతా వాటి అధికారాలను పరిమితం చేస్తుంది"),B("All powers rest in one organ","అన్ని అధికారాలు ఒకే అవయవంలో ఉంటాయి"),B("The judiciary has no role","న్యాయవ్యవస్థకు పాత్ర లేదు"),B("The legislature cannot make laws","శాసనసభ చట్టాలు చేయలేదు")],a:0,w:B("Checks and balances means each organ limits the powers of the others so that none becomes supreme.","నియంత్రణలు, సమతుల్యాలు అంటే ఏ అవయవం సర్వోన్నతం కాకుండా ఒక అవయవం మిగతా వాటి అధికారాలను పరిమితం చేస్తుంది.")},
+ {tag:B("Impeachment","అభిశంసన"),q:B("Removal of a Supreme Court judge is provided under…","సుప్రీంకోర్టు న్యాయమూర్తి తొలగింపు ఏ ఆర్టికల్ కింద ఉంది?"),o:[B("Article 123","ఆర్టికల్ 123"),B("Article 124(4)","ఆర్టికల్ 124(4)"),B("Article 122","ఆర్టికల్ 122"),B("Article 121","ఆర్టికల్ 121")],a:1,w:B("Article 124(4) provides the procedure for removal of a Supreme Court judge.","సుప్రీంకోర్టు న్యాయమూర్తి తొలగింపు విధానాన్ని ఆర్టికల్ 124(4) అందిస్తుంది.")},
+ {tag:B("Concept","భావన"),q:B("Constitutionalism means…","రాజ్యాంగవాదం అంటే…"),o:[B("Rule by decree","డిక్రీ ద్వారా పాలన"),B("Unlimited power of the legislature","శాసనసభ అపరిమిత అధికారం"),B("Limited government under a fundamental law","మౌలిక చట్టం కింద పరిమిత ప్రభుత్వం"),B("Absence of courts","కోర్టుల అనుపస్థితి")],a:2,w:B("Constitutionalism means government is limited by a fundamental law and exercised under its authority.","రాజ్యాంగవాదం అంటే ప్రభుత్వం మౌలిక చట్టంతో పరిమితం చేయబడి, దాని అధికారం కింద నడుస్తుంది.")}
+];
+
+/* ===== LANGUAGE ===== */
+function setLang(l){document.body.dataset.lang=l;store.set("ipu13-lang",l);
+ $$(".lang-seg button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===l)));
+ document.dispatchEvent(new CustomEvent("langchange"));}
+$$(".lang-seg button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+setLang(store.get("ipu13-lang","both"));
+
+/* ===== RENDER ===== */
+$("#sylGrid").innerHTML=SYLLABUS.map((s,i)=>`<div class="card syl rv" style="--sc:${s.sc};--d:${i*0.05}s"><span class="num">TOPIC ${s.n}</span><h3>${bi(s.t)}</h3><ul>${s.k.map(k=>`<li>${bi(k)}</li>`).join("")}</ul><a class="go" href="${s.go}">→ ${bi(s.gl,true)}</a></div>`).join("");
+$("#supremacyGrid").innerHTML=SUPREMACY.map(cardHTML).join("");
+$("#ruleGrid").innerHTML=RULEOFLAW.map(cardHTML).join("");
+$("#organGrid").innerHTML=ORGS.map(o=>`<div class="card organ-card rv" style="--oc:${o.c}"><div class="nm">${bi(o.t)}</div><div class="func">${bi(o.func,true)}</div><p>${bi(o.d)}</p><p style="margin-top:6px"><b style="color:${o.c}">${bi(B("In India: ","భారతదేశంలో: "),true)}</b>${bi(o.who)}</p></div>`).join("");
+$("#checksGrid").innerHTML=CHECKSLIST.map(c=>`<div class="card check-card rv" style="--cc:${c.c}"><div class="nm">${bi(c.t)}</div><span class="arts">${c.arts}</span><p>${bi(c.d)}</p></div>`).join("");
+$("#dueGrid").innerHTML=DUEPROCESS.map(cardHTML).join("");
+$("#casesGrid").innerHTML=CASES.map(c=>`<div class="card check-card rv" style="--cc:${c.c}"><div class="nm">${bi(c.nm)}</div><span class="arts">${c.arts}</span><p>${bi(c.d)}</p></div>`).join("");
+$("#tlWrap").innerHTML=TIMELINE.map((n,i)=>`<div class="tl-node rv" style="--ec:${n.c};--d:${(i%4)*0.05}s"><div class="card tl-card"><div class="tl-year">${n.y}<small>${bi(B("Milestone","మైలురాయి"))}</small></div><div class="tl-body"><h3>${bi(n.t)}</h3><p>${bi(n.b)}</p><div class="tl-tags">${n.tags.map(t=>`<span class="chip">${t}</span>`).join("")}</div></div></div></div>`).join("");
+
+/* ===== TRIPARTITE BALANCE CONSOLE ===== */
+const Balance=(()=>{
+ const NS="http://www.w3.org/2000/svg",svg=$("#tbSvg");
+ const THEME={
+  twilight:{stage:"#130e20",sheet:"#181128",sheet2:"#1f1732",edge:"#d9a441",ink:"#f2eef8",sub:"#ffdca8",dim:"#8a7d9a",
+   gold:"#d9a441",amber:"#e8834a",blue:"#5b8fd9",green:"#7ec95b",teal:"#3fc9a8",rose:"#d95a6e",violet:"#9d6fe0",track:"#2b2044",grid:"#d9a441"},
+  midnight:{stage:"#0a0f1a",sheet:"#121a2c",sheet2:"#182238",edge:"#5b8fd9",ink:"#eaf6fb",sub:"#ffd9a8",dim:"#7d95a5",
+   gold:"#ffd06a",amber:"#ffa04d",blue:"#5cd6ee",green:"#3fd99b",teal:"#39e5a4",rose:"#ff7a8b",violet:"#8a7dff",track:"#1f3348",grid:"#5b8fd9"},
+  dawn:{stage:"#180f0a",sheet:"#221710",sheet2:"#2b1e15",edge:"#e8834a",ink:"#fdf6e6",sub:"#ffdca8",dim:"#a89170",
+   gold:"#ffc857",amber:"#ff9a4d",blue:"#5b9cf5",green:"#7ec95b",teal:"#3fd99b",rose:"#e06a5a",violet:"#b48cff",track:"#3d2f20",grid:"#e8834a"}
+ };
+ const S={scenario:"lawviolfr",orgs:{legislative:true,executive:true,judiciary:true},rule:80,speed:1,layout:"balance",theme:"twilight",labels:true,why:true,meter:true,grid:false,loop:false,playing:false};
+ let raf=null,last=0,acc=0;
+ const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e;};
+ const T=()=>THEME[S.theme];
+ const sc=()=>SCENARIOS.find(s=>s.key===S.scenario)||SCENARIOS[0];
+ const chk=()=>CHECKMAP[sc().check];
+ function build(){
+  const t=T();
+  svg.innerHTML="";
+  el("rect",{x:0,y:0,width:1000,height:800,fill:t.stage});
+  const root=el("g",{});
+  if(S.grid){
+   const g=el("g",{opacity:".14"},root);
+   for(let x=0;x<=1000;x+=50)el("line",{x1:x,y1:0,x2:x,y2:800,stroke:t.grid,"stroke-width":.6},g);
+   for(let y=0;y<=800;y+=50)el("line",{x1:0,y1:y,x2:1000,y2:y,stroke:t.grid,"stroke-width":.6},g);
+  }
+  const c=chk();
+  const L=lang();
+  const h1=el("text",{x:500,y:44,"text-anchor":"middle",fill:t.ink,"font-size":"22","font-family":L==="te"?"'Noto Sans Telugu',sans-serif":"Prata,serif","letter-spacing":L==="te"?"0":"1"},root);
+  h1.textContent=L==="te"?("త్రిసమతుల్య కన్సోల్ · "+c.t.t):("TRIPARTITE BALANCE · "+c.t.e.toUpperCase());
+  if(L!=="en"){
+   const h2=el("text",{x:500,y:68,"text-anchor":"middle",fill:t.sub,"font-size":"13","font-family":"'Noto Sans Telugu',sans-serif"},root);
+   h2.textContent=L==="te"?c.arts:("త్రిసమతుల్య కన్సోల్ · "+c.t.t+" · "+c.arts);
+  }else{
+   const h2=el("text",{x:500,y:68,"text-anchor":"middle",fill:t.sub,"font-size":"12","font-family":"Spline Sans Mono,monospace"},root);
+   h2.textContent=c.arts;
+  }
+  if(S.layout==="balance")renderBalance(root,t);
+  else if(S.layout==="checks")renderChecks(root,t);
+  else renderRule(root,t);
+  renderStrip(root,t);
+  paintHud();paintLegend(t);paintVerdict();
+ }
+ function renderBalance(root,t){
+  const c=chk(),s=sc(),L=lang();
+  // pediment
+  el("path",{d:"M500 100 L760 180 H240z",fill:t.edge,opacity:".9"},root);
+  const pt=el("text",{x:500,y:162,"text-anchor":"middle",fill:t.stage,"font-size":"15","font-family":L==="te"?"'Noto Sans Telugu',sans-serif":"Prata,serif"},root);
+  pt.textContent=L==="te"?"చట్టపాలన":"RULE OF LAW";
+  // three organs
+  const pos={legislative:{x:245,y:270},executive:{x:500,y:405},judiciary:{x:755,y:270}};
+  const col={legislative:t.amber,executive:t.blue,judiciary:t.green};
+  ORGS.forEach(o=>{
+   if(!S.orgs[o.key])return;
+   const p=pos[o.key];
+   const active=c.org===o.key;
+   el("circle",{cx:p.x,cy:p.y,r:active?58:48,fill:col[o.key],opacity:active?".25":".16",stroke:col[o.key],"stroke-width":active?3:1.6},root);
+   if(S.labels){
+    if(L!=="te"){
+     const ot=el("text",{x:p.x,y:L==="en"?p.y+4:p.y-6,"text-anchor":"middle",fill:col[o.key],"font-size":"13","font-weight":"800","font-family":"Assistant,sans-serif"},root);
+     ot.textContent=o.t.e.toUpperCase();
+    }
+    if(L!=="en"){
+     const ot2=el("text",{x:p.x,y:L==="te"?p.y+5:p.y+14,"text-anchor":"middle",fill:L==="te"?col[o.key]:t.sub,"font-size":L==="te"?"12":"10","font-weight":L==="te"?"700":"500","font-family":"'Noto Sans Telugu',sans-serif"},root);
+     ot2.textContent=o.t.t;
+    }
+   }
+  });
+  // scenario box
+  el("rect",{x:70,y:515,width:400,height:122,rx:10,fill:t.sheet,stroke:t.rose,"stroke-width":2},root);
+  if(L!=="te"){
+   const st=el("text",{x:270,y:L==="en"?562:552,"text-anchor":"middle",fill:t.ink,"font-size":"12.5","font-weight":"700","font-family":"Assistant,sans-serif"},root);
+   st.textContent=s.t.e.length>42?s.t.e.slice(0,41)+"…":s.t.e;
+  }
+  if(L!=="en"){
+   const st2=el("text",{x:270,y:L==="te"?562:576,"text-anchor":"middle",fill:L==="te"?t.ink:t.sub,"font-size":"10.5","font-family":"'Noto Sans Telugu',sans-serif"},root);
+   st2.textContent=s.t.t.length>40?s.t.t.slice(0,39)+"…":s.t.t;
+  }
+  const st3=el("text",{x:270,y:612,"text-anchor":"middle",fill:t.dim,"font-size":"9.5","font-family":L==="te"?"'Noto Sans Telugu',sans-serif":"Spline Sans Mono,monospace"},root);
+  st3.textContent=L==="en"?"IMBALANCE":L==="te"?"అసమతుల్యం":"IMBALANCE · అసమతుల్యం";
+  // arrow to the active check's organ
+  const p=pos[c.org];
+  if(p&&S.orgs[c.org]){
+   el("path",{d:"M470 545 Q590 490 "+p.x+" "+(p.y+58),stroke:c.c,"stroke-width":2.4,fill:"none",class:"fedge"},root);
+  }
+  // check card
+  el("rect",{x:530,y:515,width:400,height:122,rx:10,fill:t.sheet,stroke:c.c,"stroke-width":2.6},root);
+  if(L!=="te"){
+   const ct=el("text",{x:730,y:L==="en"?562:552,"text-anchor":"middle",fill:c.c,"font-size":"14","font-weight":"800","font-family":"Prata,serif"},root);
+   ct.textContent=c.t.e;
+  }
+  if(L!=="en"){
+   const ct2=el("text",{x:730,y:L==="te"?562:576,"text-anchor":"middle",fill:L==="te"?c.c:t.sub,"font-size":"10.5","font-family":"'Noto Sans Telugu',sans-serif"},root);
+   ct2.textContent=c.t.t;
+  }
+  const ct3=el("text",{x:730,y:612,"text-anchor":"middle",fill:t.gold,"font-size":"11","font-weight":"700","font-family":"Spline Sans Mono,monospace"},root);
+  ct3.textContent=c.arts+(L==="te"?" · సమతుల్యం":" · RESTORES BALANCE");
+  if(S.why){
+   const whyTxt=L==="te"?c.d.t:c.d.e;
+   const wt=el("text",{x:500,y:674,"text-anchor":"middle",fill:t.sub,"font-size":"11","font-family":L==="te"?"'Noto Sans Telugu',sans-serif":"Assistant,sans-serif"},root);
+   wt.textContent=whyTxt.length>88?whyTxt.slice(0,87)+"…":whyTxt;
+  }
+ }
+ function renderChecks(root,t){
+  const groups={legislative:[],executive:[],judiciary:[]};
+  CHECKS.forEach(c=>groups[c.org].push(c));
+  const x0=70,y0=110,cw=290,gap=22;
+  let col=0;
+  ORGS.forEach(o=>{
+   if(!S.orgs[o.key])return;
+   const colcol={legislative:t.amber,executive:t.blue,judiciary:t.green}[o.key];
+   const bx=x0+col*(cw+gap);
+   const L=lang();
+   const ht=el("text",{x:bx+cw/2,y:y0,"text-anchor":"middle",fill:colcol,"font-size":"14","font-weight":"800","font-family":L==="te"?"'Noto Sans Telugu',sans-serif":"Prata,serif"},root);
+   ht.textContent=L==="te"?(o.t.t+" నియంత్రణలు"):(o.t.e.toUpperCase()+" CHECKS");
+   groups[o.key].forEach((c,i)=>{
+    const by=y0+20+i*86;
+    const sel=c.key===chk().key;
+    el("rect",{x:bx,y:by,width:cw,height:74,rx:8,fill:sel?c.c:t.sheet,opacity:sel?".95":".9",stroke:sel?t.ink:c.c,"stroke-width":sel?2.4:1.4},root);
+    if(S.labels){
+     if(L!=="te"){
+      const nt=el("text",{x:bx+12,y:by+24,fill:sel?"#0e0a18":t.ink,"font-size":"11.5","font-weight":"700","font-family":"Assistant,sans-serif"},root);
+      nt.textContent=c.t.e;
+     }
+     const at=el("text",{x:bx+12,y:L==="te"?by+52:by+44,fill:sel?"#241500":t.gold,"font-size":"9.5","font-family":"Spline Sans Mono,monospace"},root);
+     at.textContent=c.arts;
+     if(L!=="en"){
+      const tt=el("text",{x:bx+12,y:L==="te"?by+28:by+62,fill:sel?"#241500":(L==="te"?t.ink:t.sub),"font-size":L==="te"?"11":"9.5","font-weight":L==="te"?"700":"500","font-family":"'Noto Sans Telugu',sans-serif"},root);
+      tt.textContent=c.t.t;
+     }
+    }
+   });
+   col++;
+  });
+ }
+ function renderRule(root,t){
+  const cx=500,cy=340;
+  const pillars=[
+   {c:t.gold,t:B("SUPREMACY OF LAW","చట్ట ఆధిపత్యం")},
+   {c:t.blue,t:B("EQUALITY BEFORE LAW","చట్టం ముందు సమానత్వం")},
+   {c:t.green,t:B("PREDOMINANCE OF LEGAL SPIRIT","న్యాయ స్ఫూర్తి ఆధిక్యత")}
+  ];
+  el("circle",{cx,cy,r:70,fill:t.teal,opacity:".14"},root);
+  el("circle",{cx,cy,r:58,fill:t.sheet,stroke:t.teal,"stroke-width":2.4},root);
+  const L=lang();
+  const ct=el("text",{x:cx,y:cy-6,"text-anchor":"middle",fill:t.teal,"font-size":"16","font-weight":"700","font-family":L==="te"?"'Noto Sans Telugu',sans-serif":"Prata,serif"},root);
+  ct.textContent=L==="te"?"చట్టపాలన":"RULE OF LAW";
+  const ct2=el("text",{x:cx,y:cy+16,"text-anchor":"middle",fill:t.sub,"font-size":"11","font-family":L==="en"?"Spline Sans Mono,monospace":"'Noto Sans Telugu',sans-serif"},root);
+  ct2.textContent=L==="en"?(S.rule+"%"):L==="te"?(S.rule+"%"):("చట్టపాలన · "+S.rule+"%");
+  const n=pillars.length;
+  pillars.forEach((p,i)=>{
+   const a=(-90+i*360/n)*Math.PI/180;
+   const rr=210,ex=cx+Math.cos(a)*rr,ey=cy+Math.sin(a)*rr;
+   el("line",{x1:cx,y1:cy,x2:ex,y2:ey,stroke:p.c,"stroke-width":2,opacity:".6"},root);
+   el("rect",{x:ex-136,y:ey-30,width:272,height:60,rx:30,fill:p.c,opacity:".16",stroke:p.c,"stroke-width":1.8},root);
+   if(S.labels){
+    if(L!=="te"){
+     const pt=el("text",{x:ex,y:L==="en"?ey+4:ey-4,"text-anchor":"middle",fill:p.c,"font-size":"10.5","font-weight":"800","font-family":"Assistant,sans-serif"},root);
+     pt.textContent=p.t.e.length>28?p.t.e.slice(0,27)+"…":p.t.e;
+    }
+    if(L!=="en"){
+     const pt2=el("text",{x:ex,y:L==="te"?ey+5:ey+16,"text-anchor":"middle",fill:L==="te"?p.c:t.sub,"font-size":L==="te"?"11":"10","font-family":"'Noto Sans Telugu',sans-serif"},root);
+     pt2.textContent=p.t.t;
+    }
+   }
+  });
+  // rule meter
+  el("rect",{x:200,y:600,width:600,height:18,rx:9,fill:t.track},root);
+  el("rect",{x:200,y:600,width:600*(S.rule/100),height:18,rx:9,fill:t.teal,opacity:".85"},root);
+  const mt=el("text",{x:500,y:648,"text-anchor":"middle",fill:t.sub,"font-size":"11","font-family":L==="te"?"'Noto Sans Telugu',sans-serif":"Assistant,sans-serif"},root);
+  mt.textContent=L==="en"?"Strength of safeguards":L==="te"?"రక్షణల బలం":"Strength of safeguards · రక్షణల బలం";
+ }
+ function renderStrip(root,t){
+  const y=700,x0=70,w=860,L=lang();
+  const c=chk(),s=sc();
+  const chkLbl=(L==="te"?c.t.t:c.t.e).split("·")[0].trim();
+  const sitLbl=s.cls==="no"?(L==="te"?"పరిధి మీరడం":"OVERSTEP"):(L==="te"?"అవసరం":"NEED");
+  const orgLbl=ORGMAP[c.org]?(L==="te"?ORGMAP[c.org].t.t:ORGMAP[c.org].t.e.toUpperCase()):"—";
+  const items=[[B("Situation","పరిస్థితి"),sitLbl,s.cls==="no"?t.rose:t.gold],
+   [B("Check","నియంత్రణ"),chkLbl,c.c],
+   [B("Article","ఆర్టికల్"),c.arts.split("·")[0].trim(),t.gold],
+   [B("Organ","అవయవం"),orgLbl,ORGMAP[c.org]?{legislative:t.amber,executive:t.blue,judiciary:t.green}[c.org]:t.dim]];
+  const bw=(w-3*16)/4;
+  items.forEach(([label,v,col],i)=>{
+   const x=x0+i*(bw+16);
+   el("rect",{x,y,width:bw,height:62,rx:9,fill:col,opacity:".14",stroke:col,"stroke-width":1.8},root);
+   const t1=el("text",{x:x+14,y:y+26,fill:col,"font-size":L==="te"?"12.5":"13","font-family":L==="te"?"'Noto Sans Telugu',sans-serif":"Spline Sans Mono,monospace","font-weight":"600"},root);
+   t1.textContent=v.length>17?v.slice(0,16)+"…":v;
+   const t2=el("text",{x:x+14,y:y+46,fill:t.dim,"font-size":"10","font-family":L==="te"?"'Noto Sans Telugu',sans-serif":"Assistant,sans-serif"},root);
+   t2.textContent=L==="en"?label.e:L==="te"?label.t:(label.e+" · "+label.t);
+  });
+  const Lf=lang();
+  const foot=el("text",{x:500,y:782,"text-anchor":"middle",fill:t.dim,"font-size":"10.5","font-family":Lf==="te"?"'Noto Sans Telugu',sans-serif":"Spline Sans Mono,monospace"},root);
+  foot.textContent=Lf==="en"?"SCHEMATIC TEACHING MODEL · NOT AN OFFICIAL RECORD":Lf==="te"?"బోధనా నమూనా · అధికారిక రికార్డు కాదు":"SCHEMATIC TEACHING MODEL · బోధనా నమూనా · NOT AN OFFICIAL RECORD";
+ }
+ function paintHud(){
+  const c=chk(),s=sc(),L=lang();
+  const sit=s.cls==="no"?(L==="te"?"పరిధి మీరడం":"OVERSTEP"):(L==="te"?"అవసరం":"NEED");
+  const org=ORGMAP[c.org]?(L==="te"?ORGMAP[c.org].t.t:ORGMAP[c.org].t.e.toUpperCase()):"";
+  $("#tbHud").innerHTML=`<span class="hud-pill">${c.arts}</span>`+
+   `<span class="hud-pill ${s.cls==="no"?"hot":"ok"}">${sit}</span>`+
+   `<span class="hud-pill cool">${org}</span>`+
+   `<span class="hud-pill warm">${L==="te"?"చట్టపాలన":"RULE"} ${S.rule}%</span>`;
+ }
+ function paintLegend(t){
+  $("#tbLegend").innerHTML=ORGS.map(o=>{
+   const col={legislative:t.amber,executive:t.blue,judiciary:t.green}[o.key];
+   return `<span><i style="background:${col};opacity:${S.orgs[o.key]?1:.35}"></i>${bi(o.t,true)}</span>`;}).join("");
+ }
+ function paintVerdict(){
+  const c=chk(),s=sc();
+  const checks=[
+   {ok:c.org==="judiciary",t:B("The judiciary restores the balance","న్యాయవ్యవస్థ సమతుల్యాన్ని పునరుద్ధరిస్తుంది")},
+   {ok:c.org==="legislative",t:B("The legislature restores the balance","శాసనసభ సమతుల్యాన్ని పునరుద్ధరిస్తుంది")},
+   {ok:c.org==="executive",t:B("The executive acts within the balance","కార్యనిర్వాహకం సమతుల్యంలో పనిచేస్తుంది")},
+   {ok:S.rule>=70,t:B("Safeguards are strong","రక్షణలు బలంగా ఉన్నాయి")},
+   {ok:S.rule<70,t:B("Safeguards need strengthening","రక్షణలను బలోపేతం చేయాలి")}
+  ];
+  const rel=checks.filter(x=>x.ok).slice(0,2);
+  $("#verdictBox").innerHTML=`
+   <div class="v-top"><span class="v-badge ${s.cls==="no"?"no":"cool"}">${bi(c.t)}</span>
+    <span class="v-num">${bi(s.t,true)} · ${c.arts}</span></div>
+   <div class="v-grid">
+    <div class="v-cell" style="--vc:${c.c}"><b>${c.arts.split("·")[0].trim()}</b><span>${bi(B("Article","ఆర్టికల్"),true)}</span></div>
+    <div class="v-cell" style="--vc:${ORGMAP[c.org]?{legislative:"var(--amber)",executive:"var(--blue)",judiciary:"var(--green)"}[c.org]:"var(--gold)"}"><b>${ORGMAP[c.org]?bi(ORGMAP[c.org].t,true):""}</b><span>${bi(B("Checking organ","నియంత్రించే అవయవం"),true)}</span></div>
+    <div class="v-cell" style="--vc:var(--gold)"><b>${S.rule}%</b><span>${bi(B("Rule-of-law strength","చట్టపాలన బలం"),true)}</span></div>
+    <div class="v-cell" style="--vc:var(--teal)"><b>${bi(s.cls==="no"?B("Restored","పునరుద్ధరించబడింది"):B("Provided","అందించబడింది"),true)}</b><span>${bi(B("Balance","సమతుల్యం"),true)}</span></div>
+   </div>
+   ${S.meter?`<div class="v-meter"><i style="width:${S.rule}%;background:${S.rule>=70?"var(--green)":S.rule>=40?"var(--gold)":"var(--rose)"}"></i></div>`:""}
+   <ul class="v-checks">${rel.map(x=>`<li class="pass"><span class="mk">✔</span><span>${bi(x.t)}</span></li>`).join("")}</ul>
+   <p class="v-note"><b>${bi(B("Why: ","ఎందుకు: "),true)}</b>${bi(s.note)}</p>
+   <div class="hook" style="margin-top:12px">${bi(B("Every imbalance has a constitutional remedy. Learn each check with its Article so you can route any situation in the exam.","ప్రతి అసమతుల్యానికి రాజ్యాంగ పరిహారం ఉంది. పరీక్షలో ఏ పరిస్థితినైనా నడిపించగలిగేలా ప్రతి నియంత్రణను దాని ఆర్టికల్‌తో నేర్చుకోండి."))}</div>`;
+ }
+ function buildScenarioSelect(){
+  const L=lang();
+  $("#cScenario").innerHTML=SCENARIOS.map(s=>`<option value="${s.key}" ${s.key===S.scenario?"selected":""}>${L==="te"?s.t.t:s.t.e}</option>`).join("");
+  const layOpts=[["balance","Organ balance","అవయవ సమతుల్యం"],["checks","Checks matrix","నియంత్రణ మాత్రిక"],["rule","Rule of law","చట్టపాలన"]];
+  $("#cLayout").innerHTML=layOpts.map(([v,e,t])=>`<option value="${v}" ${v===S.layout?"selected":""}>${L==="te"?t:e}</option>`).join("");
+  const thmOpts=[["twilight","Twilight court","సంధ్యా కోర్టు"],["midnight","Midnight bench","అర్ధరాత్రి బెంచ్"],["dawn","Golden dawn","బంగారు వేకువ"]];
+  $("#cTheme").innerHTML=thmOpts.map(([v,e,t])=>`<option value="${v}" ${v===S.theme?"selected":""}>${L==="te"?t:e}</option>`).join("");
+ }
+ function buildOrganRow(){
+  const L=lang();
+  $("#organRow").innerHTML=ORGS.map(o=>{
+   const on=S.orgs[o.key];
+   const raw={legislative:"#e8834a",executive:"#5b8fd9",judiciary:"#7ec95b"}[o.key];
+   const lbl=L==="te"?o.t.t:o.t.e.split(" ")[0];
+   return `<button type="button" class="organ-btn ${on?"on":""}" data-o="${o.key}" style="background:${on?raw:"transparent"};border-color:${raw}" aria-pressed="${on}">${lbl}</button>`;}).join("");
+ }
+ function sync(){
+  buildScenarioSelect();buildOrganRow();
+  $("#cRule").value=S.rule;$("#cSpeed").value=S.speed;$("#cLayout").value=S.layout;$("#cTheme").value=S.theme;
+  $("#cLabels").checked=S.labels;$("#cWhy").checked=S.why;$("#cMeter").checked=S.meter;
+  $("#cGrid").checked=S.grid;$("#cLoop").checked=S.loop;
+  $("#oRule").textContent=S.rule;$("#oSpeed").textContent=S.speed.toFixed(2)+"×";
+ }
+ function loop(ts){
+  if(!S.playing){raf=null;return;}
+  if(!last)last=ts;const dt=ts-last;last=ts;acc+=dt;
+  if(acc>=850/S.speed){acc=0;
+   const idx=SCENARIOS.findIndex(s=>s.key===S.scenario);
+   S.scenario=SCENARIOS[(idx+1)%SCENARIOS.length].key;
+   sync();build();
+   if(idx===SCENARIOS.length-1&&!S.loop)stop();
+  }
+  raf=requestAnimationFrame(loop);
+ }
+ function play(){if(S.playing)return;S.playing=true;last=0;acc=0;$("#bPlay").textContent="❚❚ Pause";raf=requestAnimationFrame(loop);}
+ function stop(){S.playing=false;$("#bPlay").textContent="▶ Cycle situations";if(raf){cancelAnimationFrame(raf);raf=null;}}
+ function bind(){
+  buildScenarioSelect();buildOrganRow();
+  $("#cScenario").addEventListener("change",e=>{stop();S.scenario=e.target.value;build();});
+  $("#organRow").addEventListener("click",e=>{const b=e.target.closest("[data-o]");if(!b)return;S.orgs[b.dataset.o]=!S.orgs[b.dataset.o];buildOrganRow();build();});
+  $("#cRule").addEventListener("input",e=>{S.rule=+e.target.value;sync();build();});
+  $("#cSpeed").addEventListener("input",e=>{S.speed=+e.target.value;sync();});
+  $("#cLayout").addEventListener("change",e=>{S.layout=e.target.value;build();});
+  $("#cTheme").addEventListener("change",e=>{S.theme=e.target.value;build();});
+  [["#cLabels","labels"],["#cWhy","why"],["#cMeter","meter"],["#cGrid","grid"],["#cLoop","loop"]]
+   .forEach(([id,key])=>$(id).addEventListener("change",e=>{S[key]=e.target.checked;build();}));
+  $("#bPlay").addEventListener("click",()=>S.playing?stop():play());
+  $("#bRandom").addEventListener("click",()=>{stop();S.scenario=SCENARIOS[Math.floor(Math.random()*SCENARIOS.length)].key;sync();build();toast("Random situation · యాదృచ్ఛిక పరిస్థితి");});
+  $("#bReset").addEventListener("click",()=>{stop();Object.assign(S,{scenario:"lawviolfr",rule:80,speed:1,layout:"balance",theme:"twilight",labels:true,why:true,meter:true,grid:false,loop:false});ORGS.forEach(o=>S.orgs[o.key]=true);sync();build();toast("Reset · రీసెట్");});
+  const clone=()=>{const c=svg.cloneNode(true);c.setAttribute("xmlns",NS);c.setAttribute("width",1000);c.setAttribute("height",800);return c;};
+  $("#bSvg").addEventListener("click",()=>{download(`tripartite-balance-${S.scenario}.svg`,new XMLSerializer().serializeToString(clone()),"image/svg+xml;charset=utf-8");toast("Console SVG saved · SVG భద్రం");});
+  $("#bPng").addEventListener("click",()=>{
+   const url=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(clone())],{type:"image/svg+xml;charset=utf-8"}));
+   const img=new Image();toast("Rendering PNG…");
+   img.onload=()=>{try{const cv=document.createElement("canvas");cv.width=2000;cv.height=1600;
+    const x=cv.getContext("2d");x.fillStyle=T().stage;x.fillRect(0,0,2000,1600);x.drawImage(img,0,0,2000,1600);
+    cv.toBlob(b=>{if(b){saveBlob(`tripartite-balance-${S.scenario}.png`,b);toast("PNG saved · చిత్రం భద్రం");}else toast("PNG unavailable — use SVG");},"image/png");
+    }catch(err){toast("PNG blocked — use SVG");}URL.revokeObjectURL(url);};
+   img.onerror=()=>{URL.revokeObjectURL(url);toast("PNG failed — use SVG");};img.src=url;});
+  $("#bReport").addEventListener("click",()=>{
+   const c=chk(),s=sc();
+   const txt=["INDIAN POLITY · CONSTITUTIONALISM & SEPARATION OF POWERS REPORT","భారత రాజ్యాంగం · రాజ్యాంగవాదం, అధికార విభజన నివేదిక","",
+    `Situation: ${s.t.e} / ${s.t.t}`,`Constitutional check: ${c.t.e} (${c.arts})`,`Checking organ: ${ORGMAP[c.org]?ORGMAP[c.org].t.e:""}`,"",
+    s.note.e,"",s.note.t,"","All checks:",
+    ...CHECKS.map(x=>`  · ${x.t.e} / ${x.t.t} · ${x.arts} · ${ORGMAP[x.org]?ORGMAP[x.org].t.e:""}`),
+    "","Fixed anchors:",
+    "Article 13 voids laws violating Fundamental Rights.",
+    "Articles 32 and 226 give judicial review.",
+    "Article 50 separates the judiciary from the executive.",
+    "Articles 121 and 211 bar legislatures from discussing judges' conduct.",
+    "Articles 122 and 212 bar courts from questioning proceedings.",
+    "Article 21 is read as due process after Maneka Gandhi (1978).",
+    "The rule of law is part of the basic structure (Kesavananda Bharati 1973).",
+    "Schematic teaching model — not an official record."].join("\n");
+   download(`tripartite-report-${S.scenario}.txt`,txt,"text/plain;charset=utf-8");toast("Report exported · నివేదిక ఎగుమతి");});
+  document.addEventListener("keydown",e=>{
+   if(e.target&&e.target.matches&&e.target.matches("input,textarea,select"))return;
+   const r=$("#console").getBoundingClientRect();
+   if(!(r.top<innerHeight&&r.bottom>0))return;
+   if(e.code==="Space"){e.preventDefault();S.playing?stop():play();}
+   else if(e.key==="ArrowRight"){e.preventDefault();stop();const idx=SCENARIOS.findIndex(x=>x.key===S.scenario);S.scenario=SCENARIOS[(idx+1)%SCENARIOS.length].key;sync();build();}
+   else if(e.key==="ArrowLeft"){e.preventDefault();stop();const idx=SCENARIOS.findIndex(x=>x.key===S.scenario);S.scenario=SCENARIOS[(idx-1+SCENARIOS.length)%SCENARIOS.length].key;sync();build();}});
+ }
+ sync();bind();build();
+ document.addEventListener("langchange",()=>{buildScenarioSelect();buildOrganRow();build();});
+ return {stop};
+})();
+
+/* ===== MIND MAP ===== */
+(()=>{
+ const svg=$("#mmSvg"),NS="http://www.w3.org/2000/svg",CX=800,CY=800;
+ const st={zoom:1,panX:0,panY:0,spread:280,label:13,curve:45,leaves:true,hooks:true,drift:false,theta:0,open:MIND.branches.map(()=>true),sel:null};
+ const meas=document.createElement("canvas").getContext("2d");
+ const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e;};
+ let gRoot,branchRefs=[],leafRefs=[],raf=null;
+ function build(){
+  svg.innerHTML="";
+  const defs=el("defs",{});
+  const g=el("radialGradient",{id:"core13",cx:".4",cy:".35",r:".85"},defs);
+  el("stop",{offset:"0","stop-color":"#d9a441"},g);el("stop",{offset:".5","stop-color":"#5b8fd9"},g);el("stop",{offset:"1","stop-color":"#7ec95b"},g);
+  el("rect",{class:"mm-bg",x:-4000,y:-4000,width:9600,height:9600,fill:"transparent"});
+  gRoot=el("g",{});const gE=el("g",{},gRoot),gN=el("g",{},gRoot);
+  const core=el("g",{class:"mm-core"},gN);
+  el("circle",{cx:CX,cy:CY,r:104,fill:"none",stroke:"#d9a441","stroke-width":1.6,class:"mm-pulse"},core);
+  el("circle",{cx:CX,cy:CY,r:88,fill:"url(#core13)",stroke:"#0e0a18","stroke-width":2.5},core);
+  const t1=el("text",{x:CX,y:CY-14,"text-anchor":"middle",fill:"#0e0a18","font-size":"20","font-family":"Prata,serif"},core);t1.textContent="BALANCE";
+  const t2=el("text",{x:CX,y:CY+12,"text-anchor":"middle",fill:"#241500","font-weight":"700","font-size":"14","font-family":"'Noto Sans Telugu',sans-serif",class:"svg-te"},core);t2.textContent="రాజ్యాంగవాదం";
+  const t3=el("text",{x:CX,y:CY+40,"text-anchor":"middle",fill:"#0e0a18","font-size":"11","font-family":"'Spline Sans Mono',monospace","letter-spacing":"3"},core);t3.textContent="UNIT · 13";
+  core.style.cursor="pointer";core.addEventListener("click",()=>select(null));
+  branchRefs=[];leafRefs=[];
+  MIND.branches.forEach((br,i)=>{
+   const edge=el("path",{fill:"none",stroke:br.c,"stroke-width":2.2,opacity:.5},gE);
+   const bg=el("g",{class:"mm-branch"},gN);
+   const rect=el("rect",{rx:8,fill:br.c,stroke:"#0e0a18","stroke-width":2},bg);
+   const b1=el("text",{"text-anchor":"middle",fill:"#0e0a18","font-weight":"700","font-family":"Assistant,'Noto Sans Telugu',sans-serif"},bg);
+   const b2=el("text",{"text-anchor":"middle",fill:"#241500","font-weight":"600","font-family":"'Noto Sans Telugu','Nirmala UI',sans-serif"},bg);
+   const cnt=el("text",{"text-anchor":"middle",fill:"#c4b8d8","font-size":"10","font-family":"'Spline Sans Mono',monospace"},bg);
+   bg.addEventListener("click",ev=>{ev.stopPropagation();st.open[i]=!st.open[i];layout();});
+   const leaves=br.leaves.map((lf,j)=>{
+    const le=el("path",{fill:"none",stroke:br.c,"stroke-width":1.3,opacity:".45"},gE);
+    const lg=el("g",{class:"mm-leaf"},gN);
+    const dot=el("circle",{r:4.4,fill:br.c,stroke:"#0e0a18","stroke-width":1.5},lg);
+    const l1=el("text",{fill:"#f2eef8","font-family":"Assistant,sans-serif"},lg);
+    const l2=el("text",{fill:"#ffdca8","font-family":"'Noto Sans Telugu','Nirmala UI',sans-serif"},lg);
+    const star=el("text",{fill:"#d9a441","font-size":"11"},lg);star.textContent="✦";
+    lg.addEventListener("click",ev=>{ev.stopPropagation();select({b:i,l:j});});
+    return {le,lg,dot,l1,l2,star,data:lf};
+   });
+   branchRefs.push({edge,rect,b1,b2,cnt,data:br,leaves});leafRefs.push(leaves);
+  });
+  layout();
+ }
+ const tw=(s,sz,te)=>{meas.font=`700 ${sz}px ${te?"'Noto Sans Telugu'":"Assistant"},sans-serif`;return meas.measureText(s).width;};
+ function layout(){
+  const L=lang(),both=L==="both",fs=st.label,R=st.spread,R2=R+186,n=MIND.branches.length;
+  branchRefs.forEach((b,i)=>{
+   const ang=(-90+i*360/n)*Math.PI/180,bx=CX+R*Math.cos(ang),by=CY+R*Math.sin(ang);
+   const en=b.data.t.e,te=b.data.t.t;
+   const w=Math.max(both?Math.max(tw(en,fs+2),tw(te,fs+2)):tw(L==="te"?te:en,fs+2,L==="te"),106)+30;
+   const h=both?fs*2+26:fs+22;
+   b.rect.setAttribute("x",bx-w/2);b.rect.setAttribute("y",by-h/2);b.rect.setAttribute("width",w);b.rect.setAttribute("height",h);
+   b.b1.setAttribute("font-size",fs+2);b.b2.setAttribute("font-size",fs+1);
+   if(L==="te"){b.b1.textContent="";b.b2.textContent=te;b.b2.setAttribute("x",bx);b.b2.setAttribute("y",by+fs/2+1);}
+   else{b.b1.textContent=en;b.b1.setAttribute("x",bx);b.b1.setAttribute("y",both?by-3:by+fs/2);
+    b.b2.textContent=both?te:"";b.b2.setAttribute("x",bx);b.b2.setAttribute("y",by+fs+8);}
+   b.cnt.setAttribute("x",bx);b.cnt.setAttribute("y",by+h/2+13);b.cnt.textContent=st.open[i]?"− fold −":"+ "+b.leaves.length+" +";
+   const bulge=st.curve/100*44,mx=CX+(R*.5)*Math.cos(ang)-bulge*Math.sin(ang),my=CY+(R*.5)*Math.sin(ang)+bulge*Math.cos(ang);
+   b.edge.setAttribute("d",`M${CX+92*Math.cos(ang)} ${CY+92*Math.sin(ang)} Q${mx} ${my} ${bx-(w/2+4)*Math.cos(ang)} ${by-(h/2+4)*Math.sin(ang)}`);
+   const m=b.leaves.length;
+   const gap=Math.min(10.8,(360/n)*0.72/Math.max(1,m-1));
+   b.leaves.forEach((lf,j)=>{
+    const show=st.open[i]&&st.leaves;lf.lg.style.display=show?"":"none";lf.le.style.display=show?"":"none";if(!show)return;
+    const la=ang+((j-(m-1)/2)*gap)*Math.PI/180,lx=CX+R2*Math.cos(la),ly=CY+R2*Math.sin(la);
+    lf.pos={x:lx,y:ly};lf.dot.setAttribute("cx",lx);lf.dot.setAttribute("cy",ly);
+    const right=Math.cos(la)>=0,dx=right?12:-12,anc=right?"start":"end";
+    lf.l1.setAttribute("font-size",fs);lf.l2.setAttribute("font-size",fs-1);
+    lf.l1.setAttribute("text-anchor",anc);lf.l2.setAttribute("text-anchor",anc);
+    if(L==="te"){lf.l1.textContent="";lf.l2.textContent=lf.data.t.t;lf.l2.setAttribute("x",lx+dx);lf.l2.setAttribute("y",ly+fs/2);}
+    else{lf.l1.textContent=lf.data.t.e;lf.l1.setAttribute("x",lx+dx);lf.l1.setAttribute("y",both?ly-2:ly+fs/2);
+     lf.l2.textContent=both?lf.data.t.t:"";lf.l2.setAttribute("x",lx+dx);lf.l2.setAttribute("y",ly+fs+4);}
+    lf.star.setAttribute("x",right?lx+dx+tw(L==="te"?lf.data.t.t:lf.data.t.e,fs,L==="te")+6:lx+dx-12);
+    lf.star.setAttribute("y",ly-(both?6:0)+4);lf.star.style.display=st.hooks?"":"none";
+    const lm=(R+R2)/2,lb=st.curve/100*18;
+    lf.le.setAttribute("d",`M${bx+(w/2)*Math.cos(la)} ${by+(h/2)*Math.sin(la)} Q${CX+lm*Math.cos(la)-lb*Math.sin(la)} ${CY+lm*Math.sin(la)+lb*Math.cos(la)} ${lx-8*Math.cos(la)} ${ly-8*Math.sin(la)}`);
+    lf.lg.classList.toggle("sel",!!st.sel&&st.sel.b===i&&st.sel.l===j);
+   });
+  });
+  apply();
+ }
+ function apply(){gRoot.setAttribute("transform",`translate(${CX+st.panX} ${CY+st.panY}) rotate(${st.theta}) scale(${st.zoom}) translate(${-CX} ${-CY})`);
+  $("#oZoom").textContent=st.zoom.toFixed(2)+"×";$("#cZoom").value=st.zoom;}
+ function select(sel){st.sel=sel;const d=$("#mmDetail");
+  if(!sel){d.style.setProperty("--dc","#d9a441");
+   d.innerHTML=`<span class="d-tag">${bi(B("CORE","కేంద్రం"),true)}</span><h4>${bi(B("Unit 13 · Constitutionalism & Separation of Powers","యూనిట్ 13 · రాజ్యాంగవాదం, అధికార విభజన"))}</h4><p>${bi(B("Twelve branches cover the whole unit. Click a leaf for its exam note; fold branches to self-test.","పన్నెండు శాఖలు మొత్తం యూనిట్‌ను కవర్ చేస్తాయి. ఆకును నొక్కితే పరీక్షా నోట్; శాఖలు ముడిచి స్వీయ పరీక్ష."))}</p><div class="hook">${bi(B("Fold → recall → unfold → verify.","ముడుచు → జ్ఞాపకం → విప్పు → సరిచూడు."))}</div>`;
+  }else{const br=MIND.branches[sel.b],lf=br.leaves[sel.l];d.style.setProperty("--dc",br.c);
+   d.innerHTML=`<span class="d-tag" style="color:${br.c}">${bi(br.t,true)}</span><h4>${bi(lf.t)}</h4><p>${bi(lf.d)}</p><div class="hook">${bi(B(lf.h,lf.h))}</div>`;}
+  layout();}
+ let drag=null;
+ svg.addEventListener("pointerdown",e=>{if(e.target.closest(".mm-branch,.mm-leaf,.mm-core"))return;drag={x:e.clientX,y:e.clientY,px:st.panX,py:st.panY};svg.classList.add("dragging");svg.setPointerCapture(e.pointerId);});
+ svg.addEventListener("pointermove",e=>{if(!drag)return;const r=svg.getBoundingClientRect(),k=1600/Math.min(r.width,r.height);st.panX=drag.px+(e.clientX-drag.x)*k;st.panY=drag.py+(e.clientY-drag.y)*k;apply();});
+ const end=()=>{drag=null;svg.classList.remove("dragging");};
+ svg.addEventListener("pointerup",end);svg.addEventListener("pointercancel",end);
+ const pt=e=>{const r=svg.getBoundingClientRect(),s=Math.min(r.width,r.height);return{x:(e.clientX-r.left-(r.width-s)/2)/s*1600,y:(e.clientY-r.top-(r.height-s)/2)/s*1600};};
+ svg.addEventListener("wheel",e=>{e.preventDefault();const p=pt(e),z=Math.min(2.4,Math.max(.45,st.zoom*Math.exp(-e.deltaY*.0012)));
+  st.panX=p.x-CX-(z/st.zoom)*(p.x-CX-st.panX);st.panY=p.y-CY-(z/st.zoom)*(p.y-CY-st.panY);st.zoom=z;apply();},{passive:false});
+ const setZ=z=>{st.panX*=z/st.zoom;st.panY*=z/st.zoom;st.zoom=z;apply();};
+ function loop(){if(!st.drift){raf=null;return;}st.theta=(st.theta+.02)%360;apply();raf=requestAnimationFrame(loop);}
+ $("#cZoom").addEventListener("input",e=>setZ(+e.target.value));
+ $("#cSpreadMm").addEventListener("input",e=>{st.spread=+e.target.value;$("#oSpreadMm").textContent=st.spread;layout();});
+ $("#cLabel").addEventListener("input",e=>{st.label=+e.target.value;$("#oLabel").textContent=st.label;layout();});
+ $("#cCurve").addEventListener("input",e=>{st.curve=+e.target.value;$("#oCurve").textContent=st.curve;layout();});
+ $("#cLeaves").addEventListener("change",e=>{st.leaves=e.target.checked;layout();});
+ $("#cHooks").addEventListener("change",e=>{st.hooks=e.target.checked;layout();});
+ $("#cDrift").addEventListener("change",e=>{st.drift=e.target.checked;if(st.drift&&!raf)raf=requestAnimationFrame(loop);if(!st.drift){st.theta=0;apply();}});
+ $("#bExpand").addEventListener("click",()=>{st.open=st.open.map(()=>true);layout();toast("Expanded · విప్పబడ్డాయి");});
+ $("#bCollapse").addEventListener("click",()=>{st.open=st.open.map(()=>false);layout();toast("Folded — recall each branch");});
+ $("#bRandomMM").addEventListener("click",()=>{const b=Math.floor(Math.random()*MIND.branches.length);st.open[b]=true;
+  const l=Math.floor(Math.random()*MIND.branches[b].leaves.length);select({b,l});
+  const p=leafRefs[b][l].pos;if(p){st.panX=-st.zoom*(p.x-CX);st.panY=-st.zoom*(p.y-CY);apply();}toast("Random recall ✦");});
+ $("#bResetMM").addEventListener("click",()=>{Object.assign(st,{zoom:1,panX:0,panY:0,theta:0,spread:280,label:13,curve:45});
+  $("#cSpreadMm").value=280;$("#cLabel").value=13;$("#cCurve").value=45;$("#oSpreadMm").textContent=280;$("#oLabel").textContent=13;$("#oCurve").textContent=45;
+  st.open=st.open.map(()=>true);select(null);toast("View reset · రీసెట్");});
+ $("#bExportMM").addEventListener("click",()=>{const c=svg.cloneNode(true);c.setAttribute("xmlns",NS);
+  const bg=document.createElementNS(NS,"rect");bg.setAttribute("x",-4000);bg.setAttribute("y",-4000);bg.setAttribute("width",9600);bg.setAttribute("height",9600);bg.setAttribute("fill","#130e20");
+  c.insertBefore(bg,c.firstChild.nextSibling);download("indian-polity-unit13-mindmap.svg",new XMLSerializer().serializeToString(c),"image/svg+xml");toast("Mind map exported");});
+ document.addEventListener("langchange",layout);
+ build();select(null);
+})();
+
+/* ===== FLOW EXPORT + NOTES ===== */
+(()=>{
+ const NS="http://www.w3.org/2000/svg";
+ const prep=svg=>{const vb=svg.viewBox.baseVal,c=svg.cloneNode(true);
+  c.setAttribute("xmlns",NS);c.setAttribute("xmlns:xlink","http://www.w3.org/1999/xlink");
+  c.setAttribute("width",vb.width);c.setAttribute("height",vb.height);
+  c.querySelectorAll(".fnode").forEach(n=>n.classList.remove("sel"));
+  const bg=document.createElementNS(NS,"rect");bg.setAttribute("x",vb.x);bg.setAttribute("y",vb.y);
+  bg.setAttribute("width",vb.width);bg.setAttribute("height",vb.height);bg.setAttribute("fill","#130e20");
+  c.insertBefore(bg,c.firstChild);return {c,w:vb.width,h:vb.height};};
+ const exSVG=id=>{const s=document.getElementById(id);if(!s)return;const {c}=prep(s);
+  download(`indian-polity-unit13-${id}.svg`,new XMLSerializer().serializeToString(c),"image/svg+xml;charset=utf-8");toast("SVG saved");};
+ const exPNG=id=>{const s=document.getElementById(id);if(!s)return;const {c,w,h}=prep(s);
+  const scale=Math.min(2,Math.max(1,2400/w));
+  const url=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(c)],{type:"image/svg+xml;charset=utf-8"}));
+  const img=new Image();toast("Rendering PNG…");
+  img.onload=()=>{try{const cv=document.createElement("canvas");cv.width=Math.round(w*scale);cv.height=Math.round(h*scale);
+   const x=cv.getContext("2d");x.fillStyle="#130e20";x.fillRect(0,0,cv.width,cv.height);x.drawImage(img,0,0,cv.width,cv.height);
+   cv.toBlob(b=>{if(b){saveBlob(`indian-polity-unit13-${id}.png`,b);toast("PNG saved");}else{exSVG(id);toast("PNG unavailable — SVG saved");}},"image/png");
+   }catch(err){exSVG(id);toast("PNG blocked — SVG saved");}URL.revokeObjectURL(url);};
+  img.onerror=()=>{URL.revokeObjectURL(url);exSVG(id);toast("PNG failed — SVG saved");};img.src=url;};
+ $$(".fnode").forEach(g=>{g.setAttribute("tabindex","0");g.setAttribute("role","button");
+  const n=FLOW_NOTES[g.dataset.k];if(n)g.setAttribute("aria-label",n.t.e+" — "+n.y);
+  const act=()=>{if(!n)return;const svg=g.ownerSVGElement;
+   svg.querySelectorAll(".fnode").forEach(x=>x.classList.remove("sel"));g.classList.add("sel");
+   const box=document.querySelector(`[data-detail="${svg.id}"]`);
+   if(box){box.classList.add("show");box.innerHTML=`<span class="fyear">${n.y}</span><h4>${bi(n.t)}</h4><p>${bi(n.n)}</p>`;}};
+  g.addEventListener("click",act);
+  g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();act();}});});
+ $$("[data-svg]").forEach(b=>b.addEventListener("click",()=>exSVG(b.dataset.svg)));
+ $$("[data-png]").forEach(b=>b.addEventListener("click",()=>exPNG(b.dataset.png)));
+})();
+
+/* ===== LOOKUPS ===== */
+(()=>{
+ let cur=0,q="";const tabs=$("#lkTabs"),th=$("#lkTable thead"),tb=$("#lkTable tbody");
+ const rt=r=>r.map(c=>(c.e+" "+c.t).toLowerCase()).join(" ");
+ function tabsHTML(){tabs.innerHTML=TABLES.map((t,i)=>`<button type="button" role="tab" class="${i===cur?"act":""}" data-i="${i}" aria-selected="${i===cur}">${bi(t.title,true)}<span class="cnt">${t.rows.length}</span></button>`).join("");}
+ function paint(){const t=TABLES[cur];
+  th.innerHTML=`<tr>${t.cols.map(c=>`<th>${bi(c)}</th>`).join("")}</tr>`;
+  const rows=t.rows.filter(r=>!q||rt(r).includes(q));
+  tb.innerHTML=rows.length?rows.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("")
+   :`<tr><td colspan="${t.cols.length}" style="text-align:center;color:var(--dim);padding:26px">${bi(B("No match","ఫలితం లేదు"),true)} — "${esc(q)}"</td></tr>`;
+  $("#lkCount").textContent=`${lang()==="te"?t.title.t:t.title.e} · ${rows.length}/${t.rows.length}`;
+  $("#lkNote").innerHTML=bi(t.note);tabsHTML();}
+ tabs.addEventListener("click",e=>{const b=e.target.closest("button[data-i]");if(!b)return;cur=+b.dataset.i;paint();});
+ $("#lkSearch").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();paint();});
+ $("#lkCsv").addEventListener("click",()=>{const t=TABLES[cur],qs=s=>`"${String(s).replace(/"/g,'""')}"`;
+  const rows=t.rows.filter(r=>!q||rt(r).includes(q));
+  const csv=[t.cols.map(c=>qs(c.e+" / "+c.t)).join(",")].concat(rows.map(r=>r.map(c=>qs(c.e+" / "+c.t)).join(","))).join("\n");
+  download(`indian-polity-unit13-${t.id}.csv`,"\uFEFF"+csv,"text/csv;charset=utf-8");toast("CSV downloaded");});
+ paint();
+ document.addEventListener("langchange",paint);
+})();
+
+/* ===== MNEMONICS ===== */
+(()=>{
+ const themes={all:B("All","అన్నీ"),core:B("Core lesson","కేంద్ర పాఠం"),seq:B("Sequence","క్రమం"),trap:B("Traps","ఉచ్చులు"),date:B("Dates","తేదీలు")};
+ let f="all";const bar=$("#mnToolbar"),grid=$("#mnGrid");
+ function barHTML(){bar.innerHTML=Object.keys(themes).map(k=>`<button type="button" class="mn-filter ${k===f?"act":""}" data-f="${k}">${bi(themes[k],true)}</button>`).join("")
+  +`<span style="flex:1"></span><button type="button" class="btn sm ghost" id="mnHide">🙈 Hide all</button><button type="button" class="btn sm ghost" id="mnShow">👁 Show all</button><button type="button" class="btn sm ghost no-print" id="mnPrint">🖨 Print</button>`;
+  bar.querySelectorAll("[data-f]").forEach(b=>b.addEventListener("click",()=>{f=b.dataset.f;barHTML();gridHTML();}));
+  $("#mnHide").addEventListener("click",()=>{grid.querySelectorAll(".mn-card").forEach(c=>c.classList.add("testing"));toast("Recall aloud, then reveal");});
+  $("#mnShow").addEventListener("click",()=>grid.querySelectorAll(".mn-card").forEach(c=>c.classList.remove("testing")));
+  $("#mnPrint").addEventListener("click",()=>window.print());}
+ function gridHTML(){const list=MNEMONICS.map((m,i)=>({m,i})).filter(x=>f==="all"||x.m.theme===f);
+  grid.innerHTML=list.map(({m,i})=>`<div class="card mn-card rv on" style="--mc:${m.c}" data-i="${i}"><span class="mn-theme">${m.theme.toUpperCase()} · HOOK ${String(i+1).padStart(2,"0")}</span><h3>${bi(m.t)}</h3><div class="mn-hook">${bi(m.hook)}</div><ul class="mn-map">${m.map.map(r=>`<li><span class="k">${r[0]}</span><span>${bi(B(r[1],r[2]))}</span></li>`).join("")}</ul><div class="mn-reveal"><button type="button" class="btn sm" data-reveal>${bi(B("Tap to reveal","చూపించు"),true)}</button></div><div class="mn-foot"><button type="button" class="btn sm ghost" data-test>🙈 Self-test</button><button type="button" class="btn sm ghost" data-copy>⧉ Copy</button></div></div>`).join("");}
+ grid.addEventListener("click",e=>{const c=e.target.closest(".mn-card");if(!c)return;const m=MNEMONICS[+c.dataset.i];
+  if(e.target.closest("[data-test]"))c.classList.toggle("testing");
+  else if(e.target.closest("[data-reveal]"))c.classList.remove("testing");
+  else if(e.target.closest("[data-copy]"))copyText(m.hook.e+"\n"+m.hook.t+"\n"+m.map.map(r=>r[0]+" = "+r[1]+" · "+r[2]).join("\n"),"Hook copied");});
+ barHTML();gridHTML();
+ document.addEventListener("langchange",()=>{barHTML();gridHTML();});
+})();
+
+/* ===== QUIZ ===== */
+(()=>{
+ const box=$("#quizBox"),N=QUIZ.length;let order=[],idx=0,score=0,answered=false,missed=[],state="start",shuffle=true;
+ const KEY="ipu13-best";const best=()=>{const raw=store.get(KEY,0);const v=parseInt(raw,10);const c=Number.isFinite(v)?clamp(v,0,N):0;if(raw!==0&&String(c)!==String(raw))store.set(KEY,c);return c;};
+ function start(){state="start";
+  box.innerHTML=`<div class="qz-start"><div class="big">⚖️</div><h3>${bi(B("Unit 13 Exam Drill","యూనిట్ 13 పరీక్షా సాధన"))}</h3><p>${bi(B("18 bilingual MCQs on Constitutionalism, the Rule of Law and Separation of Powers — Articles 13, 32, 50, 121, 122, due process and the landmark cases. Instant verdicts, explanations, and a review of everything you miss.","రాజ్యాంగవాదం, చట్టపాలన, అధికార విభజన — ఆర్టికల్స్ 13, 32, 50, 121, 122, న్యాయప్రక్రియ, చారిత్రక కేసులపై 18 ద్విభాషా ఎంసీక్యూలు. తక్షణ ఫలితం, వివరణలు, తప్పినవాటి సమీక్ష."))}</p><div class="qz-best">✦ ${bi(B("BEST","ఉత్తమం"),true)}: ${best()}/${N}</div><label class="qz-shuffle"><span>${bi(B("Shuffle questions","ప్రశ్నలు షఫుల్"),true)}</span><span class="sw"><input type="checkbox" id="qzShuffle" ${shuffle?"checked":""}><i></i></span></label><br><button type="button" class="btn" id="qzGo">▶ ${bi(B("Start the drill","ప్రారంభించు"),true)}</button></div>`;
+  $("#qzShuffle").addEventListener("change",e=>shuffle=e.target.checked);$("#qzGo").addEventListener("click",begin);}
+ function begin(){order=QUIZ.map((_,i)=>i);
+  if(shuffle)for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}
+  idx=0;score=0;missed=[];state="q";render();}
+ function render(){answered=false;const q=QUIZ[order[idx]];
+  box.innerHTML=`<div class="qz-top"><span class="qz-count">Q ${idx+1} / ${N}</span><span class="chip acc">${bi(q.tag,true)}</span><span class="qz-count">SCORE ${score}</span></div><div class="qz-bar"><i style="width:${idx/N*100}%"></i></div><div class="qz-q">${bi(q.q)}</div><div class="qz-opts">${q.o.map((o,i)=>`<button type="button" class="qz-opt" data-o="${i}"><span class="abc">${"ABCD"[i]}</span><span>${bi(o)}</span></button>`).join("")}</div><div class="qz-why" id="qzWhy"></div><div class="qz-nav"><button type="button" class="btn" id="qzNext" style="display:none">${bi(B(idx===N-1?"See result →":"Next →",idx===N-1?"ఫలితం →":"తదుపరి →"),true)}</button></div>`;
+  requestAnimationFrame(()=>{const b=box.querySelector(".qz-bar i");if(b)b.style.width=((idx+1)/N*100)+"%";});
+  $("#qzNext").addEventListener("click",next);}
+ function answer(i){if(state!=="q"||answered)return;answered=true;const q=QUIZ[order[idx]];
+  box.querySelectorAll(".qz-opt").forEach((b,j)=>{b.disabled=true;
+   if(j===q.a)b.classList.add("correct");else if(j===i)b.classList.add("wrong");else b.classList.add("dim");});
+  if(i===q.a)score++;else missed.push(order[idx]);
+  const w=$("#qzWhy");w.innerHTML=`<b>${i===q.a?"✔ "+bi(B("Correct!","సరైనది!"),true):"✘ "+bi(B("Not quite.","కాదు."),true)}</b><br>${bi(q.w)}`;w.classList.add("show");
+  const nx=$("#qzNext");nx.style.display="inline-flex";nx.focus();
+  box.querySelector(".qz-top .qz-count:last-child").textContent="SCORE "+score;}
+ function next(){if(!answered)return;if(idx<N-1){idx++;render();}else result();}
+ function result(){state="result";if(score>best())store.set(KEY,score);
+  const p=score/N,C=2*Math.PI*74;
+  const grade=p>=.9?B("Excellent! 🏆","అద్భుతం! 🏆"):p>=.65?B("Good progress ⭐","మంచి పురోగతి ⭐"):p>=.4?B("Keep drilling 💪","సాధన కొనసాగించు 💪"):B("Back to the lookups 📖","పట్టికలకు తిరిగి వెళ్లండి 📖");
+  box.innerHTML=`<div class="qz-result"><div class="qz-ring"><svg width="170" height="170" viewBox="0 0 170 170"><circle cx="85" cy="85" r="74" fill="none" stroke="#2b2044" stroke-width="12"/><circle id="qzArc" cx="85" cy="85" r="74" fill="none" stroke="url(#qg13)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C}" style="transition:stroke-dashoffset 1.2s cubic-bezier(.2,.7,.2,1)"/><defs><linearGradient id="qg13" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9a441"/><stop offset="1" stop-color="#5b8fd9"/></linearGradient></defs></svg><div class="val">${score}<small>/${N}</small></div></div><div class="qz-grade">${bi(grade)}</div><p>${bi(B(`Best on this device: ${Math.max(score,best())}/${N}. ${missed.length?"Review your misses below, then run it again.":"Flawless — run a shuffled round to lock it in."}`,`ఉత్తమం: ${Math.max(score,best())}/${N}. ${missed.length?"కింద తప్పినవి సమీక్షించండి.":"పూర్తి స్కోరు — షఫుల్ రౌండ్ చేయండి."}`))}</p>${missed.length?`<div class="qz-review">${missed.map(mi=>{const q=QUIZ[mi];return `<div class="qz-rev"><div>${bi(q.q)}</div><div class="ans">✔ ${bi(q.o[q.a])}</div></div>`;}).join("")}</div>`:""}<div class="qz-actions"><button type="button" class="btn" id="qzAgain">↻ ${bi(B("Restart","మళ్లీ"),true)}</button><a class="btn ghost" href="#console">${bi(B("Back to the Balance","సమతుల్యానికి"),true)}</a></div></div>`;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{const a=$("#qzArc");if(a)a.style.strokeDashoffset=C*(1-p);}));
+  $("#qzAgain").addEventListener("click",begin);}
+ box.addEventListener("click",e=>{const b=e.target.closest(".qz-opt");if(b)answer(+b.dataset.o);});
+ document.addEventListener("keydown",e=>{if(e.target&&e.target.matches&&e.target.matches("input,textarea,select"))return;
+  if(state==="q"){if(["1","2","3","4"].includes(e.key))answer(+e.key-1);
+   else if(e.key==="Enter"&&answered){e.preventDefault();next();}}});
+ start();
+})();
+
+/* ===== AMBIENT & CHROME ===== */
+(()=>{
+ const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ if(!reduce){const f=$("#sparkField"),cols=["#d9a441","#e8834a","#5b8fd9","#7ec95b","#3fc9a8","#9d6fe0"];
+  for(let i=0;i<20;i++){const p=document.createElement("i");p.className="spark";const s=3+Math.random()*6;
+   p.style.cssText=`left:${Math.random()*100}%;width:${s}px;height:${s}px;background:${cols[i%6]};box-shadow:0 0 8px ${cols[i%6]};animation-duration:${15+Math.random()*15}s;animation-delay:${-Math.random()*25}s;opacity:${.2+Math.random()*.35}`;f.appendChild(p);}}
+ const rv=$$(".rv");
+ if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("on");io.unobserve(en.target);}}),{threshold:.1});rv.forEach(e=>io.observe(e));}
+ else rv.forEach(e=>e.classList.add("on"));
+ const links=$$("#mainNav a"),secs=links.map(a=>$(a.getAttribute("href")));
+ if("IntersectionObserver" in window){const spy=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle("act",a.getAttribute("href")==="#"+en.target.id));});},{rootMargin:"-38% 0px -55% 0px"});secs.forEach(s=>s&&spy.observe(s));}
+ const head=$("#siteHead"),prog=$("#readProgress"),top=$("#toTop"),art=$("#heroArt svg"),wm=$("#heroWm");let tick=false;
+ function onScroll(){if(tick)return;tick=true;requestAnimationFrame(()=>{const y=scrollY,max=document.documentElement.scrollHeight-innerHeight;
+  prog.style.width=(max>0?y/max*100:0)+"%";head.classList.toggle("scrolled",y>10);top.classList.toggle("show",y>700);
+  if(!reduce&&y<innerHeight*1.2){if(art)art.style.transform=`translateY(${y*.08}px)`;if(wm)wm.style.transform=`translateY(${y*.05}px)`;}tick=false;});}
+ addEventListener("scroll",onScroll,{passive:true});onScroll();
+ top.addEventListener("click",()=>scrollTo({top:0,behavior:reduce?"auto":"smooth"}));
+ document.addEventListener("keydown",e=>{if(e.target&&e.target.matches&&e.target.matches("input,textarea,select"))return;
+  if(!e.ctrlKey&&!e.metaKey&&!e.altKey&&e.key.toLowerCase()==="l"){const seq=["both","en","te"],c=document.body.dataset.lang;setLang(seq[(seq.indexOf(c)+1)%3]);toast("Language · భాష: "+document.body.dataset.lang.toUpperCase());}});
+ addEventListener("beforeunload",()=>{try{Balance.stop();}catch(e){}});
+})();
+</script>
+</body>
+</html>

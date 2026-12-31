@@ -1,0 +1,1818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="no-referrer">
+<title>Indian Polity · Unit 14 · Nature of Indian Federalism · భారత సమాఖ్య స్వరూపం</title>
+<meta name="description" content="Bilingual English–Telugu interactive exam codex for Indian Polity Unit 14: Nature of Indian Federalism — federal and unitary features, cooperative, competitive and asymmetric federalism, the federal balance, regional diversity and constitutional institutions, Article 1 Union of States and the Seventh Schedule. Live Federal Balance Console, mind map, flowcharts, lookup tables, mnemonics and quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Domine:wght@400;500;600;700&family=Nunito+Sans:wght@400;600;700;800&family=Oxygen+Mono&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== UNIT 14 · FEDERAL LOOM / WOVEN UNION · warm cream / indigo ink / saffron Centre / green States ===== */
+:root{
+  --bg:#faf7f0; --bg2:#f2ecdd; --surface:#fffdf7; --surface2:#f6f0e2; --overlay:#e7dcc4; --scrim:rgba(30,42,90,.5);
+  --ink:#1e2a5a; --muted:#55608a; --dim:#9a9480;
+  --line:rgba(224,120,40,.22); --line2:rgba(224,120,40,.42);
+  --saffron:#e07828; --green:#2e7d4f; --blue:#2b5fb8; --rose:#c04455; --teal:#2f8a80; --violet:#8a5ac9; --gold:#c9962a;
+  --centre:#e07828; --states:#2e7d4f;
+  --success:#2e7d4f; --warning:#c9962a; --danger:#c04455; --info:#2b5fb8;
+  --te-tint:#8a5a12;
+  --grad-hero:linear-gradient(112deg,#e07828 0%,#c9962a 16%,#2e7d4f 36%,#2f8a80 54%,#2b5fb8 72%,#8a5ac9 88%,#e07828 100%);
+  --grad-btn:linear-gradient(135deg,#e07828,#c25f14 50%,#c9962a);
+  --shadow:0 16px 38px -20px rgba(30,42,90,.35);
+  --r:10px;
+  --f-disp:"Domine",Georgia,serif;
+  --f-body:"Nunito Sans","Noto Sans Telugu",system-ui,sans-serif;
+  --f-te:"Noto Sans Telugu","Nirmala UI","Gautami",sans-serif;
+  --f-mono:"Oxygen Mono",ui-monospace,monospace;
+  --head-h:84px;
+  --dc:#e07828;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--saffron);color:#fffdf7}
+::-webkit-scrollbar{width:13px;height:13px}
+::-webkit-scrollbar-track{background:#f2ecdd;border-radius:7px;border:1px solid rgba(224,120,40,.16)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--saffron),var(--green));border-radius:7px;border:2px solid #f2ecdd}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,var(--blue),var(--violet))}
+::-webkit-scrollbar-corner{background:#f2ecdd}
+*{scrollbar-width:thin;scrollbar-color:#e07828 #f2ecdd}
+.te{font-family:var(--f-te)}
+body[data-lang="en"] .te,body[data-lang="en"] .svg-te{display:none!important}
+body[data-lang="te"] .en,body[data-lang="te"] .svg-en{display:none!important}
+body[data-lang="both"] .bi .te{display:block;font-size:.9em;color:var(--te-tint);line-height:1.65;margin-top:2px;font-weight:500}
+body[data-lang="both"] .bi.inline .te{display:inline;margin-left:.55em}
+body[data-lang="te"] .bi .te{font-size:1em;color:inherit}
+body[data-lang="te"]{font-family:var(--f-te)}
+body[data-lang="te"] h1,body[data-lang="te"] h2,body[data-lang="te"] h3{font-family:var(--f-te)}
+.bg-loom{position:fixed;inset:0;z-index:-3;overflow:hidden;pointer-events:none}
+.bg-loom i{position:absolute;border-radius:50%;filter:blur(130px);opacity:.16;will-change:transform}
+.bg-loom i:nth-child(1){width:58vw;height:58vw;left:-16vw;top:-20vw;background:radial-gradient(circle,#e07828,transparent 66%);animation:l1 52s ease-in-out infinite alternate}
+.bg-loom i:nth-child(2){width:52vw;height:52vw;right:-16vw;top:22vh;background:radial-gradient(circle,#2e7d4f,transparent 66%);opacity:.14;animation:l2 60s ease-in-out infinite alternate}
+.bg-loom i:nth-child(3){width:56vw;height:56vw;left:20vw;bottom:-26vw;background:radial-gradient(circle,#2b5fb8,transparent 66%);opacity:.13;animation:l3 66s ease-in-out infinite alternate}
+@keyframes l1{to{transform:translate(9vw,7vh) scale(1.14)}}
+@keyframes l2{to{transform:translate(-8vw,-9vh) scale(.9)}}
+@keyframes l3{to{transform:translate(-6vw,-6vh) scale(1.1)}}
+.weave{position:fixed;inset:-8%;z-index:-2;pointer-events:none;opacity:.3;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='340' viewBox='0 0 340 340'%3E%3Cg fill='none' stroke-width='1'%3E%3Cpath d='M0 85 h340M0 170 h340M0 255 h340' stroke='%23e07828' stroke-opacity='.08'/%3E%3Cpath d='M85 0 v340M170 0 v340M255 0 v340' stroke='%232e7d4f' stroke-opacity='.08'/%3E%3Ccircle cx='170' cy='170' r='26' stroke='%232b5fb8' stroke-opacity='.1'/%3E%3C/g%3E%3C/svg%3E");
+ animation:weaveDrift 170s linear infinite}
+@keyframes weaveDrift{to{transform:translate(-340px,-340px)}}
+.grain{position:fixed;inset:-50%;z-index:-1;pointer-events:none;opacity:.05;mix-blend-mode:multiply;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E");animation:gr 9s steps(6) infinite}
+@keyframes gr{0%{transform:translate(0,0)}25%{transform:translate(-2%,3%)}50%{transform:translate(3%,-2%)}75%{transform:translate(-3%,-3%)}100%{transform:translate(2%,2%)}}
+header{position:fixed;top:0;left:0;right:0;z-index:90;background:rgba(255,253,247,.94);backdrop-filter:blur(12px);border-bottom:2px solid var(--ink);transition:box-shadow .3s}
+header.scrolled{box-shadow:0 12px 30px -16px rgba(30,42,90,.4)}
+.head-in{max-width:1480px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.brand svg{width:44px;height:44px}
+.brand b{font-family:var(--f-disp);font-size:1.06rem;letter-spacing:.01em;display:block;line-height:1.05;font-weight:700}
+.brand small{font-family:var(--f-te);color:var(--saffron);font-size:.72rem;letter-spacing:.03em}
+nav{display:flex;gap:2px;overflow-x:auto;flex:1;padding:4px 2px;scrollbar-width:none}
+nav::-webkit-scrollbar{height:6px}
+nav::-webkit-scrollbar-thumb{background:var(--saffron);border:0;border-radius:6px}
+nav a{color:var(--muted);text-decoration:none;font-size:.74rem;font-weight:600;padding:7px 10px;border-radius:6px;white-space:nowrap;transition:.18s;border:1px solid transparent}
+nav a:hover{color:var(--ink);background:var(--surface2)}
+nav a.act{color:#fffdf7;background:var(--grad-btn);box-shadow:0 4px 14px -4px rgba(224,120,40,.5);font-weight:700}
+.lang-seg{display:flex;background:var(--surface);border:1.5px solid var(--ink);border-radius:8px;padding:3px;gap:2px;flex-shrink:0}
+.lang-seg button{border:0;background:transparent;color:var(--muted);font:700 .74rem var(--f-body);padding:6px 10px;border-radius:5px;cursor:pointer;transition:.18s}
+.lang-seg button.te{font-family:var(--f-te)}
+.lang-seg button[aria-pressed="true"]{background:var(--ink);color:var(--surface)}
+.progress{position:absolute;left:0;bottom:-2px;height:3px;background:var(--grad-hero);width:0%;transition:width .1s linear}
+main{max-width:1480px;margin:0 auto;padding:0 22px}
+section{padding:82px 0 30px;scroll-margin-top:calc(var(--head-h) + 16px);position:relative}
+.sec-head{margin-bottom:26px}
+.kicker{font:700 .68rem var(--f-mono);letter-spacing:.22em;text-transform:uppercase;color:var(--acc,var(--saffron));display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:28px;height:3px;background:var(--acc,var(--saffron))}
+.sec-head h2{font-family:var(--f-disp);font-weight:700;font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.07;margin-top:10px}
+.sec-head h2 .te{font-weight:700;font-family:var(--f-te);font-size:.8em}
+.sec-head p.lede{color:var(--muted);max-width:980px;margin-top:12px;font-size:.95rem}
+.sec-head::after{content:"";display:block;width:100%;height:2px;margin-top:16px;background:repeating-linear-gradient(90deg,var(--acc,var(--saffron)) 0 12px,transparent 12px 24px);opacity:.3}
+.card{background:var(--surface);border:1.5px solid var(--ink);border-radius:var(--r);box-shadow:var(--shadow)}
+.chip{display:inline-flex;align-items:center;gap:6px;font:700 .7rem var(--f-body);padding:4px 10px;border-radius:99px;border:1px solid var(--line2);color:var(--muted);background:var(--surface2)}
+.chip.acc{border-color:var(--acc,var(--saffron));color:var(--acc,var(--saffron));background:rgba(224,120,40,.08)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--ink);cursor:pointer;font:700 .84rem var(--f-body);padding:11px 19px;border-radius:8px;background:var(--grad-btn);color:#fffdf7;transition:.18s;box-shadow:4px 4px 0 rgba(30,42,90,.8);text-decoration:none}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 rgba(30,42,90,.8)}
+.btn:active{transform:translate(1px,1px);box-shadow:2px 2px 0 rgba(30,42,90,.8)}
+.btn.ghost{background:var(--surface);color:var(--ink);box-shadow:3px 3px 0 var(--overlay)}
+.btn.ghost:hover{border-color:var(--saffron);color:var(--saffron)}
+.btn.sm{padding:7px 12px;font-size:.73rem;border-radius:7px;box-shadow:3px 3px 0 rgba(30,42,90,.75)}
+.btn.sm.ghost{box-shadow:2px 2px 0 var(--overlay)}
+.btn svg{width:15px;height:15px;flex-shrink:0}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.hook{display:flex;gap:9px;align-items:flex-start;background:rgba(201,150,42,.1);border:1.5px dashed var(--gold);border-radius:8px;padding:10px 13px;font-size:.82rem;color:var(--ink)}
+.hook b{color:var(--gold)}
+.hook::before{content:"✦";color:var(--gold);flex-shrink:0;font-size:.95rem;line-height:1.5}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.on{opacity:1;transform:none}
+#overview{padding-top:calc(var(--head-h) + 50px)}
+.hero{display:grid;grid-template-columns:1.06fr .94fr;gap:42px;align-items:center;position:relative}
+.hero-wm{position:absolute;right:-14px;top:-60px;font:700 clamp(3.6rem,9vw,7.2rem)/1 var(--f-disp);color:rgba(224,120,40,.12);pointer-events:none;user-select:none;z-index:0;white-space:nowrap}
+.hero-copy{position:relative;z-index:2}
+.hero-tag{display:inline-flex;align-items:center;gap:9px;font:700 .68rem var(--f-mono);letter-spacing:.16em;color:#fffdf7;border:1.5px solid var(--ink);padding:7px 14px;border-radius:5px;background:var(--ink);text-transform:uppercase}
+.hero-tag i{width:8px;height:8px;border-radius:50%;background:var(--saffron);animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.25}}
+h1{font-family:var(--f-disp);font-weight:700;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.04;margin:18px 0 6px}
+h1 .grad{background:var(--grad-hero);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 .te{display:block;font-weight:700;font-size:.46em;color:var(--te-tint);margin-top:13px;line-height:1.4;font-family:var(--f-te)}
+body[data-lang="te"] h1 .te{font-size:1em;color:var(--ink)}
+.hero-sub{color:var(--muted);max-width:690px;font-size:.96rem;margin:14px 0 22px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.stat-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.stat{background:var(--surface);border:1.5px solid var(--ink);border-radius:8px;padding:13px 14px;position:relative;overflow:hidden;box-shadow:3px 3px 0 var(--overlay)}
+.stat::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--sc,var(--saffron))}
+.stat b{font:700 .9rem var(--f-mono);color:var(--sc,var(--saffron));display:block}
+.stat span{font-size:.68rem;color:var(--muted);display:block;margin-top:3px;line-height:1.4}
+.exam-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.hero-art{position:relative;z-index:1;display:flex;justify-content:center}
+.hero-art svg{width:min(100%,490px);height:auto;filter:drop-shadow(8px 10px 0 rgba(30,42,90,.12))}
+.weave-shift{animation:ws 6s ease-in-out infinite}
+@keyframes ws{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+.draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:dw 3s .3s ease forwards}
+@keyframes dw{to{stroke-dashoffset:0}}
+.mote-field{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.mote{position:absolute;bottom:-14px;border-radius:50%;opacity:.5;animation:rise linear infinite;will-change:transform}
+@keyframes rise{0%{transform:translate(0,4vh) scale(1);opacity:.6}50%{transform:translate(20px,-52vh) scale(.8);opacity:.4}100%{transform:translate(-12px,-112vh) scale(.4);opacity:0}}
+.staged{opacity:0;transform:translateY(20px);animation:stg .78s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:var(--sd,0s)}
+@keyframes stg{to{opacity:1;transform:none}}
+.syl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(292px,1fr));gap:13px}
+.syl{padding:16px;transition:.2s;border-top:5px solid var(--sc,var(--saffron));box-shadow:4px 4px 0 var(--overlay)}
+.syl:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--sc,var(--saffron))}
+.syl .num{font:700 .72rem var(--f-mono);color:var(--sc,var(--saffron));letter-spacing:.12em}
+.syl h3{font-family:var(--f-disp);font-size:.98rem;font-weight:700;margin:8px 0 9px;line-height:1.36}
+.syl ul{list-style:none;display:flex;flex-direction:column;gap:5px;margin-bottom:11px}
+.syl li{font-size:.77rem;color:var(--muted);padding-left:15px;position:relative}
+.syl li::before{content:"▸";position:absolute;left:0;top:0;font-size:.72rem;color:var(--sc,var(--saffron));font-weight:700}
+.syl a.go{font:700 .71rem var(--f-mono);color:var(--sc,var(--saffron));text-decoration:none;display:inline-flex;gap:5px;letter-spacing:.04em}
+.syl a.go:hover{text-decoration:underline}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:15px}
+.grid-4{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:13px}
+.panel{padding:22px}
+.panel h3{font-family:var(--f-disp);font-size:1.26rem;margin-bottom:12px;color:var(--acc,var(--saffron));font-weight:700}
+.panel h3 .te{font-family:var(--f-te);font-size:.85em}
+.info-card{padding:17px;border-left:5px solid var(--ic,var(--saffron));transition:.2s;box-shadow:4px 4px 0 var(--overlay)}
+.info-card:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ic,var(--saffron))}
+.info-card h4{font-family:var(--f-disp);font-size:.96rem;font-weight:700;margin-bottom:7px;color:var(--ic,var(--saffron))}
+.info-card p{font-size:.8rem;color:var(--muted)}
+.info-card .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.info-card .tags .chip{font-size:.6rem;padding:3px 8px}
+/* feature cards */
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.feat-card{padding:16px;border-top:5px solid var(--fc,var(--green));box-shadow:3px 3px 0 var(--overlay);transition:.2s}
+.feat-card:hover{transform:translateY(-3px)}
+.feat-card .nm{font-family:var(--f-disp);font-size:1rem;font-weight:700;color:var(--fc,var(--green))}
+.feat-card .nmte{font-family:var(--f-te);font-size:.86rem;color:var(--te-tint);margin-top:2px;font-weight:600}
+.feat-card p{font-size:.77rem;color:var(--muted);margin-top:8px}
+/* ===== FEDERAL BALANCE CONSOLE ===== */
+.fb-wrap{display:grid;grid-template-columns:380px 1fr;gap:18px;align-items:start}
+.fb-controls{padding:18px;position:sticky;top:calc(var(--head-h) + 16px);max-height:calc(100vh - var(--head-h) - 36px);overflow-y:auto}
+.fb-controls h3{font:700 .7rem var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--saffron);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.fb-controls h3::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green);animation:blink 1.6s infinite}
+.ctl{margin-bottom:12px}
+.ctl label{display:flex;justify-content:space-between;font:700 .73rem var(--f-body);color:var(--muted);margin-bottom:6px;gap:8px}
+.ctl label output{color:var(--saffron);font-family:var(--f-mono)}
+select{width:100%;font:700 .8rem var(--f-body);padding:9px 11px;border-radius:8px;border:1.5px solid var(--ink);background:var(--surface2);color:var(--ink);cursor:pointer}
+input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:8px;border-radius:5px;background:linear-gradient(90deg,var(--overlay),var(--saffron) 50%,var(--green));cursor:pointer;border:1px solid var(--line2)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:19px;height:19px;border-radius:4px;background:var(--surface);border:2.5px solid var(--ink);box-shadow:2px 2px 0 var(--overlay);cursor:grab}
+input[type=range]::-moz-range-thumb{width:15px;height:15px;border-radius:4px;background:var(--surface);border:2.5px solid var(--ink);cursor:grab}
+.sw-row{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-top:1px dashed var(--line2);gap:10px}
+.sw-row>span{font:700 .74rem var(--f-body);color:var(--muted)}
+.sw{position:relative;width:44px;height:24px;flex-shrink:0;cursor:pointer}
+.sw input{opacity:0;width:100%;height:100%;position:absolute;cursor:pointer;margin:0}
+.sw i{position:absolute;inset:0;border-radius:5px;background:var(--overlay);border:1.5px solid var(--ink);transition:.2s;pointer-events:none}
+.sw i::after{content:"";position:absolute;left:3px;top:3px;width:15px;height:15px;border-radius:3px;background:var(--dim);transition:.2s}
+.sw input:checked + i{background:rgba(46,125,79,.3)}
+.sw input:checked + i::after{left:23px;background:var(--green)}
+.mode-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;margin-bottom:10px}
+.mode-btn{border:1.5px solid var(--line2);background:transparent;color:var(--muted);font:700 .62rem var(--f-body);padding:8px 4px;border-radius:6px;cursor:pointer;transition:.16s;text-align:center}
+.mode-btn.on{color:#faf7f0;font-weight:800}
+.fb-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.fb-btns .btn{justify-content:center;padding:9px 6px;font-size:.7rem}
+.fb-stage{position:relative;border-radius:var(--r);overflow:hidden;border:1.5px solid var(--ink);background:var(--surface);min-height:440px;padding:10px;box-shadow:5px 5px 0 var(--overlay)}
+.fb-stage svg{display:block;width:100%;height:auto}
+.fb-hud{position:absolute;left:18px;top:18px;display:flex;gap:8px;flex-wrap:wrap;pointer-events:none;z-index:2}
+.hud-pill{font:700 .63rem var(--f-mono);letter-spacing:.04em;padding:5px 10px;border-radius:5px;background:var(--ink);color:#faf7f0;text-transform:uppercase}
+.hud-pill.ok{background:var(--green)}
+.hud-pill.hot{background:var(--danger)}
+.hud-pill.cool{background:var(--info)}
+.hud-pill.warm{background:var(--saffron)}
+.fb-legend{position:absolute;right:14px;bottom:12px;display:flex;flex-direction:column;gap:4px;pointer-events:none;font:600 .58rem var(--f-mono);color:var(--muted);background:rgba(255,253,247,.94);padding:8px 11px;border-radius:8px;border:1px solid var(--line);max-width:220px}
+.fb-legend span{display:flex;align-items:center;gap:7px}
+.fb-legend i{width:11px;height:11px;border-radius:3px;display:block;flex-shrink:0}
+.verdict{margin-top:14px;padding:20px 22px;border-left:6px solid var(--saffron);position:relative;overflow:hidden}
+.verdict::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--grad-hero)}
+.v-top{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.v-badge{display:inline-flex;align-items:center;gap:9px;font:700 1.04rem var(--f-disp);padding:10px 18px;border-radius:8px;border:2px solid}
+.v-badge.yes{color:var(--green);border-color:var(--green);background:rgba(46,125,79,.12)}
+.v-badge.mid{color:var(--gold);border-color:var(--gold);background:rgba(201,150,42,.12)}
+.v-badge.no{color:var(--danger);border-color:var(--danger);background:rgba(192,68,85,.09)}
+.v-badge.cool{color:var(--info);border-color:var(--info);background:rgba(43,95,184,.1)}
+.v-badge .te{font-size:.64em;display:block;font-weight:600;font-family:var(--f-te)}
+.v-num{font:600 .75rem var(--f-mono);color:var(--muted)}
+.v-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));gap:10px;margin-top:12px}
+.v-cell{background:var(--surface2);border:1.5px solid var(--line2);border-radius:8px;padding:10px 12px;border-left:4px solid var(--vc,var(--saffron))}
+.v-cell b{display:block;font:600 .94rem var(--f-mono);color:var(--vc,var(--saffron))}
+.v-cell span{font-size:.67rem;color:var(--muted);display:block;margin-top:2px}
+.v-meter{height:12px;border-radius:5px;background:var(--overlay);overflow:hidden;margin-top:14px;border:1.5px solid var(--line2);display:flex}
+.v-meter i{display:block;height:100%;transition:width .45s cubic-bezier(.2,.7,.2,1)}
+.v-checks{list-style:none;display:flex;flex-direction:column;gap:6px;margin-top:14px}
+.v-checks li{display:flex;gap:9px;align-items:flex-start;font-size:.8rem;padding:8px 12px;border-radius:8px;background:var(--surface2);border:1.5px solid var(--line2)}
+.v-checks li.pass{border-color:rgba(46,125,79,.5);background:rgba(46,125,79,.08)}
+.v-checks li .mk{font:700 .76rem var(--f-mono);flex-shrink:0;width:20px;text-align:center}
+.v-checks li.pass .mk{color:var(--success)}
+.v-checks li.fail .mk{color:var(--danger)}
+.v-note{margin-top:12px;font-size:.85rem;color:var(--muted)}
+/* mind map */
+.mm-wrap{display:grid;grid-template-columns:1fr 330px;gap:18px;align-items:start}
+.mm-stage{position:relative;border-radius:var(--r);overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#fffdf7 0%,#f6f0e2 62%,#e7dcc4 100%);border:1.5px solid var(--ink);height:clamp(470px,66vh,760px);box-shadow:5px 5px 0 var(--overlay)}
+.mm-stage svg{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+.mm-stage svg.dragging{cursor:grabbing}
+.mm-hint{position:absolute;left:14px;bottom:12px;font:600 .62rem var(--f-mono);color:var(--muted);background:rgba(255,253,247,.94);padding:5px 11px;border-radius:6px;border:1.5px solid var(--line2);pointer-events:none}
+.mm-panel{display:flex;flex-direction:column;gap:14px}
+.mm-controls{padding:18px}
+.mm-controls h3{font:700 .7rem var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.mm-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.mm-btns .btn{justify-content:center;padding:8px 6px;font-size:.68rem}
+.mm-detail{padding:18px;min-height:190px}
+.mm-detail .d-tag{font:700 .62rem var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dc,var(--saffron))}
+.mm-detail h4{font-family:var(--f-disp);font-size:1.04rem;font-weight:700;margin:8px 0}
+.mm-detail p{font-size:.83rem;color:var(--muted)}
+.mm-detail .hook{margin-top:12px;font-size:.76rem}
+.mm-branch{cursor:pointer}
+.mm-branch:hover rect{filter:brightness(1.07)}
+.mm-leaf{cursor:pointer}
+.mm-leaf:hover text{fill:var(--rose)}
+.mm-leaf.sel text{fill:var(--rose);font-weight:700}
+.mm-pulse{transform-box:fill-box;transform-origin:center;animation:pls 3.4s ease-in-out infinite}
+@keyframes pls{0%,100%{opacity:.4;transform:scale(1)}50%{opacity:.08;transform:scale(1.12)}}
+/* flows */
+.flow-block{margin-bottom:34px}
+.flow-head{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+.flow-head h3{font-family:var(--f-disp);font-size:1.2rem;line-height:1.18;font-weight:700}
+.flow-head h3 .te{font-family:var(--f-te);font-size:.85em}
+.flow-actions{display:flex;gap:8px;flex-wrap:wrap}
+.flow-frame{position:relative;border-radius:var(--r);border:1.5px solid var(--ink);background:var(--surface);padding:8px;box-shadow:5px 5px 0 var(--overlay)}
+.flow-frame::before,.flow-frame::after{content:"";position:absolute;width:20px;height:20px;border:3px solid var(--fc,var(--saffron));pointer-events:none}
+.flow-frame::before{left:-2px;top:-2px;border-right:0;border-bottom:0}
+.flow-frame::after{right:-2px;bottom:-2px;border-left:0;border-top:0}
+.flow-stage{overflow-x:auto;border-radius:6px}
+.flow-stage svg{display:block;width:100%;height:auto;min-width:900px}
+.flow-cap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 10px 2px;font:500 .62rem var(--f-mono);color:var(--dim)}
+.fnode{cursor:pointer}
+.fnode .fbox{transition:filter .16s,stroke-width .16s}
+.fnode:hover .fbox{filter:brightness(.97)}
+.fnode.sel .fbox{stroke-width:4}
+.fnode text{pointer-events:none;user-select:none}
+.fedge{stroke-dasharray:9 6;animation:fd 1.5s linear infinite}
+@keyframes fd{to{stroke-dashoffset:-15}}
+.flow-detail{margin-top:12px;padding:16px 20px;border-left:6px solid var(--fc,var(--saffron));display:none}
+.flow-detail.show{display:block;animation:stg .4s ease}
+.flow-detail h4{font-family:var(--f-disp);font-size:1rem;margin-bottom:6px;font-weight:700}
+.flow-detail p{font-size:.85rem;color:var(--muted)}
+.flow-detail .fyear{font:700 .7rem var(--f-mono);color:var(--fc,var(--saffron));letter-spacing:.08em}
+/* lookups */
+.lk-toolbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.lk-tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;flex:1;min-width:260px}
+.lk-tabs button{border:1px solid var(--line2);background:var(--surface);color:var(--muted);font:700 .71rem var(--f-body);padding:8px 12px;border-radius:6px;cursor:pointer;white-space:nowrap;transition:.18s}
+.lk-tabs button:hover{color:var(--ink);border-color:var(--ink)}
+.lk-tabs button.act{background:var(--blue);color:#fffdf7;border-color:var(--ink)}
+.lk-tabs button .cnt{font-family:var(--f-mono);font-size:.62rem;opacity:.85;margin-left:5px}
+.lk-search{display:flex;align-items:center;gap:8px;background:var(--surface);border:1.5px solid var(--ink);border-radius:8px;padding:8px 13px;min-width:230px}
+.lk-search svg{width:15px;height:15px;color:var(--blue);flex-shrink:0}
+.lk-search input{background:transparent;border:0;color:var(--ink);font:500 .82rem var(--f-body);width:100%;outline:none}
+.lk-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.lk-meta .cnt-txt{font:600 .7rem var(--f-mono);color:var(--dim)}
+.tbl-wrap{overflow:auto;max-height:580px;border:1.5px solid var(--ink);border-radius:9px;background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.83rem;min-width:660px}
+thead th{position:sticky;top:0;z-index:2;background:var(--ink);color:#faf7f0;font:700 .7rem var(--f-mono);text-align:left;padding:12px 14px;letter-spacing:.04em}
+tbody td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--muted)}
+tbody td:first-child{color:var(--ink);font-weight:700}
+tbody tr:hover{background:rgba(43,95,184,.08)}
+tbody tr:nth-child(even){background:rgba(30,42,90,.026)}
+.lk-note{margin-top:12px}
+/* mnemonics */
+.mn-toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:20px}
+.mn-filter{border:1.5px solid var(--line2);background:var(--surface);color:var(--muted);font:700 .71rem var(--f-body);padding:7px 13px;border-radius:5px;cursor:pointer;transition:.18s}
+.mn-filter.act{background:var(--saffron);color:#fffdf7;border-color:var(--ink)}
+.mn-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
+.mn-card{padding:19px;position:relative;overflow:hidden;border-top:5px solid var(--mc,var(--saffron));display:flex;flex-direction:column;box-shadow:4px 4px 0 var(--overlay)}
+.mn-card .mn-theme{font:700 .6rem var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--mc,var(--saffron))}
+.mn-card h3{font-family:var(--f-disp);font-size:.94rem;font-weight:700;margin:7px 0 12px}
+.mn-hook{background:var(--surface2);border:1.5px solid var(--ink);border-radius:8px;padding:13px 15px;font:700 1.02rem var(--f-disp);color:var(--ink);line-height:1.32;margin-bottom:12px}
+.mn-hook .te{font-family:var(--f-te);font-weight:600;color:var(--te-tint);font-size:.92em}
+.mn-map{list-style:none;display:flex;flex-direction:column;gap:5px;transition:filter .32s;flex:1}
+.mn-map li{display:flex;gap:9px;font-size:.78rem;color:var(--muted);align-items:flex-start}
+.mn-map .k{font:700 .63rem var(--f-mono);color:#faf7f0;background:var(--mc,var(--saffron));border-radius:4px;padding:1px 7px;flex-shrink:0;min-width:34px;text-align:center;margin-top:2px}
+.mn-card.testing .mn-map{filter:blur(9px);pointer-events:none;user-select:none}
+.mn-reveal{position:absolute;inset:auto 0 62px;display:none;justify-content:center;z-index:3}
+.mn-card.testing .mn-reveal{display:flex}
+.mn-foot{display:flex;gap:8px;margin-top:14px}
+.mn-foot .btn{flex:1;justify-content:center}
+/* quiz */
+.quiz-shell{max-width:880px;margin:0 auto;padding:26px;position:relative;overflow:hidden}
+.quiz-shell::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--grad-hero)}
+.qz-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.qz-count{font:600 .76rem var(--f-mono);color:var(--saffron)}
+.qz-bar{height:9px;background:var(--overlay);border-radius:5px;overflow:hidden;margin-bottom:22px;border:1.5px solid var(--line2)}
+.qz-bar i{display:block;height:100%;background:var(--grad-hero);transition:width .4s ease}
+.qz-q{font-family:var(--f-disp);font-size:1.04rem;line-height:1.5;margin-bottom:20px;font-weight:700}
+.qz-opts{display:flex;flex-direction:column;gap:10px}
+.qz-opt{display:flex;gap:13px;align-items:flex-start;text-align:left;background:var(--surface2);border:1.5px solid var(--line2);color:var(--ink);border-radius:8px;padding:13px 16px;cursor:pointer;font:500 .88rem var(--f-body);transition:.16s;width:100%}
+.qz-opt:hover:not(:disabled){border-color:var(--ink);transform:translateX(4px)}
+.qz-opt .abc{font:700 .74rem var(--f-mono);width:27px;height:27px;flex-shrink:0;display:grid;place-items:center;border-radius:5px;background:var(--ink);color:#faf7f0}
+.qz-opt.correct{border-color:var(--success);background:rgba(46,125,79,.13);animation:pop .32s ease}
+.qz-opt.correct .abc{background:var(--success)}
+.qz-opt.wrong{border-color:var(--danger);background:rgba(192,68,85,.11);animation:shk .4s ease}
+.qz-opt.wrong .abc{background:var(--danger);color:#fff}
+.qz-opt:disabled{cursor:default}
+.qz-opt.dim{opacity:.45}
+@keyframes pop{50%{transform:scale(1.02)}}
+@keyframes shk{20%,60%{transform:translateX(-5px)}40%,80%{transform:translateX(5px)}}
+.qz-why{margin-top:16px;padding:14px 17px;border-radius:8px;font-size:.84rem;display:none;border:1.5px solid var(--line2);background:rgba(43,95,184,.08);color:var(--muted)}
+.qz-why.show{display:block;animation:stg .4s ease}
+.qz-why b{color:var(--info)}
+.qz-nav{display:flex;justify-content:flex-end;margin-top:18px}
+.qz-start{text-align:center;padding:16px 6px}
+.qz-start .big{font-size:3rem;line-height:1;margin-bottom:12px}
+.qz-start h3{font-family:var(--f-disp);font-size:1.62rem;margin-bottom:10px;font-weight:700}
+.qz-start h3 .te{font-family:var(--f-te);font-size:.86em}
+.qz-start p{color:var(--muted);font-size:.9rem;max-width:600px;margin:0 auto 18px}
+.qz-best{font:600 .76rem var(--f-mono);color:var(--saffron);margin-bottom:20px}
+.qz-shuffle{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;font:700 .8rem var(--f-body);color:var(--muted)}
+.qz-result{text-align:center;padding:10px}
+.qz-ring{width:170px;height:170px;margin:0 auto 14px;position:relative}
+.qz-ring svg{transform:rotate(-90deg)}
+.qz-ring .val{position:absolute;inset:0;display:grid;place-items:center;font:600 2rem var(--f-mono);color:var(--saffron)}
+.qz-ring .val small{font-size:.85rem;color:var(--dim)}
+.qz-grade{font-family:var(--f-disp);font-size:1.5rem;color:var(--saffron);margin-bottom:6px;font-weight:700}
+.qz-grade .te{font-family:var(--f-te);font-size:.86em}
+.qz-result p{color:var(--muted);font-size:.88rem;margin-bottom:16px}
+.qz-review{text-align:left;margin:18px 0;display:flex;flex-direction:column;gap:9px;max-height:300px;overflow:auto;padding-right:6px}
+.qz-rev{background:var(--surface2);border:1.5px solid var(--line2);border-left:5px solid var(--danger);border-radius:8px;padding:11px 14px;font-size:.8rem}
+.qz-rev .ans{color:var(--green);font-weight:700;margin-top:4px}
+.qz-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+/* timeline */
+.tl{position:relative;padding-left:34px}
+.tl::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:3px;background:linear-gradient(180deg,var(--saffron),var(--gold),var(--green),var(--blue),var(--violet))}
+.tl-node{position:relative;margin-bottom:15px}
+.tl-node::before{content:"";position:absolute;left:-30px;top:20px;width:15px;height:15px;border-radius:50%;background:var(--ec,var(--saffron));border:2.5px solid var(--bg);box-shadow:0 0 0 2px var(--ec,var(--saffron))}
+.tl-card{padding:15px 19px;display:grid;grid-template-columns:172px 1fr;gap:16px;border-left:5px solid var(--ec,var(--saffron))}
+.tl-year{font:700 .88rem var(--f-mono);color:var(--ec,var(--saffron));line-height:1.3}
+.tl-year small{display:block;font:700 .6rem var(--f-mono);color:var(--dim);letter-spacing:.08em;text-transform:uppercase;margin-top:4px}
+.tl-body h3{font-family:var(--f-disp);font-size:.96rem;font-weight:700;margin-bottom:5px}
+.tl-body p{font-size:.83rem;color:var(--muted)}
+.tl-tags{display:flex;gap:6px;margin-top:9px;flex-wrap:wrap}
+.tl-tags .chip{font-size:.6rem;padding:3px 8px}
+footer{margin-top:82px;border-top:2px solid var(--ink);background:var(--surface2)}
+.foot-in{max-width:1480px;margin:0 auto;padding:40px 22px 54px;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:34px}
+footer h4{font:700 .7rem var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--saffron);margin-bottom:14px}
+footer p,footer li{font-size:.8rem;color:var(--muted)}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+footer a{color:var(--green);text-decoration:none;font-weight:600}
+footer a:hover{text-decoration:underline}
+.foot-brand{font-family:var(--f-disp);font-size:1.34rem;margin-bottom:10px;font-weight:700}
+.kbd{font:700 .66rem var(--f-mono);background:var(--surface);border:1.5px solid var(--ink);border-bottom-width:3px;border-radius:3px;padding:2px 7px;color:var(--ink)}
+#toTop{position:fixed;right:22px;bottom:22px;z-index:80;width:48px;height:48px;border-radius:9px;border:1.5px solid var(--ink);background:var(--grad-btn);color:#fffdf7;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.25s;box-shadow:4px 4px 0 rgba(30,42,90,.8)}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,90px);z-index:99;background:var(--ink);border:1.5px solid var(--gold);color:#faf7f0;font:700 .82rem var(--f-body);padding:12px 22px;border-radius:8px;box-shadow:0 16px 34px -10px rgba(30,42,90,.55);transition:transform .35s cubic-bezier(.2,.9,.3,1.2);pointer-events:none;max-width:88vw;text-align:center}
+#toast.show{transform:translate(-50%,0)}
+@media (max-width:1180px){
+ .hero{grid-template-columns:1fr;gap:26px}
+ .hero-art svg{width:min(100%,390px)}
+ .mm-wrap,.fb-wrap{grid-template-columns:1fr}
+ .fb-controls{position:static;max-height:none}
+ .mm-panel{flex-direction:row;flex-wrap:wrap}
+ .mm-panel>.card{flex:1;min-width:290px}
+ .grid-2{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+ :root{--head-h:112px}
+ .head-in{flex-wrap:wrap;padding:8px 14px;gap:8px}
+ nav{order:3;width:100%;flex-basis:100%}
+ .brand small{display:none}
+ main{padding:0 14px}
+ section{padding:60px 0 20px}
+ .stat-strip{grid-template-columns:1fr 1fr}
+ .tl-card{grid-template-columns:1fr;gap:6px}
+ .foot-in{grid-template-columns:1fr;gap:26px}
+ .mm-stage{height:58vh}
+ .hero-wm{font-size:3rem;top:-18px}
+ .flow-stage svg{min-width:820px}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+ html{scroll-behavior:auto}
+ .mote-field{display:none}
+}
+@media print{
+ header,#toTop,.bg-loom,.weave,.grain,.mote-field,.hero-art,.mm-stage,.quiz-shell,.no-print,.flow-actions,.fb-controls{display:none!important}
+ body{background:#fff}
+ .card,.tbl-wrap,.flow-frame,.fb-stage{box-shadow:none;border-color:#999}
+ section{padding:16px 0}
+}
+</style>
+</head>
+<body data-lang="both">
+
+<div class="bg-loom" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="weave" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header id="siteHead">
+ <div class="head-in">
+  <a class="brand" href="#overview" aria-label="Indian Polity Unit 14 home">
+   <svg viewBox="0 0 44 44" fill="none" aria-hidden="true">
+    <circle cx="22" cy="22" r="18" fill="#fffdf7" stroke="#1e2a5a" stroke-width="1.8"/>
+    <path d="M22 4 v36M4 22 h36" stroke="#e07828" stroke-width="1.4" opacity=".8"/>
+    <circle cx="22" cy="22" r="8" fill="#e07828"/>
+    <circle cx="22" cy="22" r="4" fill="#2e7d4f"/>
+    <circle cx="10" cy="10" r="3" fill="#2e7d4f"/><circle cx="34" cy="10" r="3" fill="#2e7d4f"/>
+    <circle cx="10" cy="34" r="3" fill="#2e7d4f"/><circle cx="34" cy="34" r="3" fill="#2e7d4f"/>
+   </svg>
+   <span><b>FEDERAL LOOM</b><small class="te" lang="te">యూనిట్ ౧౪ · సమాఖ్య స్వరూపం</small></span>
+  </a>
+  <nav id="mainNav" aria-label="Sections">
+   <a href="#overview" class="act">Overview</a>
+   <a href="#console">Balance Console</a>
+   <a href="#article1">Union of States</a>
+   <a href="#federal">Federal Features</a>
+   <a href="#unitary">Unitary Features</a>
+   <a href="#desc">Descriptions</a>
+   <a href="#modes">Modes of Federalism</a>
+   <a href="#schedule">7th Schedule</a>
+   <a href="#cases">Cases</a>
+   <a href="#timeline">Timeline</a>
+   <a href="#mindmap">Mind Map</a>
+   <a href="#flows">Image Flows</a>
+   <a href="#lookups">Lookups</a>
+   <a href="#memory">Memory</a>
+   <a href="#quiz">Quiz</a>
+  </nav>
+  <div class="lang-seg" role="group" aria-label="Language mode">
+   <button type="button" data-lang="en" aria-pressed="false">EN</button>
+   <button type="button" data-lang="te" class="te" aria-pressed="false">తెలుగు</button>
+   <button type="button" data-lang="both" aria-pressed="true">Both</button>
+  </div>
+ </div>
+ <div class="progress" id="readProgress"></div>
+</header>
+
+<main>
+<!-- ===== HERO ===== -->
+<section id="overview" style="--acc:var(--saffron)">
+ <div class="mote-field" id="moteField" aria-hidden="true"></div>
+ <div class="hero">
+  <div class="hero-wm" id="heroWm" aria-hidden="true">UNION OF STATES</div>
+  <div class="hero-copy">
+   <span class="hero-tag staged" style="--sd:.05s"><i></i>UNIT 14 · NATURE OF INDIAN FEDERALISM</span>
+   <h1 class="staged" style="--sd:.15s">Nature of Indian <span class="grad">Federalism</span>
+    <span class="te" lang="te">భారత సమాఖ్య స్వరూపం</span>
+   </h1>
+   <p class="hero-sub staged" style="--sd:.3s">
+    <span class="bi"><span class="en"><b>Federal features and unitary features</b> · <b>cooperative, competitive and asymmetric federalism</b> · the <b>federal balance, regional diversity and constitutional institutions</b>. With a live <b>Federal Balance Console</b> that weighs the federal and unitary features on a scale, shows why India is called a federation with a unitary bias, and explores the modes of federalism that hold the Union together.</span><span class="te" lang="te"><b>సమాఖ్య లక్షణాలు, ఏకాత్మక లక్షణాలు</b> · <b>సహకార, పోటీ, అసమాన సమాఖ్యవాదం</b> · <b>సమాఖ్య సమతుల్యం, ప్రాంతీయ వైవిధ్యం, రాజ్యాంగ సంస్థలు</b>. సమాఖ్య, ఏకాత్మక లక్షణాలను త్రాసులో తూచి, భారతదేశాన్ని ఏకాత్మక ధోరణి గల సమాఖ్య అని ఎందుకు అంటారో చూపి, యూనియన్‌ను కలిపి ఉంచే సమాఖ్యవాద విధానాలను అన్వేషించే ప్రత్యక్ష <b>సమాఖ్య సమతుల్య కన్సోల్</b>.</span></span>
+   </p>
+   <div class="hero-cta staged" style="--sd:.42s">
+    <a class="btn" href="#console"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v18M5 8h14M5 8l-3 6a3 3 0 0 0 6 0zM19 8l-3 6a3 3 0 0 0 6 0z"/></svg><span class="bi inline"><span class="en">Open Balance Console</span><span class="te" lang="te">సమతుల్య కన్సోల్</span></span></a>
+    <a class="btn ghost" href="#federal"><span class="bi inline"><span class="en">Federal Features</span><span class="te" lang="te">సమాఖ్య లక్షణాలు</span></span></a>
+    <a class="btn ghost" href="#quiz"><span class="bi inline"><span class="en">Take the Drill</span><span class="te" lang="te">క్విజ్</span></span></a>
+   </div>
+   <div class="stat-strip staged" style="--sd:.55s">
+    <div class="stat" style="--sc:var(--saffron)"><b>ART. 1</b><span class="bi"><span class="en">India, that is Bharat, a Union of States</span><span class="te" lang="te">ఇండియా, అదే భారత్, రాష్ట్రాల సమాఖ్య</span></span></div>
+    <div class="stat" style="--sc:var(--green)"><b>3 LISTS</b><span class="bi"><span class="en">Union · State · Concurrent</span><span class="te" lang="te">యూనియన్ · రాష్ట్ర · ఉమ్మడి</span></span></div>
+    <div class="stat" style="--sc:var(--blue)"><b>QUASI-FEDERAL</b><span class="bi"><span class="en">Federal with a unitary bias</span><span class="te" lang="te">ఏకాత్మక ధోరణి గల సమాఖ్య</span></span></div>
+    <div class="stat" style="--sc:var(--violet)"><b>ART. 248</b><span class="bi"><span class="en">Residuary powers with the Union</span><span class="te" lang="te">అవశేష అధికారాలు యూనియన్‌కు</span></span></div>
+   </div>
+   <div class="exam-row staged" style="--sd:.68s">
+    <span class="chip">UPSC</span><span class="chip">TGPSC · APPSC</span><span class="chip">SSC</span><span class="chip">Police / Group</span><span class="chip acc">✦ = exam hook</span>
+   </div>
+  </div>
+  <div class="hero-art staged" style="--sd:.35s" id="heroArt">
+   <svg viewBox="0 0 490 570" role="img" aria-label="The Centre and the States woven together into one Union">
+    <defs>
+     <radialGradient id="gHalo14" cx=".5" cy=".36" r=".6"><stop offset="0" stop-color="#e07828" stop-opacity=".22"/><stop offset="1" stop-color="#e07828" stop-opacity="0"/></radialGradient>
+    </defs>
+    <circle cx="245" cy="200" r="200" fill="url(#gHalo14)"/>
+    <text x="245" y="52" text-anchor="middle" fill="#1e2a5a" font-family="Domine,serif" font-size="21" font-weight="700">THE FEDERAL WEAVE</text>
+    <text class="svg-te" x="245" y="74" text-anchor="middle" fill="#8a5a12" font-family="Noto Sans Telugu,sans-serif" font-size="12">సమాఖ్య నేత · కేంద్రం + రాష్ట్రాలు</text>
+    <!-- Centre -->
+    <g class="glowp">
+     <circle cx="245" cy="200" r="58" fill="#e07828" opacity=".9"/>
+     <text x="245" y="195" text-anchor="middle" fill="#fffdf7" font-family="Domine,serif" font-size="16" font-weight="700">UNION</text>
+     <text class="svg-te" x="245" y="215" text-anchor="middle" fill="#fffdf7" font-family="Noto Sans Telugu,sans-serif" font-size="11">కేంద్రం</text>
+    </g>
+    <!-- States around -->
+    <g class="weave-shift">
+     <circle cx="245" cy="90" r="26" fill="#2e7d4f"/><text x="245" y="94" text-anchor="middle" fill="#fffdf7" font-family="Nunito Sans,sans-serif" font-size="9" font-weight="800">STATE</text>
+     <circle cx="345" cy="145" r="26" fill="#2e7d4f"/><text x="345" y="149" text-anchor="middle" fill="#fffdf7" font-family="Nunito Sans,sans-serif" font-size="9" font-weight="800">STATE</text>
+     <circle cx="345" cy="255" r="26" fill="#2e7d4f"/><text x="345" y="259" text-anchor="middle" fill="#fffdf7" font-family="Nunito Sans,sans-serif" font-size="9" font-weight="800">STATE</text>
+     <circle cx="245" cy="310" r="26" fill="#2e7d4f"/><text x="245" y="314" text-anchor="middle" fill="#fffdf7" font-family="Nunito Sans,sans-serif" font-size="9" font-weight="800">STATE</text>
+     <circle cx="145" cy="255" r="26" fill="#2e7d4f"/><text x="145" y="259" text-anchor="middle" fill="#fffdf7" font-family="Nunito Sans,sans-serif" font-size="9" font-weight="800">STATE</text>
+     <circle cx="145" cy="145" r="26" fill="#2e7d4f"/><text x="145" y="149" text-anchor="middle" fill="#fffdf7" font-family="Nunito Sans,sans-serif" font-size="9" font-weight="800">STATE</text>
+    </g>
+    <!-- connecting threads -->
+    <g stroke="#c9962a" stroke-width="1.4" opacity=".6">
+     <path d="M245 148 L245 90M245 148 L325 160M245 252 L325 240M245 252 L245 310M245 252 L165 240M245 148 L165 160"/>
+    </g>
+    <text x="245" y="368" text-anchor="middle" fill="#1e2a5a" font-family="Domine,serif" font-size="17" font-weight="700">A UNION, NOT A TREATY</text>
+    <text class="svg-te" x="245" y="390" text-anchor="middle" fill="#8a5a12" font-family="Noto Sans Telugu,sans-serif" font-size="11.5">ఒప్పందం కాదు · సమాఖ్య · విడిపోయే హక్కు లేదు</text>
+    <g transform="translate(70 416)">
+     <rect width="350" height="44" rx="8" fill="#2e7d4f" opacity=".14" stroke="#2e7d4f" stroke-width="2"/>
+     <text x="175" y="19" text-anchor="middle" fill="#2e7d4f" font-family="Nunito Sans,sans-serif" font-size="13" font-weight="800">FEDERAL · 7 FEDERAL FEATURES</text>
+     <text class="svg-te" x="175" y="36" text-anchor="middle" fill="#8a5a12" font-family="Noto Sans Telugu,sans-serif" font-size="10.5">సమాఖ్య లక్షణాలు</text>
+    </g>
+    <g transform="translate(70 470)">
+     <rect width="350" height="44" rx="8" fill="#e07828" opacity=".14" stroke="#e07828" stroke-width="2"/>
+     <text x="175" y="19" text-anchor="middle" fill="#e07828" font-family="Nunito Sans,sans-serif" font-size="13" font-weight="800">UNITARY · 8 UNITARY FEATURES</text>
+     <text class="svg-te" x="175" y="36" text-anchor="middle" fill="#8a5a12" font-family="Noto Sans Telugu,sans-serif" font-size="10.5">ఏకాత్మక లక్షణాలు · బలమైన కేంద్రం</text>
+    </g>
+    <text x="245" y="546" text-anchor="middle" fill="#9a9480" font-family="Oxygen Mono,monospace" font-size="10" letter-spacing="1">QUASI-FEDERAL · K.C. WHEARE</text>
+   </svg>
+  </div>
+ </div>
+
+ <div class="sec-head rv" style="margin-top:50px">
+  <span class="kicker">Syllabus Coverage · Unit 14</span>
+  <h2><span class="bi"><span class="en">The three syllabus topics, mapped</span><span class="te" lang="te">మూడు పాఠ్యాంశాలు — మ్యాప్ చేయబడ్డాయి</span></span></h2>
+ </div>
+ <div class="syl-grid" id="sylGrid"></div>
+</section>
+
+<!-- ===== ARTICLE 1 ===== -->
+<section id="article1" style="--acc:var(--saffron)">
+ <div class="sec-head rv">
+  <span class="kicker">01 · Article 1 — Union of States</span>
+  <h2><span class="bi"><span class="en">"India, that is Bharat, shall be a Union of States"</span><span class="te" lang="te">"ఇండియా, అదే భారత్, రాష్ట్రాల సమాఖ్య అవుతుంది"</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Article 1 describes India as a "Union of States", not a "Federation of States". Dr. Ambedkar chose the word Union to make clear that the Indian Union is not the result of an agreement among the States and that no State has the right to secede from it.</span><span class="te" lang="te">ఆర్టికల్ 1 భారతదేశాన్ని "రాష్ట్రాల యూనియన్" (యూనియన్ ఆఫ్ స్టేట్స్)గా వర్ణిస్తుంది, "రాష్ట్రాల సమాఖ్య" (ఫెడరేషన్ ఆఫ్ స్టేట్స్)గా కాదు. భారత యూనియన్ రాష్ట్రాల మధ్య ఒప్పందం ఫలితం కాదని, ఏ రాష్ట్రానికీ యూనియన్ నుంచి విడిపోయే హక్కు లేదని స్పష్టం చేయడానికి డా. అంబేద్కర్ "యూనియన్" అనే పదాన్ని ఎంచుకున్నారు.</span></span></p>
+ </div>
+ <div class="grid-3" id="art1Grid"></div>
+</section>
+
+<!-- ===== FEDERAL BALANCE CONSOLE ===== -->
+<section id="console" style="--acc:var(--saffron)">
+ <div class="sec-head rv">
+  <span class="kicker">Live Model · Federal Balance Console</span>
+  <h2><span class="bi"><span class="en">Weigh the federal against the unitary</span><span class="te" lang="te">సమాఖ్యను ఏకాత్మకంతో తూచండి</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Every control is live. Switch federal and unitary features on and off and watch the balance beam tilt. India's Constitution carries both sets of features, but the scale settles with a unitary bias — exactly what scholars mean when they call India quasi-federal. Choose a mode of federalism and read how the balance plays out.</span><span class="te" lang="te">ప్రతి కంట్రోల్ ప్రత్యక్షం. సమాఖ్య, ఏకాత్మక లక్షణాలను ఆన్–ఆఫ్ చేసి, సమతుల్య కడ్డీ ఏటవాలుగా మారడాన్ని చూడండి. భారత రాజ్యాంగం రెండు రకాల లక్షణాలను మోస్తుంది, కానీ త్రాసు ఏకాత్మక ధోరణితో స్థిరపడుతుంది — భారతదేశాన్ని క్వాజీ-ఫెడరల్ అని పిలిచేప్పుడు పండితులు ఉద్దేశించేది ఇదే. సమాఖ్యవాద విధానాన్ని ఎంచుకుని, సమతుల్యం ఎలా పనిచేస్తుందో చదవండి.</span></span></p>
+ </div>
+ <div class="fb-wrap rv">
+  <div class="card fb-controls">
+   <h3><span class="bi inline"><span class="en">Live Controls</span><span class="te" lang="te">ప్రత్యక్ష నియంత్రణలు</span></span></h3>
+   <div class="ctl"><label><span class="bi inline"><span class="en">Mode of federalism</span><span class="te" lang="te">సమాఖ్యవాద విధానం</span></span></label></div>
+   <div class="mode-row" id="modeRow"></div>
+   <div class="ctl"><label><span class="bi inline"><span class="en">Balance tilt</span><span class="te" lang="te">సమతుల్య వంపు</span></span> <output id="oTilt">unitary bias</output></label><input type="range" id="cTilt" min="-6" max="6" step="1" value="2"></div>
+   <div class="ctl"><label><span class="bi inline"><span class="en">Playback speed</span><span class="te" lang="te">వేగం</span></span> <output id="oSpeed">1.0×</output></label><input type="range" id="cSpeed" min="0.25" max="4" step="0.25" value="1"></div>
+   <div class="sw-row"><span><span class="bi inline"><span class="en">Feature labels</span><span class="te" lang="te">లక్షణ లేబుల్స్</span></span></span><label class="sw"><input type="checkbox" id="cLabels" checked><i></i></label></div>
+   <div class="sw-row"><span><span class="bi inline"><span class="en">Count badges</span><span class="te" lang="te">సంఖ్య గుర్తులు</span></span></span><label class="sw"><input type="checkbox" id="cCounts" checked><i></i></label></div>
+   <div class="sw-row"><span><span class="bi inline"><span class="en">Guides</span><span class="te" lang="te">గైడ్స్</span></span></span><label class="sw"><input type="checkbox" id="cGuides" checked><i></i></label></div>
+   <div class="sw-row"><span><span class="bi inline"><span class="en">Chart grid</span><span class="te" lang="te">గ్రిడ్</span></span></span><label class="sw"><input type="checkbox" id="cGrid"><i></i></label></div>
+   <div class="sw-row"><span><span class="bi inline"><span class="en">Loop playback</span><span class="te" lang="te">లూప్</span></span></span><label class="sw"><input type="checkbox" id="cLoop"><i></i></label></div>
+   <div class="ctl"><label><span class="bi inline"><span class="en">Layout</span><span class="te" lang="te">అమరిక</span></span></label>
+    <select id="cLayout"><option value="balance" selected>Balance beam</option><option value="features">Feature ledger</option><option value="modes">Modes of federalism</option></select>
+   </div>
+   <div class="ctl"><label><span class="bi inline"><span class="en">Palette</span><span class="te" lang="te">రంగు పథకం</span></span></label>
+    <select id="cTheme"><option value="loom" selected>Federal loom</option><option value="dusk">Evening indigo</option><option value="harvest">Harvest gold</option></select>
+   </div>
+   <div class="fb-btns">
+    <button type="button" class="btn sm" id="bPlay">▶ Cycle features</button>
+    <button type="button" class="btn sm ghost" id="bAllFed">All federal</button>
+    <button type="button" class="btn sm ghost" id="bAllUni">All unitary</button>
+    <button type="button" class="btn sm ghost" id="bReset">↺ Reset</button>
+    <button type="button" class="btn sm ghost" id="bSvg">⬇ SVG</button>
+    <button type="button" class="btn sm ghost" id="bPng">⬇ PNG</button>
+    <button type="button" class="btn sm" id="bReport" style="grid-column:1/-1">⬇ Balance report</button>
+   </div>
+  </div>
+  <div>
+   <div class="fb-stage" id="fbStage">
+    <svg id="fbSvg" viewBox="0 0 1000 800" role="img" aria-label="Federal balance console weighing federal and unitary features"></svg>
+    <div class="fb-hud" id="fbHud"></div>
+    <div class="fb-legend" id="fbLegend"></div>
+   </div>
+   <div class="card verdict" id="verdictBox" aria-live="polite"></div>
+  </div>
+ </div>
+ <div class="hook rv" style="margin-top:16px"><span class="bi"><span class="en"><b>Exam core:</b> India is a <b>"Union of States"</b> (Article 1) — a federation with a <b>unitary bias</b>. Federal features include division of powers, an independent judiciary and a written constitution; unitary features include a strong Centre, single citizenship and emergency rule. K.C. Wheare called it <b>quasi-federal</b>; Granville Austin called it <b>co-operative federalism</b>. Federalism is part of the <b>basic structure</b> (S.R. Bommai).</span><span class="te" lang="te"><b>పరీక్షా కేంద్రం:</b> భారతదేశం <b>"రాష్ట్రాల యూనియన్"</b> (ఆర్టికల్ 1) — <b>ఏకాత్మక ధోరణి గల సమాఖ్య</b>. సమాఖ్య లక్షణాలలో అధికార విభజన, స్వతంత్ర న్యాయవ్యవస్థ, లిఖిత రాజ్యాంగం ఉన్నాయి; ఏకాత్మక లక్షణాలలో బలమైన కేంద్రం, ఏక పౌరసత్వం, అత్యవసర పాలన ఉన్నాయి. కె.సి. వేర్ దీన్ని <b>క్వాజీ-ఫెడరల్</b> అన్నారు; గ్రాన్‌విల్లే ఆస్టిన్ <b>సహకార సమాఖ్యవాదం</b> అన్నారు. సమాఖ్యవాదం <b>మౌలిక స్వరూపంలో</b> భాగం (ఎస్.ఆర్. బొమ్మై).</span></span></div>
+</section>
+
+<!-- ===== FEDERAL FEATURES ===== -->
+<section id="federal" style="--acc:var(--green)">
+ <div class="sec-head rv">
+  <span class="kicker">02 · Federal Features</span>
+  <h2><span class="bi"><span class="en">What makes India a federation</span><span class="te" lang="te">భారతదేశాన్ని సమాఖ్యగా చేసేవి</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">India shows the classic marks of a federation: a written constitution, division of powers, a bicameral legislature, an independent judiciary, dual government and constitutional supremacy. These features protect the autonomy of the States.</span><span class="te" lang="te">భారతదేశం సమాఖ్య సాంప్రదాయ లక్షణాలను చూపుతుంది: లిఖిత రాజ్యాంగం, అధికార విభజన, ద్విసభ శాసనసభ, స్వతంత్ర న్యాయవ్యవస్థ, ద్వంద్వ ప్రభుత్వం, రాజ్యాంగ ఆధిపత్యం. ఈ లక్షణాలు రాష్ట్రాల స్వయంప్రతిపత్తిని రక్షిస్తాయి.</span></span></p>
+ </div>
+ <div class="feat-grid" id="federalGrid"></div>
+</section>
+
+<!-- ===== UNITARY FEATURES ===== -->
+<section id="unitary" style="--acc:var(--rose)">
+ <div class="sec-head rv">
+  <span class="kicker">03 · Unitary Features</span>
+  <h2><span class="bi"><span class="en">What tilts India toward the Centre</span><span class="te" lang="te">భారతదేశాన్ని కేంద్రం వైపు వంచేవి</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Alongside its federal marks, the Constitution gives the Union a strong centre: residuary powers, single citizenship, the Governor as the Centre's representative, All-India Services, emergency rule and the power of Parliament to legislate on State subjects in special situations.</span><span class="te" lang="te">సమాఖ్య లక్షణాలతో పాటు, రాజ్యాంగం యూనియన్‌కు బలమైన కేంద్రాన్ని ఇస్తుంది: అవశేష అధికారాలు, ఏక పౌరసత్వం, కేంద్ర ప్రతినిధిగా గవర్నర్, అఖిల భారత సేవలు, అత్యవసర పాలన, ప్రత్యేక సందర్భాలలో రాష్ట్ర అంశాలపై పార్లమెంటు చట్టనిర్మాణ అధికారం.</span></span></p>
+ </div>
+ <div class="feat-grid" id="unitaryGrid"></div>
+</section>
+
+<!-- ===== DESCRIPTIONS ===== -->
+<section id="desc" style="--acc:var(--gold)">
+ <div class="sec-head rv">
+  <span class="kicker">04 · How Scholars Describe Indian Federalism</span>
+  <h2><span class="bi"><span class="en">Quasi-federal, co-operative, and more</span><span class="te" lang="te">క్వాజీ-ఫెడరల్, సహకార, మరిన్ని</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Because India blends federal and unitary traits, scholars have described its federalism in many ways. Matching each description to its scholar is a favourite exam task.</span><span class="te" lang="te">భారతదేశం సమాఖ్య, ఏకాత్మక లక్షణాలను మేళవించడం వల్ల, పండితులు దాని సమాఖ్యవాదాన్ని అనేక విధాలుగా వర్ణించారు. ప్రతి వర్ణనను ఆ పండితుడితో జత చేయడం ప్రియమైన పరీక్షా పని.</span></span></p>
+ </div>
+ <div class="grid-3" id="descGrid"></div>
+</section>
+
+<!-- ===== MODES ===== -->
+<section id="modes" style="--acc:var(--teal)">
+ <div class="sec-head rv">
+  <span class="kicker">05 · Cooperative, Competitive and Asymmetric Federalism</span>
+  <h2><span class="bi"><span class="en">Three working modes of the Union</span><span class="te" lang="te">యూనియన్ మూడు పని విధానాలు</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Indian federalism operates in different modes. Cooperative federalism has the Centre and States working together; competitive federalism has States competing for investment and development; asymmetric federalism gives special provisions to certain States to respect regional diversity.</span><span class="te" lang="te">భారత సమాఖ్యవాదం విభిన్న విధానాలలో పనిచేస్తుంది. సహకార సమాఖ్యవాదంలో కేంద్రం, రాష్ట్రాలు కలిసి పనిచేస్తాయి; పోటీ సమాఖ్యవాదంలో రాష్ట్రాలు పెట్టుబడులు, అభివృద్ధి కోసం పోటీపడతాయి; అసమాన సమాఖ్యవాదం ప్రాంతీయ వైవిధ్యాన్ని గౌరవించడానికి కొన్ని రాష్ట్రాలకు ప్రత్యేక నిబంధనలు ఇస్తుంది.</span></span></p>
+ </div>
+ <div class="grid-3" id="modesGrid"></div>
+</section>
+
+<!-- ===== 7TH SCHEDULE ===== -->
+<section id="schedule" style="--acc:var(--blue)">
+ <div class="sec-head rv">
+  <span class="kicker">06 · The Seventh Schedule — Three Lists</span>
+  <h2><span class="bi"><span class="en">How powers are divided</span><span class="te" lang="te">అధికారాలు ఎలా విభజించబడ్డాయి</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">The Seventh Schedule divides legislative subjects into three lists. The Union List covers national subjects, the State List covers local subjects, and the Concurrent List covers shared subjects where both may legislate. Residuary subjects rest with the Union.</span><span class="te" lang="te">ఏడవ షెడ్యూల్ శాసన అంశాలను మూడు జాబితాలుగా విభజిస్తుంది. యూనియన్ జాబితా జాతీయ అంశాలను, రాష్ట్ర జాబితా స్థానిక అంశాలను, ఉమ్మడి జాబితా రెండూ చట్టం చేయగలిగే పంచుకున్న అంశాలను కవర్ చేస్తుంది. అవశేష అంశాలు యూనియన్ వద్ద ఉంటాయి.</span></span></p>
+ </div>
+ <div class="grid-3" id="schedGrid"></div>
+</section>
+
+<!-- ===== CASES ===== -->
+<section id="cases" style="--acc:var(--violet)">
+ <div class="sec-head rv">
+  <span class="kicker">07 · Landmark Judgments on Federalism</span>
+  <h2><span class="bi"><span class="en">The cases that defined the federal balance</span><span class="te" lang="te">సమాఖ్య సమతుల్యాన్ని నిర్వచించిన కేసులు</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">The Supreme Court has interpreted and protected Indian federalism through landmark judgments, holding federalism to be part of the basic structure of the Constitution.</span><span class="te" lang="te">సుప్రీంకోర్టు చారిత్రక తీర్పుల ద్వారా భారత సమాఖ్యవాదాన్ని వ్యాఖ్యానించి, రక్షించింది; సమాఖ్యవాదాన్ని రాజ్యాంగ మౌలిక స్వరూపంలో భాగంగా పేర్కొంది.</span></span></p>
+ </div>
+ <div class="grid-3" id="casesGrid"></div>
+</section>
+
+<!-- ===== TIMELINE ===== -->
+<section id="timeline" style="--acc:var(--saffron)">
+ <div class="sec-head rv">
+  <span class="kicker">Timeline</span>
+  <h2><span class="bi"><span class="en">The evolution of Indian federalism</span><span class="te" lang="te">భారత సమాఖ్యవాద పరిణామం</span></span></h2>
+ </div>
+ <div class="tl" id="tlWrap"></div>
+</section>
+
+<!-- ===== MIND MAP ===== -->
+<section id="mindmap" style="--acc:var(--green)">
+ <div class="sec-head rv">
+  <span class="kicker">Interactive Mind Map</span>
+  <h2><span class="bi"><span class="en">One wheel, the whole federal structure</span><span class="te" lang="te">ఒకే చక్రం — మొత్తం సమాఖ్య నిర్మాణం</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Drag to pan · wheel to zoom · click a branch to fold · click a leaf for its exam note. Twelve live controls; export exactly what you shaped.</span><span class="te" lang="te">లాగి తిప్పండి · వీల్‌తో జూమ్ · శాఖను నొక్కితే ముడుచుకుంటుంది · ఆకును నొక్కితే పరీక్షా నోట్.</span></span></p>
+ </div>
+ <div class="mm-wrap rv">
+  <div class="mm-stage">
+   <svg id="mmSvg" viewBox="0 0 1600 1600" role="application" aria-label="Indian Polity Unit 14 mind map"></svg>
+   <div class="mm-hint">drag · pan &nbsp;|&nbsp; wheel · zoom &nbsp;|&nbsp; click · expand</div>
+  </div>
+  <div class="mm-panel">
+   <div class="card mm-controls">
+    <h3>Live Controls</h3>
+    <div class="ctl"><label><span class="bi inline"><span class="en">Zoom</span><span class="te" lang="te">జూమ్</span></span> <output id="oZoom">1.00×</output></label><input type="range" id="cZoom" min="0.45" max="2.4" step="0.01" value="1"></div>
+    <div class="ctl"><label><span class="bi inline"><span class="en">Spread</span><span class="te" lang="te">వ్యాప్తి</span></span> <output id="oSpreadMm">280</output></label><input type="range" id="cSpreadMm" min="220" max="344" step="1" value="280"></div>
+    <div class="ctl"><label><span class="bi inline"><span class="en">Label size</span><span class="te" lang="te">అక్షరాలు</span></span> <output id="oLabel">13</output></label><input type="range" id="cLabel" min="10" max="19" step="1" value="13"></div>
+    <div class="ctl"><label><span class="bi inline"><span class="en">Curve</span><span class="te" lang="te">వంపు</span></span> <output id="oCurve">45</output></label><input type="range" id="cCurve" min="0" max="100" step="1" value="45"></div>
+    <div class="sw-row"><span><span class="bi inline"><span class="en">Leaves</span><span class="te" lang="te">ఆకులు</span></span></span><label class="sw"><input type="checkbox" id="cLeaves" checked><i></i></label></div>
+    <div class="sw-row"><span>✦ exam badges</span><label class="sw"><input type="checkbox" id="cHooks" checked><i></i></label></div>
+    <div class="sw-row"><span><span class="bi inline"><span class="en">Slow drift</span><span class="te" lang="te">భ్రమణం</span></span></span><label class="sw"><input type="checkbox" id="cDrift"><i></i></label></div>
+    <div class="mm-btns">
+     <button type="button" class="btn sm ghost" id="bExpand">Expand all</button>
+     <button type="button" class="btn sm ghost" id="bCollapse">Collapse all</button>
+     <button type="button" class="btn sm ghost" id="bRandomMM">✦ Random leaf</button>
+     <button type="button" class="btn sm ghost" id="bResetMM">Reset view</button>
+     <button type="button" class="btn sm" id="bExportMM" style="grid-column:1/-1">⬇ Export SVG</button>
+    </div>
+   </div>
+   <div class="card mm-detail" id="mmDetail"></div>
+  </div>
+ </div>
+</section>
+
+<!-- ===== FLOWS ===== -->
+<section id="flows" style="--acc:var(--blue)">
+ <div class="sec-head rv">
+  <span class="kicker">Image Flowcharts</span>
+  <h2><span class="bi"><span class="en">Four diagram images — download as PNG or SVG</span><span class="te" lang="te">నాలుగు చిత్ర పటాలు — PNG లేదా SVG డౌన్‌లోడ్</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Real embedded diagram images: they render instantly, need no internet, and download for your notes. Tap any box for its bilingual exam note.</span><span class="te" lang="te">ఫైల్‌లోనే పొందుపరిచిన నిజమైన చిత్ర పటాలు — తక్షణమే కనిపిస్తాయి, ఇంటర్నెట్ అవసరం లేదు. ఏ బాక్సునైనా నొక్కితే ద్విభాషా పరీక్షా నోట్.</span></span></p>
+ </div>
+
+ <!-- FLOW 1 -->
+ <div class="flow-block rv" style="--fc:#2e7d4f">
+  <div class="flow-head">
+   <h3><span class="bi"><span class="en">Image 1 · Federal vs unitary features</span><span class="te" lang="te">చిత్రం 1 · సమాఖ్య vs ఏకాత్మక లక్షణాలు</span></span></h3>
+   <div class="flow-actions"><button type="button" class="btn sm" data-png="flowFeat">PNG image</button><button type="button" class="btn sm ghost" data-svg="flowFeat">SVG</button></div>
+  </div>
+  <div class="flow-frame"><div class="flow-stage">
+   <svg id="flowFeat" viewBox="0 0 1240 520" role="img" aria-label="Federal and unitary features side by side">
+    <defs><marker id="aFe1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2e7d4f"/></marker>
+    <pattern id="pFe1" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#e07828" stroke-opacity=".06"/></pattern></defs>
+    <rect width="1240" height="520" fill="#fffdf7"/><rect width="1240" height="520" fill="url(#pFe1)"/>
+    <text x="20" y="32" fill="#2e7d4f" font-family="Oxygen Mono,monospace" font-size="13" font-weight="700" letter-spacing="2">INDIA · FEDERAL AND UNITARY FEATURES</text>
+    <g class="fnode" data-k="f0" transform="translate(470,70)"><rect class="fbox" width="300" height="60" rx="30" fill="#e0782814" stroke="#e07828" stroke-width="2.4"/><text x="150" y="26" text-anchor="middle" fill="#1e2a5a" font-size="14" font-weight="700" font-family="Domine,serif">INDIAN FEDERALISM</text><text class="svg-te" x="150" y="46" text-anchor="middle" fill="#8a5a12" font-size="11.5" font-family="Noto Sans Telugu,sans-serif">భారత సమాఖ్యవాదం</text></g>
+    <g stroke="#2e7d4f" stroke-width="2" fill="none" class="fedge" marker-end="url(#aFe1)">
+     <path d="M620 130 L620 170"/><path d="M620 170 L320 240"/><path d="M620 170 L920 240"/>
+    </g>
+    <g class="fnode" data-k="f1" transform="translate(130,240)"><rect class="fbox" width="380" height="230" rx="10" fill="#2e7d4f12" stroke="#2e7d4f" stroke-width="2.6"/><text x="190" y="36" text-anchor="middle" fill="#2e7d4f" font-size="15" font-weight="700" font-family="Domine,serif">FEDERAL FEATURES</text><text class="svg-te" x="190" y="58" text-anchor="middle" fill="#8a5a12" font-size="12" font-family="Noto Sans Telugu,sans-serif">సమాఖ్య లక్షణాలు</text>
+     <g font-family="Nunito Sans,sans-serif" font-size="12" fill="#1e2a5a">
+      <text x="24" y="94">✦ Written Constitution</text>
+      <text x="24" y="122">✦ Division of powers · 7th Schedule</text>
+      <text x="24" y="150">✦ Bicameral legislature</text>
+      <text x="24" y="178">✦ Independent judiciary</text>
+      <text x="24" y="206">✦ Constitutional supremacy</text>
+     </g></g>
+    <g class="fnode" data-k="f2" transform="translate(730,240)"><rect class="fbox" width="380" height="230" rx="10" fill="#e0782812" stroke="#e07828" stroke-width="2.6"/><text x="190" y="36" text-anchor="middle" fill="#e07828" font-size="15" font-weight="700" font-family="Domine,serif">UNITARY FEATURES</text><text class="svg-te" x="190" y="58" text-anchor="middle" fill="#8a5a12" font-size="12" font-family="Noto Sans Telugu,sans-serif">ఏకాత్మక లక్షణాలు</text>
+     <g font-family="Nunito Sans,sans-serif" font-size="12" fill="#1e2a5a">
+      <text x="24" y="94">✦ Strong Centre · residuary powers</text>
+      <text x="24" y="122">✦ Single citizenship</text>
+      <text x="24" y="150">✦ Governor appointed by Centre</text>
+      <text x="24" y="178">✦ Emergency provisions</text>
+      <text x="24" y="206">✦ All-India Services</text>
+     </g></g>
+    <text x="20" y="494" fill="#55608a" font-size="12" font-family="Nunito Sans,sans-serif">✦ India has both — a federation with a unitary bias.</text>
+   </svg>
+  </div><div class="flow-cap"><span>IMG-01 · federal-vs-unitary · 1240×520</span><span>both sets</span></div></div>
+  <div class="card flow-detail" data-detail="flowFeat"></div>
+ </div>
+
+ <!-- FLOW 2 -->
+ <div class="flow-block rv" style="--fc:#2b5fb8">
+  <div class="flow-head">
+   <h3><span class="bi"><span class="en">Image 2 · The Seventh Schedule</span><span class="te" lang="te">చిత్రం 2 · ఏడవ షెడ్యూల్</span></span></h3>
+   <div class="flow-actions"><button type="button" class="btn sm" data-png="flowSched">PNG image</button><button type="button" class="btn sm ghost" data-svg="flowSched">SVG</button></div>
+  </div>
+  <div class="flow-frame"><div class="flow-stage">
+   <svg id="flowSched" viewBox="0 0 1240 660" role="img" aria-label="The three lists of the Seventh Schedule">
+    <defs><marker id="aSc2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2b5fb8"/></marker>
+    <pattern id="pSc2" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#2b5fb8" stroke-opacity=".06"/></pattern></defs>
+    <rect width="1240" height="660" fill="#fffdf7"/><rect width="1240" height="660" fill="url(#pSc2)"/>
+    <text x="20" y="32" fill="#2b5fb8" font-family="Oxygen Mono,monospace" font-size="13" font-weight="700" letter-spacing="2">SEVENTH SCHEDULE · THREE LISTS</text>
+    <g class="fnode" data-k="s0" transform="translate(470,70)"><rect class="fbox" width="300" height="60" rx="30" fill="#2b5fb814" stroke="#2b5fb8" stroke-width="2.4"/><text x="150" y="26" text-anchor="middle" fill="#1e2a5a" font-size="14" font-weight="700" font-family="Domine,serif">DIVISION OF POWERS</text><text class="svg-te" x="150" y="46" text-anchor="middle" fill="#8a5a12" font-size="11.5" font-family="Noto Sans Telugu,sans-serif">అధికార విభజన</text></g>
+    <g stroke="#2b5fb8" stroke-width="2" fill="none" class="fedge" marker-end="url(#aSc2)">
+     <path d="M620 130 L620 170"/><path d="M620 170 L240 240"/><path d="M620 170 L620 240"/><path d="M620 170 L1000 240"/>
+    </g>
+    <g class="fnode" data-k="s1" transform="translate(50,240)"><rect class="fbox" width="380" height="320" rx="10" fill="#e0782812" stroke="#e07828" stroke-width="2.6"/><text x="190" y="36" text-anchor="middle" fill="#e07828" font-size="15" font-weight="700" font-family="Domine,serif">UNION LIST</text><text class="svg-te" x="190" y="58" text-anchor="middle" fill="#8a5a12" font-size="12" font-family="Noto Sans Telugu,sans-serif">యూనియన్ జాబితా</text>
+     <g font-family="Nunito Sans,sans-serif" font-size="12" fill="#1e2a5a">
+      <text x="24" y="94">About 100 subjects</text>
+      <text x="24" y="122">Parliament legislates</text>
+      <text x="24" y="150">Defence · Foreign affairs</text>
+      <text x="24" y="178">Currency · Banking · Railways</text>
+      <text x="24" y="206">National importance</text>
+     </g></g>
+    <g class="fnode" data-k="s2" transform="translate(430,240)"><rect class="fbox" width="380" height="320" rx="10" fill="#2e7d4f12" stroke="#2e7d4f" stroke-width="2.6"/><text x="190" y="36" text-anchor="middle" fill="#2e7d4f" font-size="15" font-weight="700" font-family="Domine,serif">STATE LIST</text><text class="svg-te" x="190" y="58" text-anchor="middle" fill="#8a5a12" font-size="12" font-family="Noto Sans Telugu,sans-serif">రాష్ట్ర జాబితా</text>
+     <g font-family="Nunito Sans,sans-serif" font-size="12" fill="#1e2a5a">
+      <text x="24" y="94">About 61 subjects</text>
+      <text x="24" y="122">State legislature legislates</text>
+      <text x="24" y="150">Police · Public order</text>
+      <text x="24" y="178">Public health · Agriculture</text>
+      <text x="24" y="206">Local importance</text>
+     </g></g>
+    <g class="fnode" data-k="s3" transform="translate(810,240)"><rect class="fbox" width="380" height="320" rx="10" fill="#8a5ac912" stroke="#8a5ac9" stroke-width="2.6"/><text x="190" y="36" text-anchor="middle" fill="#8a5ac9" font-size="15" font-weight="700" font-family="Domine,serif">CONCURRENT LIST</text><text class="svg-te" x="190" y="58" text-anchor="middle" fill="#8a5a12" font-size="12" font-family="Noto Sans Telugu,sans-serif">ఉమ్మడి జాబితా</text>
+     <g font-family="Nunito Sans,sans-serif" font-size="12" fill="#1e2a5a">
+      <text x="24" y="94">About 52 subjects</text>
+      <text x="24" y="122">Both can legislate</text>
+      <text x="24" y="150">Education · Forests</text>
+      <text x="24" y="178">Marriage · Trade unions</text>
+      <text x="24" y="206">Union law prevails in conflict</text>
+     </g></g>
+    <text x="20" y="628" fill="#55608a" font-size="12" font-family="Nunito Sans,sans-serif">✦ Residuary subjects lie with the Union under Article 248.</text>
+   </svg>
+  </div><div class="flow-cap"><span>IMG-02 · seventh-schedule · 1240×660</span><span>3 lists</span></div></div>
+  <div class="card flow-detail" data-detail="flowSched"></div>
+ </div>
+
+ <!-- FLOW 3 -->
+ <div class="flow-block rv" style="--fc:#2f8a80">
+  <div class="flow-head">
+   <h3><span class="bi"><span class="en">Image 3 · Modes of federalism</span><span class="te" lang="te">చిత్రం 3 · సమాఖ్యవాద విధానాలు</span></span></h3>
+   <div class="flow-actions"><button type="button" class="btn sm" data-png="flowModes">PNG image</button><button type="button" class="btn sm ghost" data-svg="flowModes">SVG</button></div>
+  </div>
+  <div class="flow-frame"><div class="flow-stage">
+   <svg id="flowModes" viewBox="0 0 1000 900" role="img" aria-label="Cooperative, competitive and asymmetric federalism">
+    <defs><marker id="aMo3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2f8a80"/></marker>
+    <pattern id="pMo3" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#2f8a80" stroke-opacity=".06"/></pattern></defs>
+    <rect width="1000" height="900" fill="#fffdf7"/><rect width="1000" height="900" fill="url(#pMo3)"/>
+    <text x="20" y="32" fill="#2f8a80" font-family="Oxygen Mono,monospace" font-size="13" font-weight="700" letter-spacing="2">MODES OF INDIAN FEDERALISM</text>
+    <g stroke="#2f8a80" stroke-width="2.4" fill="none" class="fedge" marker-end="url(#aMo3)">
+     <path d="M500 106 L500 148"/><path d="M500 268 L500 310"/><path d="M500 430 L500 472"/><path d="M500 592 L500 634"/>
+    </g>
+    <g class="fnode" data-k="m0" transform="translate(360,44)"><rect class="fbox" width="280" height="62" rx="31" fill="#e0782814" stroke="#e07828" stroke-width="2.4"/><text x="140" y="26" text-anchor="middle" fill="#1e2a5a" font-size="13.5" font-weight="700" font-family="Nunito Sans,sans-serif">How Centre and States relate</text><text class="svg-te" x="140" y="48" text-anchor="middle" fill="#8a5a12" font-size="12" font-family="Noto Sans Telugu,sans-serif">కేంద్రం, రాష్ట్రాలు ఎలా సంబంధం కలిగి ఉంటాయి</text></g>
+    <g class="fnode" data-k="m1" transform="translate(360,148)"><rect class="fbox" width="280" height="120" rx="9" fill="#2e7d4f12" stroke="#2e7d4f" stroke-width="2.6"/><text x="140" y="32" text-anchor="middle" fill="#1e2a5a" font-size="13.5" font-weight="700" font-family="Nunito Sans,sans-serif">Co-operative Federalism</text><text class="svg-te" x="140" y="54" text-anchor="middle" fill="#8a5a12" font-size="12" font-family="Noto Sans Telugu,sans-serif">సహకార సమాఖ్యవాదం</text><text x="140" y="82" text-anchor="middle" fill="#55608a" font-size="10.5" font-family="Nunito Sans,sans-serif">Centre and States work together</text><text x="140" y="104" text-anchor="middle" fill="#55608a" font-size="10.5" font-family="Nunito Sans,sans-serif">GST Council · NITI Aayog · ISC</text></g>
+    <g class="fnode" data-k="m2" transform="translate(360,310)"><rect class="fbox" width="280" height="120" rx="9" fill="#2b5fb812" stroke="#2b5fb8" stroke-width="2.6"/><text x="140" y="32" text-anchor="middle" fill="#1e2a5a" font-size="13.5" font-weight="700" font-family="Nunito Sans,sans-serif">Competitive Federalism</text><text class="svg-te" x="140" y="54" text-anchor="middle" fill="#8a5a12" font-size="12" font-family="Noto Sans Telugu,sans-serif">పోటీ సమాఖ్యవాదం</text><text x="140" y="82" text-anchor="middle" fill="#55608a" font-size="10.5" font-family="Nunito Sans,sans-serif">States compete for investment</text><text x="140" y="104" text-anchor="middle" fill="#55608a" font-size="10.5" font-family="Nunito Sans,sans-serif">Ease of doing business rankings</text></g>
+    <g class="fnode" data-k="m3" transform="translate(360,472)"><rect class="fbox" width="280" height="120" rx="9" fill="#8a5ac912" stroke="#8a5ac9" stroke-width="2.6"/><text x="140" y="32" text-anchor="middle" fill="#1e2a5a" font-size="13.5" font-weight="700" font-family="Nunito Sans,sans-serif">Asymmetric Federalism</text><text class="svg-te" x="140" y="54" text-anchor="middle" fill="#8a5a12" font-size="12" font-family="Noto Sans Telugu,sans-serif">అసమాన సమాఖ్యవాదం</text><text x="140" y="82" text-anchor="middle" fill="#55608a" font-size="10.5" font-family="Nunito Sans,sans-serif">Special provisions for some States</text><text x="140" y="104" text-anchor="middle" fill="#55608a" font-size="10.5" font-family="Nunito Sans,sans-serif">Articles 370 · 371 series</text></g>
+    <g class="fnode" data-k="m4" transform="translate(320,634)"><rect class="fbox" width="360" height="120" rx="9" fill="#c0445512" stroke="#c04455" stroke-width="2.8"/><text x="180" y="34" text-anchor="middle" fill="#c04455" font-size="14.5" font-weight="700" font-family="Domine,serif">✦ Regional diversity respected</text><text class="svg-te" x="180" y="58" text-anchor="middle" fill="#8a5a12" font-size="12.5" font-family="Noto Sans Telugu,sans-serif">ప్రాంతీయ వైవిధ్యం గౌరవించబడుతుంది</text><text x="180" y="86" text-anchor="middle" fill="#55608a" font-size="11" font-family="Nunito Sans,sans-serif">Different States, different powers, one Union</text></g>
+    <text x="20" y="866" fill="#55608a" font-size="12" font-family="Nunito Sans,sans-serif">✦ The three modes show how the Indian Union adapts to its diversity.</text>
+   </svg>
+  </div><div class="flow-cap"><span>IMG-03 · modes-of-federalism · 1000×900</span><span>3 modes</span></div></div>
+  <div class="card flow-detail" data-detail="flowModes"></div>
+ </div>
+
+ <!-- FLOW 4 -->
+ <div class="flow-block rv" style="--fc:#e07828">
+  <div class="flow-head">
+   <h3><span class="bi"><span class="en">Image 4 · The federal balance and institutions</span><span class="te" lang="te">చిత్రం 4 · సమాఖ్య సమతుల్యం, సంస్థలు</span></span></h3>
+   <div class="flow-actions"><button type="button" class="btn sm" data-png="flowInst">PNG image</button><button type="button" class="btn sm ghost" data-svg="flowInst">SVG</button></div>
+  </div>
+  <div class="flow-frame"><div class="flow-stage">
+   <svg id="flowInst" viewBox="0 0 1240 420" role="img" aria-label="Institutions that maintain the federal balance">
+    <defs><marker id="aIn4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e07828"/></marker>
+    <pattern id="pIn4" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#e07828" stroke-opacity=".06"/></pattern></defs>
+    <rect width="1240" height="420" fill="#fffdf7"/><rect width="1240" height="420" fill="url(#pIn4)"/>
+    <text x="20" y="32" fill="#e07828" font-family="Oxygen Mono,monospace" font-size="13" font-weight="700" letter-spacing="2">INSTITUTIONS THAT HOLD THE BALANCE</text>
+    <g stroke="#e07828" stroke-width="2.6" fill="none" class="fedge" marker-end="url(#aIn4)">
+     <path d="M450 165 L490 165"/><path d="M750 165 L790 165"/>
+    </g>
+    <g class="fnode" data-k="i1" transform="translate(90,105)"><rect class="fbox" width="360" height="120" rx="10" fill="#2b5fb812" stroke="#2b5fb8" stroke-width="2.6"/><text x="180" y="34" text-anchor="middle" fill="#2b5fb8" font-size="14" font-weight="700" font-family="Domine,serif">INTER-STATE COUNCIL</text><text class="svg-te" x="180" y="56" text-anchor="middle" fill="#8a5a12" font-size="11.5" font-family="Noto Sans Telugu,sans-serif">అంతర్రాష్ట్ర మండలి</text><text x="180" y="84" text-anchor="middle" fill="#55608a" font-size="10.5" font-family="Nunito Sans,sans-serif">Article 263 · coordination</text></g>
+    <g class="fnode" data-k="i2" transform="translate(490,105)"><rect class="fbox" width="260" height="120" rx="10" fill="#2f8a8012" stroke="#2f8a80" stroke-width="2.6"/><text x="130" y="34" text-anchor="middle" fill="#2f8a80" font-size="14" font-weight="700" font-family="Domine,serif">GST COUNCIL</text><text class="svg-te" x="130" y="56" text-anchor="middle" fill="#8a5a12" font-size="11" font-family="Noto Sans Telugu,sans-serif">జీఎస్టీ మండలి</text><text x="130" y="84" text-anchor="middle" fill="#55608a" font-size="10.5" font-family="Nunito Sans,sans-serif">Art 279A · tax federalism</text></g>
+    <g class="fnode" data-k="i3" transform="translate(790,105)"><rect class="fbox" width="360" height="120" rx="10" fill="#c9962a12" stroke="#c9962a" stroke-width="2.6"/><text x="180" y="34" text-anchor="middle" fill="#c9962a" font-size="14" font-weight="700" font-family="Domine,serif">FINANCE COMMISSION</text><text class="svg-te" x="180" y="56" text-anchor="middle" fill="#8a5a12" font-size="11.5" font-family="Noto Sans Telugu,sans-serif">ఆర్థిక సంఘం</text><text x="180" y="84" text-anchor="middle" fill="#55608a" font-size="10.5" font-family="Nunito Sans,sans-serif">Article 280 · fiscal federalism</text></g>
+    <g class="fnode" data-k="i4" transform="translate(320,290)"><rect class="fbox" width="600" height="80" rx="10" fill="#e0782812" stroke="#e07828" stroke-width="3"/><text x="300" y="34" text-anchor="middle" fill="#e07828" font-size="13.5" font-weight="700" font-family="Domine,serif">✦ Judiciary guards the federal balance</text><text class="svg-te" x="300" y="58" text-anchor="middle" fill="#8a5a12" font-size="12" font-family="Noto Sans Telugu,sans-serif">న్యాయవ్యవస్థ సమాఖ్య సమతుల్యాన్ని కాపాడుతుంది · బొమ్మై కేసు</text></g>
+    <text x="20" y="390" fill="#55608a" font-size="12" font-family="Nunito Sans,sans-serif">✦ These institutions keep the Centre and the States in dialogue and balance.</text>
+   </svg>
+  </div><div class="flow-cap"><span>IMG-04 · federal-institutions · 1240×420</span><span>ISC · GST · FC</span></div></div>
+  <div class="card flow-detail" data-detail="flowInst"></div>
+ </div>
+</section>
+
+<!-- ===== LOOKUPS ===== -->
+<section id="lookups" style="--acc:var(--teal)">
+ <div class="sec-head rv">
+  <span class="kicker">Rapid Revision Lookups</span>
+  <h2><span class="bi"><span class="en">Eleven tables. Every fact an examiner loves.</span><span class="te" lang="te">పదకొండు పట్టికలు — పరీక్షకు ప్రాణమైన ప్రతి వాస్తవం.</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Search across English &amp; Telugu, switch tabs, export CSV. Exam-trap notes flag the classic confusions.</span><span class="te" lang="te">ఇంగ్లిష్–తెలుగు రెండింటిలోనూ వెతకండి, ట్యాబులు మార్చండి, CSV ఎగుమతి.</span></span></p>
+ </div>
+ <div class="rv">
+  <div class="lk-toolbar">
+   <div class="lk-tabs" id="lkTabs" role="tablist"></div>
+   <div class="lk-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5 5"/></svg><input id="lkSearch" type="text" placeholder="Search facts / వెతకండి…" aria-label="Search lookup tables"></div>
+  </div>
+  <div class="lk-meta"><span class="cnt-txt" id="lkCount"></span><button type="button" class="btn sm ghost" id="lkCsv">⬇ CSV</button></div>
+  <div class="tbl-wrap"><table id="lkTable"><thead></thead><tbody></tbody></table></div>
+  <div class="hook lk-note" id="lkNote"></div>
+ </div>
+</section>
+
+<!-- ===== MEMORY ===== -->
+<section id="memory" style="--acc:var(--rose)">
+ <div class="sec-head rv">
+  <span class="kicker"><span class="bi inline"><span class="en">Memory Hooks</span><span class="te" lang="te">జ్ఞాపక సూత్రాలు</span></span></span>
+  <h2><span class="bi"><span class="en">Sixteen shortcuts that lock the facts in</span><span class="te" lang="te">వాస్తవాలను బంధించే 16 షార్ట్‌కట్‌లు</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Read the hook → hide the mapping → recall aloud → reveal. That 20-second loop is active recall.</span><span class="te" lang="te">సూత్రం చదవండి → జాబితా దాచండి → గట్టిగా జ్ఞాపకం చేసుకోండి → సరిచూడండి.</span></span></p>
+ </div>
+ <div class="mn-toolbar rv" id="mnToolbar"></div>
+ <div class="mn-grid" id="mnGrid"></div>
+</section>
+
+<!-- ===== QUIZ ===== -->
+<section id="quiz" style="--acc:var(--gold)">
+ <div class="sec-head rv">
+  <span class="kicker">Exam Drill</span>
+  <h2><span class="bi"><span class="en">Eighteen questions. Instant verdicts.</span><span class="te" lang="te">పద్దెనిమిది ప్రశ్నలు — తక్షణ తీర్పు.</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Keys <span class="kbd">1</span>–<span class="kbd">4</span> answer, <span class="kbd">Enter</span> advances. Best score saved on this device.</span><span class="te" lang="te"><span class="kbd">1</span>–<span class="kbd">4</span> కీలతో సమాధానం, <span class="kbd">Enter</span>తో ముందుకు.</span></span></p>
+ </div>
+ <div class="card quiz-shell rv" id="quizBox" aria-live="polite"></div>
+</section>
+</main>
+
+<footer>
+ <div class="foot-in">
+  <div>
+   <div class="foot-brand"><span class="bi inline"><span class="en">FEDERAL LOOM CODEX</span><span class="te" lang="te">సమాఖ్య నేత కోడెక్స్</span></span></div>
+   <p><span class="bi"><span class="en">Unit 14: Nature of Indian Federalism. Firm anchors: Article 1 declares India a Union of States; the Constitution blends federal features (division of powers, independent judiciary) with unitary features (strong Centre, single citizenship, emergency); K.C. Wheare called it quasi-federal and Granville Austin called it co-operative federalism; the Seventh Schedule has Union, State and Concurrent Lists with residuary powers in the Union under Article 248; federalism is part of the basic structure per S.R. Bommai. The Federal Balance Console is a schematic teaching model, not an official record. Verify against the latest official text before the examination.</span><span class="te" lang="te">యూనిట్ 14: భారత సమాఖ్య స్వరూపం. స్థిర ఆధారాలు: ఆర్టికల్ 1 భారతదేశాన్ని రాష్ట్రాల యూనియన్‌గా ప్రకటిస్తుంది; రాజ్యాంగం సమాఖ్య లక్షణాలను (అధికార విభజన, స్వతంత్ర న్యాయవ్యవస్థ) ఏకాత్మక లక్షణాలతో (బలమైన కేంద్రం, ఏక పౌరసత్వం, అత్యవసరం) మేళవిస్తుంది; కె.సి. వేర్ దీన్ని క్వాజీ-ఫెడరల్ అని, గ్రాన్‌విల్లే ఆస్టిన్ సహకార సమాఖ్యవాదం అని పిలిచారు; ఏడవ షెడ్యూల్‌లో యూనియన్, రాష్ట్ర, ఉమ్మడి జాబితాలు ఉన్నాయి; ఆర్టికల్ 248 కింద అవశేష అధికారాలు యూనియన్ వద్ద ఉన్నాయి; ఎస్.ఆర్. బొమ్మై ప్రకారం సమాఖ్యవాదం మౌలిక స్వరూపంలో భాగం. సమాఖ్య సమతుల్య కన్సోల్ బోధనా నమూనా, అధికారిక రికార్డు కాదు. పరీక్షకు ముందు తాజా అధికారిక పాఠ్యంతో ధృవీకరించండి.</span></span></p>
+  </div>
+  <div>
+   <h4>Verify &amp; extend</h4>
+   <ul>
+    <li><a href="https://legislative.gov.in" target="_blank" rel="noopener noreferrer">legislative.gov.in — Constitution</a></li>
+    <li><a href="https://www.indiacode.nic.in" target="_blank" rel="noopener noreferrer">indiacode.nic.in — India Code</a></li>
+    <li><a href="https://www.niti.gov.in" target="_blank" rel="noopener noreferrer">niti.gov.in — NITI Aayog</a></li>
+    <li><a href="https://www.upsc.gov.in" target="_blank" rel="noopener noreferrer">upsc.gov.in — syllabi &amp; papers</a></li>
+   </ul>
+  </div>
+  <div>
+   <h4><span class="bi inline"><span class="en">Shortcuts</span><span class="te" lang="te">షార్ట్‌కట్‌లు</span></span></h4>
+   <ul>
+    <li><span class="kbd">L</span> — <span class="bi inline"><span class="en">cycle language</span><span class="te" lang="te">భాష మార్చండి</span></span></li>
+    <li><span class="kbd">Space</span> — cycle features</li>
+    <li><span class="kbd">←</span> <span class="kbd">→</span> — adjust tilt</li>
+    <li><span class="kbd">1</span>–<span class="kbd">4</span> — quiz answers</li>
+   </ul>
+  </div>
+ </div>
+</footer>
+
+<button type="button" id="toTop" aria-label="Back to top">↑</button>
+<div id="toast" role="status"></div>
+
+<script>
+"use strict";
+/* ===== helpers ===== */
+const B=(e,t)=>({e,t});
+const bi=(o,inline)=>`<span class="bi${inline?" inline":""}"><span class="en">${o.e}</span><span class="te" lang="te">${o.t}</span></span>`;
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const lang=()=>document.body.dataset.lang;
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),2400);}
+function copyText(txt,msg){const done=()=>toast(msg);const fb=()=>{const ta=document.createElement("textarea");ta.value=txt;ta.style.cssText="position:fixed;opacity:0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done();}catch(e){toast("Copy failed — select manually");}ta.remove();};
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(fb);}else fb();}
+function saveBlob(name,blob){const u=URL.createObjectURL(blob);const a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);}
+function download(name,content,type){saveBlob(name,new Blob([content],{type}));}
+function cardHTML(d){return `<div class="card info-card rv" style="--ic:${d.c}"><h4>${bi(d.t)}</h4><p>${bi(d.b)}</p>${d.tags?`<div class="tags">${d.tags.map(t=>`<span class="chip">${t}</span>`).join("")}</div>`:""}</div>`;}
+
+/* ===== FEATURES ===== */
+const FEATURES=[
+ {key:"written",cat:"federal",c:"#2e7d4f",t:B("Written Constitution","లిఖిత రాజ్యాంగం"),d:B("A comprehensive written document defines and distributes power.","అధికారాలను నిర్వచించి, పంపిణీ చేసే సమగ్ర లిఖిత పత్రం.")},
+ {key:"division",cat:"federal",c:"#2e7d4f",t:B("Division of Powers","అధికార విభజన"),d:B("Powers are divided between the Union and the States by the Seventh Schedule.","ఏడవ షెడ్యూల్ ద్వారా యూనియన్, రాష్ట్రాల మధ్య అధికార విభజన.")},
+ {key:"bicameral",cat:"federal",c:"#2e7d4f",t:B("Bicameral Legislature","ద్విసభ శాసనసభ"),d:B("Parliament has two Houses; the Rajya Sabha represents the States.","పార్లమెంటుకు రెండు సభలు; రాజ్యసభ రాష్ట్రాలకు ప్రాతినిధ్యం వహిస్తుంది.")},
+ {key:"indjudiciary",cat:"federal",c:"#2e7d4f",t:B("Independent Judiciary","స్వతంత్ర న్యాయవ్యవస్థ"),d:B("Courts interpret the Constitution and settle Centre–State disputes.","కోర్టులు రాజ్యాంగాన్ని వ్యాఖ్యానించి, కేంద్ర–రాష్ట్ర వివాదాలను పరిష్కరిస్తాయి.")},
+ {key:"rigid",cat:"federal",c:"#2e7d4f",t:B("Rigid Constitution","దృఢ రాజ్యాంగం"),d:B("Some amendments need ratification by the States.","కొన్ని సవరణలకు రాష్ట్రాల ఆమోదం అవసరం.")},
+ {key:"dualgovt",cat:"federal",c:"#2e7d4f",t:B("Dual Government","ద్వంద్వ ప్రభుత్వం"),d:B("Both the Union and the States have their own governments.","యూనియన్, రాష్ట్రాలకు సొంత ప్రభుత్వాలు ఉన్నాయి.")},
+ {key:"supremacy",cat:"federal",c:"#2e7d4f",t:B("Constitutional Supremacy","రాజ్యాంగ ఆధిపత్యం"),d:B("The Constitution is supreme, and both levels derive power from it.","రాజ్యాంగం సర్వోన్నతం; రెండు స్థాయులు దాని నుంచి అధికారం పొందుతాయి.")},
+ {key:"strongcentre",cat:"unitary",c:"#e07828",t:B("Strong Centre","బలమైన కేంద్రం"),d:B("The Union List is larger and residuary powers rest with the Union.","యూనియన్ జాబితా పెద్దది; అవశేష అధికారాలు యూనియన్ వద్ద.")},
+ {key:"singlecit",cat:"unitary",c:"#e07828",t:B("Single Citizenship","ఏక పౌరసత్వం"),d:B("There is only Indian citizenship, no separate State citizenship.","భారత పౌరసత్వం మాత్రమే ఉంటుంది; వేరు రాష్ట్ర పౌరసత్వం లేదు.")},
+ {key:"governor",cat:"unitary",c:"#e07828",t:B("Governor appointed by Centre","కేంద్రం నియమించే గవర్నర్"),d:B("The Governor is appointed by the President and acts as the Centre's representative.","గవర్నర్‌ను రాష్ట్రపతి నియమిస్తారు; కేంద్ర ప్రతినిధిగా పనిచేస్తారు.")},
+ {key:"ais",cat:"unitary",c:"#e07828",t:B("All-India Services","అఖిల భారత సేవలు"),d:B("IAS, IPS and IFoS serve in the States but are recruited and controlled by the Union.","ఐఏఎస్, ఐపీఎస్, ఐఎఫ్‌ఓఎస్ రాష్ట్రాలలో పనిచేస్తాయి కానీ యూనియన్ నియంత్రిస్తుంది.")},
+ {key:"emergency",cat:"unitary",c:"#e07828",t:B("Emergency Provisions","అత్యవసర నిబంధనలు"),d:B("During an Emergency the federation can function as a unitary State.","అత్యవసర సమయంలో సమాఖ్య ఏకాత్మక రాష్ట్రంగా పనిచేయగలదు.")},
+ {key:"singlejud",cat:"unitary",c:"#e07828",t:B("Single Integrated Judiciary","ఏకీకృత న్యాయవ్యవస్థ"),d:B("One court system, unlike the dual judiciary of the USA.","అమెరికా మాదిరి కాకుండా ఒకే న్యాయ వ్యవస్థ.")},
+ {key:"parlstate",cat:"unitary",c:"#e07828",t:B("Parliament on State subjects","రాష్ట్ర అంశాలపై పార్లమెంటు"),d:B("Under Articles 249–252 Parliament may legislate on State List subjects.","ఆర్టికల్స్ 249–252 కింద రాష్ట్ర జాబితా అంశాలపై పార్లమెంటు చట్టం చేయవచ్చు.")},
+ {key:"singleelect",cat:"unitary",c:"#e07828",t:B("Single Electoral System","ఏక ఎన్నికల వ్యవస్థ"),d:B("A uniform electoral machinery operates across the country.","దేశమంతటా ఏకరూప ఎన్నికల యంత్రాంగం పనిచేస్తుంది.")}
+];
+const MODES=[
+ {key:"cooperative",c:"#2e7d4f",t:B("Co-operative","సహకార"),d:B("Centre and States work together through shared institutions.","కేంద్రం, రాష్ట్రాలు ఉమ్మడి సంస్థల ద్వారా కలిసి పనిచేస్తాయి.")},
+ {key:"competitive",c:"#2b5fb8",t:B("Competitive","పోటీ"),d:B("States compete for investment and better outcomes.","రాష్ట్రాలు పెట్టుబడులు, మెరుగైన ఫలితాల కోసం పోటీపడతాయి.")},
+ {key:"asymmetric",c:"#8a5ac9",t:B("Asymmetric","అసమాన"),d:B("Special provisions respect regional diversity.","ప్రత్యేక నిబంధనలు ప్రాంతీయ వైవిధ్యాన్ని గౌరవిస్తాయి.")}
+];
+
+/* ===== SYLLABUS ===== */
+const SYLLABUS=[
+ {n:"A",sc:"var(--green)",t:B("Federal features and unitary features","సమాఖ్య లక్షణాలు, ఏకాత్మక లక్షణాలు"),k:[B("Written constitution, division of powers, judiciary","లిఖిత రాజ్యాంగం, అధికార విభజన, న్యాయవ్యవస్థ"),B("Strong Centre, single citizenship, emergency","బలమైన కేంద్రం, ఏక పౌరసత్వం, అత్యవసరం")],go:"#federal",gl:B("Federal & Unitary","సమాఖ్య, ఏకాత్మక")},
+ {n:"B",sc:"var(--teal)",t:B("Cooperative, competitive and asymmetric federalism","సహకార, పోటీ, అసమాన సమాఖ్యవాదం"),k:[B("Co-operative federalism and shared institutions","సహకార సమాఖ్యవాదం, ఉమ్మడి సంస్థలు"),B("Competition among States and special provisions","రాష్ట్రాల మధ్య పోటీ, ప్రత్యేక నిబంధనలు")],go:"#modes",gl:B("Modes of Federalism","సమాఖ్య విధానాలు")},
+ {n:"C",sc:"var(--blue)",t:B("Federal balance, regional diversity and constitutional institutions","సమాఖ్య సమతుల్యం, ప్రాంతీయ వైవిధ్యం, రాజ్యాంగ సంస్థలు"),k:[B("Inter-State Council, GST Council, Finance Commission","అంతర్రాష్ట్ర మండలి, జీఎస్టీ మండలి, ఆర్థిక సంఘం"),B("Federalism as part of the basic structure","మౌలిక స్వరూపంలో భాగంగా సమాఖ్యవాదం")],go:"#schedule",gl:B("Balance & Institutions","సమతుల్యం, సంస్థలు")}
+];
+
+/* ===== CONTENT ===== */
+const ART1=[
+ {c:"var(--saffron)",t:B("'Union of States'","'రాష్ట్రాల యూనియన్'"),b:B("Article 1 says India, that is Bharat, shall be a Union of States — not a federation of States.","ఆర్టికల్ 1 భారతదేశం, అదే భారత్, రాష్ట్రాల యూనియన్ అవుతుందని చెబుతుంది — రాష్ట్రాల సమాఖ్య కాదు."),tags:["✦ Article 1"]},
+ {c:"var(--green)",t:B("Not the result of an agreement","ఒప్పందం ఫలితం కాదు"),b:B("The Union was not formed by an agreement among the States, so it is not a contract that can be broken.","రాష్ట్రాల మధ్య ఒప్పందం ద్వారా యూనియన్ ఏర్పడలేదు; కాబట్టి ఇది విచ్ఛిన్నం చేయగల ఒప్పందం కాదు."),tags:["✦ Ambedkar"]},
+ {c:"var(--rose)",t:B("No right to secede","విడిపోయే హక్కు లేదు"),b:B("No State has the right to secede from the Union; the federation is indestructible.","ఏ రాష్ట్రానికీ యూనియన్ నుంచి విడిపోయే హక్కు లేదు; సమాఖ్య విచ్ఛిన్నం కానిది."),tags:["✦ indestructible"]},
+ {c:"var(--blue)",t:B("Territory of India","భారత భూభాగం"),b:B("Article 1(3) lists the territory of India as the States, the Union Territories and acquired territories.","ఆర్టికల్ 1(3) భారత భూభాగాన్ని రాష్ట్రాలు, కేంద్రపాలిత ప్రాంతాలు, సేకరించిన భూభాగాలుగా పేర్కొంటుంది."),tags:["✦ Art 1(3)"]},
+ {c:"var(--violet)",t:B("Parliament can reorganise","పార్లమెంటు పునర్వ్యవస్థీకరించవచ్చు"),b:B("Under Articles 2 to 4, Parliament may admit, form or alter States, showing the flexibility of the Union.","ఆర్టికల్స్ 2 నుంచి 4 కింద పార్లమెంటు రాష్ట్రాలను చేర్చవచ్చు, ఏర్పాటు చేయవచ్చు, మార్చవచ్చు; ఇది యూనియన్ సరళత్వాన్ని చూపుతుంది."),tags:["✦ Arts 2–4"]},
+ {c:"var(--gold)",t:B("Quasi-federal result","క్వాజీ-ఫెడరల్ ఫలితం"),b:B("The Union's strength within a federal frame gives India its quasi-federal character.","సమాఖ్య చట్రంలో యూనియన్ బలం భారతదేశానికి క్వాజీ-ఫెడరల్ స్వభావాన్ని ఇస్తుంది."),tags:["✦ quasi-federal"]}
+];
+const DESCRIPTIONS=[
+ {c:"var(--gold)",t:B("K.C. Wheare","కె.సి. వేర్"),b:B("Described the Indian Constitution as quasi-federal, a system that is primarily federal but with unitary features.","భారత రాజ్యాంగాన్ని క్వాజీ-ఫెడరల్‌గా వర్ణించారు; ప్రధానంగా సమాఖ్య కానీ ఏకాత్మక లక్షణాలున్న వ్యవస్థ."),tags:["✦ quasi-federal"]},
+ {c:"var(--green)",t:B("Granville Austin","గ్రాన్‌విల్లే ఆస్టిన్"),b:B("Called Indian federalism co-operative federalism, with the Centre and States working together.","భారత సమాఖ్యవాదాన్ని సహకార సమాఖ్యవాదం అని పిలిచారు; కేంద్రం, రాష్ట్రాలు కలిసి పనిచేస్తాయి."),tags:["✦ co-operative"]},
+ {c:"var(--teal)",t:B("Morris Jones","మారిస్ జోన్స్"),b:B("Described it as bargaining federalism, where Centre and States negotiate.","దీన్ని బేరసారాల సమాఖ్యవాదం అని వర్ణించారు; కేంద్రం, రాష్ట్రాలు చర్చిస్తాయి."),tags:["bargaining"]},
+ {c:"var(--saffron)",t:B("Dr. B.R. Ambedkar","డా. బి.ఆర్. అంబేద్కర్"),b:B("Explained that the Constitution is both federal and unitary according to the needs of the time.","రాజ్యాంగం కాల అవసరాలకు అనుగుణంగా సమాఖ్య, ఏకాత్మక రెండూ అని వివరించారు."),tags:["✦ dual nature"]},
+ {c:"var(--blue)",t:B("Ivor Jennings","ఐవర్ జెన్నింగ్స్"),b:B("Called it a federation with a centralising tendency.","కేంద్రీకరణ ధోరణి గల సమాఖ్య అని పిలిచారు."),tags:["centralising"]},
+ {c:"var(--rose)",t:B("K. Santhanam","కె. సంతానం"),b:B("Described it as federalism with a strong unitary bias.","బలమైన ఏకాత్మక ధోరణి గల సమాఖ్యవాదం అని వర్ణించారు."),tags:["unitary bias"]}
+];
+const MODESINFO=[
+ {c:"var(--green)",t:B("Co-operative Federalism","సహకార సమాఖ్యవాదం"),b:B("The Centre and the States work together through shared institutions and policies, such as the GST Council, the Finance Commission, the Inter-State Council and NITI Aayog.","కేంద్రం, రాష్ట్రాలు జీఎస్టీ మండలి, ఆర్థిక సంఘం, అంతర్రాష్ట్ర మండలి, నీతీ ఆయోగ్ వంటి ఉమ్మడి సంస్థలు, విధానాల ద్వారా కలిసి పనిచేస్తాయి."),tags:["✦ Austin","GST Council","NITI Aayog"]},
+ {c:"var(--blue)",t:B("Competitive Federalism","పోటీ సమాఖ్యవాదం"),b:B("States compete with one another to attract investment, improve services and develop, encouraged by rankings and reforms.","పెట్టుబడులను ఆకర్షించడానికి, సేవలను మెరుగుపరచడానికి, అభివృద్ధి చెందడానికి రాష్ట్రాలు ఒకదానితో ఒకటి పోటీపడతాయి; ర్యాంకింగ్‌లు, సంస్కరణలు దీన్ని ప్రోత్సహిస్తాయి."),tags:["NITI Aayog","investment"]},
+ {c:"var(--violet)",t:B("Asymmetric Federalism","అసమాన సమాఖ్యవాదం"),b:B("Certain States receive special provisions to respect their distinct history and identity, such as the Article 371 series.","కొన్ని రాష్ట్రాలు తమ ప్రత్యేక చరిత్ర, గుర్తింపును గౌరవించడానికి ఆర్టికల్ 371 శ్రేణి వంటి ప్రత్యేక నిబంధనలు పొందుతాయి."),tags:["✦ Art 371","special status"]},
+ {c:"var(--saffron)",t:B("Emergency federalism","అత్యవసర సమాఖ్యవాదం"),b:B("During a National Emergency the Union gains overriding powers and the federation functions in a unitary mode.","జాతీయ అత్యవసర సమయంలో యూనియన్ అధిగమన అధికారాలు పొందుతుంది; సమాఖ్య ఏకాత్మక విధానంలో పనిచేస్తుంది."),tags:["✦ Art 352","unitary shift"]},
+ {c:"var(--teal)",t:B("Fiscal federalism","ఆర్థిక సమాఖ్యవాదం"),b:B("The Finance Commission and the GST Council distribute resources and coordinate taxation between the Centre and States.","ఆర్థిక సంఘం, జీఎస్టీ మండలి వనరులను పంపిణీ చేసి, కేంద్రం, రాష్ట్రాల మధ్య పన్నులను సమన్వయం చేస్తాయి."),tags:["✦ Art 280","Art 279A"]},
+ {c:"var(--rose)",t:B("Why it matters","ఎందుకు ముఖ్యం"),b:B("These modes show how the same constitutional framework adapts to cooperation, competition and regional difference.","ఈ విధానాలు ఒకే రాజ్యాంగ చట్రం సహకారం, పోటీ, ప్రాంతీయ భేదాలకు ఎలా అనుగుణంగా మారుతుందో చూపుతాయి."),tags:["adaptive"]}
+];
+const SCHEDULE=[
+ {c:"var(--saffron)",t:B("Union List","యూనియన్ జాబితా"),b:B("About 100 subjects of national importance — defence, foreign affairs, currency, banking and railways — on which only Parliament legislates.","జాతీయ ప్రాముఖ్యత గల సుమారు 100 అంశాలు — రక్షణ, విదేశీ వ్యవహారాలు, కరెన్సీ, బ్యాంకింగ్, రైల్వే — వీటిపై పార్లమెంటు మాత్రమే చట్టం చేస్తుంది."),tags:["✦ List I","Parliament"]},
+ {c:"var(--green)",t:B("State List","రాష్ట్ర జాబితా"),b:B("About 61 subjects of local importance — police, public order, public health and agriculture — on which the State legislature legislates.","స్థానిక ప్రాముఖ్యత గల సుమారు 61 అంశాలు — పోలీసు, ప్రజా క్రమం, ప్రజా ఆరోగ్యం, వ్యవసాయం — వీటిపై రాష్ట్ర శాసనసభ చట్టం చేస్తుంది."),tags:["✦ List II","State"]},
+ {c:"var(--violet)",t:B("Concurrent List","ఉమ్మడి జాబితా"),b:B("About 52 subjects — education, forests, marriage — on which both may legislate; in conflict the Union law prevails.","సుమారు 52 అంశాలు — విద్య, అడవులు, వివాహం — వీటిపై రెండూ చట్టం చేయవచ్చు; ఘర్షణలో యూనియన్ చట్టం ఆధిపత్యం చెలాయిస్తుంది."),tags:["✦ List III","both"]},
+ {c:"var(--blue)",t:B("Residuary powers","అవశేష అధికారాలు"),b:B("Subjects not in any list fall to the Union under Article 248.","ఏ జాబితాలోనూ లేని అంశాలు ఆర్టికల్ 248 కింద యూనియన్‌కు వస్తాయి."),tags:["✦ Art 248","Union"]},
+ {c:"var(--teal)",t:B("Parliament in special cases","ప్రత్యేక సందర్భాలలో పార్లమెంటు"),b:B("Under Articles 249 to 252, Parliament may legislate on State List subjects in defined situations.","ఆర్టికల్స్ 249 నుంచి 252 కింద నిర్దిష్ట సందర్భాలలో రాష్ట్ర జాబితా అంశాలపై పార్లమెంటు చట్టం చేయవచ్చు."),tags:["✦ Arts 249–252"]},
+ {c:"var(--gold)",t:B("Article 254 repugnancy","ఆర్టికల్ 254 అసంగతత"),b:B("On a Concurrent subject, if a State law conflicts with a Union law, the Union law prevails.","ఉమ్మడి అంశంలో రాష్ట్ర చట్టం యూనియన్ చట్టానికి విరుద్ధమైతే, యూనియన్ చట్టం ఆధిపత్యం చెలాయిస్తుంది."),tags:["✦ Art 254"]}
+];
+const CASES=[
+ {c:"var(--gold)",t:B("State of West Bengal v. Union of India · 1963","పశ్చిమ బెంగాల్ వర్సెస్ యూనియన్ ఆఫ్ ఇండియా · 1963"),b:B("An early case examining the extent of the Union's power over the States.","రాష్ట్రాలపై యూనియన్ అధికార పరిధిని పరిశీలించిన తొలి కేసు."),tags:["✦ 1963"]},
+ {c:"var(--green)",t:B("Kesavananda Bharati · 1973","కేశవానంద భారతి · 1973"),b:B("Held federalism to be part of the basic structure of the Constitution.","సమాఖ్యవాదాన్ని రాజ్యాంగ మౌలిక స్వరూపంలో భాగంగా పేర్కొంది."),tags:["✦ basic structure"]},
+ {c:"var(--rose)",t:B("S.R. Bommai v. Union of India · 1994","ఎస్.ఆర్. బొమ్మై వర్సెస్ యూనియన్ ఆఫ్ ఇండియా · 1994"),b:B("Reaffirmed federalism as a basic feature and curbed the misuse of President's Rule.","సమాఖ్యవాదాన్ని మౌలిక లక్షణంగా పునఃసమర్థించింది; రాష్ట్రపతి పాలన దుర్వినియోగాన్ని నియంత్రించింది."),tags:["✦ 1994"]},
+ {c:"var(--blue)",t:B("Kuldip Nayar v. Union of India · 2006","కుల్దీప్ నాయర్ వర్సెస్ యూనియన్ ఆఫ్ ఇండియా · 2006"),b:B("Discussed the federal character in relation to Rajya Sabha domicile requirements.","రాజ్యసభా నివాస అవసరాలకు సంబంధించి సమాఖ్య స్వభావాన్ని చర్చించింది."),tags:["2006"]}
+];
+const TIMELINE=[
+ {y:"1950",c:"var(--saffron)",t:B("Constitution begins","రాజ్యాంగం ప్రారంభం"),b:B("India starts as a Union of States with a federal structure.","భారతదేశం సమాఖ్య నిర్మాణంతో రాష్ట్రాల యూనియన్‌గా ప్రారంభమవుతుంది."),tags:["✦ commencement"]},
+ {y:"1956",c:"var(--green)",t:B("States Reorganisation","రాష్ట్రాల పునర్వ్యవస్థీకరణ"),b:B("States are redrawn largely on linguistic lines, strengthening regional identity.","రాష్ట్రాలు ప్రధానంగా భాషా ప్రాతిపదికన పునర్వ్యవస్థీకరించబడతాయి; ప్రాంతీయ గుర్తింపు బలపడుతుంది."),tags:["✦ linguistic"]},
+ {y:"1963",c:"var(--gold)",t:B("West Bengal case","పశ్చిమ బెంగాల్ కేసు"),b:B("The courts examine the reach of Union power.","కోర్టులు యూనియన్ అధికార వ్యాప్తిని పరిశీలిస్తాయి."),tags:["✦ case"]},
+ {y:"1973",c:"var(--rose)",t:B("Kesavananda Bharati","కేశవానంద భారతి"),b:B("Federalism is declared part of the basic structure.","సమాఖ్యవాదం మౌలిక స్వరూపంలో భాగమని ప్రకటించబడుతుంది."),tags:["✦ basic structure"]},
+ {y:"1992",c:"var(--teal)",t:B("73rd & 74th Amendments","73వ, 74వ సవరణలు"),b:B("Local self-government gains constitutional status, deepening federalism.","స్థానిక స్వపరిపాలన రాజ్యాంగ హోదా పొందుతుంది; సమాఖ్యవాదం లోతుగా పెరుగుతుంది."),tags:["✦ local govt"]},
+ {y:"1994",c:"var(--blue)",t:B("S.R. Bommai","ఎస్.ఆర్. బొమ్మై"),b:B("The misuse of President's Rule is curbed; federalism reaffirmed.","రాష్ట్రపతి పాలన దుర్వినియోగం నియంత్రించబడుతుంది; సమాఖ్యవాదం పునఃసమర్థించబడుతుంది."),tags:["✦ Bommai"]},
+ {y:"2016",c:"var(--violet)",t:B("GST Council era","జీఎస్టీ మండలి శకం"),b:B("The 101st Amendment creates the GST Council, a model of co-operative fiscal federalism.","101వ సవరణ జీఎస్టీ మండలిని సృష్టిస్తుంది; సహకార ఆర్థిక సమాఖ్యవాద నమూనా."),tags:["✦ Art 279A"]}
+];
+
+/* ===== MIND MAP ===== */
+const MIND={branches:[
+ {id:"art1",c:"#e07828",t:B("Article 1 · Union of States","ఆర్టికల్ 1 · రాష్ట్రాల యూనియన్"),leaves:[
+  {t:B("Union of States","రాష్ట్రాల యూనియన్"),d:B("India, that is Bharat.","ఇండియా, అదే భారత్."),h:"✦ Art 1"},
+  {t:B("Not a treaty","ఒప్పందం కాదు"),d:B("Not formed by agreement of States.","రాష్ట్రాల ఒప్పందం ద్వారా ఏర్పడలేదు."),h:"✦ Ambedkar"},
+  {t:B("No secession","విడిపోవడం లేదు"),d:B("States cannot leave the Union.","రాష్ట్రాలు యూనియన్ నుంచి విడిపోలేవు."),h:"✦ indestructible"},
+  {t:B("Reorganisation","పునర్వ్యవస్థీకరణ"),d:B("Parliament may alter States under Arts 2–4.","ఆర్ట్స్ 2–4 కింద పార్లమెంటు రాష్ట్రాలను మార్చవచ్చు."),h:"✦ Arts 2–4"}]},
+ {id:"federal",c:"#2e7d4f",t:B("Federal Features","సమాఖ్య లక్షణాలు"),leaves:[
+  {t:B("Written Constitution","లిఖిత రాజ్యాంగం"),d:B("A supreme written document.","సర్వోన్నత లిఖిత పత్రం."),h:"✦ feature"},
+  {t:B("Division of powers","అధికార విభజన"),d:B("Seventh Schedule lists.","ఏడవ షెడ్యూల్ జాబితాలు."),h:"✦ feature"},
+  {t:B("Independent judiciary","స్వతంత్ర న్యాయవ్యవస్థ"),d:B("Courts guard the Constitution.","కోర్టులు రాజ్యాంగాన్ని కాపాడతాయి."),h:"✦ feature"},
+  {t:B("Bicameral & supremacy","ద్విసభ, ఆధిపత్యం"),d:B("Rajya Sabha represents States; Constitution supreme.","రాజ్యసభ రాష్ట్రాలకు ప్రాతినిధ్యం; రాజ్యాంగం సర్వోన్నతం."),h:"✦ feature"}]},
+ {id:"unitary",c:"#e07828",t:B("Unitary Features","ఏకాత్మక లక్షణాలు"),leaves:[
+  {t:B("Strong Centre","బలమైన కేంద్రం"),d:B("Union List larger; residuary powers.","యూనియన్ జాబితా పెద్దది; అవశేష అధికారాలు."),h:"✦ feature"},
+  {t:B("Single citizenship","ఏక పౌరసత్వం"),d:B("Only Indian citizenship.","భారత పౌరసత్వం మాత్రమే."),h:"✦ feature"},
+  {t:B("Emergency","అత్యవసరం"),d:B("Federation turns unitary.","సమాఖ్య ఏకాత్మకంగా మారుతుంది."),h:"✦ feature"},
+  {t:B("Governor & AIS","గవర్నర్, ఏఐఎస్"),d:B("Centre's representatives and services.","కేంద్ర ప్రతినిధులు, సేవలు."),h:"✦ feature"}]},
+ {id:"desc",c:"#c9962a",t:B("Descriptions","వర్ణనలు"),leaves:[
+  {t:B("Wheare","వేర్"),d:B("Quasi-federal.","క్వాజీ-ఫెడరల్."),h:"✦ Wheare"},
+  {t:B("Austin","ఆస్టిన్"),d:B("Co-operative federalism.","సహకార సమాఖ్యవాదం."),h:"✦ Austin"},
+  {t:B("Ambedkar","అంబేద్కర్"),d:B("Both federal and unitary.","సమాఖ్య, ఏకాత్మక రెండూ."),h:"✦ Ambedkar"},
+  {t:B("Jennings","జెన్నింగ్స్"),d:B("Federation with centralising tendency.","కేంద్రీకరణ ధోరణి గల సమాఖ్య."),h:"✦ Jennings"}]},
+ {id:"modes",c:"#2f8a80",t:B("Modes of Federalism","సమాఖ్యవాద విధానాలు"),leaves:[
+  {t:B("Co-operative","సహకార"),d:B("Centre and States work together.","కేంద్రం, రాష్ట్రాలు కలిసి పనిచేస్తాయి."),h:"✦ mode"},
+  {t:B("Competitive","పోటీ"),d:B("States compete for development.","రాష్ట్రాలు అభివృద్ధి కోసం పోటీపడతాయి."),h:"✦ mode"},
+  {t:B("Asymmetric","అసమాన"),d:B("Special provisions for some States.","కొన్ని రాష్ట్రాలకు ప్రత్యేక నిబంధనలు."),h:"✦ Art 371"},
+  {t:B("Fiscal","ఆర్థిక"),d:B("Finance Commission, GST Council.","ఆర్థిక సంఘం, జీఎస్టీ మండలి."),h:"✦ fiscal"}]},
+ {id:"sched",c:"#2b5fb8",t:B("Seventh Schedule","ఏడవ షెడ్యూల్"),leaves:[
+  {t:B("Union List","యూనియన్ జాబితా"),d:B("About 100 subjects.","సుమారు 100 అంశాలు."),h:"✦ List I"},
+  {t:B("State List","రాష్ట్ర జాబితా"),d:B("About 61 subjects.","సుమారు 61 అంశాలు."),h:"✦ List II"},
+  {t:B("Concurrent List","ఉమ్మడి జాబితా"),d:B("About 52 subjects.","సుమారు 52 అంశాలు."),h:"✦ List III"},
+  {t:B("Residuary","అవశేష"),d:B("Art 248, with the Union.","ఆర్ట్ 248, యూనియన్ వద్ద."),h:"✦ Art 248"}]},
+ {id:"institutions",c:"#8a5ac9",t:B("Federal Institutions","సమాఖ్య సంస్థలు"),leaves:[
+  {t:B("Inter-State Council","అంతర్రాష్ట్ర మండలి"),d:B("Art 263.","ఆర్ట్ 263."),h:"✦ Art 263"},
+  {t:B("GST Council","జీఎస్టీ మండలి"),d:B("Art 279A.","ఆర్ట్ 279ఏ."),h:"✦ Art 279A"},
+  {t:B("Finance Commission","ఆర్థిక సంఘం"),d:B("Art 280.","ఆర్ట్ 280."),h:"✦ Art 280"},
+  {t:B("Zonal Councils","మండలి సమూహాలు"),d:B("Regional coordination.","ప్రాంతీయ సమన్వయం."),h:"coordination"}]},
+ {id:"balance",c:"#c04455",t:B("Federal Balance","సమాఖ్య సమతుల్యం"),leaves:[
+  {t:B("Basic structure","మౌలిక స్వరూపం"),d:B("Federalism is basic.","సమాఖ్యవాదం మౌలికం."),h:"✦ Bommai"},
+  {t:B("Unitary bias","ఏకాత్మక ధోరణి"),d:B("Strong Centre by design.","రూపకల్పన ద్వారా బలమైన కేంద్రం."),h:"✦ bias"},
+  {t:B("Regional diversity","ప్రాంతీయ వైవిధ్యం"),d:B("Respected by special provisions.","ప్రత్యేక నిబంధనల ద్వారా గౌరవించబడుతుంది."),h:"diversity"},
+  {t:B("Emergency shift","అత్యవసర మార్పు"),d:B("Union gains power.","యూనియన్ అధికారం పొందుతుంది."),h:"✦ Art 352"}]},
+ {id:"cases",c:"#5b8fd9",t:B("Key Cases","ముఖ్య కేసులు"),leaves:[
+  {t:B("West Bengal 1963","పశ్చిమ బెంగాల్ 1963"),d:B("Union power examined.","యూనియన్ అధికారం పరిశీలన."),h:"✦ 1963"},
+  {t:B("Kesavananda 1973","కేశవానంద 1973"),d:B("Federalism basic.","సమాఖ్యవాదం మౌలికం."),h:"✦ 1973"},
+  {t:B("Bommai 1994","బొమ్మై 1994"),d:B("Federalism reaffirmed.","సమాఖ్యవాదం పునఃసమర్థన."),h:"✦ 1994"},
+  {t:B("Kuldip Nayar 2006","కుల్దీప్ నాయర్ 2006"),d:B("Rajya Sabha domicile.","రాజ్యసభా నివాసం."),h:"2006"}]},
+ {id:"relations",c:"#7ec95b",t:B("Centre–State Relations","కేంద్ర–రాష్ట్ర సంబంధాలు"),leaves:[
+  {t:B("Legislative","శాసన"),d:B("Arts 245–255.","ఆర్ట్స్ 245–255."),h:"✦ legislative"},
+  {t:B("Administrative","పరిపాలన"),d:B("Arts 256–263.","ఆర్ట్స్ 256–263."),h:"✦ administrative"},
+  {t:B("Financial","ఆర్థిక"),d:B("Arts 268–293.","ఆర్ట్స్ 268–293."),h:"✦ financial"},
+  {t:B("Water disputes","నీటి వివాదాలు"),d:B("Art 262.","ఆర్ట్ 262."),h:"✦ Art 262"}]},
+ {id:"confuse",c:"#e08a4a",t:B("Don't Confuse","గందరగోళం వద్దు"),leaves:[
+  {t:B("Union vs Federation","యూనియన్ vs సమాఖ్య"),d:B("Union of States, not federation of States.","రాష్ట్రాల యూనియన్, రాష్ట్రాల సమాఖ్య కాదు."),h:"✦ Art 1"},
+  {t:B("Quasi vs co-operative","క్వాజీ vs సహకార"),d:B("Wheare vs Austin.","వేర్ vs ఆస్టిన్."),h:"✦ pair"},
+  {t:B("Residuary","అవశేష"),d:B("With the Union, Art 248.","యూనియన్ వద్ద, ఆర్ట్ 248."),h:"✦ Union"},
+  {t:B("Emergency","అత్యవసరం"),d:B("Federation becomes unitary.","సమాఖ్య ఏకాత్మకంగా మారుతుంది."),h:"✦ shift"}]},
+ {id:"exam",c:"#2e7d4f",t:B("Exam Essentials","పరీక్షా ముఖ్యాంశాలు"),leaves:[
+  {t:B("Art 1","ఆర్ట్ 1"),d:B("Union of States.","రాష్ట్రాల యూనియన్."),h:"✦ Art 1"},
+  {t:B("Quasi-federal","క్వాజీ-ఫెడరల్"),d:B("K.C. Wheare.","కె.సి. వేర్."),h:"✦ Wheare"},
+  {t:B("Lists","జాబితాలు"),d:B("Union, State, Concurrent.","యూనియన్, రాష్ట్ర, ఉమ్మడి."),h:"✦ 3 lists"},
+  {t:B("Bommai","బొమ్మై"),d:B("Federalism is basic.","సమాఖ్యవాదం మౌలికం."),h:"✦ 1994"}]}
+]};
+
+const FLOW_NOTES={
+ f0:{y:"India",t:B("Indian Federalism","భారత సమాఖ్యవాదం"),n:B("Blends federal and unitary features.","సమాఖ్య, ఏకాత్మక లక్షణాలను మేళవిస్తుంది.")},
+ f1:{y:"federal",t:B("Federal features","సమాఖ్య లక్షణాలు"),n:B("Written Constitution, division of powers, judiciary.","లిఖిత రాజ్యాంగం, అధికార విభజన, న్యాయవ్యవస్థ.")},
+ f2:{y:"unitary",t:B("Unitary features","ఏకాత్మక లక్షణాలు"),n:B("Strong Centre, single citizenship, emergency.","బలమైన కేంద్రం, ఏక పౌరసత్వం, అత్యవసరం.")},
+ s0:{y:"7th Sch",t:B("Division of powers","అధికార విభజన"),n:B("The Seventh Schedule distributes legislative subjects.","ఏడవ షెడ్యూల్ శాసన అంశాలను పంపిణీ చేస్తుంది.")},
+ s1:{y:"List I",t:B("Union List","యూనియన్ జాబితా"),n:B("National subjects, Parliament only.","జాతీయ అంశాలు, పార్లమెంటు మాత్రమే.")},
+ s2:{y:"List II",t:B("State List","రాష్ట్ర జాబితా"),n:B("Local subjects, State legislature.","స్థానిక అంశాలు, రాష్ట్ర శాసనసభ.")},
+ s3:{y:"List III",t:B("Concurrent List","ఉమ్మడి జాబితా"),n:B("Shared subjects; Union prevails in conflict.","పంచుకున్న అంశాలు; ఘర్షణలో యూనియన్ ఆధిపత్యం.")},
+ m0:{y:"modes",t:B("How they relate","ఎలా సంబంధం"),n:B("The Centre and the States relate in different modes.","కేంద్రం, రాష్ట్రాలు విభిన్న విధానాలలో సంబంధం కలిగి ఉంటాయి.")},
+ m1:{y:"co-op",t:B("Co-operative","సహకార"),n:B("Working together through shared institutions.","ఉమ్మడి సంస్థల ద్వారా కలిసి పనిచేయడం.")},
+ m2:{y:"competitive",t:B("Competitive","పోటీ"),n:B("States compete for investment and growth.","రాష్ట్రాలు పెట్టుబడులు, అభివృద్ధి కోసం పోటీపడతాయి.")},
+ m3:{y:"asymmetric",t:B("Asymmetric","అసమాన"),n:B("Special provisions for certain States.","కొన్ని రాష్ట్రాలకు ప్రత్యేక నిబంధనలు.")},
+ m4:{y:"result",t:B("Diversity respected","వైవిధ్యం గౌరవించబడుతుంది"),n:B("Different States, different powers, one Union.","విభిన్న రాష్ట్రాలు, విభిన్న అధికారాలు, ఒక యూనియన్.")},
+ i1:{y:"Art 263",t:B("Inter-State Council","అంతర్రాష్ట్ర మండలి"),n:B("Coordinates Centre–State issues.","కేంద్ర–రాష్ట్ర అంశాలను సమన్వయం చేస్తుంది.")},
+ i2:{y:"Art 279A",t:B("GST Council","జీఎస్టీ మండలి"),n:B("Coordinates taxation.","పన్నులను సమన్వయం చేస్తుంది.")},
+ i3:{y:"Art 280",t:B("Finance Commission","ఆర్థిక సంఘం"),n:B("Distributes tax revenue.","పన్ను ఆదాయాన్ని పంపిణీ చేస్తుంది.")},
+ i4:{y:"guardian",t:B("Judiciary","న్యాయవ్యవస్థ"),n:B("Guards the federal balance.","సమాఖ్య సమతుల్యాన్ని కాపాడుతుంది.")}
+};
+
+/* ===== TABLES ===== */
+const TABLES=[
+ {id:"register",title:B("Federal Register","సమాఖ్య నమోదు"),cols:[B("Item","అంశం"),B("Fact","వాస్తవం")],rows:[
+  [B("Article 1","ఆర్టికల్ 1"),B("India, that is Bharat, a Union of States","ఇండియా, అదే భారత్, రాష్ట్రాల యూనియన్")],
+  [B("Nature","స్వభావం"),B("Federation with a unitary bias","ఏకాత్మక ధోరణి గల సమాఖ్య")],
+  [B("K.C. Wheare","కె.సి. వేర్"),B("Quasi-federal","క్వాజీ-ఫెడరల్")],
+  [B("Granville Austin","గ్రాన్‌విల్లే ఆస్టిన్"),B("Co-operative federalism","సహకార సమాఖ్యవాదం")],
+  [B("Lists","జాబితాలు"),B("Union, State, Concurrent (7th Schedule)","యూనియన్, రాష్ట్ర, ఉమ్మడి (ఏడవ షెడ్యూల్)")],
+  [B("Residuary","అవశేష"),B("With the Union · Art 248","యూనియన్ వద్ద · ఆర్ట్ 248")],
+  [B("Basic structure","మౌలిక స్వరూపం"),B("Federalism is a basic feature","సమాఖ్యవాదం మౌలిక లక్షణం")]
+ ],note:B("✦ The master register of Indian federalism.","✦ భారత సమాఖ్యవాదం ప్రధాన నమోదు.")},
+ {id:"federal",title:B("Federal Features","సమాఖ్య లక్షణాలు"),cols:[B("Feature","లక్షణం"),B("Meaning","అర్థం")],rows:[
+  [B("Written Constitution","లిఖిత రాజ్యాంగం"),B("Supreme written document","సర్వోన్నత లిఖిత పత్రం")],
+  [B("Division of powers","అధికార విభజన"),B("7th Schedule lists","ఏడవ షెడ్యూల్ జాబితాలు")],
+  [B("Bicameral legislature","ద్విసభ శాసనసభ"),B("Rajya Sabha represents States","రాజ్యసభ రాష్ట్రాలకు ప్రాతినిధ్యం")],
+  [B("Independent judiciary","స్వతంత్ర న్యాయవ్యవస్థ"),B("Guards the Constitution","రాజ్యాంగాన్ని కాపాడుతుంది")],
+  [B("Rigidity","దృఢత్వం"),B("Some amendments need State ratification","కొన్ని సవరణలకు రాష్ట్రాల ఆమోదం")],
+  [B("Dual government","ద్వంద్వ ప్రభుత్వం"),B("Union and State governments","యూనియన్, రాష్ట్ర ప్రభుత్వాలు")],
+  [B("Constitutional supremacy","రాజ్యాంగ ఆధిపత్యం"),B("Constitution above all","రాజ్యాంగం అన్నింటికీ పైనే")]
+ ],note:B("✦ These features protect State autonomy.","✦ ఈ లక్షణాలు రాష్ట్రాల స్వయంప్రతిపత్తిని రక్షిస్తాయి.")},
+ {id:"unitary",title:B("Unitary Features","ఏకాత్మక లక్షణాలు"),cols:[B("Feature","లక్షణం"),B("Meaning","అర్థం")],rows:[
+  [B("Strong Centre","బలమైన కేంద్రం"),B("Union List larger; residuary powers","యూనియన్ జాబితా పెద్దది; అవశేష అధికారాలు")],
+  [B("Single citizenship","ఏక పౌరసత్వం"),B("Only Indian citizenship","భారత పౌరసత్వం మాత్రమే")],
+  [B("Governor","గవర్నర్"),B("Appointed by the Centre","కేంద్రం నియమిస్తుంది")],
+  [B("All-India Services","అఖిల భారత సేవలు"),B("IAS, IPS, IFoS","ఐఏఎస్, ఐపీఎస్, ఐఎఫ్‌ఓఎస్")],
+  [B("Emergency","అత్యవసరం"),B("Federation turns unitary","సమాఖ్య ఏకాత్మకంగా మారుతుంది")],
+  [B("Single judiciary","ఏకీకృత న్యాయవ్యవస్థ"),B("One integrated court system","ఒకే సమన్వయ న్యాయ వ్యవస్థ")],
+  [B("Parliament on State subjects","రాష్ట్ర అంశాలపై పార్లమెంటు"),B("Arts 249–252","ఆర్ట్స్ 249–252")]
+ ],note:B("✦ These features tilt the balance toward the Union.","✦ ఈ లక్షణాలు సమతుల్యాన్ని యూనియన్ వైపు వంచుతాయి.")},
+ {id:"desc",title:B("Scholars' Descriptions","పండితుల వర్ణనలు"),cols:[B("Scholar","పండితుడు"),B("Description","వర్ణన")],rows:[
+  [B("K.C. Wheare","కె.సి. వేర్"),B("Quasi-federal","క్వాజీ-ఫెడరల్")],
+  [B("Granville Austin","గ్రాన్‌విల్లే ఆస్టిన్"),B("Co-operative federalism","సహకార సమాఖ్యవాదం")],
+  [B("Morris Jones","మారిస్ జోన్స్"),B("Bargaining federalism","బేరసారాల సమాఖ్యవాదం")],
+  [B("Dr. Ambedkar","డా. అంబేద్కర్"),B("Both federal and unitary","సమాఖ్య, ఏకాత్మక రెండూ")],
+  [B("Ivor Jennings","ఐవర్ జెన్నింగ్స్"),B("Federation with centralising tendency","కేంద్రీకరణ ధోరణి గల సమాఖ్య")],
+  [B("K. Santhanam","కె. సంతానం"),B("Federalism with strong unitary bias","బలమైన ఏకాత్మక ధోరణి గల సమాఖ్యవాదం")]
+ ],note:B("✦ Match each scholar with the phrase.","✦ ప్రతి పండితుడిని ఆ పదబంధంతో జత చేయండి.")},
+ {id:"schedule",title:B("Seventh Schedule","ఏడవ షెడ్యూల్"),cols:[B("List","జాబితా"),B("Subjects","అంశాలు"),B("Legislates","చట్టం చేసేది")],rows:[
+  [B("Union List","యూనియన్ జాబితా"),B("About 100","సుమారు 100"),B("Parliament","పార్లమెంటు")],
+  [B("State List","రాష్ట్ర జాబితా"),B("About 61","సుమారు 61"),B("State Legislature","రాష్ట్ర శాసనసభ")],
+  [B("Concurrent List","ఉమ్మడి జాబితా"),B("About 52","సుమారు 52"),B("Both","రెండూ")],
+  [B("Residuary","అవశేష"),B("Not in any list","ఏ జాబితాలోనూ లేనివి"),B("Union (Art 248)","యూనియన్ (ఆర్ట్ 248)")]
+ ],note:B("✦ The numbers are approximate and change with amendments.","✦ సంఖ్యలు సుమారుగా ఉంటాయి; సవరణలతో మారుతాయి.")},
+ {id:"modes",title:B("Modes of Federalism","సమాఖ్యవాద విధానాలు"),cols:[B("Mode","విధానం"),B("Idea","ఆలోచన"),B("Example","ఉదాహరణ")],rows:[
+  [B("Co-operative","సహకార"),B("Centre and States work together","కేంద్రం, రాష్ట్రాలు కలిసి పనిచేస్తాయి"),B("GST Council, NITI Aayog","జీఎస్టీ మండలి, నీతీ ఆయోగ్")],
+  [B("Competitive","పోటీ"),B("States compete for investment","రాష్ట్రాలు పెట్టుబడుల కోసం పోటీపడతాయి"),B("Rankings, reforms","ర్యాంకింగ్‌లు, సంస్కరణలు")],
+  [B("Asymmetric","అసమాన"),B("Special provisions for some States","కొన్ని రాష్ట్రాలకు ప్రత్యేక నిబంధనలు"),B("Article 371","ఆర్టికల్ 371")],
+  [B("Fiscal","ఆర్థిక"),B("Sharing of revenue","ఆదాయ పంపిణీ"),B("Finance Commission","ఆర్థిక సంఘం")]
+ ],note:B("✦ Learn each mode with its example.","✦ ప్రతి విధానాన్ని దాని ఉదాహరణతో నేర్చుకోండి.")},
+ {id:"articles",title:B("Key Articles","ముఖ్య ఆర్టికల్స్"),cols:[B("Article","ఆర్టికల్"),B("Subject","విషయం")],rows:[
+  [B("1","1"),B("Union of States","రాష్ట్రాల యూనియన్")],
+  [B("245–255","245–255"),B("Legislative relations","శాసన సంబంధాలు")],
+  [B("248","248"),B("Residuary powers","అవశేష అధికారాలు")],
+  [B("256–263","256–263"),B("Administrative relations","పరిపాలనా సంబంధాలు")],
+  [B("262","262"),B("Inter-State water disputes","అంతర్రాష్ట్ర నీటి వివాదాలు")],
+  [B("263","263"),B("Inter-State Council","అంతర్రాష్ట్ర మండలి")],
+  [B("268–293","268–293"),B("Financial relations","ఆర్థిక సంబంధాలు")],
+  [B("279A","279ఏ"),B("GST Council","జీఎస్టీ మండలి")],
+  [B("280","280"),B("Finance Commission","ఆర్థిక సంఘం")]
+ ],note:B("✦ These article ranges are the verification points of this unit.","✦ ఈ ఆర్టికల్ శ్రేణులు ఈ యూనిట్ ధృవీకరణ అంశాలు.")},
+ {id:"institutions",title:B("Federal Institutions","సమాఖ్య సంస్థలు"),cols:[B("Institution","సంస్థ"),B("Article","ఆర్టికల్"),B("Role","పాత్ర")],rows:[
+  [B("Inter-State Council","అంతర్రాష్ట్ర మండలి"),B("263","263"),B("Coordination","సమన్వయం")],
+  [B("GST Council","జీఎస్టీ మండలి"),B("279A","279ఏ"),B("Tax coordination","పన్ను సమన్వయం")],
+  [B("Finance Commission","ఆర్థిక సంఘం"),B("280","280"),B("Revenue distribution","ఆదాయ పంపిణీ")],
+  [B("Zonal Councils","మండలి సమూహాలు"),B("Statutory","చట్టబద్ధం"),B("Regional cooperation","ప్రాంతీయ సహకారం")]
+ ],note:B("✦ Institutions keep the Centre and States in dialogue.","✦ సంస్థలు కేంద్రం, రాష్ట్రాలను సంభాషణలో ఉంచుతాయి.")},
+ {id:"cases",title:B("Landmark Cases","చారిత్రక కేసులు"),cols:[B("Case","కేసు"),B("Year","సంవత్సరం"),B("Concern","సంబంధం")],rows:[
+  [B("State of West Bengal","పశ్చిమ బెంగాల్ రాష్ట్రం"),B("1963","1963"),B("Union power over States","రాష్ట్రాలపై యూనియన్ అధికారం")],
+  [B("Kesavananda Bharati","కేశవానంద భారతి"),B("1973","1973"),B("Federalism basic structure","సమాఖ్యవాదం మౌలిక స్వరూపం")],
+  [B("S.R. Bommai","ఎస్.ఆర్. బొమ్మై"),B("1994","1994"),B("Federalism reaffirmed","సమాఖ్యవాదం పునఃసమర్థన")],
+  [B("Kuldip Nayar","కుల్దీప్ నాయర్"),B("2006","2006"),B("Rajya Sabha domicile","రాజ్యసభా నివాసం")]
+ ],note:B("✦ Match each case to what it decided.","✦ ప్రతి కేసును అది నిర్ణయించినదానితో జత చేయండి.")},
+ {id:"traps",title:B("Exam Traps","పరీక్ష ఉచ్చులు"),cols:[B("Trap","ఉచ్చు"),B("Correct reading","సరైన చదవడం")],rows:[
+  [B("India is a…?","భారతదేశం ఏమిటి?"),B("Union of States","రాష్ట్రాల యూనియన్")],
+  [B("Quasi-federal who said?","క్వాజీ-ఫెడరల్ ఎవరు చెప్పారు?"),B("K.C. Wheare","కె.సి. వేర్")],
+  [B("Co-operative federalism?","సహకార సమాఖ్యవాదం?"),B("Granville Austin","గ్రాన్‌విల్లే ఆస్టిన్")],
+  [B("Residuary powers?","అవశేష అధికారాలు?"),B("Union · Art 248","యూనియన్ · ఆర్ట్ 248")],
+  [B("Inter-State Council?","అంతర్రాష్ట్ర మండలి?"),B("Article 263","ఆర్టికల్ 263")],
+  [B("GST Council?","జీఎస్టీ మండలి?"),B("Article 279A","ఆర్ట్ 279ఏ")],
+  [B("Finance Commission?","ఆర్థిక సంఘం?"),B("Article 280","ఆర్ట్ 280")],
+  [B("Federalism basic structure?","సమాఖ్యవాదం మౌలిక స్వరూపం?"),B("S.R. Bommai 1994","ఎస్.ఆర్. బొమ్మై 1994")],
+  [B("During Emergency?","అత్యవసర సమయంలో?"),B("Federation becomes unitary","సమాఖ్య ఏకాత్మకంగా మారుతుంది")]
+ ],note:B("✦ These traps cover most one-mark questions from this unit.","✦ ఈ ఉచ్చులు ఈ యూనిట్ ఎక్కువ ఒక్క-మార్కు ప్రశ్నలను కవర్ చేస్తాయి.")},
+ {id:"quick",title:B("Quick Recall","త్వరిత జ్ఞాపకం"),cols:[B("Prompt","ప్రశ్న"),B("Answer","సమాధానం")],rows:[
+  [B("Union of States","రాష్ట్రాల యూనియన్"),B("Art 1","ఆర్ట్ 1")],
+  [B("Quasi-federal","క్వాజీ-ఫెడరల్"),B("K.C. Wheare","కె.సి. వేర్")],
+  [B("Co-operative","సహకార"),B("Granville Austin","గ్రాన్‌విల్లే ఆస్టిన్")],
+  [B("Residuary","అవశేష"),B("Union · 248","యూనియన్ · 248")],
+  [B("3 lists","3 జాబితాలు"),B("7th Schedule","ఏడవ షెడ్యూల్")],
+  [B("Federal basic","సమాఖ్య మౌలికం"),B("Bommai 1994","బొమ్మై 1994")]
+ ],note:B("✦ Rapid-fire pairings for last-minute revision.","✦ చివరి నిమిష పునశ్చరణ కోసం వేగవంతమైన జంటలు.")}
+];
+
+/* ===== MNEMONICS ===== */
+const MNEMONICS=[
+ {theme:"core",c:"var(--saffron)",t:B("Article 1 in one line","ఒక్క వాక్యంలో ఆర్టికల్ 1"),hook:B("“India, that is Bharat, a Union of States.”","“ఇండియా, అదే భారత్, రాష్ట్రాల యూనియన్.”"),map:[["Art 1","Union of States","రాష్ట్రాల యూనియన్"],["Not","A federation of States","రాష్ట్రాల సమాఖ్య కాదు"]]},
+ {theme:"core",c:"var(--gold)",t:B("Wheare's phrase","వేర్ పదబంధం"),hook:B("“Wheare called it quasi-federal.”","“వేర్ దీన్ని క్వాజీ-ఫెడరల్ అని పిలిచారు.”"),map:[["K.C. Wheare","Quasi-federal","క్వాజీ-ఫెడరల్"],["Book","Federal Government","ఫెడరల్ గవర్నమెంట్"]]},
+ {theme:"core",c:"var(--green)",t:B("Austin's phrase","ఆస్టిన్ పదబంధం"),hook:B("“Austin saw co-operation.”","“ఆస్టిన్ సహకారాన్ని చూశారు.”"),map:[["Granville Austin","Co-operative federalism","సహకార సమాఖ్యవాదం"],["Meaning","Centre and States work together","కేంద్రం, రాష్ట్రాలు కలిసి పనిచేస్తాయి"]]},
+ {theme:"trap",c:"var(--rose)",t:B("Ambedkar's view","అంబేద్కర్ అభిప్రాయం"),hook:B("“Ambedkar said it is both federal and unitary.”","“అంబేద్కర్ ఇది సమాఖ్య, ఏకాత్మక రెండూ అని చెప్పారు.”"),map:[["Dual nature","Both federal and unitary","సమాఖ్య, ఏకాత్మక రెండూ"],["Depends","On the needs of the time","కాల అవసరాలపై ఆధారపడి"]]},
+ {theme:"seq",c:"var(--green)",t:B("Federal features chant","సమాఖ్య లక్షణాల జపం"),hook:B("“Written, divided, bicameral, independent, rigid, dual, supreme.”","“లిఖితం, విభజితం, ద్విసభ, స్వతంత్రం, దృఢం, ద్వంద్వం, సర్వోన్నతం.”"),map:[["1","Written Constitution","లిఖిత రాజ్యాంగం"],["2","Division of powers","అధికార విభజన"],["3","Bicameral","ద్విసభ"],["4","Independent judiciary","స్వతంత్ర న్యాయవ్యవస్థ"],["5","Rigid","దృఢం"],["6","Dual government","ద్వంద్వ ప్రభుత్వం"],["7","Supremacy","ఆధిపత్యం"]]},
+ {theme:"seq",c:"var(--saffron)",t:B("Unitary features chant","ఏకాత్మక లక్షణాల జపం"),hook:B("“Strong Centre, one citizen, Governor, services, emergency.”","“బలమైన కేంద్రం, ఒకే పౌరుడు, గవర్నర్, సేవలు, అత్యవసరం.”"),map:[["1","Strong Centre","బలమైన కేంద్రం"],["2","Single citizenship","ఏక పౌరసత్వం"],["3","Governor by Centre","కేంద్రం నియమించే గవర్నర్"],["4","All-India Services","అఖిల భారత సేవలు"],["5","Emergency","అత్యవసరం"]]},
+ {theme:"number",c:"var(--blue)",t:B("The three lists","మూడు జాబితాలు"),hook:B("“Hundred Union, sixty-one State, fifty-two Concurrent.”","“వంద యూనియన్, అరవై ఒకటి రాష్ట్రం, యాభై రెండు ఉమ్మడి.”"),map:[["Union","About 100","సుమారు 100"],["State","About 61","సుమారు 61"],["Concurrent","About 52","సుమారు 52"]]},
+ {theme:"trap",c:"var(--saffron)",t:B("Residuary power","అవశేష అధికారం"),hook:B("“Two-forty-eight keeps the leftovers with the Union.”","“రెండు వందల నలభై ఎనిమిది మిగిలిన వాటిని యూనియన్ వద్ద ఉంచుతుంది.”"),map:[["Art 248","Residuary powers","అవశేష అధికారాలు"],["With","The Union","యూనియన్"]]},
+ {theme:"core",c:"var(--teal)",t:B("Institutional articles","సంస్థాగత ఆర్టికల్స్"),hook:B("“Two-six-three council, two-seventy-nine-A GST, two-eighty finance.”","“రెండు-ఆరు-మూడు మండలి, రెండు-డెభ్భై తొమ్మిది-ఏ జీఎస్టీ, రెండు-ఎనభై ఆర్థిక.”"),map:[["263","Inter-State Council","అంతర్రాష్ట్ర మండలి"],["279A","GST Council","జీఎస్టీ మండలి"],["280","Finance Commission","ఆర్థిక సంఘం"]]},
+ {theme:"trap",c:"var(--rose)",t:B("Emergency effect","అత్యవసర ప్రభావం"),hook:B("“Emergency turns the federation unitary.”","“అత్యవసరం సమాఖ్యను ఏకాత్మకంగా మారుస్తుంది.”"),map:[["Art 352","National Emergency","జాతీయ అత్యవసరం"],["Effect","Centre gains overriding power","కేంద్రం అధిగమన అధికారం పొందుతుంది"]]},
+ {theme:"core",c:"var(--gold)",t:B("Bommai rule","బొమ్మై నియమం"),hook:B("“Bommai kept federalism in the basic structure.”","“బొమ్మై సమాఖ్యవాదాన్ని మౌలిక స్వరూపంలో ఉంచారు.”"),map:[["1994","S.R. Bommai","ఎస్.ఆర్. బొమ్మై"],["Held","Federalism is basic","సమాఖ్యవాదం మౌలికం"]]},
+ {theme:"trap",c:"var(--violet)",t:B("Asymmetric federalism","అసమాన సమాఖ్యవాదం"),hook:B("“Three-seventy-one gives some States a special place.”","“మూడు-డెభ్భై ఒకటి కొన్ని రాష్ట్రాలకు ప్రత్యేక స్థానం ఇస్తుంది.”"),map:[["Art 371","Special provisions","ప్రత్యేక నిబంధనలు"],["Purpose","Respect regional diversity","ప్రాంతీయ వైవిధ్యం గౌరవం"]]},
+ {theme:"seq",c:"var(--green)",t:B("Modes chant","విధానాల జపం"),hook:B("“Co-operate, compete, accommodate.”","“సహకరించు, పోటీపడు, అనుగుణంగా ఉండు.”"),map:[["Co-operative","Work together","కలిసి పనిచేయడం"],["Competitive","Race for growth","అభివృద్ధి కోసం పోటీ"],["Asymmetric","Special treatment","ప్రత్యేక చికిత్స"]]},
+ {theme:"trap",c:"var(--blue)",t:B("List conflicts","జాబితా ఘర్షణలు"),hook:B("“On the Concurrent List, the Union wins.”","“ఉమ్మడి జాబితాలో యూనియన్ గెలుస్తుంది.”"),map:[["Art 254","Repugnancy","అసంగతత"],["Rule","Union law prevails","యూనియన్ చట్టం ఆధిపత్యం"]]},
+ {theme:"core",c:"var(--teal)",t:B("No secession","విడిపోవడం లేదు"),hook:B("“The Union is indestructible; no State can secede from it.”","“యూనియన్ విచ్ఛిన్నం కానిది; ఏ రాష్ట్రమూ దాని నుంచి విడిపోలేదు.”"),map:[["Art 1","Union of States","రాష్ట్రాల యూనియన్"],["No right","To secede","విడిపోయే హక్కు లేదు"]]},
+ {theme:"seq",c:"var(--saffron)",t:B("Relations ranges","సంబంధాల శ్రేణులు"),hook:B("“Two-forty-five to two-five-five legislative, two-five-six to two-six-three administrative, two-six-eight to two-nine-three financial.”","“రెండు-నలభై ఐదు నుంచి రెండు-యాభై ఐదు శాసన, రెండు-యాభై ఆరు నుంచి రెండు-అరవై మూడు పరిపాలన, రెండు-అరవై ఎనిమిది నుంచి రెండు-తొంభై మూడు ఆర్థిక.”"),map:[["Legislative","245–255","శాసన 245–255"],["Administrative","256–263","పరిపాలన 256–263"],["Financial","268–293","ఆర్థిక 268–293"]]}
+];
+
+/* ===== QUIZ ===== */
+const QUIZ=[
+ {tag:B("Article 1","ఆర్టికల్ 1"),q:B("Article 1 describes India as…","ఆర్టికల్ 1 భారతదేశాన్ని ఏమిగా వర్ణిస్తుంది?"),o:[B("A Union of States","రాష్ట్రాల యూనియన్"),B("A Federation of States","రాష్ట్రాల సమాఖ్య"),B("A Confederation","ఒక సమాఖ్య కూటమి"),B("A Unitary State","ఒక ఏకాత్మక రాష్ట్రం")],a:0,w:B("Article 1 says India, that is Bharat, shall be a Union of States.","ఆర్టికల్ 1 ఇండియా, అదే భారత్, రాష్ట్రాల యూనియన్ అవుతుందని చెబుతుంది.")},
+ {tag:B("Scholar","పండితుడు"),q:B("Who described the Indian Constitution as 'quasi-federal'?","భారత రాజ్యాంగాన్ని 'క్వాజీ-ఫెడరల్'గా ఎవరు వర్ణించారు?"),o:[B("Granville Austin","గ్రాన్‌విల్లే ఆస్టిన్"),B("K.C. Wheare","కె.సి. వేర్"),B("Ivor Jennings","ఐవర్ జెన్నింగ్స్"),B("Morris Jones","మారిస్ జోన్స్")],a:1,w:B("K.C. Wheare described the Indian Constitution as quasi-federal.","కె.సి. వేర్ భారత రాజ్యాంగాన్ని క్వాజీ-ఫెడరల్‌గా వర్ణించారు.")},
+ {tag:B("Scholar","పండితుడు"),q:B("Co-operative federalism is associated with…","సహకార సమాఖ్యవాదం ఎవరితో అనుసంధానమై ఉంది?"),o:[B("Dr. Ambedkar","డా. అంబేద్కర్"),B("K.C. Wheare","కె.సి. వేర్"),B("Granville Austin","గ్రాన్‌విల్లే ఆస్టిన్"),B("K. Santhanam","కె. సంతానం")],a:2,w:B("Granville Austin described Indian federalism as co-operative federalism.","గ్రాన్‌విల్లే ఆస్టిన్ భారత సమాఖ్యవాదాన్ని సహకార సమాఖ్యవాదం అని వర్ణించారు.")},
+ {tag:B("Schedule","షెడ్యూల్"),q:B("How many Lists are there in the Seventh Schedule?","ఏడవ షెడ్యూల్‌లో ఎన్ని జాబితాలు ఉన్నాయి?"),o:[B("5","5"),B("2","2"),B("4","4"),B("3","3")],a:3,w:B("The Seventh Schedule has three Lists: Union, State and Concurrent.","ఏడవ షెడ్యూల్‌లో మూడు జాబితాలు ఉన్నాయి: యూనియన్, రాష్ట్ర, ఉమ్మడి.")},
+ {tag:B("Residuary","అవశేష"),q:B("Residuary powers lie with…","అవశేష అధికారాలు ఎవరి వద్ద ఉంటాయి?"),o:[B("The States","రాష్ట్రాలు"),B("The Union","యూనియన్"),B("Both equally","రెండింటికీ సమానంగా"),B("The local bodies","స్థానిక సంస్థలు")],a:1,w:B("Under Article 248, residuary powers rest with the Union.","ఆర్టికల్ 248 కింద అవశేష అధికారాలు యూనియన్ వద్ద ఉంటాయి.")},
+ {tag:B("Federal","సమాఖ్య"),q:B("Which of the following is a federal feature?","క్రింది వాటిలో ఏది సమాఖ్య లక్షణం?"),o:[B("Governor appointed by Centre","కేంద్రం నియమించే గవర్నర్"),B("Single citizenship","ఏక పౌరసత్వం"),B("Division of powers","అధికార విభజన"),B("All-India Services","అఖిల భారత సేవలు")],a:2,w:B("Division of powers is a federal feature; the others are unitary features.","అధికార విభజన సమాఖ్య లక్షణం; మిగతావి ఏకాత్మక లక్షణాలు.")},
+ {tag:B("Unitary","ఏకాత్మక"),q:B("Which of the following is a unitary feature?","క్రింది వాటిలో ఏది ఏకాత్మక లక్షణం?"),o:[B("Division of powers","అధికార విభజన"),B("Written Constitution","లిఖిత రాజ్యాంగం"),B("Independent judiciary","స్వతంత్ర న్యాయవ్యవస్థ"),B("Single citizenship","ఏక పౌరసత్వం")],a:3,w:B("Single citizenship is a unitary feature; the others are federal features.","ఏక పౌరసత్వం ఏకాత్మక లక్షణం; మిగతావి సమాఖ్య లక్షణాలు.")},
+ {tag:B("Case","కేసు"),q:B("Federalism was held to be part of the basic structure in…","సమాఖ్యవాదం మౌలిక స్వరూపంలో భాగమని ఏ కేసులో పేర్కొనబడింది?"),o:[B("S.R. Bommai case","ఎస్.ఆర్. బొమ్మై కేసు"),B("Maneka Gandhi case","మేనకా గాంధీ కేసు"),B("Berubari case","బేరూబారి కేసు"),B("Golaknath case","గోలక్‌నాథ్ కేసు")],a:0,w:B("In S.R. Bommai (1994), the Supreme Court reaffirmed federalism as a basic feature of the Constitution.","ఎస్.ఆర్. బొమ్మై (1994)లో సుప్రీంకోర్టు సమాఖ్యవాదాన్ని రాజ్యాంగ మౌలిక లక్షణంగా పునఃసమర్థించింది.")},
+ {tag:B("Article","ఆర్టికల్"),q:B("The Inter-State Council is provided under…","అంతర్రాష్ట్ర మండలి ఏ ఆర్టికల్ కింద అందించబడింది?"),o:[B("Article 280","ఆర్టికల్ 280"),B("Article 263","ఆర్టికల్ 263"),B("Article 279A","ఆర్టికల్ 279ఏ"),B("Article 262","ఆర్టికల్ 262")],a:1,w:B("Article 263 provides for the Inter-State Council.","ఆర్టికల్ 263 అంతర్రాష్ట్ర మండలిని అందిస్తుంది.")},
+ {tag:B("Article","ఆర్టికల్"),q:B("The GST Council is constituted under…","జీఎస్టీ మండలి ఏ ఆర్టికల్ కింద ఏర్పాటు చేయబడింది?"),o:[B("Article 263","ఆర్టికల్ 263"),B("Article 280","ఆర్టికల్ 280"),B("Article 279A","ఆర్టికల్ 279ఏ"),B("Article 269","ఆర్టికల్ 269")],a:2,w:B("Article 279A provides for the GST Council, added by the 101st Amendment.","ఆర్టికల్ 279ఏ జీఎస్టీ మండలిని అందిస్తుంది; 101వ సవరణ జోడించింది.")},
+ {tag:B("Article","ఆర్టికల్"),q:B("The Finance Commission is constituted under…","ఆర్థిక సంఘం ఏ ఆర్టికల్ కింద ఏర్పాటు చేయబడుతుంది?"),o:[B("Article 281","ఆర్టికల్ 281"),B("Article 279A","ఆర్టికల్ 279ఏ"),B("Article 263","ఆర్టికల్ 263"),B("Article 280","ఆర్టికల్ 280")],a:3,w:B("Article 280 provides for the Finance Commission.","ఆర్టికల్ 280 ఆర్థిక సంఘాన్ని అందిస్తుంది.")},
+ {tag:B("List","జాబితా"),q:B("The Union List contains approximately how many subjects?","యూనియన్ జాబితాలో సుమారు ఎన్ని అంశాలు ఉన్నాయి?"),o:[B("About 100","సుమారు 100"),B("About 61","సుమారు 61"),B("About 52","సుమారు 52"),B("About 200","సుమారు 200")],a:0,w:B("The Union List has about 100 subjects of national importance.","యూనియన్ జాబితాలో జాతీయ ప్రాముఖ్యత గల సుమారు 100 అంశాలు ఉన్నాయి.")},
+ {tag:B("List","జాబితా"),q:B("On subjects in the Concurrent List, who can legislate?","ఉమ్మడి జాబితాలోని అంశాలపై ఎవరు చట్టం చేయవచ్చు?"),o:[B("Only the Union","యూనియన్ మాత్రమే"),B("Both the Union and the States","యూనియన్, రాష్ట్రాలు రెండూ"),B("Only the States","రాష్ట్రాలు మాత్రమే"),B("Only local bodies","స్థానిక సంస్థలు మాత్రమే")],a:1,w:B("Both the Union and the States can legislate on Concurrent List subjects.","ఉమ్మడి జాబితా అంశాలపై యూనియన్, రాష్ట్రాలు రెండూ చట్టం చేయవచ్చు.")},
+ {tag:B("Emergency","అత్యవసరం"),q:B("During a National Emergency, the Indian federation…","జాతీయ అత్యవసర సమయంలో భారత సమాఖ్య…"),o:[B("Is dissolved","రద్దు చేయబడుతుంది"),B("Becomes a confederation","సమాఖ్య కూటమిగా మారుతుంది"),B("Functions as a unitary State","ఏకాత్మక రాష్ట్రంగా పనిచేస్తుంది"),B("Remains unchanged","మారకుండా ఉంటుంది")],a:2,w:B("During a National Emergency the federation functions in a unitary mode, with the Union gaining overriding powers.","జాతీయ అత్యవసర సమయంలో సమాఖ్య ఏకాత్మక విధానంలో పనిచేస్తుంది; యూనియన్ అధిగమన అధికారాలు పొందుతుంది.")},
+ {tag:B("Asymmetric","అసమాన"),q:B("Asymmetric federalism refers to…","అసమాన సమాఖ్యవాదం అంటే…"),o:[B("Abolition of the States","రాష్ట్రాల రద్దు"),B("Equal powers for all States","అన్ని రాష్ట్రాలకు సమాన అధికారాలు"),B("A unitary form of government","ఏకాత్మక ప్రభుత్వ రూపం"),B("Special provisions for certain States","కొన్ని రాష్ట్రాలకు ప్రత్యేక నిబంధనలు")],a:3,w:B("Asymmetric federalism means some States have special provisions, such as those under Article 371.","అసమాన సమాఖ్యవాదం అంటే ఆర్టికల్ 371 కింద వాటి వంటి ప్రత్యేక నిబంధనలు కొన్ని రాష్ట్రాలకు ఉండటం.")},
+ {tag:B("Amendment","సవరణ"),q:B("Article 370 provided special status to which State (before its abrogation in 2019)?","ఆర్టికల్ 370 (2019లో రద్దుకు ముందు) ఏ రాష్ట్రానికి ప్రత్యేక హోదా ఇచ్చింది?"),o:[B("Jammu and Kashmir","జమ్మూ కాశ్మీర్"),B("Punjab","పంజాబ్"),B("Assam","అస్సాం"),B("Kerala","కేరళ")],a:0,w:B("Article 370 gave special status to Jammu and Kashmir; it was abrogated in 2019.","ఆర్టికల్ 370 జమ్మూ కాశ్మీర్‌కు ప్రత్యేక హోదా ఇచ్చింది; 2019లో రద్దు చేయబడింది.")},
+ {tag:B("Description","వర్ణన"),q:B("Indian federalism is best described as…","భారత సమాఖ్యవాదాన్ని ఉత్తమంగా ఇలా వర్ణించవచ్చు…"),o:[B("A pure federation","స్వచ్ఛమైన సమాఖ్య"),B("A federation with a unitary bias","ఏకాత్మక ధోరణి గల సమాఖ్య"),B("A confederation","ఒక సమాఖ్య కూటమి"),B("A unitary State","ఒక ఏకాత్మక రాష్ట్రం")],a:1,w:B("India is best described as a federation with a unitary bias, or quasi-federal.","భారతదేశాన్ని ఉత్తమంగా ఏకాత్మక ధోరణి గల సమాఖ్యగా, లేదా క్వాజీ-ఫెడరల్‌గా వర్ణించవచ్చు.")},
+ {tag:B("Secession","విడిపోవడం"),q:B("Under the Constitution, the States…","రాజ్యాంగం కింద, రాష్ట్రాలు…"),o:[B("Can secede with Parliament's consent","పార్లమెంటు సమ్మతితో విడిపోవచ్చు"),B("Can secede by referendum","ప్రజాభిప్రాయ సేకరణ ద్వారా విడిపోవచ్చు"),B("Have no right to secede","విడిపోయే హక్కు లేదు"),B("Are sovereign States","సార్వభౌమ రాష్ట్రాలు")],a:2,w:B("Because India is a Union of States, no State has the right to secede.","భారతదేశం రాష్ట్రాల యూనియన్ కాబట్టి, ఏ రాష్ట్రానికీ విడిపోయే హక్కు లేదు.")}
+];
+
+/* ===== LANGUAGE ===== */
+function setLang(l){document.body.dataset.lang=l;store.set("ipu14-lang",l);
+ $$(".lang-seg button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===l)));
+ document.dispatchEvent(new CustomEvent("langchange"));}
+$$(".lang-seg button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+setLang(store.get("ipu14-lang","both"));
+
+/* ===== RENDER ===== */
+$("#sylGrid").innerHTML=SYLLABUS.map((s,i)=>`<div class="card syl rv" style="--sc:${s.sc};--d:${i*0.05}s"><span class="num">TOPIC ${s.n}</span><h3>${bi(s.t)}</h3><ul>${s.k.map(k=>`<li>${bi(k)}</li>`).join("")}</ul><a class="go" href="${s.go}">→ ${bi(s.gl,true)}</a></div>`).join("");
+$("#art1Grid").innerHTML=ART1.map(cardHTML).join("");
+$("#federalGrid").innerHTML=FEATURES.filter(f=>f.cat==="federal").map(f=>`<div class="card feat-card rv" style="--fc:${f.c}"><div class="nm">${bi(f.t)}</div><p>${bi(f.d)}</p></div>`).join("");
+$("#unitaryGrid").innerHTML=FEATURES.filter(f=>f.cat==="unitary").map(f=>`<div class="card feat-card rv" style="--fc:${f.c}"><div class="nm">${bi(f.t)}</div><p>${bi(f.d)}</p></div>`).join("");
+$("#descGrid").innerHTML=DESCRIPTIONS.map(cardHTML).join("");
+$("#modesGrid").innerHTML=MODESINFO.map(cardHTML).join("");
+$("#schedGrid").innerHTML=SCHEDULE.map(cardHTML).join("");
+$("#casesGrid").innerHTML=CASES.map(cardHTML).join("");
+$("#tlWrap").innerHTML=TIMELINE.map((n,i)=>`<div class="tl-node rv" style="--ec:${n.c};--d:${(i%4)*0.05}s"><div class="card tl-card"><div class="tl-year">${n.y}<small>${bi(B("Milestone","మైలురాయి"))}</small></div><div class="tl-body"><h3>${bi(n.t)}</h3><p>${bi(n.b)}</p><div class="tl-tags">${n.tags.map(t=>`<span class="chip">${t}</span>`).join("")}</div></div></div></div>`).join("");
+
+/* ===== FEDERAL BALANCE CONSOLE ===== */
+const FedBalance=(()=>{
+ const NS="http://www.w3.org/2000/svg",svg=$("#fbSvg");
+ const THEME={
+  loom:{stage:"#f2ecdd",sheet:"#fffdf7",sheet2:"#f6f0e2",edge:"#e07828",ink:"#1e2a5a",sub:"#8a5a12",dim:"#9a9480",
+   saffron:"#e07828",green:"#2e7d4f",blue:"#2b5fb8",rose:"#c04455",teal:"#2f8a80",violet:"#8a5ac9",gold:"#c9962a",track:"#e7dcc4",grid:"#e07828"},
+  dusk:{stage:"#0c1220",sheet:"#141c2e",sheet2:"#1a2438",edge:"#e8b84b",ink:"#eaf2fb",sub:"#ffd9a8",dim:"#7d8ba0",
+   saffron:"#ff9a4d",green:"#3fd99b",blue:"#5cd6ee",rose:"#ff7a8b",teal:"#39e5a4",violet:"#b48cff",gold:"#ffd06a",track:"#1f2c44",grid:"#5b8fd9"},
+  harvest:{stage:"#f6ecd2",sheet:"#fdf6e0",sheet2:"#f8efce",edge:"#c9962a",ink:"#3a2a0e",sub:"#8a5a12",dim:"#b09a6e",
+   saffron:"#c25a1a",green:"#2e7d4f",blue:"#2b5fb8",rose:"#b03050",teal:"#0f766e",violet:"#6d28d9",gold:"#a56a12",track:"#e8d8ac",grid:"#c9962a"}
+ };
+ const S={mode:"cooperative",tilt:2,features:{},speed:1,layout:"balance",theme:"loom",labels:true,counts:true,guides:true,grid:false,loop:false,playing:false,hl:0};
+ FEATURES.forEach(f=>S.features[f.key]=true);
+ let raf=null,last=0,acc=0;
+ const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e;};
+ const T=()=>THEME[S.theme];
+ const modeOf=()=>MODES.find(m=>m.key===S.mode)||MODES[0];
+ const fedCount=()=>FEATURES.filter(f=>f.cat==="federal"&&S.features[f.key]).length;
+ const uniCount=()=>FEATURES.filter(f=>f.cat==="unitary"&&S.features[f.key]).length;
+ const bias=()=>{const d=uniCount()-fedCount();return d>1?"unitary bias":d<-1?"federal bias":"balanced";};
+ function build(){
+  const t=T();
+  svg.innerHTML="";
+  el("rect",{x:0,y:0,width:1000,height:800,fill:t.stage});
+  const root=el("g",{});
+  if(S.grid){
+   const g=el("g",{opacity:".14"},root);
+   for(let x=0;x<=1000;x+=50)el("line",{x1:x,y1:0,x2:x,y2:800,stroke:t.grid,"stroke-width":.6},g);
+   for(let y=0;y<=800;y+=50)el("line",{x1:0,y1:y,x2:1000,y2:y,stroke:t.grid,"stroke-width":.6},g);
+  }
+  const L=lang(),b=bias();
+  const bTe=b==="unitary bias"?"ఏకాత్మక ధోరణి":b==="federal bias"?"సమాఖ్య ధోరణి":"సమతుల్యం";
+  const h1=el("text",{x:500,y:44,"text-anchor":"middle",fill:t.ink,"font-size":"23","font-family":L==="te"?"'Noto Sans Telugu',sans-serif":"Domine,serif","letter-spacing":L==="te"?"0":"1"},root);
+  h1.textContent=L==="te"?("సమాఖ్య సమతుల్యం · "+bTe):("FEDERAL BALANCE · "+b.toUpperCase());
+  const h2=el("text",{x:500,y:68,"text-anchor":"middle",fill:t.sub,"font-size":"12.5","font-family":L==="en"?"Oxygen Mono,monospace":"'Noto Sans Telugu',sans-serif"},root);
+  h2.textContent=L==="en"?(modeOf().t.e+" · "+fedCount()+" federal / "+uniCount()+" unitary"):("సమాఖ్య సమతుల్యం · "+modeOf().t.t+" · "+fedCount()+" సమాఖ్య / "+uniCount()+" ఏకాత్మక");
+  if(S.layout==="balance")renderBalance(root,t);
+  else if(S.layout==="features")renderFeatures(root,t);
+  else renderModes(root,t);
+  renderStrip(root,t);
+  paintHud();paintLegend(t);paintVerdict();
+ }
+ function renderBalance(root,t){
+  const cx=500,pivotY=340;
+  const tilt=S.tilt;
+  const ang=tilt*2.5*Math.PI/180;
+  // pillar
+  el("path",{d:`M${cx-22} 470 L${cx} ${pivotY} L${cx+22} 470 z`,fill:t.edge,opacity:".9"},root);
+  el("rect",{x:cx-90,y:470,width:180,height:22,rx:6,fill:t.ink,opacity:".9"},root);
+  const L=lang();
+  const pt=el("text",{x:cx,y:508,"text-anchor":"middle",fill:t.sub,"font-size":"11","font-family":L==="en"?"Oxygen Mono,monospace":"'Noto Sans Telugu',sans-serif"},root);
+  pt.textContent=L==="en"?"ARTICLE 1 · UNION OF STATES":L==="te"?"ఆర్టికల్ 1 · రాష్ట్రాల యూనియన్":"ARTICLE 1 · రాష్ట్రాల యూనియన్";
+  // beam
+  const beamLen=340;
+  const lx=cx-Math.cos(ang)*beamLen, ly=pivotY-Math.sin(ang)*beamLen;
+  const rx=cx+Math.cos(ang)*beamLen, ry=pivotY+Math.sin(ang)*beamLen;
+  el("line",{x1:lx,y1:ly,x2:rx,y2:ry,stroke:t.ink,"stroke-width":6,"stroke-linecap":"round"},root);
+  el("circle",{cx,cy:pivotY,r:12,fill:t.gold,stroke:t.ink,"stroke-width":2},root);
+  // left pan = federal
+  const fedW=110;
+  el("path",{d:`M${lx} ${ly} l-26 44 h52z`,fill:t.green,opacity:".9"},root);
+  el("path",{d:`M${lx-44} ${ly+44} a44 22 0 0 0 88 0z`,fill:t.green,opacity:".85",stroke:t.ink,"stroke-width":1.6},root);
+  if(S.labels){
+   const lt=el("text",{x:lx,y:ly+96,"text-anchor":"middle",fill:t.green,"font-size":"13","font-weight":"800","font-family":"Nunito Sans,sans-serif"},root);
+   lt.textContent=L==="en"?"FEDERAL":L==="te"?"సమాఖ్య":"FEDERAL · సమాఖ్య";
+   if(S.counts){
+    const lc=el("text",{x:lx,y:ly+116,"text-anchor":"middle",fill:t.sub,"font-size":"11","font-family":"Oxygen Mono,monospace"},root);
+    lc.textContent=L==="te"?(fedCount()+" లక్షణాలు ఆన్"):(fedCount()+" features on");
+   }
+  }
+  // right pan = unitary
+  el("path",{d:`M${rx} ${ry} l-26 44 h52z`,fill:t.saffron,opacity:".9"},root);
+  el("path",{d:`M${rx-44} ${ry+44} a44 22 0 0 0 88 0z`,fill:t.saffron,opacity:".85",stroke:t.ink,"stroke-width":1.6},root);
+  if(S.labels){
+   const rt2=el("text",{x:rx,y:ry+96,"text-anchor":"middle",fill:t.saffron,"font-size":"13","font-weight":"800","font-family":"Nunito Sans,sans-serif"},root);
+   rt2.textContent=L==="en"?"UNITARY":L==="te"?"ఏకాత్మక":"UNITARY · ఏకాత్మక";
+   if(S.counts){
+    const rc=el("text",{x:rx,y:ry+116,"text-anchor":"middle",fill:t.sub,"font-size":"11","font-family":"Oxygen Mono,monospace"},root);
+    rc.textContent=L==="te"?(uniCount()+" లక్షణాలు ఆన్"):(uniCount()+" features on");
+   }
+  }
+  // feature dots on pans (separate per-pan layout so all dots stay inside the pan arc)
+  let fi=0,ui=0;
+  FEATURES.forEach(f=>{
+   if(!S.features[f.key])return;
+   const isFed=f.cat==="federal";
+   const idx=isFed?fi++:ui++;
+   const bx=isFed?lx:rx, by=isFed?ly+44:ry+44;
+   const off=(idx%4-1.5)*12;
+   el("circle",{cx:bx+off,cy:by+6+Math.floor(idx/4)*9,r:4.2,fill:isFed?t.green:t.saffron,stroke:t.stage,"stroke-width":1.4},root);
+  });
+  // tilt label
+  if(S.guides){
+   const gt=el("text",{x:cx,y:250,"text-anchor":"middle",fill:t.sub,"font-size":"12","font-family":"Nunito Sans,sans-serif"},root);
+   gt.textContent=L==="en"?("Tilt: "+(tilt>0?"toward unitary":tilt<0?"toward federal":"balanced")):L==="te"?("వంపు: "+(tilt>0?"ఏకాత్మక వైపు":tilt<0?"సమాఖ్య వైపు":"సమతుల్యం")):("Tilt: "+(tilt>0?"toward unitary":tilt<0?"toward federal":"balanced")+" · వంపు: "+(tilt>0?"ఏకాత్మక వైపు":tilt<0?"సమాఖ్య వైపు":"సమతుల్యం"));
+  }
+ }
+ function renderFeatures(root,t){
+  const cols=[["FEDERAL FEATURES","federal",t.green],["UNITARY FEATURES","unitary",t.saffron]];
+  cols.forEach((col,ci)=>{
+   const bx=80+ci*470,by=110;
+   el("rect",{x:bx,y:by,width:420,height:560,rx:12,fill:t.sheet,stroke:col[2],"stroke-width":2},root);
+   const L=lang();
+   const ht=el("text",{x:bx+210,y:by+34,"text-anchor":"middle",fill:col[2],"font-size":"15","font-weight":"800","font-family":L==="te"?"'Noto Sans Telugu',sans-serif":"Domine,serif"},root);
+   ht.textContent=L==="te"?(col[1]==="federal"?"సమాఖ్య లక్షణాలు":"ఏకాత్మక లక్షణాలు"):col[0];
+   const items=FEATURES.filter(f=>f.cat===col[1]);
+    items.forEach((f,i)=>{
+     const y=by+62+i*62;
+     const on=S.features[f.key];
+     const fg=el("g",{class:"fb-feat",role:"button",tabindex:"0","aria-label":`${f.t.e}: ${on?"ON":"OFF"}`},root);
+     fg.style.cursor="pointer";
+     const toggleFeat=()=>{S.features[f.key]=!S.features[f.key];sync();build();};
+     fg.addEventListener("click",toggleFeat);
+     fg.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();toggleFeat();}});
+     el("rect",{x:bx+16,y,width:388,height:52,rx:8,fill:on?col[2]:t.sheet2,opacity:on?".9":".7",stroke:on?t.ink:col[2],"stroke-width":on?1.6:1},fg);
+     if(S.labels){
+      if(L!=="te"){
+       const nt=el("text",{x:bx+30,y:L==="en"?y+30:y+22,fill:on?"#fffdf7":t.ink,"font-size":"12","font-weight":"700","font-family":"Nunito Sans,sans-serif"},fg);
+       nt.textContent=f.t.e;
+      }
+      if(L!=="en"){
+       const tt=el("text",{x:bx+30,y:L==="te"?y+30:y+42,fill:on?"#ffe8c8":(L==="te"?t.ink:t.sub),"font-size":L==="te"?"11.5":"10","font-family":"'Noto Sans Telugu',sans-serif"},fg);
+       tt.textContent=f.t.t;
+      }
+      const st=el("text",{x:bx+394,y:y+30,"text-anchor":"end",fill:on?"#fffdf7":t.dim,"font-size":"12","font-weight":"700","font-family":L==="te"?"'Noto Sans Telugu',sans-serif":"Oxygen Mono,monospace"},fg);
+      st.textContent=L==="te"?(on?"ఆన్":"ఆఫ్"):(on?"ON":"OFF");
+     }
+    });
+  });
+ }
+ function renderModes(root,t){
+  const L=lang();
+  const modes=[
+   {m:MODES[0],c:t.green,x:90},
+   {m:MODES[1],c:t.blue,x:380},
+   {m:MODES[2],c:t.violet,x:670}
+  ];
+  modes.forEach((mo)=>{
+   const sel=mo.m.key===S.mode;
+   el("rect",{x:mo.x,y:140,width:240,height:440,rx:14,fill:sel?mo.c:t.sheet,opacity:sel?".92":".9",stroke:sel?t.ink:mo.c,"stroke-width":sel?2.6:1.6},root);
+   if(S.labels){
+    if(L!=="te"){
+     const mt=el("text",{x:mo.x+120,y:L==="en"?200:190,"text-anchor":"middle",fill:sel?"#fffdf7":mo.c,"font-size":"16","font-weight":"800","font-family":"Domine,serif"},root);
+     mt.textContent=mo.m.t.e.toUpperCase();
+    }
+    if(L!=="en"){
+     const mt2=el("text",{x:mo.x+120,y:L==="te"?200:214,"text-anchor":"middle",fill:sel?"#ffe8c8":(L==="te"?mo.c:t.sub),"font-size":L==="te"?"15":"11.5","font-weight":L==="te"?"700":"500","font-family":"'Noto Sans Telugu',sans-serif"},root);
+     mt2.textContent=mo.m.t.t;
+    }
+    const descTxt=L==="te"?mo.m.d.t:mo.m.d.e;
+    const words=descTxt.split(" ");
+    let line="",yy=260;
+    const lim=L==="te"?20:26;
+    words.forEach(w=>{
+     if((line+w).length>lim){el("text",{x:mo.x+120,y:yy,"text-anchor":"middle",fill:sel?"#fffdf7":t.ink,"font-size":"10.5","font-family":L==="te"?"'Noto Sans Telugu',sans-serif":"Nunito Sans,sans-serif"},root).textContent=line.trim();line=w+" ";yy+=20;}
+     else line+=w+" ";
+    });
+    if(line.trim())el("text",{x:mo.x+120,y:yy,"text-anchor":"middle",fill:sel?"#fffdf7":t.ink,"font-size":"10.5","font-family":L==="te"?"'Noto Sans Telugu',sans-serif":"Nunito Sans,sans-serif"},root).textContent=line.trim();
+   }
+  });
+  const nt=el("text",{x:500,y:640,"text-anchor":"middle",fill:t.sub,"font-size":"12","font-family":L==="en"?"Nunito Sans,sans-serif":"'Noto Sans Telugu',sans-serif"},root);
+  nt.textContent=L==="en"?("Selected mode: "+modeOf().t.e):("ఎంచుకున్న విధానం: "+modeOf().t.t);
+ }
+ function renderStrip(root,t){
+  const y=700,x0=70,w=860,L=lang(),b=bias();
+  const bLbl=L==="te"?(b==="unitary bias"?"ఏకాత్మక ధోరణి":b==="federal bias"?"సమాఖ్య ధోరణి":"సమతుల్యం"):b;
+  const items=[[B("Federal","సమాఖ్య"),fedCount()+(L==="te"?" ఆన్":" on"),t.green],
+   [B("Unitary","ఏకాత్మక"),uniCount()+(L==="te"?" ఆన్":" on"),t.saffron],
+   [B("Bias","ధోరణి"),bLbl,Math.abs(uniCount()-fedCount())>1?t.rose:t.teal],
+   [B("Mode","విధానం"),L==="te"?modeOf().t.t:modeOf().t.e,t.violet]];
+  const bw=(w-3*16)/4;
+  items.forEach(([label,v,col],i)=>{
+   const x=x0+i*(bw+16);
+   el("rect",{x,y,width:bw,height:62,rx:9,fill:col,opacity:".14",stroke:col,"stroke-width":1.8},root);
+   const t1=el("text",{x:x+14,y:y+26,fill:col,"font-size":L==="te"?"13":"15","font-family":L==="te"?"'Noto Sans Telugu',sans-serif":"Oxygen Mono,monospace","font-weight":"600"},root);
+   t1.textContent=v.length>15?v.slice(0,14)+"…":v;
+   const t2=el("text",{x:x+14,y:y+46,fill:t.dim,"font-size":"10","font-family":L==="te"?"'Noto Sans Telugu',sans-serif":"Nunito Sans,sans-serif"},root);
+   t2.textContent=L==="en"?label.e:L==="te"?label.t:(label.e+" · "+label.t);
+  });
+  const foot=el("text",{x:500,y:782,"text-anchor":"middle",fill:t.dim,"font-size":"10.5","font-family":L==="te"?"'Noto Sans Telugu',sans-serif":"Oxygen Mono,monospace"},root);
+  foot.textContent=L==="en"?"SCHEMATIC TEACHING MODEL · NOT AN OFFICIAL RECORD":L==="te"?"బోధనా నమూనా · అధికారిక రికార్డు కాదు":"SCHEMATIC TEACHING MODEL · బోధనా నమూనా · NOT AN OFFICIAL RECORD";
+ }
+ function paintHud(){
+  const L=lang(),b=bias();
+  const bLbl=L==="te"?(b==="unitary bias"?"ఏకాత్మక ధోరణి":b==="federal bias"?"సమాఖ్య ధోరణి":"సమతుల్యం"):b.toUpperCase();
+  $("#fbHud").innerHTML=`<span class="hud-pill ok">${L==="te"?"సమాఖ్య":"FEDERAL"} ${fedCount()}</span>`+
+   `<span class="hud-pill warm">${L==="te"?"ఏకాత్మక":"UNITARY"} ${uniCount()}</span>`+
+   `<span class="hud-pill ${Math.abs(uniCount()-fedCount())>1?"hot":"cool"}">${bLbl}</span>`+
+   `<span class="hud-pill">${L==="te"?modeOf().t.t:modeOf().t.e.toUpperCase()}</span>`;
+ }
+ function paintLegend(t){
+  $("#fbLegend").innerHTML=`<span><i style="background:${t.green}"></i>${bi(B("Federal","సమాఖ్య"),true)}</span>`+
+   `<span><i style="background:${t.saffron}"></i>${bi(B("Unitary","ఏకాత్మక"),true)}</span>`+
+   `<span><i style="background:${t.violet}"></i>${bi(B("Modes","విధానాలు"),true)}</span>`;
+ }
+ function paintVerdict(){
+  const b=bias();
+  const ph=b==="unitary bias"?{cls:"mid",t:B("UNITARY BIAS","ఏకాత్మక ధోరణి"),d:B("The unitary features outweigh the federal ones, which is why India is called a federation with a unitary bias or quasi-federal.","ఏకాత్మక లక్షణాలు సమాఖ్య లక్షణాల కంటే ఎక్కువగా ఉన్నాయి; అందుకే భారతదేశాన్ని ఏకాత్మక ధోరణి గల సమాఖ్య లేదా క్వాజీ-ఫెడరల్ అని పిలుస్తారు.")}:
+   b==="federal bias"?{cls:"cool",t:B("FEDERAL TILT","సమాఖ్య వైపు"),d:B("With more federal features active, the balance leans toward the States — a reminder that the Constitution does protect State autonomy.","ఎక్కువ సమాఖ్య లక్షణాలు చురుకుగా ఉండటంతో, సమతుల్యం రాష్ట్రాల వైపు వంగుతుంది — రాజ్యాంగం రాష్ట్రాల స్వయంప్రతిపత్తిని రక్షిస్తుందని గుర్తుచేస్తుంది.")}:
+   {cls:"yes",t:B("BALANCED","సమతుల్యం"),d:B("Federal and unitary features are evenly matched, showing the dual character of the Indian Constitution.","సమాఖ్య, ఏకాత్మక లక్షణాలు సమానంగా ఉన్నాయి; భారత రాజ్యాంగం ద్వంద్వ స్వభావాన్ని చూపుతాయి.")};
+  const checks=[
+   {ok:fedCount()>=5,t:B("Most federal features are standing","ఎక్కువ సమాఖ్య లక్షణాలు నిలబడి ఉన్నాయి")},
+   {ok:uniCount()>=5,t:B("Most unitary features are standing","ఎక్కువ ఏకాత్మక లక్షణాలు నిలబడి ఉన్నాయి")},
+   {ok:uniCount()>fedCount(),t:B("The Constitution shows a unitary bias","రాజ్యాంగం ఏకాత్మక ధోరణిని చూపుతుంది")},
+   {ok:fedCount()>=uniCount(),t:B("The federal side is holding strong","సమాఖ్య వైపు బలంగా నిలబడి ఉంది")}
+  ];
+  const rel=checks.filter(c=>c.ok).slice(0,2);
+  $("#verdictBox").innerHTML=`
+   <div class="v-top"><span class="v-badge ${ph.cls}">${bi(ph.t)}</span>
+    <span class="v-num">${bi(B("Federal","సమాఖ్య"),true)} ${fedCount()} · ${bi(B("Unitary","ఏకాత్మక"),true)} ${uniCount()} · ${bi(modeOf().t,true)}</span></div>
+   <div class="v-grid">
+    <div class="v-cell" style="--vc:var(--green)"><b>${fedCount()}</b><span>${bi(B("Federal features","సమాఖ్య లక్షణాలు"),true)}</span></div>
+    <div class="v-cell" style="--vc:var(--saffron)"><b>${uniCount()}</b><span>${bi(B("Unitary features","ఏకాత్మక లక్షణాలు"),true)}</span></div>
+    <div class="v-cell" style="--vc:${b==="unitary bias"?"var(--rose)":b==="federal bias"?"var(--blue)":"var(--teal)"}"><b>${bi(b==="unitary bias"?B("Unitary","ఏకాత్మక"):b==="federal bias"?B("Federal","సమాఖ్య"):B("Balanced","సమతుల్యం"),true)}</b><span>${bi(B("Bias","ధోరణి"),true)}</span></div>
+    <div class="v-cell" style="--vc:var(--violet)"><b>${bi(modeOf().t,true)}</b><span>${bi(B("Mode","విధానం"),true)}</span></div>
+   </div>
+   <div class="v-meter"><i style="width:${fedCount()/(fedCount()+uniCount()||1)*100}%;background:var(--green)"></i><i style="width:${uniCount()/(fedCount()+uniCount()||1)*100}%;background:var(--saffron)"></i></div>
+   <ul class="v-checks">${rel.map(c=>`<li class="pass"><span class="mk">✔</span><span>${bi(c.t)}</span></li>`).join("")}</ul>
+   <p class="v-note"><b>${bi(B("Mode: ","విధానం: "),true)}</b>${bi(modeOf().d)}</p>
+   <div class="hook" style="margin-top:12px">${bi(ph.d)}</div>`;
+ }
+ function buildModeRow(){
+  const L=lang();
+  $("#modeRow").innerHTML=MODES.map(m=>{
+   const on=m.key===S.mode;
+   const col={cooperative:"#2e7d4f",competitive:"#2b5fb8",asymmetric:"#8a5ac9"}[m.key];
+   return `<button type="button" class="mode-btn ${on?"on":""}" data-m="${m.key}" style="background:${on?col:"transparent"};border-color:${col}" aria-pressed="${on}">${L==="te"?m.t.t:m.t.e}</button>`;}).join("");
+  const layOpts=[["balance","Balance beam","సమతుల్య కడ్డీ"],["features","Feature ledger","లక్షణాల నమోదు"],["modes","Modes of federalism","సమాఖ్య విధానాలు"]];
+  $("#cLayout").innerHTML=layOpts.map(([v,e,t])=>`<option value="${v}" ${v===S.layout?"selected":""}>${L==="te"?t:e}</option>`).join("");
+  const thmOpts=[["loom","Federal loom","సమాఖ్య నేత"],["dusk","Evening indigo","సాయంత్రం నీలం"],["harvest","Harvest gold","పంట బంగారం"]];
+  $("#cTheme").innerHTML=thmOpts.map(([v,e,t])=>`<option value="${v}" ${v===S.theme?"selected":""}>${L==="te"?t:e}</option>`).join("");
+ }
+ function playLabel(){const L=lang();return S.playing?(L==="te"?"❚❚ విరామం":"❚❚ Pause"):(L==="te"?"▶ లక్షణాలు తిప్పు":"▶ Cycle features");}
+ function sync(){
+  const L=lang();
+  buildModeRow();
+  $("#cTilt").value=S.tilt;$("#cSpeed").value=S.speed;$("#cLayout").value=S.layout;$("#cTheme").value=S.theme;
+  $("#cLabels").checked=S.labels;$("#cCounts").checked=S.counts;$("#cGuides").checked=S.guides;
+  $("#cGrid").checked=S.grid;$("#cLoop").checked=S.loop;
+  $("#oTilt").textContent=L==="te"?(S.tilt>0?"ఏకాత్మక ధోరణి":S.tilt<0?"సమాఖ్య ధోరణి":"సమతుల్యం"):(S.tilt>0?"unitary bias":S.tilt<0?"federal bias":"balanced");
+  $("#oSpeed").textContent=S.speed.toFixed(2)+"×";
+  $("#bPlay").textContent=playLabel();
+ }
+ function loop(ts){
+  if(!S.playing){raf=null;return;}
+  if(!last)last=ts;const dt=ts-last;last=ts;acc+=dt;
+  if(acc>=500/S.speed){acc=0;
+   // cycle through features toggling one at a time to show the balance shifting
+   const idx=S.hl%FEATURES.length;
+   const f=FEATURES[idx];
+   S.features[f.key]=!S.features[f.key];
+   S.hl++;
+   sync();build();
+   if(S.hl%FEATURES.length===0&&!S.loop)stop();
+  }
+  raf=requestAnimationFrame(loop);
+ }
+ function play(){if(S.playing)return;S.playing=true;last=0;acc=0;$("#bPlay").textContent=playLabel();raf=requestAnimationFrame(loop);}
+ function stop(){S.playing=false;$("#bPlay").textContent=playLabel();if(raf){cancelAnimationFrame(raf);raf=null;}}
+ function bind(){
+  buildModeRow();
+  $("#modeRow").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(!b)return;S.mode=b.dataset.m;buildModeRow();build();});
+  $("#cTilt").addEventListener("input",e=>{S.tilt=+e.target.value;sync();build();});
+  $("#cSpeed").addEventListener("input",e=>{S.speed=+e.target.value;sync();});
+  $("#cLayout").addEventListener("change",e=>{S.layout=e.target.value;build();});
+  $("#cTheme").addEventListener("change",e=>{S.theme=e.target.value;build();});
+  [["#cLabels","labels"],["#cCounts","counts"],["#cGuides","guides"],["#cGrid","grid"],["#cLoop","loop"]]
+   .forEach(([id,key])=>$(id).addEventListener("change",e=>{S[key]=e.target.checked;build();}));
+  $("#bPlay").addEventListener("click",()=>S.playing?stop():play());
+  $("#bAllFed").addEventListener("click",()=>{stop();FEATURES.forEach(f=>S.features[f.key]=f.cat==="federal");S.tilt=-4;sync();build();toast("All federal features on · అన్ని సమాఖ్య లక్షణాలు ఆన్");});
+  $("#bAllUni").addEventListener("click",()=>{stop();FEATURES.forEach(f=>S.features[f.key]=f.cat==="unitary");S.tilt=4;sync();build();toast("All unitary features on · అన్ని ఏకాత్మక లక్షణాలు ఆన్");});
+  $("#bReset").addEventListener("click",()=>{stop();Object.assign(S,{mode:"cooperative",tilt:2,speed:1,layout:"balance",theme:"loom",labels:true,counts:true,guides:true,grid:false,loop:false,hl:0});FEATURES.forEach(f=>S.features[f.key]=true);sync();build();toast("Reset · రీసెట్");});
+  const clone=()=>{const c=svg.cloneNode(true);c.setAttribute("xmlns",NS);c.setAttribute("width",1000);c.setAttribute("height",800);return c;};
+  $("#bSvg").addEventListener("click",()=>{download(`federal-balance-${bias().replace(" ","-")}.svg`,new XMLSerializer().serializeToString(clone()),"image/svg+xml;charset=utf-8");toast("Console SVG saved · SVG భద్రం");});
+  $("#bPng").addEventListener("click",()=>{
+   const url=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(clone())],{type:"image/svg+xml;charset=utf-8"}));
+   const img=new Image();toast("Rendering PNG…");
+   img.onload=()=>{try{const cv=document.createElement("canvas");cv.width=2000;cv.height=1600;
+    const x=cv.getContext("2d");x.fillStyle=T().stage;x.fillRect(0,0,2000,1600);x.drawImage(img,0,0,2000,1600);
+    cv.toBlob(b=>{if(b){saveBlob(`federal-balance-${bias().replace(" ","-")}.png`,b);toast("PNG saved · చిత్రం భద్రం");}else toast("PNG unavailable — use SVG");},"image/png");
+    }catch(err){toast("PNG blocked — use SVG");}URL.revokeObjectURL(url);};
+   img.onerror=()=>{URL.revokeObjectURL(url);toast("PNG failed — use SVG");};img.src=url;});
+  $("#bReport").addEventListener("click",()=>{
+   const txt=["INDIAN POLITY · FEDERAL BALANCE REPORT","భారత రాజ్యాంగం · సమాఖ్య సమతుల్య నివేదిక","",
+    `Federal features active: ${fedCount()} / 7`,
+    `Unitary features active: ${uniCount()} / 8`,
+    `Balance: ${bias()}`,`Mode: ${modeOf().t.e} / ${modeOf().t.t}`,"",
+    "Federal features:",...FEATURES.filter(f=>f.cat==="federal").map(f=>`  [${S.features[f.key]?"on ":"off"}] ${f.t.e} / ${f.t.t}`),
+    "Unitary features:",...FEATURES.filter(f=>f.cat==="unitary").map(f=>`  [${S.features[f.key]?"on ":"off"}] ${f.t.e} / ${f.t.t}`),
+    "","Modes of federalism:",...MODES.map(m=>`  · ${m.t.e} / ${m.t.t} — ${m.d.e}`),
+    "","Fixed anchors:",
+    "Article 1: India, that is Bharat, shall be a Union of States.",
+    "K.C. Wheare: quasi-federal; Granville Austin: co-operative federalism.",
+    "Seventh Schedule: Union (~100), State (~61), Concurrent (~52).",
+    "Residuary powers with the Union (Article 248).",
+    "Federalism is part of the basic structure (S.R. Bommai 1994).",
+    "Institutions: Inter-State Council (263), GST Council (279A), Finance Commission (280).",
+    "Schematic teaching model — not an official record."].join("\n");
+   download("federal-balance-report.txt",txt,"text/plain;charset=utf-8");toast("Report exported · నివేదిక ఎగుమతి");});
+  document.addEventListener("keydown",e=>{
+   if(e.target&&e.target.matches&&e.target.matches("input,textarea,select"))return;
+   const r=$("#console").getBoundingClientRect();
+   if(!(r.top<innerHeight&&r.bottom>0))return;
+   if(e.code==="Space"){e.preventDefault();S.playing?stop():play();}
+   else if(e.key==="ArrowRight"){e.preventDefault();S.tilt=clamp(S.tilt+1,-6,6);sync();build();}
+   else if(e.key==="ArrowLeft"){e.preventDefault();S.tilt=clamp(S.tilt-1,-6,6);sync();build();}});
+ }
+ sync();bind();build();
+ document.addEventListener("langchange",()=>{sync();build();});
+ return {stop};
+})();
+
+/* ===== MIND MAP ===== */
+(()=>{
+ const svg=$("#mmSvg"),NS="http://www.w3.org/2000/svg",CX=800,CY=800;
+ const st={zoom:1,panX:0,panY:0,spread:280,label:13,curve:45,leaves:true,hooks:true,drift:false,theta:0,open:MIND.branches.map(()=>true),sel:null};
+ const meas=document.createElement("canvas").getContext("2d");
+ const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e;};
+ let gRoot,branchRefs=[],leafRefs=[],raf=null;
+ function build(){
+  svg.innerHTML="";
+  const defs=el("defs",{});
+  const g=el("radialGradient",{id:"core14",cx:".4",cy:".35",r:".85"},defs);
+  el("stop",{offset:"0","stop-color":"#e07828"},g);el("stop",{offset:".5","stop-color":"#2e7d4f"},g);el("stop",{offset:"1","stop-color":"#2b5fb8"},g);
+  el("rect",{class:"mm-bg",x:-4000,y:-4000,width:9600,height:9600,fill:"transparent"});
+  gRoot=el("g",{});const gE=el("g",{},gRoot),gN=el("g",{},gRoot);
+  const core=el("g",{class:"mm-core"},gN);
+  el("circle",{cx:CX,cy:CY,r:104,fill:"none",stroke:"#e07828","stroke-width":1.6,class:"mm-pulse"},core);
+  el("circle",{cx:CX,cy:CY,r:88,fill:"url(#core14)",stroke:"#faf7f0","stroke-width":2.5},core);
+  const t1=el("text",{x:CX,y:CY-14,"text-anchor":"middle",fill:"#faf7f0","font-size":"19","font-weight":"700","font-family":"Domine,serif"},core);t1.textContent="FEDERALISM";
+  const t2=el("text",{x:CX,y:CY+12,"text-anchor":"middle",fill:"#1e2a5a","font-weight":"700","font-size":"14","font-family":"'Noto Sans Telugu',sans-serif",class:"svg-te"},core);t2.textContent="సమాఖ్య స్వరూపం";
+  const t3=el("text",{x:CX,y:CY+40,"text-anchor":"middle",fill:"#faf7f0","font-size":"11","font-family":"'Oxygen Mono',monospace","letter-spacing":"3"},core);t3.textContent="UNIT · 14";
+  core.style.cursor="pointer";core.addEventListener("click",()=>select(null));
+  branchRefs=[];leafRefs=[];
+  MIND.branches.forEach((br,i)=>{
+   const edge=el("path",{fill:"none",stroke:br.c,"stroke-width":2.2,opacity:.5},gE);
+   const bg=el("g",{class:"mm-branch"},gN);
+   const rect=el("rect",{rx:8,fill:br.c,stroke:"#faf7f0","stroke-width":2},bg);
+   const b1=el("text",{"text-anchor":"middle",fill:"#faf7f0","font-weight":"700","font-family":"Nunito Sans,'Noto Sans Telugu',sans-serif"},bg);
+   const b2=el("text",{"text-anchor":"middle",fill:"#2a1f0a","font-weight":"600","font-family":"'Noto Sans Telugu','Nirmala UI',sans-serif"},bg);
+   const cnt=el("text",{"text-anchor":"middle",fill:"#55608a","font-size":"10","font-family":"'Oxygen Mono',monospace"},bg);
+   bg.addEventListener("click",ev=>{ev.stopPropagation();st.open[i]=!st.open[i];layout();});
+   const leaves=br.leaves.map((lf,j)=>{
+    const le=el("path",{fill:"none",stroke:br.c,"stroke-width":1.3,opacity:".45"},gE);
+    const lg=el("g",{class:"mm-leaf"},gN);
+    const dot=el("circle",{r:4.4,fill:br.c,stroke:"#faf7f0","stroke-width":1.5},lg);
+    const l1=el("text",{fill:"#1e2a5a","font-family":"Nunito Sans,sans-serif"},lg);
+    const l2=el("text",{fill:"#8a5a12","font-family":"'Noto Sans Telugu','Nirmala UI',sans-serif"},lg);
+    const star=el("text",{fill:"#c9962a","font-size":"11"},lg);star.textContent="✦";
+    lg.addEventListener("click",ev=>{ev.stopPropagation();select({b:i,l:j});});
+    return {le,lg,dot,l1,l2,star,data:lf};
+   });
+   branchRefs.push({edge,rect,b1,b2,cnt,data:br,leaves});leafRefs.push(leaves);
+  });
+  layout();
+ }
+ const tw=(s,sz,te)=>{meas.font=`700 ${sz}px ${te?"'Noto Sans Telugu'":"Nunito Sans"},sans-serif`;return meas.measureText(s).width;};
+ function layout(){
+  const L=lang(),both=L==="both",fs=st.label,R=st.spread,R2=R+186,n=MIND.branches.length;
+  branchRefs.forEach((b,i)=>{
+   const ang=(-90+i*360/n)*Math.PI/180,bx=CX+R*Math.cos(ang),by=CY+R*Math.sin(ang);
+   const en=b.data.t.e,te=b.data.t.t;
+   const w=Math.max(both?Math.max(tw(en,fs+2),tw(te,fs+2)):tw(L==="te"?te:en,fs+2,L==="te"),106)+30;
+   const h=both?fs*2+26:fs+22;
+   b.rect.setAttribute("x",bx-w/2);b.rect.setAttribute("y",by-h/2);b.rect.setAttribute("width",w);b.rect.setAttribute("height",h);
+   b.b1.setAttribute("font-size",fs+2);b.b2.setAttribute("font-size",fs+1);
+   if(L==="te"){b.b1.textContent="";b.b2.textContent=te;b.b2.setAttribute("x",bx);b.b2.setAttribute("y",by+fs/2+1);}
+   else{b.b1.textContent=en;b.b1.setAttribute("x",bx);b.b1.setAttribute("y",both?by-3:by+fs/2);
+    b.b2.textContent=both?te:"";b.b2.setAttribute("x",bx);b.b2.setAttribute("y",by+fs+8);}
+   b.cnt.setAttribute("x",bx);b.cnt.setAttribute("y",by+h/2+13);b.cnt.textContent=st.open[i]?"− fold −":"+ "+b.leaves.length+" +";
+   const bulge=st.curve/100*44,mx=CX+(R*.5)*Math.cos(ang)-bulge*Math.sin(ang),my=CY+(R*.5)*Math.sin(ang)+bulge*Math.cos(ang);
+   b.edge.setAttribute("d",`M${CX+92*Math.cos(ang)} ${CY+92*Math.sin(ang)} Q${mx} ${my} ${bx-(w/2+4)*Math.cos(ang)} ${by-(h/2+4)*Math.sin(ang)}`);
+   const m=b.leaves.length;
+   const gap=Math.min(10.8,(360/n)*0.72/Math.max(1,m-1));
+   b.leaves.forEach((lf,j)=>{
+    const show=st.open[i]&&st.leaves;lf.lg.style.display=show?"":"none";lf.le.style.display=show?"":"none";if(!show)return;
+    const la=ang+((j-(m-1)/2)*gap)*Math.PI/180,lx=CX+R2*Math.cos(la),ly=CY+R2*Math.sin(la);
+    lf.pos={x:lx,y:ly};lf.dot.setAttribute("cx",lx);lf.dot.setAttribute("cy",ly);
+    const right=Math.cos(la)>=0,dx=right?12:-12,anc=right?"start":"end";
+    lf.l1.setAttribute("font-size",fs);lf.l2.setAttribute("font-size",fs-1);
+    lf.l1.setAttribute("text-anchor",anc);lf.l2.setAttribute("text-anchor",anc);
+    if(L==="te"){lf.l1.textContent="";lf.l2.textContent=lf.data.t.t;lf.l2.setAttribute("x",lx+dx);lf.l2.setAttribute("y",ly+fs/2);}
+    else{lf.l1.textContent=lf.data.t.e;lf.l1.setAttribute("x",lx+dx);lf.l1.setAttribute("y",both?ly-2:ly+fs/2);
+     lf.l2.textContent=both?lf.data.t.t:"";lf.l2.setAttribute("x",lx+dx);lf.l2.setAttribute("y",ly+fs+4);}
+    lf.star.setAttribute("x",right?lx+dx+tw(L==="te"?lf.data.t.t:lf.data.t.e,fs,L==="te")+6:lx+dx-12);
+    lf.star.setAttribute("y",ly-(both?6:0)+4);lf.star.style.display=st.hooks?"":"none";
+    const lm=(R+R2)/2,lb=st.curve/100*18;
+    lf.le.setAttribute("d",`M${bx+(w/2)*Math.cos(la)} ${by+(h/2)*Math.sin(la)} Q${CX+lm*Math.cos(la)-lb*Math.sin(la)} ${CY+lm*Math.sin(la)+lb*Math.cos(la)} ${lx-8*Math.cos(la)} ${ly-8*Math.sin(la)}`);
+    lf.lg.classList.toggle("sel",!!st.sel&&st.sel.b===i&&st.sel.l===j);
+   });
+  });
+  apply();
+ }
+ function apply(){gRoot.setAttribute("transform",`translate(${CX+st.panX} ${CY+st.panY}) rotate(${st.theta}) scale(${st.zoom}) translate(${-CX} ${-CY})`);
+  $("#oZoom").textContent=st.zoom.toFixed(2)+"×";$("#cZoom").value=st.zoom;}
+ function select(sel){st.sel=sel;const d=$("#mmDetail");
+  if(!sel){d.style.setProperty("--dc","#e07828");
+   d.innerHTML=`<span class="d-tag">${bi(B("CORE","కేంద్రం"),true)}</span><h4>${bi(B("Unit 14 · Nature of Indian Federalism","యూనిట్ 14 · భారత సమాఖ్య స్వరూపం"))}</h4><p>${bi(B("Twelve branches cover the whole unit. Click a leaf for its exam note; fold branches to self-test.","పన్నెండు శాఖలు మొత్తం యూనిట్‌ను కవర్ చేస్తాయి. ఆకును నొక్కితే పరీక్షా నోట్; శాఖలు ముడిచి స్వీయ పరీక్ష."))}</p><div class="hook">${bi(B("Fold → recall → unfold → verify.","ముడుచు → జ్ఞాపకం → విప్పు → సరిచూడు."))}</div>`;
+  }else{const br=MIND.branches[sel.b],lf=br.leaves[sel.l];d.style.setProperty("--dc",br.c);
+   d.innerHTML=`<span class="d-tag" style="color:${br.c}">${bi(br.t,true)}</span><h4>${bi(lf.t)}</h4><p>${bi(lf.d)}</p><div class="hook">${bi(B(lf.h,lf.h))}</div>`;}
+  layout();}
+ let drag=null;
+ svg.addEventListener("pointerdown",e=>{if(e.target.closest(".mm-branch,.mm-leaf,.mm-core"))return;drag={x:e.clientX,y:e.clientY,px:st.panX,py:st.panY};svg.classList.add("dragging");svg.setPointerCapture(e.pointerId);});
+ svg.addEventListener("pointermove",e=>{if(!drag)return;const r=svg.getBoundingClientRect(),k=1600/Math.min(r.width,r.height);st.panX=drag.px+(e.clientX-drag.x)*k;st.panY=drag.py+(e.clientY-drag.y)*k;apply();});
+ const end=()=>{drag=null;svg.classList.remove("dragging");};
+ svg.addEventListener("pointerup",end);svg.addEventListener("pointercancel",end);
+ const pt=e=>{const r=svg.getBoundingClientRect(),s=Math.min(r.width,r.height);return{x:(e.clientX-r.left-(r.width-s)/2)/s*1600,y:(e.clientY-r.top-(r.height-s)/2)/s*1600};};
+ svg.addEventListener("wheel",e=>{e.preventDefault();const p=pt(e),z=Math.min(2.4,Math.max(.45,st.zoom*Math.exp(-e.deltaY*.0012)));
+  st.panX=p.x-CX-(z/st.zoom)*(p.x-CX-st.panX);st.panY=p.y-CY-(z/st.zoom)*(p.y-CY-st.panY);st.zoom=z;apply();},{passive:false});
+ const setZ=z=>{st.panX*=z/st.zoom;st.panY*=z/st.zoom;st.zoom=z;apply();};
+ function loop(){if(!st.drift){raf=null;return;}st.theta=(st.theta+.02)%360;apply();raf=requestAnimationFrame(loop);}
+ $("#cZoom").addEventListener("input",e=>setZ(+e.target.value));
+ $("#cSpreadMm").addEventListener("input",e=>{st.spread=+e.target.value;$("#oSpreadMm").textContent=st.spread;layout();});
+ $("#cLabel").addEventListener("input",e=>{st.label=+e.target.value;$("#oLabel").textContent=st.label;layout();});
+ $("#cCurve").addEventListener("input",e=>{st.curve=+e.target.value;$("#oCurve").textContent=st.curve;layout();});
+ $("#cLeaves").addEventListener("change",e=>{st.leaves=e.target.checked;layout();});
+ $("#cHooks").addEventListener("change",e=>{st.hooks=e.target.checked;layout();});
+ $("#cDrift").addEventListener("change",e=>{st.drift=e.target.checked;if(st.drift&&!raf)raf=requestAnimationFrame(loop);if(!st.drift){st.theta=0;apply();}});
+ $("#bExpand").addEventListener("click",()=>{st.open=st.open.map(()=>true);layout();toast("Expanded · విప్పబడ్డాయి");});
+ $("#bCollapse").addEventListener("click",()=>{st.open=st.open.map(()=>false);layout();toast("Folded — recall each branch");});
+ $("#bRandomMM").addEventListener("click",()=>{const b=Math.floor(Math.random()*MIND.branches.length);st.open[b]=true;
+  const l=Math.floor(Math.random()*MIND.branches[b].leaves.length);select({b,l});
+  const p=leafRefs[b][l].pos;if(p){st.panX=-st.zoom*(p.x-CX);st.panY=-st.zoom*(p.y-CY);apply();}toast("Random recall ✦");});
+ $("#bResetMM").addEventListener("click",()=>{Object.assign(st,{zoom:1,panX:0,panY:0,theta:0,spread:280,label:13,curve:45});
+  $("#cSpreadMm").value=280;$("#cLabel").value=13;$("#cCurve").value=45;$("#oSpreadMm").textContent=280;$("#oLabel").textContent=13;$("#oCurve").textContent=45;
+  st.open=st.open.map(()=>true);select(null);toast("View reset · రీసెట్");});
+ $("#bExportMM").addEventListener("click",()=>{const c=svg.cloneNode(true);c.setAttribute("xmlns",NS);
+  const bg=document.createElementNS(NS,"rect");bg.setAttribute("x",-4000);bg.setAttribute("y",-4000);bg.setAttribute("width",9600);bg.setAttribute("height",9600);bg.setAttribute("fill","#faf7f0");
+  c.insertBefore(bg,c.firstChild.nextSibling);download("indian-polity-unit14-mindmap.svg",new XMLSerializer().serializeToString(c),"image/svg+xml");toast("Mind map exported");});
+ document.addEventListener("langchange",layout);
+ build();select(null);
+})();
+
+/* ===== FLOW EXPORT + NOTES ===== */
+(()=>{
+ const NS="http://www.w3.org/2000/svg";
+ const prep=svg=>{const vb=svg.viewBox.baseVal,c=svg.cloneNode(true);
+  c.setAttribute("xmlns",NS);c.setAttribute("xmlns:xlink","http://www.w3.org/1999/xlink");
+  c.setAttribute("width",vb.width);c.setAttribute("height",vb.height);
+  c.querySelectorAll(".fnode").forEach(n=>n.classList.remove("sel"));
+  const bg=document.createElementNS(NS,"rect");bg.setAttribute("x",vb.x);bg.setAttribute("y",vb.y);
+  bg.setAttribute("width",vb.width);bg.setAttribute("height",vb.height);bg.setAttribute("fill","#fffdf7");
+  c.insertBefore(bg,c.firstChild);return {c,w:vb.width,h:vb.height};};
+ const exSVG=id=>{const s=document.getElementById(id);if(!s)return;const {c}=prep(s);
+  download(`indian-polity-unit14-${id}.svg`,new XMLSerializer().serializeToString(c),"image/svg+xml;charset=utf-8");toast("SVG saved");};
+ const exPNG=id=>{const s=document.getElementById(id);if(!s)return;const {c,w,h}=prep(s);
+  const scale=Math.min(2,Math.max(1,2400/w));
+  const url=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(c)],{type:"image/svg+xml;charset=utf-8"}));
+  const img=new Image();toast("Rendering PNG…");
+  img.onload=()=>{try{const cv=document.createElement("canvas");cv.width=Math.round(w*scale);cv.height=Math.round(h*scale);
+   const x=cv.getContext("2d");x.fillStyle="#fffdf7";x.fillRect(0,0,cv.width,cv.height);x.drawImage(img,0,0,cv.width,cv.height);
+   cv.toBlob(b=>{if(b){saveBlob(`indian-polity-unit14-${id}.png`,b);toast("PNG saved");}else{exSVG(id);toast("PNG unavailable — SVG saved");}},"image/png");
+   }catch(err){exSVG(id);toast("PNG blocked — SVG saved");}URL.revokeObjectURL(url);};
+  img.onerror=()=>{URL.revokeObjectURL(url);exSVG(id);toast("PNG failed — SVG saved");};img.src=url;};
+ $$(".fnode").forEach(g=>{g.setAttribute("tabindex","0");g.setAttribute("role","button");
+  const n=FLOW_NOTES[g.dataset.k];if(n)g.setAttribute("aria-label",n.t.e+" — "+n.y);
+  const act=()=>{if(!n)return;const svg=g.ownerSVGElement;
+   svg.querySelectorAll(".fnode").forEach(x=>x.classList.remove("sel"));g.classList.add("sel");
+   const box=document.querySelector(`[data-detail="${svg.id}"]`);
+   if(box){box.classList.add("show");box.innerHTML=`<span class="fyear">${n.y}</span><h4>${bi(n.t)}</h4><p>${bi(n.n)}</p>`;}};
+  g.addEventListener("click",act);
+  g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();act();}});});
+ $$("[data-svg]").forEach(b=>b.addEventListener("click",()=>exSVG(b.dataset.svg)));
+ $$("[data-png]").forEach(b=>b.addEventListener("click",()=>exPNG(b.dataset.png)));
+})();
+
+/* ===== LOOKUPS ===== */
+(()=>{
+ let cur=0,q="";const tabs=$("#lkTabs"),th=$("#lkTable thead"),tb=$("#lkTable tbody");
+ const rt=r=>r.map(c=>(c.e+" "+c.t).toLowerCase()).join(" ");
+ function tabsHTML(){tabs.innerHTML=TABLES.map((t,i)=>`<button type="button" role="tab" class="${i===cur?"act":""}" data-i="${i}" aria-selected="${i===cur}">${bi(t.title,true)}<span class="cnt">${t.rows.length}</span></button>`).join("");}
+ function paint(){const t=TABLES[cur];
+  th.innerHTML=`<tr>${t.cols.map(c=>`<th>${bi(c)}</th>`).join("")}</tr>`;
+  const rows=t.rows.filter(r=>!q||rt(r).includes(q));
+  tb.innerHTML=rows.length?rows.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("")
+   :`<tr><td colspan="${t.cols.length}" style="text-align:center;color:var(--dim);padding:26px">${bi(B("No match","ఫలితం లేదు"),true)} — "${esc(q)}"</td></tr>`;
+  $("#lkCount").textContent=`${lang()==="te"?t.title.t:t.title.e} · ${rows.length}/${t.rows.length}`;
+  $("#lkNote").innerHTML=bi(t.note);tabsHTML();}
+ tabs.addEventListener("click",e=>{const b=e.target.closest("button[data-i]");if(!b)return;cur=+b.dataset.i;paint();});
+ $("#lkSearch").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();paint();});
+ $("#lkCsv").addEventListener("click",()=>{const t=TABLES[cur],qs=s=>`"${String(s).replace(/"/g,'""')}"`;
+  const rows=t.rows.filter(r=>!q||rt(r).includes(q));
+  const csv=[t.cols.map(c=>qs(c.e+" / "+c.t)).join(",")].concat(rows.map(r=>r.map(c=>qs(c.e+" / "+c.t)).join(","))).join("\n");
+  download(`indian-polity-unit14-${t.id}.csv`,"\uFEFF"+csv,"text/csv;charset=utf-8");toast("CSV downloaded");});
+ paint();
+ document.addEventListener("langchange",paint);
+})();
+
+/* ===== MNEMONICS ===== */
+(()=>{
+ const themes={all:B("All","అన్నీ"),core:B("Core lesson","కేంద్ర పాఠం"),seq:B("Sequence","క్రమం"),trap:B("Traps","ఉచ్చులు"),number:B("Numbers","సంఖ్యలు")};
+ let f="all";const bar=$("#mnToolbar"),grid=$("#mnGrid");
+ function barHTML(){bar.innerHTML=Object.keys(themes).map(k=>`<button type="button" class="mn-filter ${k===f?"act":""}" data-f="${k}">${bi(themes[k],true)}</button>`).join("")
+  +`<span style="flex:1"></span><button type="button" class="btn sm ghost" id="mnHide">🙈 ${bi(B("Hide all","అన్నీ దాచు"),true)}</button><button type="button" class="btn sm ghost" id="mnShow">👁 ${bi(B("Show all","అన్నీ చూపు"),true)}</button><button type="button" class="btn sm ghost no-print" id="mnPrint">🖨 ${bi(B("Print","ముద్రించు"),true)}</button>`;
+  bar.querySelectorAll("[data-f]").forEach(b=>b.addEventListener("click",()=>{f=b.dataset.f;barHTML();gridHTML();}));
+  $("#mnHide").addEventListener("click",()=>{grid.querySelectorAll(".mn-card").forEach(c=>c.classList.add("testing"));toast("Recall aloud, then reveal");});
+  $("#mnShow").addEventListener("click",()=>grid.querySelectorAll(".mn-card").forEach(c=>c.classList.remove("testing")));
+  $("#mnPrint").addEventListener("click",()=>window.print());}
+ function gridHTML(){const list=MNEMONICS.map((m,i)=>({m,i})).filter(x=>f==="all"||x.m.theme===f);
+  grid.innerHTML=list.map(({m,i})=>`<div class="card mn-card rv on" style="--mc:${m.c}" data-i="${i}"><span class="mn-theme">${m.theme.toUpperCase()} · HOOK ${String(i+1).padStart(2,"0")}</span><h3>${bi(m.t)}</h3><div class="mn-hook">${bi(m.hook)}</div><ul class="mn-map">${m.map.map(r=>`<li><span class="k">${r[0]}</span><span>${bi(B(r[1],r[2]))}</span></li>`).join("")}</ul><div class="mn-reveal"><button type="button" class="btn sm" data-reveal>${bi(B("Tap to reveal","చూపించు"),true)}</button></div><div class="mn-foot"><button type="button" class="btn sm ghost" data-test>🙈 ${bi(B("Self-test","స్వీయ పరీక్ష"),true)}</button><button type="button" class="btn sm ghost" data-copy>⧉ ${bi(B("Copy","కాపీ"),true)}</button></div></div>`).join("");}
+ grid.addEventListener("click",e=>{const c=e.target.closest(".mn-card");if(!c)return;const m=MNEMONICS[+c.dataset.i];
+  if(e.target.closest("[data-test]"))c.classList.toggle("testing");
+  else if(e.target.closest("[data-reveal]"))c.classList.remove("testing");
+  else if(e.target.closest("[data-copy]"))copyText(m.hook.e+"\n"+m.hook.t+"\n"+m.map.map(r=>r[0]+" = "+r[1]+" · "+r[2]).join("\n"),"Hook copied");});
+ barHTML();gridHTML();
+ document.addEventListener("langchange",()=>{barHTML();gridHTML();});
+})();
+
+/* ===== QUIZ ===== */
+(()=>{
+ const box=$("#quizBox"),N=QUIZ.length;let order=[],idx=0,score=0,answered=false,missed=[],state="start",shuffle=true;
+ const KEY="ipu14-best";const best=()=>{const raw=store.get(KEY,0);const v=parseInt(raw,10);const c=Number.isFinite(v)?clamp(v,0,N):0;if(raw!==0&&String(c)!==String(raw))store.set(KEY,c);return c;};
+ function start(){state="start";
+  box.innerHTML=`<div class="qz-start"><div class="big">🤝</div><h3>${bi(B("Unit 14 Exam Drill","యూనిట్ 14 పరీక్షా సాధన"))}</h3><p>${bi(B("18 bilingual MCQs on the Nature of Indian Federalism — Article 1, federal and unitary features, the Seventh Schedule, modes of federalism and the institutions that hold the balance. Instant verdicts, explanations, and a review of everything you miss.","భారత సమాఖ్య స్వరూపం — ఆర్టికల్ 1, సమాఖ్య, ఏకాత్మక లక్షణాలు, ఏడవ షెడ్యూల్, సమాఖ్యవాద విధానాలు, సమతుల్యాన్ని నిలిపే సంస్థలపై 18 ద్విభాషా ఎంసీక్యూలు. తక్షణ ఫలితం, వివరణలు, తప్పినవాటి సమీక్ష."))}</p><div class="qz-best">✦ ${bi(B("BEST","ఉత్తమం"),true)}: ${best()}/${N}</div><label class="qz-shuffle"><span>${bi(B("Shuffle questions","ప్రశ్నలు షఫుల్"),true)}</span><span class="sw"><input type="checkbox" id="qzShuffle" ${shuffle?"checked":""}><i></i></span></label><br><button type="button" class="btn" id="qzGo">▶ ${bi(B("Start the drill","ప్రారంభించు"),true)}</button></div>`;
+  $("#qzShuffle").addEventListener("change",e=>shuffle=e.target.checked);$("#qzGo").addEventListener("click",begin);}
+ function begin(){order=QUIZ.map((_,i)=>i);
+  if(shuffle)for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}
+  idx=0;score=0;missed=[];state="q";render();}
+ function render(){answered=false;const q=QUIZ[order[idx]];
+  box.innerHTML=`<div class="qz-top"><span class="qz-count">${bi(B("Q","ప్ర"),true)} ${idx+1} / ${N}</span><span class="chip acc">${bi(q.tag,true)}</span><span class="qz-count">${bi(B("SCORE","స్కోరు"),true)} ${score}</span></div><div class="qz-bar"><i style="width:${idx/N*100}%"></i></div><div class="qz-q">${bi(q.q)}</div><div class="qz-opts">${q.o.map((o,i)=>`<button type="button" class="qz-opt" data-o="${i}"><span class="abc">${"ABCD"[i]}</span><span>${bi(o)}</span></button>`).join("")}</div><div class="qz-why" id="qzWhy"></div><div class="qz-nav"><button type="button" class="btn" id="qzNext" style="display:none">${bi(B(idx===N-1?"See result →":"Next →",idx===N-1?"ఫలితం →":"తదుపరి →"),true)}</button></div>`;
+  requestAnimationFrame(()=>{const b=box.querySelector(".qz-bar i");if(b)b.style.width=((idx+1)/N*100)+"%";});
+  $("#qzNext").addEventListener("click",next);}
+ function answer(i){if(state!=="q"||answered)return;answered=true;const q=QUIZ[order[idx]];
+  box.querySelectorAll(".qz-opt").forEach((b,j)=>{b.disabled=true;
+   if(j===q.a)b.classList.add("correct");else if(j===i)b.classList.add("wrong");else b.classList.add("dim");});
+  if(i===q.a)score++;else missed.push(order[idx]);
+  const w=$("#qzWhy");w.innerHTML=`<b>${i===q.a?"✔ "+bi(B("Correct!","సరైనది!"),true):"✘ "+bi(B("Not quite.","కాదు."),true)}</b><br>${bi(q.w)}`;w.classList.add("show");
+  const nx=$("#qzNext");nx.style.display="inline-flex";nx.focus();
+  box.querySelector(".qz-top .qz-count:last-child").innerHTML=`${bi(B("SCORE","స్కోరు"),true)} ${score}`;}
+ function next(){if(!answered)return;if(idx<N-1){idx++;render();}else result();}
+ function result(){state="result";if(score>best())store.set(KEY,score);
+  const p=score/N,C=2*Math.PI*74;
+  const grade=p>=.9?B("Excellent! 🏆","అద్భుతం! 🏆"):p>=.65?B("Good progress ⭐","మంచి పురోగతి ⭐"):p>=.4?B("Keep drilling 💪","సాధన కొనసాగించు 💪"):B("Back to the lookups 📖","పట్టికలకు తిరిగి వెళ్లండి 📖");
+  box.innerHTML=`<div class="qz-result"><div class="qz-ring"><svg width="170" height="170" viewBox="0 0 170 170"><circle cx="85" cy="85" r="74" fill="none" stroke="#e7dcc4" stroke-width="12"/><circle id="qzArc" cx="85" cy="85" r="74" fill="none" stroke="url(#qg14)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C}" style="transition:stroke-dashoffset 1.2s cubic-bezier(.2,.7,.2,1)"/><defs><linearGradient id="qg14" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e07828"/><stop offset="1" stop-color="#2e7d4f"/></linearGradient></defs></svg><div class="val">${score}<small>/${N}</small></div></div><div class="qz-grade">${bi(grade)}</div><p>${bi(B(`Best on this device: ${Math.max(score,best())}/${N}. ${missed.length?"Review your misses below, then run it again.":"Flawless — run a shuffled round to lock it in."}`,`ఉత్తమం: ${Math.max(score,best())}/${N}. ${missed.length?"కింద తప్పినవి సమీక్షించండి.":"పూర్తి స్కోరు — షఫుల్ రౌండ్ చేయండి."}`))}</p>${missed.length?`<div class="qz-review">${missed.map(mi=>{const q=QUIZ[mi];return `<div class="qz-rev"><div>${bi(q.q)}</div><div class="ans">✔ ${bi(q.o[q.a])}</div></div>`;}).join("")}</div>`:""}<div class="qz-actions"><button type="button" class="btn" id="qzAgain">↻ ${bi(B("Restart","మళ్లీ"),true)}</button><a class="btn ghost" href="#console">${bi(B("Back to the Balance","సమతుల్యానికి"),true)}</a></div></div>`;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{const a=$("#qzArc");if(a)a.style.strokeDashoffset=C*(1-p);}));
+  $("#qzAgain").addEventListener("click",begin);}
+ box.addEventListener("click",e=>{const b=e.target.closest(".qz-opt");if(b)answer(+b.dataset.o);});
+ document.addEventListener("keydown",e=>{if(e.target&&e.target.matches&&e.target.matches("input,textarea,select"))return;
+  if(state==="q"){if(["1","2","3","4"].includes(e.key))answer(+e.key-1);
+   else if(e.key==="Enter"&&answered){e.preventDefault();next();}}});
+ start();
+})();
+
+/* ===== AMBIENT & CHROME ===== */
+(()=>{
+ const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ if(!reduce){const f=$("#moteField"),cols=["#e07828","#2e7d4f","#2b5fb8","#c9962a","#8a5ac9","#2f8a80"];
+  for(let i=0;i<20;i++){const p=document.createElement("i");p.className="mote";const s=3+Math.random()*6;
+   p.style.cssText=`left:${Math.random()*100}%;width:${s}px;height:${s}px;background:${cols[i%6]};box-shadow:0 0 8px ${cols[i%6]};animation-duration:${15+Math.random()*15}s;animation-delay:${-Math.random()*25}s;opacity:${.2+Math.random()*.35}`;f.appendChild(p);}}
+ const rv=$$(".rv");
+ if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("on");io.unobserve(en.target);}}),{threshold:.1});rv.forEach(e=>io.observe(e));}
+ else rv.forEach(e=>e.classList.add("on"));
+ const links=$$("#mainNav a"),secs=links.map(a=>$(a.getAttribute("href")));
+ if("IntersectionObserver" in window){const spy=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle("act",a.getAttribute("href")==="#"+en.target.id));});},{rootMargin:"-38% 0px -55% 0px"});secs.forEach(s=>s&&spy.observe(s));}
+ const head=$("#siteHead"),prog=$("#readProgress"),top=$("#toTop"),art=$("#heroArt svg"),wm=$("#heroWm");let tick=false;
+ function onScroll(){if(tick)return;tick=true;requestAnimationFrame(()=>{const y=scrollY,max=document.documentElement.scrollHeight-innerHeight;
+  prog.style.width=(max>0?y/max*100:0)+"%";head.classList.toggle("scrolled",y>10);top.classList.toggle("show",y>700);
+  if(!reduce&&y<innerHeight*1.2){if(art)art.style.transform=`translateY(${y*.08}px)`;if(wm)wm.style.transform=`translateY(${y*.05}px)`;}tick=false;});}
+ addEventListener("scroll",onScroll,{passive:true});onScroll();
+ top.addEventListener("click",()=>scrollTo({top:0,behavior:reduce?"auto":"smooth"}));
+ document.addEventListener("keydown",e=>{if(e.target&&e.target.matches&&e.target.matches("input,textarea,select"))return;
+  if(!e.ctrlKey&&!e.metaKey&&!e.altKey&&e.key.toLowerCase()==="l"){const seq=["both","en","te"],c=document.body.dataset.lang;setLang(seq[(seq.indexOf(c)+1)%3]);toast("Language · భాష: "+document.body.dataset.lang.toUpperCase());}});
+ addEventListener("beforeunload",()=>{try{FedBalance.stop();}catch(e){}});
+})();
+</script>
+</body>
+</html>

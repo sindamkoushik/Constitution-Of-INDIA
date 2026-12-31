@@ -1,0 +1,1801 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="no-referrer">
+<title>Indian Polity · Unit 10 · Fundamental Duties · ప్రాథమిక విధులు</title>
+<meta name="description" content="Bilingual English–Telugu interactive exam codex for Indian Polity Unit 10: Fundamental Duties — Article 51A and Part IVA, the 42nd Constitutional Amendment and Swaran Singh Committee, the eleven duties and the 86th Amendment addition, and their enforceability and judicial use. Live Duty Torch Console, mind map, flowcharts, lookup tables, mnemonics and quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Eczar:wght@500;600;700;800&family=Archivo:wght@400;500;600;700;800&family=Azeret+Mono:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== UNIT 10 · CRIMSON OATH / DUTY FLAME · deep oath-night / crimson resolve / flame gold / environment teal / self violet ===== */
+:root{
+  --bg:#12080a; --bg2:#1a0d10; --surface:#241318; --surface2:#2c181e; --overlay:#3a2028; --scrim:rgba(8,3,4,.86);
+  --ink:#f8ecec; --muted:#d4b0b0; --dim:#9a7578;
+  --line:rgba(224,72,79,.2); --line2:rgba(224,72,79,.42);
+  --crimson:#e0484f; --flame:#ff8a3c; --gold:#e8b84b; --teal:#2fbfa8; --violet:#9d6fe0; --navy:#5b8fd9;
+  --success:#2fbfa8; --warning:#e8b84b; --danger:#e0484f; --info:#5b8fd9;
+  --te-tint:#ffdca8;
+  --grad-hero:linear-gradient(112deg,#e0484f 0%,#ff8a3c 16%,#e8b84b 34%,#2fbfa8 52%,#9d6fe0 70%,#5b8fd9 86%,#e0484f 100%);
+  --grad-btn:linear-gradient(135deg,#e0484f,#c02a32 50%,#ff8a3c);
+  --shadow:0 20px 52px -20px rgba(0,0,0,.9);
+  --r:10px;
+  --f-disp:"Eczar",Georgia,serif;
+  --f-body:"Archivo","Noto Sans Telugu",system-ui,sans-serif;
+  --f-te:"Noto Sans Telugu","Nirmala UI","Gautami",sans-serif;
+  --f-mono:"Azeret Mono",ui-monospace,monospace;
+  --head-h:84px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--gold);color:#241500}
+::-webkit-scrollbar{width:13px;height:13px}
+::-webkit-scrollbar-track{background:#1a0d10;border-radius:7px;border:1px solid rgba(224,72,79,.14)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--crimson),var(--flame));border-radius:7px;border:2px solid #1a0d10}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,var(--teal),var(--violet))}
+::-webkit-scrollbar-corner{background:#1a0d10}
+*{scrollbar-width:thin;scrollbar-color:#e0484f #1a0d10}
+.te{font-family:var(--f-te)}
+body[data-lang="en"] .te{display:none!important}
+body[data-lang="te"] .en{display:none!important}
+body[data-lang="both"] .bi .te{display:block;font-size:.9em;color:var(--te-tint);line-height:1.65;margin-top:2px;font-weight:500}
+body[data-lang="both"] .bi.inline .te{display:inline;margin-left:.55em}
+body[data-lang="te"] .bi .te{font-size:1em;color:inherit}
+body[data-lang="te"]{font-family:var(--f-te)}
+body[data-lang="te"] h1,body[data-lang="te"] h2,body[data-lang="te"] h3{font-family:var(--f-te)}
+.bg-oath{position:fixed;inset:0;z-index:-3;overflow:hidden;pointer-events:none}
+.bg-oath i{position:absolute;border-radius:50%;filter:blur(125px);opacity:.18;will-change:transform}
+.bg-oath i:nth-child(1){width:58vw;height:58vw;left:-16vw;top:-20vw;background:radial-gradient(circle,#e0484f,transparent 66%);animation:o1 52s ease-in-out infinite alternate}
+.bg-oath i:nth-child(2){width:52vw;height:52vw;right:-16vw;top:22vh;background:radial-gradient(circle,#ff8a3c,transparent 66%);opacity:.15;animation:o2 60s ease-in-out infinite alternate}
+.bg-oath i:nth-child(3){width:56vw;height:56vw;left:20vw;bottom:-26vw;background:radial-gradient(circle,#9d6fe0,transparent 66%);opacity:.13;animation:o3 66s ease-in-out infinite alternate}
+@keyframes o1{to{transform:translate(9vw,7vh) scale(1.14)}}
+@keyframes o2{to{transform:translate(-8vw,-9vh) scale(.9)}}
+@keyframes o3{to{transform:translate(-6vw,-6vh) scale(1.1)}}
+.emblem{position:fixed;inset:-8%;z-index:-2;pointer-events:none;opacity:.3;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='340' viewBox='0 0 340 340'%3E%3Cg fill='none' stroke-width='1'%3E%3Cpath d='M170 70 q40 40 0 90 q-40 -50 0 -90z' stroke='%23e8b84b' stroke-opacity='.12'/%3E%3Cpath d='M170 150 v120M150 170 h40' stroke='%23e8b84b' stroke-opacity='.09'/%3E%3Ccircle cx='170' cy='290' r='18' stroke='%23e8b84b' stroke-opacity='.1'/%3E%3C/g%3E%3C/svg%3E");
+ animation:emblemDrift 160s linear infinite}
+@keyframes emblemDrift{to{transform:translate(-340px,-340px)}}
+.grain{position:fixed;inset:-50%;z-index:-1;pointer-events:none;opacity:.055;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E");animation:gr 9s steps(6) infinite}
+@keyframes gr{0%{transform:translate(0,0)}25%{transform:translate(-2%,3%)}50%{transform:translate(3%,-2%)}75%{transform:translate(-3%,-3%)}100%{transform:translate(2%,2%)}}
+header{position:fixed;top:0;left:0;right:0;z-index:90;background:rgba(18,8,10,.93);backdrop-filter:blur(13px);border-bottom:1px solid var(--line2);transition:box-shadow .3s}
+header.scrolled{box-shadow:0 12px 34px -14px rgba(0,0,0,.9)}
+.head-in{max-width:1480px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.brand svg{width:44px;height:44px}
+.brand b{font-family:var(--f-disp);font-size:1.06rem;letter-spacing:.02em;display:block;line-height:1.05;font-weight:700}
+.brand small{font-family:var(--f-te);color:var(--gold);font-size:.72rem;letter-spacing:.03em}
+nav{display:flex;gap:2px;overflow-x:auto;flex:1;padding:4px 2px;scrollbar-width:none}
+nav::-webkit-scrollbar{height:6px}
+nav::-webkit-scrollbar-thumb{background:var(--crimson);border:0;border-radius:6px}
+nav a{color:var(--muted);text-decoration:none;font-size:.74rem;font-weight:600;padding:7px 10px;border-radius:6px;white-space:nowrap;transition:.18s;border:1px solid transparent}
+nav a:hover{color:var(--ink);background:var(--surface2)}
+nav a.act{color:#1a0d10;background:var(--grad-btn);box-shadow:0 4px 14px -4px rgba(224,72,79,.6);font-weight:700}
+.lang-seg{display:flex;background:var(--surface);border:1px solid var(--line2);border-radius:8px;padding:3px;gap:2px;flex-shrink:0}
+.lang-seg button{border:0;background:transparent;color:var(--muted);font:700 .74rem var(--f-body);padding:6px 10px;border-radius:5px;cursor:pointer;transition:.18s}
+.lang-seg button.te{font-family:var(--f-te)}
+.lang-seg button[aria-pressed="true"]{background:var(--grad-btn);color:#1a0d10}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--grad-hero);width:0%;transition:width .1s linear}
+main{max-width:1480px;margin:0 auto;padding:0 22px}
+section{padding:82px 0 30px;scroll-margin-top:calc(var(--head-h) + 14px);position:relative}
+.sec-head{margin-bottom:26px}
+.kicker{font:700 .68rem var(--f-mono);letter-spacing:.22em;text-transform:uppercase;color:var(--acc,var(--crimson));display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:28px;height:3px;background:var(--acc,var(--crimson));box-shadow:0 0 10px var(--acc,var(--crimson))}
+.sec-head h2{font-family:var(--f-disp);font-weight:700;font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.07;margin-top:10px;letter-spacing:.005em}
+.sec-head h2 .te{font-weight:700;font-family:var(--f-te);font-size:.8em}
+.sec-head p.lede{color:var(--muted);max-width:980px;margin-top:12px;font-size:.95rem}
+.sec-head::after{content:"";display:block;width:100%;height:2px;margin-top:16px;background:repeating-linear-gradient(90deg,var(--acc,var(--crimson)) 0 12px,transparent 12px 24px);opacity:.35}
+.card{background:linear-gradient(160deg,var(--surface),var(--bg2));border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.chip{display:inline-flex;align-items:center;gap:6px;font:700 .7rem var(--f-body);padding:4px 10px;border-radius:99px;border:1px solid var(--line2);color:var(--te-tint);background:rgba(232,184,75,.07)}
+.chip.acc{border-color:var(--acc,var(--crimson));color:var(--acc,var(--crimson));background:rgba(224,72,79,.12)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:700 .84rem var(--f-body);padding:11px 19px;border-radius:8px;background:var(--grad-btn);color:#1a0d10;transition:.18s;box-shadow:0 8px 22px -8px rgba(224,72,79,.6);text-decoration:none}
+.btn:hover{transform:translateY(-2px);box-shadow:0 13px 28px -8px rgba(232,184,75,.5)}
+.btn:active{transform:translateY(0)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line2);box-shadow:none}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.btn.sm{padding:7px 12px;font-size:.73rem;border-radius:7px}
+.btn svg{width:15px;height:15px;flex-shrink:0}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.hook{display:flex;gap:9px;align-items:flex-start;background:rgba(232,184,75,.09);border:1px dashed rgba(232,184,75,.45);border-radius:8px;padding:10px 13px;font-size:.82rem;color:var(--te-tint)}
+.hook b{color:var(--gold)}
+.hook::before{content:"✦";color:var(--gold);flex-shrink:0;font-size:.9rem;line-height:1.5}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.on{opacity:1;transform:none}
+#overview{padding-top:calc(var(--head-h) + 48px)}
+.hero{display:grid;grid-template-columns:1.06fr .94fr;gap:42px;align-items:center;position:relative}
+.hero-wm{position:absolute;right:-14px;top:-60px;font:800 clamp(3.6rem,9vw,7.2rem)/1 var(--f-disp);color:rgba(224,72,79,.1);pointer-events:none;user-select:none;z-index:0;white-space:nowrap}
+.hero-copy{position:relative;z-index:2}
+.hero-tag{display:inline-flex;align-items:center;gap:9px;font:700 .68rem var(--f-mono);letter-spacing:.16em;color:var(--gold);border:1px solid var(--line2);padding:7px 14px;border-radius:99px;background:rgba(232,184,75,.08);text-transform:uppercase}
+.hero-tag i{width:8px;height:8px;border-radius:50%;background:var(--flame);box-shadow:0 0 12px var(--flame);animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.22}}
+h1{font-family:var(--f-disp);font-weight:700;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.04;margin:18px 0 6px}
+h1 .grad{background:var(--grad-hero);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 .te{display:block;font-weight:700;font-size:.46em;color:var(--te-tint);margin-top:13px;line-height:1.4;font-family:var(--f-te)}
+body[data-lang="te"] h1 .te{font-size:1em;color:var(--ink)}
+.hero-sub{color:var(--muted);max-width:690px;font-size:.96rem;margin:14px 0 22px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.stat-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.stat{background:linear-gradient(160deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:10px;padding:13px 14px;position:relative;overflow:hidden}
+.stat::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--sc,var(--crimson))}
+.stat b{font:600 .94rem var(--f-mono);color:var(--sc,var(--crimson));display:block}
+.stat span{font-size:.68rem;color:var(--muted);display:block;margin-top:3px;line-height:1.4}
+.exam-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.hero-art{position:relative;z-index:1;display:flex;justify-content:center}
+.hero-art svg{width:min(100%,490px);height:auto;filter:drop-shadow(0 24px 52px rgba(224,72,79,.22))}
+.flame-flicker{animation:ff 2.2s ease-in-out infinite}
+@keyframes ff{0%,100%{transform:scaleY(1) translateY(0)}30%{transform:scaleY(1.08) translateY(-3px)}60%{transform:scaleY(.96) translateY(2px)}}
+.orbit-slow{transform-box:fill-box;transform-origin:center;animation:os 50s linear infinite}
+@keyframes os{to{transform:rotate(360deg)}}
+.draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:dw 3s .3s ease forwards}
+@keyframes dw{to{stroke-dashoffset:0}}
+.spark-field{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.spark{position:absolute;bottom:-14px;border-radius:50%;opacity:.5;animation:rise linear infinite;will-change:transform}
+@keyframes rise{0%{transform:translate(0,4vh) scale(1);opacity:.6}50%{transform:translate(20px,-52vh) scale(.8);opacity:.4}100%{transform:translate(-12px,-112vh) scale(.4);opacity:0}}
+.staged{opacity:0;transform:translateY(20px);animation:stg .78s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:var(--sd,0s)}
+@keyframes stg{to{opacity:1;transform:none}}
+.syl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(292px,1fr));gap:13px}
+.syl{padding:16px;transition:.2s;border-top:3px solid var(--sc,var(--crimson))}
+.syl:hover{transform:translateY(-4px);border-color:var(--line2)}
+.syl .num{font:700 .72rem var(--f-mono);color:var(--sc,var(--crimson));letter-spacing:.12em}
+.syl h3{font-family:var(--f-disp);font-size:.98rem;font-weight:700;margin:8px 0 9px;line-height:1.36}
+.syl ul{list-style:none;display:flex;flex-direction:column;gap:5px;margin-bottom:11px}
+.syl li{font-size:.77rem;color:var(--muted);padding-left:15px;position:relative}
+.syl li::before{content:"◆";position:absolute;left:0;top:2px;font-size:.5rem;color:var(--sc,var(--crimson))}
+.syl a.go{font:700 .71rem var(--f-mono);color:var(--sc,var(--crimson));text-decoration:none;display:inline-flex;gap:5px;letter-spacing:.04em}
+.syl a.go:hover{text-decoration:underline}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:15px}
+.grid-4{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:13px}
+.panel{padding:22px}
+.panel h3{font-family:var(--f-disp);font-size:1.24rem;margin-bottom:12px;color:var(--acc,var(--crimson));font-weight:700}
+.panel h3 .te{font-family:var(--f-te);font-size:.85em}
+.info-card{padding:17px;border-left:3px solid var(--ic,var(--crimson));transition:.2s}
+.info-card:hover{transform:translateY(-3px);border-color:var(--line2)}
+.info-card h4{font-family:var(--f-disp);font-size:.95rem;font-weight:700;margin-bottom:7px;color:var(--ic,var(--crimson))}
+.info-card p{font-size:.8rem;color:var(--muted)}
+.info-card .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.info-card .tags .chip{font-size:.6rem;padding:3px 8px}
+/* duty cards */
+.duty-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.duty-card{padding:17px;border-top:5px solid var(--dc,var(--crimson));box-shadow:var(--shadow);transition:.2s}
+.duty-card:hover{transform:translate(-2px,-3px)}
+.duty-card .clause{font-family:var(--f-mono);font-size:.7rem;font-weight:700;color:var(--dc,var(--crimson));letter-spacing:.1em}
+.duty-card .nm{font-family:var(--f-disp);font-size:1.02rem;font-weight:700;margin-top:5px}
+.duty-card .nmte{font-family:var(--f-te);font-size:.86rem;color:var(--te-tint);margin-top:2px;font-weight:600}
+.duty-card p{font-size:.78rem;color:var(--muted);margin-top:9px}
+.duty-card .add{font:600 .66rem var(--f-mono);color:var(--violet);margin-top:9px;display:block}
+/* ===== DUTY TORCH CONSOLE ===== */
+.dt-wrap{display:grid;grid-template-columns:382px 1fr;gap:18px;align-items:start}
+.dt-controls{padding:18px;position:sticky;top:calc(var(--head-h) + 14px);max-height:calc(100vh - var(--head-h) - 34px);overflow-y:auto}
+.dt-controls h3{font:700 .7rem var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--crimson);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.dt-controls h3::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--flame);box-shadow:0 0 10px var(--flame);animation:blink 1.6s infinite}
+.ctl{margin-bottom:12px}
+.ctl label{display:flex;justify-content:space-between;font:700 .73rem var(--f-body);color:var(--muted);margin-bottom:6px;gap:8px}
+.ctl label output{color:var(--gold);font-family:var(--f-mono)}
+select{width:100%;font:700 .8rem var(--f-body);padding:9px 11px;border-radius:8px;border:1px solid var(--line2);background:var(--surface2);color:var(--ink);cursor:pointer}
+input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:8px;border-radius:5px;background:linear-gradient(90deg,var(--overlay),var(--crimson) 50%,var(--gold));cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:19px;height:19px;border-radius:50%;background:var(--ink);border:3px solid var(--crimson);box-shadow:0 0 10px rgba(224,72,79,.6);cursor:grab}
+input[type=range]::-moz-range-thumb{width:15px;height:15px;border-radius:50%;background:var(--ink);border:3px solid var(--crimson);cursor:grab}
+.sw-row{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-top:1px dashed var(--line);gap:10px}
+.sw-row>span{font:700 .74rem var(--f-body);color:var(--muted)}
+.sw{position:relative;width:44px;height:24px;flex-shrink:0;cursor:pointer}
+.sw input{opacity:0;width:100%;height:100%;position:absolute;cursor:pointer;margin:0}
+.sw i{position:absolute;inset:0;border-radius:99px;background:var(--overlay);border:1px solid var(--line2);transition:.2s;pointer-events:none}
+.sw i::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:var(--dim);transition:.2s}
+.sw input:checked + i{background:rgba(47,191,168,.28);border-color:var(--success)}
+.sw input:checked + i::after{left:23px;background:var(--success);box-shadow:0 0 8px var(--success)}
+.cat-row{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:10px}
+.cat-btn{border:1.5px solid var(--line2);background:transparent;color:var(--dim);font:700 .64rem var(--f-body);padding:8px 6px;border-radius:6px;cursor:pointer;transition:.16s;text-align:center}
+.cat-btn.on{color:#12080a;font-weight:800}
+.dt-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.dt-btns .btn{justify-content:center;padding:9px 6px;font-size:.7rem}
+.dt-stage{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line2);background:radial-gradient(ellipse at 50% 40%,#2e161c 0%,#1a0d10 62%,#0d0507 100%);min-height:440px}
+.dt-stage svg{display:block;width:100%;height:auto}
+.dt-hud{position:absolute;left:14px;top:12px;display:flex;gap:8px;flex-wrap:wrap;pointer-events:none;z-index:2}
+.hud-pill{font:700 .62rem var(--f-mono);letter-spacing:.04em;padding:5px 10px;border-radius:5px;background:rgba(8,3,4,.9);border:1px solid var(--line2);color:var(--gold);text-transform:uppercase}
+.hud-pill.ok{color:var(--teal);border-color:rgba(47,191,168,.5)}
+.hud-pill.warm{color:var(--flame);border-color:rgba(255,138,60,.5)}
+.hud-pill.hot{color:var(--crimson);border-color:rgba(224,72,79,.5)}
+.hud-pill.cool{color:var(--navy);border-color:rgba(91,143,217,.5)}
+.dt-legend{position:absolute;right:14px;bottom:12px;display:flex;flex-direction:column;gap:4px;pointer-events:none;font:600 .58rem var(--f-mono);color:var(--muted);background:rgba(8,3,4,.88);padding:8px 11px;border-radius:8px;border:1px solid var(--line);max-width:220px}
+.dt-legend span{display:flex;align-items:center;gap:7px}
+.dt-legend i{width:11px;height:11px;border-radius:3px;display:block;flex-shrink:0}
+.verdict{margin-top:14px;padding:20px 22px;border-left:4px solid var(--crimson);position:relative;overflow:hidden}
+.verdict::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad-hero)}
+.v-top{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.v-badge{display:inline-flex;align-items:center;gap:9px;font:700 1.06rem var(--f-disp);padding:10px 18px;border-radius:8px;border:2px solid}
+.v-badge.yes{color:var(--teal);border-color:var(--teal);background:rgba(47,191,168,.12)}
+.v-badge.mid{color:var(--gold);border-color:var(--gold);background:rgba(232,184,75,.12)}
+.v-badge.no{color:var(--crimson);border-color:var(--crimson);background:rgba(224,72,79,.1)}
+.v-badge.cool{color:var(--navy);border-color:var(--navy);background:rgba(91,143,217,.12)}
+.v-badge .te{font-size:.64em;display:block;font-weight:600;font-family:var(--f-te)}
+.v-num{font:600 .75rem var(--f-mono);color:var(--muted)}
+.v-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));gap:10px;margin-top:12px}
+.v-cell{background:var(--surface2);border:1px solid var(--line);border-radius:8px;padding:10px 12px;border-left:3px solid var(--vc,var(--crimson))}
+.v-cell b{display:block;font:600 .94rem var(--f-mono);color:var(--vc,var(--crimson))}
+.v-cell span{font-size:.67rem;color:var(--muted);display:block;margin-top:2px}
+.v-meter{height:12px;border-radius:6px;background:var(--overlay);overflow:hidden;margin-top:14px;border:1px solid var(--line);display:flex}
+.v-meter i{display:block;height:100%;transition:width .45s cubic-bezier(.2,.7,.2,1)}
+.v-checks{list-style:none;display:flex;flex-direction:column;gap:6px;margin-top:14px}
+.v-checks li{display:flex;gap:9px;align-items:flex-start;font-size:.8rem;padding:8px 12px;border-radius:8px;background:var(--surface2);border:1px solid var(--line)}
+.v-checks li.pass{border-color:rgba(47,191,168,.4);background:rgba(47,191,168,.08)}
+.v-checks li .mk{font:700 .76rem var(--f-mono);flex-shrink:0;width:20px;text-align:center}
+.v-checks li.pass .mk{color:var(--success)}
+.v-checks li.fail .mk{color:var(--danger)}
+.v-note{margin-top:12px;font-size:.85rem;color:var(--muted)}
+/* mind map */
+.mm-wrap{display:grid;grid-template-columns:1fr 330px;gap:18px;align-items:start}
+.mm-stage{position:relative;border-radius:var(--r);overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#2e161c 0%,#1a0d10 62%,#0d0507 100%);border:1px solid var(--line);height:clamp(470px,66vh,760px)}
+.mm-stage svg{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+.mm-stage svg.dragging{cursor:grabbing}
+.mm-hint{position:absolute;left:14px;bottom:12px;font:600 .62rem var(--f-mono);color:var(--dim);background:rgba(18,8,10,.88);padding:5px 11px;border-radius:6px;border:1px solid var(--line);pointer-events:none}
+.mm-panel{display:flex;flex-direction:column;gap:14px}
+.mm-controls{padding:18px}
+.mm-controls h3{font:700 .7rem var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--navy);margin-bottom:14px}
+.mm-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.mm-btns .btn{justify-content:center;padding:8px 6px;font-size:.68rem}
+.mm-detail{padding:18px;min-height:190px}
+.mm-detail .d-tag{font:700 .62rem var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dc,var(--crimson))}
+.mm-detail h4{font-family:var(--f-disp);font-size:1.04rem;font-weight:700;margin:8px 0}
+.mm-detail p{font-size:.83rem;color:var(--muted)}
+.mm-detail .hook{margin-top:12px;font-size:.76rem}
+.mm-branch{cursor:pointer}
+.mm-branch:hover rect{filter:brightness(1.18)}
+.mm-leaf{cursor:pointer}
+.mm-leaf:hover text{fill:#fff}
+.mm-leaf.sel text{fill:#fff;font-weight:700}
+.mm-pulse{transform-box:fill-box;transform-origin:center;animation:pls 3.4s ease-in-out infinite}
+@keyframes pls{0%,100%{opacity:.42;transform:scale(1)}50%{opacity:.09;transform:scale(1.13)}}
+/* flows */
+.flow-block{margin-bottom:34px}
+.flow-head{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+.flow-head h3{font-family:var(--f-disp);font-size:1.2rem;line-height:1.18;font-weight:700}
+.flow-head h3 .te{font-family:var(--f-te);font-size:.85em}
+.flow-actions{display:flex;gap:8px;flex-wrap:wrap}
+.flow-frame{position:relative;border-radius:var(--r);border:1px solid var(--line2);background:linear-gradient(160deg,#2c181e,#150a0d);padding:8px;box-shadow:var(--shadow)}
+.flow-frame::before,.flow-frame::after{content:"";position:absolute;width:20px;height:20px;border:3px solid var(--fc,var(--crimson));opacity:.85;pointer-events:none}
+.flow-frame::before{left:-1px;top:-1px;border-right:0;border-bottom:0}
+.flow-frame::after{right:-1px;bottom:-1px;border-left:0;border-top:0}
+.flow-stage{overflow-x:auto;border-radius:8px}
+.flow-stage svg{display:block;width:100%;height:auto;min-width:900px}
+.flow-cap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 10px 2px;font:600 .62rem var(--f-mono);color:var(--dim)}
+.fnode{cursor:pointer}
+.fnode .fbox{transition:filter .16s,stroke-width .16s}
+.fnode:hover .fbox{filter:brightness(1.3)}
+.fnode.sel .fbox{stroke-width:3.6;filter:brightness(1.35)}
+.fnode text{pointer-events:none;user-select:none}
+.fedge{stroke-dasharray:9 6;animation:fd 1.5s linear infinite}
+@keyframes fd{to{stroke-dashoffset:-15}}
+.flow-detail{margin-top:12px;padding:16px 20px;border-left:4px solid var(--fc,var(--crimson));display:none}
+.flow-detail.show{display:block;animation:stg .4s ease}
+.flow-detail h4{font-family:var(--f-disp);font-size:1rem;margin-bottom:6px;font-weight:700}
+.flow-detail p{font-size:.85rem;color:var(--muted)}
+.flow-detail .fyear{font:700 .7rem var(--f-mono);color:var(--fc,var(--crimson));letter-spacing:.08em}
+/* lookups */
+.lk-toolbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.lk-tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;flex:1;min-width:260px}
+.lk-tabs button{border:1px solid var(--line);background:var(--surface);color:var(--muted);font:700 .71rem var(--f-body);padding:8px 12px;border-radius:6px;cursor:pointer;white-space:nowrap;transition:.18s}
+.lk-tabs button:hover{color:var(--ink);border-color:var(--line2)}
+.lk-tabs button.act{background:rgba(47,191,168,.16);color:var(--teal);border-color:var(--teal)}
+.lk-tabs button .cnt{font-family:var(--f-mono);font-size:.62rem;opacity:.85;margin-left:5px}
+.lk-search{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line2);border-radius:8px;padding:8px 13px;min-width:230px}
+.lk-search svg{width:15px;height:15px;color:var(--teal);flex-shrink:0}
+.lk-search input{background:transparent;border:0;color:var(--ink);font:500 .82rem var(--f-body);width:100%;outline:none}
+.lk-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.lk-meta .cnt-txt{font:700 .7rem var(--f-mono);color:var(--dim)}
+.tbl-wrap{overflow:auto;max-height:580px;border:1px solid var(--line);border-radius:9px;background:var(--bg2)}
+table{width:100%;border-collapse:collapse;font-size:.83rem;min-width:660px}
+thead th{position:sticky;top:0;z-index:2;background:linear-gradient(180deg,#3a2028,#2c181e);color:var(--gold);font:700 .7rem var(--f-mono);text-align:left;padding:12px 14px;border-bottom:2px solid var(--line2)}
+tbody td{padding:11px 14px;border-bottom:1px solid rgba(224,72,79,.08);vertical-align:top;color:var(--muted)}
+tbody td:first-child{color:var(--ink);font-weight:700}
+tbody tr:hover{background:rgba(224,72,79,.08)}
+tbody tr:nth-child(even){background:rgba(255,255,255,.014)}
+.lk-note{margin-top:12px}
+/* mnemonics */
+.mn-toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:20px}
+.mn-filter{border:1px solid var(--line2);background:transparent;color:var(--muted);font:700 .7rem var(--f-body);padding:7px 13px;border-radius:99px;cursor:pointer;transition:.18s}
+.mn-filter.act{background:linear-gradient(135deg,rgba(224,72,79,.24),rgba(232,184,75,.16));color:var(--gold);border-color:var(--gold)}
+.mn-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
+.mn-card{padding:19px;position:relative;overflow:hidden;border-top:3px solid var(--mc,var(--crimson));display:flex;flex-direction:column}
+.mn-card .mn-theme{font:700 .6rem var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mc,var(--crimson))}
+.mn-card h3{font-family:var(--f-disp);font-size:.94rem;font-weight:700;margin:7px 0 12px}
+.mn-hook{background:linear-gradient(135deg,rgba(224,72,79,.1),rgba(157,111,224,.08));border:1px solid var(--line2);border-radius:8px;padding:13px 15px;font:700 1.04rem var(--f-disp);color:var(--gold);line-height:1.3;margin-bottom:12px}
+.mn-hook .te{font-family:var(--f-te);font-weight:600;color:var(--te-tint);font-size:.9em}
+.mn-map{list-style:none;display:flex;flex-direction:column;gap:5px;transition:filter .32s;flex:1}
+.mn-map li{display:flex;gap:9px;font-size:.78rem;color:var(--muted);align-items:flex-start}
+.mn-map .k{font:700 .63rem var(--f-mono);color:#12080a;background:var(--mc,var(--crimson));border-radius:4px;padding:1px 7px;flex-shrink:0;min-width:34px;text-align:center;margin-top:2px}
+.mn-card.testing .mn-map{filter:blur(9px);pointer-events:none;user-select:none}
+.mn-reveal{position:absolute;inset:auto 0 62px;display:none;justify-content:center;z-index:3}
+.mn-card.testing .mn-reveal{display:flex}
+.mn-foot{display:flex;gap:8px;margin-top:14px}
+.mn-foot .btn{flex:1;justify-content:center}
+/* quiz */
+.quiz-shell{max-width:880px;margin:0 auto;padding:26px;position:relative;overflow:hidden}
+.quiz-shell::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad-hero)}
+.qz-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.qz-count{font:600 .76rem var(--f-mono);color:var(--gold)}
+.qz-bar{height:9px;background:var(--surface2);border-radius:5px;overflow:hidden;margin-bottom:22px;border:1px solid var(--line)}
+.qz-bar i{display:block;height:100%;background:var(--grad-hero);transition:width .4s ease}
+.qz-q{font-family:var(--f-disp);font-size:1.04rem;line-height:1.5;margin-bottom:20px;font-weight:700}
+.qz-opts{display:flex;flex-direction:column;gap:10px}
+.qz-opt{display:flex;gap:13px;align-items:flex-start;text-align:left;background:var(--surface2);border:1px solid var(--line);color:var(--ink);border-radius:9px;padding:13px 16px;cursor:pointer;font:500 .88rem var(--f-body);transition:.16s;width:100%}
+.qz-opt:hover:not(:disabled){border-color:var(--gold);transform:translateX(4px)}
+.qz-opt .abc{font:700 .74rem var(--f-mono);width:27px;height:27px;flex-shrink:0;display:grid;place-items:center;border-radius:5px;background:rgba(232,184,75,.14);border:1px solid var(--line2);color:var(--gold)}
+.qz-opt.correct{border-color:var(--success);background:rgba(47,191,168,.13);animation:pop .32s ease}
+.qz-opt.correct .abc{background:var(--success);color:#04231a;border-color:var(--success)}
+.qz-opt.wrong{border-color:var(--danger);background:rgba(224,72,79,.12);animation:shk .4s ease}
+.qz-opt.wrong .abc{background:var(--danger);color:#fff;border-color:var(--danger)}
+.qz-opt:disabled{cursor:default}
+.qz-opt.dim{opacity:.45}
+@keyframes pop{50%{transform:scale(1.02)}}
+@keyframes shk{20%,60%{transform:translateX(-5px)}40%,80%{transform:translateX(5px)}}
+.qz-why{margin-top:16px;padding:14px 17px;border-radius:9px;font-size:.84rem;display:none;border:1px solid var(--line2);background:rgba(91,143,217,.1);color:var(--muted)}
+.qz-why.show{display:block;animation:stg .4s ease}
+.qz-why b{color:var(--info)}
+.qz-nav{display:flex;justify-content:flex-end;margin-top:18px}
+.qz-start{text-align:center;padding:16px 6px}
+.qz-start .big{font-size:3rem;line-height:1;margin-bottom:12px}
+.qz-start h3{font-family:var(--f-disp);font-size:1.6rem;margin-bottom:10px;font-weight:700}
+.qz-start h3 .te{font-family:var(--f-te);font-size:.86em}
+.qz-start p{color:var(--muted);font-size:.9rem;max-width:600px;margin:0 auto 18px}
+.qz-best{font:600 .76rem var(--f-mono);color:var(--gold);margin-bottom:20px}
+.qz-shuffle{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;font:700 .8rem var(--f-body);color:var(--muted)}
+.qz-result{text-align:center;padding:10px}
+.qz-ring{width:170px;height:170px;margin:0 auto 14px;position:relative}
+.qz-ring svg{transform:rotate(-90deg)}
+.qz-ring .val{position:absolute;inset:0;display:grid;place-items:center;font:600 2rem var(--f-mono);color:var(--gold)}
+.qz-ring .val small{font-size:.85rem;color:var(--dim)}
+.qz-grade{font-family:var(--f-disp);font-size:1.5rem;color:var(--gold);margin-bottom:6px;font-weight:700}
+.qz-grade .te{font-family:var(--f-te);font-size:.86em}
+.qz-result p{color:var(--muted);font-size:.88rem;margin-bottom:16px}
+.qz-review{text-align:left;margin:18px 0;display:flex;flex-direction:column;gap:9px;max-height:300px;overflow:auto;padding-right:6px}
+.qz-rev{background:var(--surface2);border:1px solid var(--line);border-left:4px solid var(--danger);border-radius:8px;padding:11px 14px;font-size:.8rem}
+.qz-rev .ans{color:var(--success);font-weight:700;margin-top:4px}
+.qz-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+/* timeline */
+.tl{position:relative;padding-left:34px}
+.tl::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--crimson),var(--flame),var(--gold),var(--teal),var(--violet))}
+.tl-node{position:relative;margin-bottom:15px}
+.tl-node::before{content:"";position:absolute;left:-30px;top:20px;width:14px;height:14px;border-radius:50%;background:var(--ec,var(--crimson));border:3px solid var(--bg);box-shadow:0 0 0 2px var(--ec,var(--crimson)),0 0 12px var(--ec,var(--crimson))}
+.tl-card{padding:15px 19px;display:grid;grid-template-columns:178px 1fr;gap:16px;border-left:3px solid var(--ec,var(--crimson))}
+.tl-year{font:600 .88rem var(--f-mono);color:var(--ec,var(--crimson));line-height:1.3}
+.tl-year small{display:block;font:700 .6rem var(--f-mono);color:var(--dim);letter-spacing:.08em;text-transform:uppercase;margin-top:4px}
+.tl-body h3{font-family:var(--f-disp);font-size:.96rem;font-weight:700;margin-bottom:5px}
+.tl-body p{font-size:.83rem;color:var(--muted)}
+.tl-tags{display:flex;gap:6px;margin-top:9px;flex-wrap:wrap}
+.tl-tags .chip{font-size:.6rem;padding:3px 8px}
+footer{margin-top:82px;border-top:1px solid var(--line);background:linear-gradient(180deg,transparent,rgba(224,72,79,.05))}
+.foot-in{max-width:1480px;margin:0 auto;padding:40px 22px 54px;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:34px}
+footer h4{font:700 .7rem var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--crimson);margin-bottom:14px}
+footer p,footer li{font-size:.8rem;color:var(--muted)}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+footer a{color:var(--teal);text-decoration:none}
+footer a:hover{text-decoration:underline}
+.foot-brand{font-family:var(--f-disp);font-size:1.32rem;margin-bottom:10px;font-weight:700}
+.kbd{font:700 .66rem var(--f-mono);background:var(--surface2);border:1px solid var(--line2);border-bottom-width:2px;border-radius:4px;padding:2px 7px;color:var(--gold)}
+#toTop{position:fixed;right:22px;bottom:22px;z-index:80;width:48px;height:48px;border-radius:9px;border:1px solid var(--line2);background:var(--grad-btn);color:#1a0d10;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.25s;box-shadow:0 10px 24px -8px rgba(224,72,79,.6)}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,90px);z-index:99;background:linear-gradient(135deg,#3a2028,#2c181e);border:1px solid var(--gold);color:var(--te-tint);font:700 .82rem var(--f-body);padding:12px 22px;border-radius:9px;box-shadow:0 16px 40px -10px rgba(0,0,0,.8);transition:transform .35s cubic-bezier(.2,.9,.3,1.2);pointer-events:none;max-width:88vw;text-align:center}
+#toast.show{transform:translate(-50%,0)}
+@media (max-width:1180px){
+ .hero{grid-template-columns:1fr;gap:26px}
+ .hero-art svg{width:min(100%,390px)}
+ .mm-wrap,.dt-wrap{grid-template-columns:1fr}
+ .dt-controls{position:static;max-height:none}
+ .mm-panel{flex-direction:row;flex-wrap:wrap}
+ .mm-panel>.card{flex:1;min-width:290px}
+ .grid-2{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+ :root{--head-h:112px}
+ .head-in{flex-wrap:wrap;padding:8px 14px;gap:8px}
+ nav{order:3;width:100%;flex-basis:100%}
+ .brand small{display:none}
+ main{padding:0 14px}
+ section{padding:60px 0 20px}
+ .stat-strip{grid-template-columns:1fr 1fr}
+ .tl-card{grid-template-columns:1fr;gap:6px}
+ .foot-in{grid-template-columns:1fr;gap:26px}
+ .mm-stage{height:58vh}
+ .hero-wm{font-size:3rem;top:-18px}
+ .flow-stage svg{min-width:820px}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+ html{scroll-behavior:auto}
+ .spark-field{display:none}
+}
+@media print{
+ header,#toTop,.bg-oath,.emblem,.grain,.spark-field,.hero-art,.mm-stage,.quiz-shell,.no-print,.flow-actions,.dt-controls{display:none!important}
+ body{background:#fff;color:#111}
+ .card,.tbl-wrap,.flow-frame,.dt-stage{background:#fff;border-color:#999;box-shadow:none}
+ section{padding:16px 0}
+}
+</style>
+</head>
+<body data-lang="both">
+
+<div class="bg-oath" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="emblem" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header id="siteHead">
+ <div class="head-in">
+  <a class="brand" href="#overview" aria-label="Indian Polity Unit 10 home">
+   <svg viewBox="0 0 44 44" fill="none" aria-hidden="true">
+    <path d="M22 38 V20" stroke="#e8b84b" stroke-width="3" stroke-linecap="round"/>
+    <path d="M16 20 h12" stroke="#e8b84b" stroke-width="3" stroke-linecap="round"/>
+    <path d="M22 4 q6 8 0 15 q-6 -7 0 -15z" fill="#ff8a3c"/>
+    <path d="M22 8 q3 4 0 8 q-3 -4 0 -8z" fill="#e8b84b"/>
+    <circle cx="22" cy="41" r="2" fill="#e0484f"/>
+   </svg>
+   <span><b>DUTY FLAME</b><small>యూనిట్ ౧౦ · ప్రాథమిక విధులు</small></span>
+  </a>
+  <nav id="mainNav" aria-label="Sections">
+   <a href="#overview" class="act">Overview</a>
+   <a href="#console">Duty Torch</a>
+   <a href="#article51a">Article 51A</a>
+   <a href="#duties">Eleven Duties</a>
+   <a href="#amend42">42nd Amendment</a>
+   <a href="#amend86">86th Amendment</a>
+   <a href="#enforce">Enforceability</a>
+   <a href="#compare">Rights vs Duties</a>
+   <a href="#judicial">Judicial Use</a>
+   <a href="#timeline">Timeline</a>
+   <a href="#mindmap">Mind Map</a>
+   <a href="#flows">Image Flows</a>
+   <a href="#lookups">Lookups</a>
+   <a href="#memory">Memory</a>
+   <a href="#quiz">Quiz</a>
+  </nav>
+  <div class="lang-seg" role="group" aria-label="Language mode">
+   <button type="button" data-lang="en" aria-pressed="false">EN</button>
+   <button type="button" data-lang="te" class="te" aria-pressed="false">తెలుగు</button>
+   <button type="button" data-lang="both" aria-pressed="true">Both</button>
+  </div>
+ </div>
+ <div class="progress" id="readProgress"></div>
+</header>
+
+<main>
+<!-- ===== HERO ===== -->
+<section id="overview" style="--acc:var(--crimson)">
+ <div class="spark-field" id="sparkField" aria-hidden="true"></div>
+ <div class="hero">
+  <div class="hero-wm" id="heroWm" aria-hidden="true">ART. 51A</div>
+  <div class="hero-copy">
+   <span class="hero-tag staged" style="--sd:.05s"><i></i>UNIT 10 · FUNDAMENTAL DUTIES · PART IVA</span>
+   <h1 class="staged" style="--sd:.15s">Fundamental <span class="grad">Duties</span>
+    <span class="te" lang="te">ప్రాథమిక విధులు</span>
+   </h1>
+   <p class="hero-sub staged" style="--sd:.3s">
+    <span class="bi"><span class="en"><b>Article 51A</b> and the <b>42nd Constitutional Amendment</b> · the <b>eleven duties</b> and the <b>86th Amendment</b> addition · <b>enforceability, civic responsibility and judicial use</b>. With a live <b>Duty Torch Console</b> that lights each of the eleven duties, groups them by theme, and traces the amendments and cases that shaped them.</span><span class="te" lang="te"><b>ఆర్టికల్ 51ఏ</b>, <b>42వ రాజ్యాంగ సవరణ</b> · <b>పదకొండు విధులు</b>, <b>86వ సవరణ</b> చేర్పు · <b>అమలు, పౌర బాధ్యత, న్యాయ వినియోగం</b>. పదకొండు విధులను వెలిగించే, అంశాల వారీగా సమూహపరిచే, వాటిని రూపొందించిన సవరణలు, కేసులను గుర్తించే ప్రత్యక్ష <b>విధుల దివ్వె కన్సోల్</b>.</span></span>
+   </p>
+   <div class="hero-cta staged" style="--sd:.42s">
+    <a class="btn" href="#console"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22v-7M8 15h8M12 15c-4-2-5-6-2-10 1 2 2 2 2 2s1 0 2-2c3 4 2 8-2 10z"/></svg><span class="bi inline"><span class="en">Open Duty Torch</span><span class="te" lang="te">విధుల దివ్వె</span></span></a>
+    <a class="btn ghost" href="#duties"><span class="bi inline"><span class="en">The Eleven Duties</span><span class="te" lang="te">పదకొండు విధులు</span></span></a>
+    <a class="btn ghost" href="#quiz"><span class="bi inline"><span class="en">Take the Drill</span><span class="te" lang="te">క్విజ్</span></span></a>
+   </div>
+   <div class="stat-strip staged" style="--sd:.55s">
+    <div class="stat" style="--sc:var(--crimson)"><b>ART. 51A</b><span class="bi"><span class="en">Part IVA of the Constitution</span><span class="te" lang="te">రాజ్యాంగం పార్ట్ ఐవీఏ</span></span></div>
+    <div class="stat" style="--sc:var(--flame)"><b>11 DUTIES</b><span class="bi"><span class="en">Originally 10, the 11th in 2002</span><span class="te" lang="te">అసలు 10, 11వది 2002లో</span></span></div>
+    <div class="stat" style="--sc:var(--gold)"><b>42nd AMDT</b><span class="bi"><span class="en">Added duties in 1976</span><span class="te" lang="te">1976లో విధులు జోడింపు</span></span></div>
+    <div class="stat" style="--sc:var(--teal)"><b>NON-JUSTICIABLE</b><span class="bi"><span class="en">Not directly enforceable in court</span><span class="te" lang="te">కోర్టులో నేరుగా అమలు చేయలేనివి</span></span></div>
+   </div>
+   <div class="exam-row staged" style="--sd:.68s">
+    <span class="chip">UPSC</span><span class="chip">TGPSC · APPSC</span><span class="chip">SSC</span><span class="chip">Police / Group</span><span class="chip acc">✦ = exam hook</span>
+   </div>
+  </div>
+  <div class="hero-art staged" style="--sd:.35s" id="heroArt">
+   <svg viewBox="0 0 490 570" role="img" aria-label="A torch with eleven duty flames orbiting it">
+    <defs>
+     <radialGradient id="gHalo10" cx=".5" cy=".38" r=".6"><stop offset="0" stop-color="#ff8a3c" stop-opacity=".26"/><stop offset="1" stop-color="#ff8a3c" stop-opacity="0"/></radialGradient>
+     <linearGradient id="gFlame10" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8b84b"/><stop offset=".6" stop-color="#ff8a3c"/><stop offset="1" stop-color="#e0484f"/></linearGradient>
+    </defs>
+    <circle cx="245" cy="190" r="200" fill="url(#gHalo10)"/>
+    <!-- orbiting duty flames -->
+    <g class="orbit-slow" style="transform-origin:245px 210px">
+     <circle cx="245" cy="210" r="158" fill="none" stroke="#e8b84b" stroke-width="1" stroke-dasharray="3 6" opacity=".4"/>
+     <g>
+      <circle cx="245.0" cy="52.0" r="14" fill="#e0484f"/><text x="245.0" y="56.0" text-anchor="middle" fill="#fff" font-family="Azeret Mono,monospace" font-size="10" font-weight="700">a</text>
+      <circle cx="330.4" cy="77.1" r="14" fill="#e8b84b"/><text x="330.4" y="81.1" text-anchor="middle" fill="#12080a" font-family="Azeret Mono,monospace" font-size="10" font-weight="700">b</text>
+      <circle cx="388.7" cy="144.4" r="14" fill="#e0484f"/><text x="388.7" y="148.4" text-anchor="middle" fill="#fff" font-family="Azeret Mono,monospace" font-size="10" font-weight="700">c</text>
+      <circle cx="401.4" cy="232.5" r="14" fill="#e0484f"/><text x="401.4" y="236.5" text-anchor="middle" fill="#fff" font-family="Azeret Mono,monospace" font-size="10" font-weight="700">d</text>
+      <circle cx="364.4" cy="313.5" r="14" fill="#e8b84b"/><text x="364.4" y="317.5" text-anchor="middle" fill="#12080a" font-family="Azeret Mono,monospace" font-size="10" font-weight="700">e</text>
+      <circle cx="289.5" cy="361.6" r="14" fill="#e8b84b"/><text x="289.5" y="365.6" text-anchor="middle" fill="#12080a" font-family="Azeret Mono,monospace" font-size="10" font-weight="700">f</text>
+      <circle cx="200.5" cy="361.6" r="14" fill="#2fbfa8"/><text x="200.5" y="365.6" text-anchor="middle" fill="#12080a" font-family="Azeret Mono,monospace" font-size="10" font-weight="700">g</text>
+      <circle cx="125.6" cy="313.5" r="14" fill="#9d6fe0"/><text x="125.6" y="317.5" text-anchor="middle" fill="#fff" font-family="Azeret Mono,monospace" font-size="10" font-weight="700">h</text>
+      <circle cx="88.6" cy="232.5" r="14" fill="#e0484f"/><text x="88.6" y="236.5" text-anchor="middle" fill="#fff" font-family="Azeret Mono,monospace" font-size="10" font-weight="700">i</text>
+      <circle cx="101.3" cy="144.4" r="14" fill="#9d6fe0"/><text x="101.3" y="148.4" text-anchor="middle" fill="#fff" font-family="Azeret Mono,monospace" font-size="10" font-weight="700">j</text>
+      <circle cx="159.6" cy="77.1" r="14" fill="#5b8fd9"/><text x="159.6" y="81.1" text-anchor="middle" fill="#fff" font-family="Azeret Mono,monospace" font-size="10" font-weight="700">k</text>
+     </g>
+    </g>
+    <!-- torch -->
+    <g class="flame-flicker" style="transform-origin:245px 200px">
+     <path d="M245 150 q26 40 0 66 q-26 -26 0 -66z" fill="url(#gFlame10)"/>
+     <path d="M245 168 q14 22 0 36 q-14 -14 0 -36z" fill="#fff3c4" opacity=".9"/>
+    </g>
+    <path d="M238 216 h14 l-4 40 h-6z" fill="#5b4048"/>
+    <rect x="232" y="254" width="26" height="8" rx="3" fill="#e8b84b"/>
+    <text x="245" y="296" text-anchor="middle" fill="#f8ecec" font-family="Eczar,serif" font-size="19" font-weight="700">THE CITIZEN'S OATH</text>
+    <text x="245" y="318" text-anchor="middle" fill="#ffdca8" font-family="Noto Sans Telugu,sans-serif" font-size="12">పౌరుడి ప్రమాణం · ఆర్టికల్ 51ఏ</text>
+    <g transform="translate(70 350)">
+     <rect width="350" height="44" rx="8" fill="#e0484f" opacity=".14" stroke="#e0484f" stroke-width="2"/>
+     <text x="175" y="19" text-anchor="middle" fill="#e8b84b" font-family="Archivo,sans-serif" font-size="13" font-weight="800">10 DUTIES · 42nd AMENDMENT 1976</text>
+     <text x="175" y="36" text-anchor="middle" fill="#ffdca8" font-family="Noto Sans Telugu,sans-serif" font-size="10.5">11వ విధి · 86వ సవరణ 2002 · విద్య</text>
+    </g>
+    <g transform="translate(70 410)">
+     <rect width="350" height="44" rx="8" fill="#2fbfa8" opacity=".14" stroke="#2fbfa8" stroke-width="2"/>
+     <text x="175" y="19" text-anchor="middle" fill="#2fbfa8" font-family="Archivo,sans-serif" font-size="13" font-weight="800">NON-JUSTICIABLE · CITIZENS ONLY</text>
+     <text x="175" y="36" text-anchor="middle" fill="#ffdca8" font-family="Noto Sans Telugu,sans-serif" font-size="10.5">న్యాయసమీక్షకు లోబడవు · పౌరులకు మాత్రమే</text>
+    </g>
+    <text x="245" y="520" text-anchor="middle" fill="#9a7578" font-family="Azeret Mono,monospace" font-size="10" letter-spacing="1">RIGHTS AND DUTIES GO HAND IN HAND</text>
+   </svg>
+  </div>
+ </div>
+
+ <div class="sec-head rv" style="margin-top:50px">
+  <span class="kicker">Syllabus Coverage · Unit 10</span>
+  <h2><span class="bi"><span class="en">The three syllabus topics, mapped</span><span class="te" lang="te">మూడు పాఠ్యాంశాలు — మ్యాప్ చేయబడ్డాయి</span></span></h2>
+ </div>
+ <div class="syl-grid" id="sylGrid"></div>
+</section>
+
+<!-- ===== DUTY TORCH CONSOLE ===== -->
+<section id="console" style="--acc:var(--crimson)">
+ <div class="sec-head rv">
+  <span class="kicker">Live Model · Duty Torch Console</span>
+  <h2><span class="bi"><span class="en">Light up the eleven duties</span><span class="te" lang="te">పదకొండు విధులను వెలిగించండి</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Every control is live. Select a duty to read its full text, toggle the four themes on and off, and switch layouts. The torch flame brightens as more duties are lit, and the verdict names each duty's category, its amendment origin, and why the duties are non-justiciable yet important.</span><span class="te" lang="te">ప్రతి కంట్రోల్ ప్రత్యక్షం. ఒక విధిని ఎంచుకుని దాని పూర్తి పాఠ్యాన్ని చదవండి, నాలుగు అంశాలను ఆన్–ఆఫ్ చేయండి, లేఅవుట్లు మార్చండి. ఎక్కువ విధులు వెలిగే కొద్దీ దివ్వె మంట ప్రకాశవంతమవుతుంది; తీర్పు ప్రతి విధి వర్గం, సవరణ మూలం, విధులు న్యాయసమీక్షకు లోబడకపోయినా ఎందుకు ముఖ్యమో పేర్కొంటుంది.</span></span></p>
+ </div>
+ <div class="dt-wrap rv">
+  <div class="card dt-controls">
+   <h3>Live Controls · ప్రత్యక్ష నియంత్రణలు</h3>
+   <div class="ctl"><label>Select duty · విధి ఎంచుకోండి</label>
+    <select id="cDuty"></select>
+   </div>
+   <div class="ctl" style="margin-bottom:6px"><label style="margin-bottom:2px">Themes · అంశాలు</label></div>
+   <div class="cat-row" id="catRow"></div>
+   <div class="ctl"><label>Flame height · మంట ఎత్తు <output id="oFlame">1.0×</output></label><input type="range" id="cFlame" min="0.5" max="1.8" step="0.05" value="1"></div>
+   <div class="ctl"><label>Orbit radius · కక్ష్య వ్యాసార్థం <output id="oOrbit">150</output></label><input type="range" id="cOrbit" min="110" max="190" step="5" value="150"></div>
+   <div class="ctl"><label>Label size · అక్షర పరిమాణం <output id="oLbl">12</output></label><input type="range" id="cLbl" min="9" max="16" step="1" value="12"></div>
+   <div class="ctl"><label>Playback speed · వేగం <output id="oSpeed">1.0×</output></label><input type="range" id="cSpeed" min="0.25" max="4" step="0.25" value="1"></div>
+   <div class="ctl"><label>Layout · అమరిక</label>
+    <select id="cLayout"><option value="torch" selected>Duty torch · విధుల దివ్వె</option><option value="grid">Duty grid · విధుల గ్రిడ్</option><option value="compare">Rights–Duties–DPSP · హక్కులు–విధులు–ఆదేశాలు</option></select>
+   </div>
+   <div class="ctl"><label>Palette · రంగు పథకం</label>
+    <select id="cTheme"><option value="oath" selected>Crimson oath · రక్త ప్రమాణం</option><option value="ember">Ember night · నిప్పురవ్వ రాత్రి</option><option value="resolve">Steel resolve · ఉక్కు సంకల్పం</option></select>
+   </div>
+   <div class="sw-row"><span>Clause labels · నిబంధన లేబుల్స్</span><label class="sw"><input type="checkbox" id="cLabels" checked><i></i></label></div>
+   <div class="sw-row"><span>86th Amendment badge · 86వ సవరణ గుర్తు</span><label class="sw"><input type="checkbox" id="cAdds" checked><i></i></label></div>
+   <div class="sw-row"><span>Theme guides · అంశ గైడ్స్</span><label class="sw"><input type="checkbox" id="cGuides" checked><i></i></label></div>
+   <div class="sw-row"><span>Chart grid · గ్రిడ్</span><label class="sw"><input type="checkbox" id="cGrid"><i></i></label></div>
+   <div class="sw-row"><span>Loop playback · లూప్</span><label class="sw"><input type="checkbox" id="cLoop"><i></i></label></div>
+   <div class="dt-btns">
+    <button type="button" class="btn sm" id="bPlay">▶ Cycle duties</button>
+    <button type="button" class="btn sm ghost" id="bRandom">🎲 Random</button>
+    <button type="button" class="btn sm ghost" id="bReset">↺ Reset</button>
+    <button type="button" class="btn sm ghost" id="bSvg">⬇ SVG</button>
+    <button type="button" class="btn sm ghost" id="bPng">⬇ PNG</button>
+    <button type="button" class="btn sm" id="bReport" style="grid-column:1/-1">⬇ Duty report</button>
+   </div>
+  </div>
+  <div>
+   <div class="dt-stage" id="dtStage">
+    <svg id="dtSvg" viewBox="0 0 1000 800" role="img" aria-label="Duty torch console lighting the eleven Fundamental Duties"></svg>
+    <div class="dt-hud" id="dtHud"></div>
+    <div class="dt-legend" id="dtLegend"></div>
+   </div>
+   <div class="card verdict" id="verdictBox" aria-live="polite"></div>
+  </div>
+ </div>
+ <div class="hook rv" style="margin-top:16px"><span class="bi"><span class="en"><b>Exam core:</b> Fundamental Duties are in <b>Part IVA, Article 51A</b>, added by the <b>42nd Amendment (1976)</b> on the <b>Swaran Singh Committee's</b> recommendation, borrowing the idea from the <b>USSR</b>. There were <b>10 duties</b>; the <b>86th Amendment (2002)</b> added the 11th — the duty to educate children aged 6–14. They are <b>non-justiciable</b> and apply to <b>citizens only</b>.</span><span class="te" lang="te"><b>పరీక్షా కేంద్రం:</b> ప్రాథమిక విధులు <b>పార్ట్ ఐవీఏ, ఆర్టికల్ 51ఏ</b>లో ఉన్నాయి; <b>స్వరణ్ సింగ్ కమిటీ</b> సిఫార్సుపై <b>42వ సవరణ (1976)</b> జోడించింది; ఆ ఆలోచన <b>యుఎస్ఎస్ఆర్</b> నుంచి అరువు. అసలు <b>10 విధులు</b>; <b>86వ సవరణ (2002)</b> 11వ విధిని — 6–14 ఏళ్ల పిల్లలకు విద్య — జోడించింది. ఇవి <b>న్యాయసమీక్షకు లోబడవు</b>, <b>పౌరులకు మాత్రమే</b> వర్తిస్తాయి.</span></span></div>
+</section>
+
+<!-- ===== ARTICLE 51A ===== -->
+<section id="article51a" style="--acc:var(--gold)">
+ <div class="sec-head rv">
+  <span class="kicker">01 · Article 51A and Part IVA</span>
+  <h2><span class="bi"><span class="en">The oath written into the Constitution</span><span class="te" lang="te">రాజ్యాంగంలో లిఖించిన ప్రమాణం</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Part IVA contains a single Article — 51A — which lists the Fundamental Duties of every citizen. They were not part of the original Constitution; they were inserted by the 42nd Amendment in 1976. The duties remind citizens that while they enjoy rights, they also owe duties to the nation, society and one another.</span><span class="te" lang="te">పార్ట్ ఐవీఏలో ఒకే ఒక్క ఆర్టికల్ — 51ఏ — ఉంటుంది; ఇది ప్రతి పౌరుడి ప్రాథమిక విధులను జాబితా చేస్తుంది. ఇవి అసలు రాజ్యాంగంలో భాగం కాదు; 1976లో 42వ సవరణ చేర్చింది. పౌరులు హక్కులు అనుభవిస్తూనే, దేశానికి, సమాజానికి, ఒకరికొకరు విధులు కూడా ఉన్నాయని ఈ విధులు గుర్తుచేస్తాయి.</span></span></p>
+ </div>
+ <div class="grid-3" id="art51Grid"></div>
+</section>
+
+<!-- ===== ELEVEN DUTIES ===== -->
+<section id="duties" style="--acc:var(--flame)">
+ <div class="sec-head rv">
+  <span class="kicker">02 · The Eleven Duties — Article 51A(a) to (k)</span>
+  <h2><span class="bi"><span class="en">What every citizen owes</span><span class="te" lang="te">ప్రతి పౌరుడి బాధ్యత</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Article 51A lists eleven duties, lettered (a) to (k). Clauses (a) to (j) were added by the 42nd Amendment in 1976; clause (k) was added by the 86th Amendment in 2002. Learn each clause with its theme.</span><span class="te" lang="te">ఆర్టికల్ 51ఏ పదకొండు విధులను (ఏ) నుంచి (కే) వరకు జాబితా చేస్తుంది. (ఏ) నుంచి (జే) వరకు నిబంధనలు 1976లో 42వ సవరణ జోడించింది; (కే) నిబంధనను 2002లో 86వ సవరణ జోడించింది. ప్రతి నిబంధనను దాని అంశంతో నేర్చుకోండి.</span></span></p>
+ </div>
+ <div class="duty-grid" id="dutyGrid"></div>
+</section>
+
+<!-- ===== 42ND AMENDMENT ===== -->
+<section id="amend42" style="--acc:var(--crimson)">
+ <div class="sec-head rv">
+  <span class="kicker">03 · The 42nd Amendment and the Swaran Singh Committee</span>
+  <h2><span class="bi"><span class="en">How the duties entered the Constitution</span><span class="te" lang="te">విధులు రాజ్యాంగంలో ఎలా ప్రవేశించాయి</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">The 42nd Constitutional Amendment Act, 1976 added Part IVA and Article 51A to the Constitution, acting on the recommendation of the Swaran Singh Committee. The idea of listing duties was drawn from the Constitution of the erstwhile USSR.</span><span class="te" lang="te">42వ రాజ్యాంగ సవరణ చట్టం, 1976 స్వరణ్ సింగ్ కమిటీ సిఫార్సు మేరకు రాజ్యాంగానికి పార్ట్ ఐవీఏ, ఆర్టికల్ 51ఏలను జోడించింది. విధుల జాబితా ఆలోచన మాజీ యుఎస్ఎస్ఆర్ రాజ్యాంగం నుంచి తీసుకోబడింది.</span></span></p>
+ </div>
+ <div class="grid-3" id="amend42Grid"></div>
+</section>
+
+<!-- ===== 86TH AMENDMENT ===== -->
+<section id="amend86" style="--acc:var(--navy)">
+ <div class="sec-head rv">
+  <span class="kicker">04 · The 86th Amendment and the Eleventh Duty</span>
+  <h2><span class="bi"><span class="en">The duty to educate a child</span><span class="te" lang="te">బిడ్డకు విద్య నేర్పే విధి</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">The 86th Constitutional Amendment Act, 2002 added clause (k) to Article 51A — the duty of a parent or guardian to provide opportunities for education to a child between six and fourteen years. The same Amendment also inserted Article 21A, making education a Fundamental Right.</span><span class="te" lang="te">86వ రాజ్యాంగ సవరణ చట్టం, 2002 ఆర్టికల్ 51ఏకి (కే) నిబంధనను జోడించింది — ఆరు నుంచి పద్నాలుగు సంవత్సరాల మధ్య వయస్సు గల బిడ్డకు విద్యావకాశాలు కల్పించే తల్లిదండ్రులు లేదా సంరక్షకుడి విధి. అదే సవరణ ఆర్టికల్ 21ఏని కూడా చేర్చింది; విద్యను ప్రాథమిక హక్కుగా చేసింది.</span></span></p>
+ </div>
+ <div class="grid-3" id="amend86Grid"></div>
+</section>
+
+<!-- ===== ENFORCEABILITY ===== -->
+<section id="enforce" style="--acc:var(--teal)">
+ <div class="sec-head rv">
+  <span class="kicker">05 · Enforceability and Civic Responsibility</span>
+  <h2><span class="bi"><span class="en">Moral duties with legal backing through legislation</span><span class="te" lang="te">చట్టాల ద్వారా న్యాయ మద్దతు గల నైతిక విధులు</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Fundamental Duties are non-justiciable: no citizen can be directly punished by a court for failing to perform them. But they are not meaningless — Parliament can give them teeth through ordinary laws, and courts use them to interpret statutes and guide civic conduct.</span><span class="te" lang="te">ప్రాథమిక విధులు న్యాయసమీక్షకు లోబడవు: విధి నిర్వహించకపోతే ఏ పౌరుడినీ కోర్టు నేరుగా శిక్షించలేదు. కానీ అవి అర్థరహితం కాదు — పార్లమెంటు సాధారణ చట్టాల ద్వారా వాటికి పదును ఇవ్వగలదు; కోర్టులు చట్టాల వ్యాఖ్యానానికి, పౌర ప్రవర్తనకు మార్గదర్శకంగా వాటిని ఉపయోగిస్తాయి.</span></span></p>
+ </div>
+ <div class="grid-3" id="enforceGrid"></div>
+</section>
+
+<!-- ===== COMPARE ===== -->
+<section id="compare" style="--acc:var(--violet)">
+ <div class="sec-head rv">
+  <span class="kicker">06 · Rights, Duties and Directives Compared</span>
+  <h2><span class="bi"><span class="en">Three pillars of the constitutional balance</span><span class="te" lang="te">రాజ్యాంగ సమతుల్యం మూడు స్తంభాలు</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Fundamental Rights, Fundamental Duties and Directive Principles together form the conscience of the Constitution. Rights are claims of the citizen against the State; Duties are obligations of the citizen; Directives are obligations of the State. Learn how they differ and how they connect.</span><span class="te" lang="te">ప్రాథమిక హక్కులు, ప్రాథమిక విధులు, ఆదేశిక సూత్రాలు కలిసి రాజ్యాంగ మనస్సాక్షిని ఏర్పరుస్తాయి. హక్కులు పౌరుడి రాష్ట్రంపై దావాలు; విధులు పౌరుడి బాధ్యతలు; ఆదేశాలు రాష్ట్ర బాధ్యతలు. అవి ఎలా భిన్నమో, ఎలా అనుసంధానమో నేర్చుకోండి.</span></span></p>
+ </div>
+ <div class="grid-2" id="compareGrid"></div>
+</section>
+
+<!-- ===== JUDICIAL ===== -->
+<section id="judicial" style="--acc:var(--flame)">
+ <div class="sec-head rv">
+  <span class="kicker">07 · Judicial Use and Committees</span>
+  <h2><span class="bi"><span class="en">How courts and committees keep duties alive</span><span class="te" lang="te">కోర్టులు, కమిటీలు విధులను ఎలా సజీవంగా ఉంచుతాయి</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Although non-justiciable, the Fundamental Duties have been taken seriously by the judiciary and by review committees, which have used them to promote civic education and to support legislation on environment, national honour and education.</span><span class="te" lang="te">న్యాయసమీక్షకు లోబడకపోయినా, ప్రాథమిక విధులను న్యాయవ్యవస్థ, సమీక్షా కమిటీలు తీవ్రంగా పరిగణించాయి; పౌర విద్యను ప్రోత్సహించడానికి, పర్యావరణం, జాతీయ గౌరవం, విద్యపై చట్టాలను సమర్థించడానికి వాటిని ఉపయోగించాయి.</span></span></p>
+ </div>
+ <div class="grid-3" id="judicialGrid"></div>
+</section>
+
+<!-- ===== TIMELINE ===== -->
+<section id="timeline" style="--acc:var(--gold)">
+ <div class="sec-head rv">
+  <span class="kicker">Timeline</span>
+  <h2><span class="bi"><span class="en">From absence to eleven duties</span><span class="te" lang="te">లేకుండా ఉండటం నుంచి పదకొండు విధుల వరకు</span></span></h2>
+ </div>
+ <div class="tl" id="tlWrap"></div>
+</section>
+
+<!-- ===== MIND MAP ===== -->
+<section id="mindmap" style="--acc:var(--navy)">
+ <div class="sec-head rv">
+  <span class="kicker">Interactive Mind Map</span>
+  <h2><span class="bi"><span class="en">One wheel, the whole citizen's oath</span><span class="te" lang="te">ఒకే చక్రం — మొత్తం పౌర ప్రమాణం</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Drag to pan · wheel to zoom · click a branch to fold · click a leaf for its exam note. Twelve live controls; export exactly what you shaped.</span><span class="te" lang="te">లాగి తిప్పండి · వీల్‌తో జూమ్ · శాఖను నొక్కితే ముడుచుకుంటుంది · ఆకును నొక్కితే పరీక్షా నోట్.</span></span></p>
+ </div>
+ <div class="mm-wrap rv">
+  <div class="mm-stage">
+   <svg id="mmSvg" viewBox="0 0 1600 1600" role="application" aria-label="Indian Polity Unit 10 mind map"></svg>
+   <div class="mm-hint">drag · pan &nbsp;|&nbsp; wheel · zoom &nbsp;|&nbsp; click · expand</div>
+  </div>
+  <div class="mm-panel">
+   <div class="card mm-controls">
+    <h3>Live Controls</h3>
+    <div class="ctl"><label>Zoom · జూమ్ <output id="oZoom">1.00×</output></label><input type="range" id="cZoom" min="0.45" max="2.4" step="0.01" value="1"></div>
+    <div class="ctl"><label>Spread · వ్యాప్తి <output id="oSpreadMm">280</output></label><input type="range" id="cSpreadMm" min="220" max="344" step="1" value="280"></div>
+    <div class="ctl"><label>Label size · అక్షరాలు <output id="oLabel">13</output></label><input type="range" id="cLabel" min="10" max="19" step="1" value="13"></div>
+    <div class="ctl"><label>Curve · వంపు <output id="oCurve">45</output></label><input type="range" id="cCurve" min="0" max="100" step="1" value="45"></div>
+    <div class="sw-row"><span>Leaves · ఆకులు</span><label class="sw"><input type="checkbox" id="cLeaves" checked><i></i></label></div>
+    <div class="sw-row"><span>✦ exam badges</span><label class="sw"><input type="checkbox" id="cHooks" checked><i></i></label></div>
+    <div class="sw-row"><span>Slow drift · భ్రమణం</span><label class="sw"><input type="checkbox" id="cDrift"><i></i></label></div>
+    <div class="mm-btns">
+     <button type="button" class="btn sm ghost" id="bExpand">Expand all</button>
+     <button type="button" class="btn sm ghost" id="bCollapse">Collapse all</button>
+     <button type="button" class="btn sm ghost" id="bRandomMM">✦ Random leaf</button>
+     <button type="button" class="btn sm ghost" id="bResetMM">Reset view</button>
+     <button type="button" class="btn sm" id="bExportMM" style="grid-column:1/-1">⬇ Export SVG</button>
+    </div>
+   </div>
+   <div class="card mm-detail" id="mmDetail"></div>
+  </div>
+ </div>
+</section>
+
+<!-- ===== FLOWS ===== -->
+<section id="flows" style="--acc:var(--teal)">
+ <div class="sec-head rv">
+  <span class="kicker">Image Flowcharts</span>
+  <h2><span class="bi"><span class="en">Four diagram images — download as PNG or SVG</span><span class="te" lang="te">నాలుగు చిత్ర పటాలు — PNG లేదా SVG డౌన్‌లోడ్</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Real embedded diagram images: they render instantly, need no internet, and download for your notes. Tap any box for its bilingual exam note.</span><span class="te" lang="te">ఫైల్‌లోనే పొందుపరిచిన నిజమైన చిత్ర పటాలు — తక్షణమే కనిపిస్తాయి, ఇంటర్నెట్ అవసరం లేదు. ఏ బాక్సునైనా నొక్కితే ద్విభాషా పరీక్షా నోట్.</span></span></p>
+ </div>
+
+ <!-- FLOW 1 -->
+ <div class="flow-block rv" style="--fc:#e0484f">
+  <div class="flow-head">
+   <h3><span class="bi"><span class="en">Image 1 · Origin of Article 51A</span><span class="te" lang="te">చిత్రం 1 · ఆర్టికల్ 51ఏ మూలం</span></span></h3>
+   <div class="flow-actions"><button type="button" class="btn sm" data-png="flowOrigin">PNG image</button><button type="button" class="btn sm ghost" data-svg="flowOrigin">SVG</button></div>
+  </div>
+  <div class="flow-frame"><div class="flow-stage">
+   <svg id="flowOrigin" viewBox="0 0 1240 480" role="img" aria-label="Flow from the Swaran Singh Committee to the insertion of Article 51A by the 42nd Amendment">
+    <defs><marker id="aOr1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e0484f"/></marker>
+    <pattern id="pOr1" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#e0484f" stroke-opacity=".06"/></pattern></defs>
+    <rect width="1240" height="480" fill="#1a0d10"/><rect width="1240" height="480" fill="url(#pOr1)"/>
+    <text x="20" y="32" fill="#e0484f" font-family="Azeret Mono,monospace" font-size="13" font-weight="700" letter-spacing="2">SWARAN SINGH → 42nd AMENDMENT → ARTICLE 51A → 10 DUTIES</text>
+    <g stroke="#e0484f" stroke-width="2.4" fill="none" class="fedge" marker-end="url(#aOr1)">
+     <path d="M290 165 L348 165"/><path d="M608 165 L666 165"/><path d="M926 165 L984 165"/>
+     <path d="M1100 225 L1100 280"/>
+    </g>
+    <g class="fnode" data-k="o1" transform="translate(30,105)"><rect class="fbox" width="260" height="120" rx="9" fill="#e0484f14" stroke="#e0484f" stroke-width="2.6"/><text x="130" y="34" text-anchor="middle" fill="#f8ecec" font-size="14" font-weight="700" font-family="Eczar,serif">✦ Swaran Singh Committee</text><text x="130" y="56" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">స్వరణ్ సింగ్ కమిటీ</text><text x="130" y="82" text-anchor="middle" fill="#d4b0b0" font-size="10.5" font-family="Archivo,sans-serif">Recommended adding duties</text><text x="130" y="100" text-anchor="middle" fill="#d4b0b0" font-size="10.5" font-family="Archivo,sans-serif">in 1976</text></g>
+    <g class="fnode" data-k="o2" transform="translate(348,105)"><rect class="fbox" width="260" height="120" rx="9" fill="#ff8a3c14" stroke="#ff8a3c" stroke-width="2.6"/><text x="130" y="34" text-anchor="middle" fill="#f8ecec" font-size="14" font-weight="700" font-family="Eczar,serif">42nd Amendment · 1976</text><text x="130" y="56" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">42వ సవరణ</text><text x="130" y="82" text-anchor="middle" fill="#d4b0b0" font-size="10.5" font-family="Archivo,sans-serif">Inserted Part IVA and</text><text x="130" y="100" text-anchor="middle" fill="#d4b0b0" font-size="10.5" font-family="Archivo,sans-serif">Article 51A</text></g>
+    <g class="fnode" data-k="o3" transform="translate(666,105)"><rect class="fbox" width="260" height="120" rx="9" fill="#e8b84b14" stroke="#e8b84b" stroke-width="2.8"/><text x="130" y="34" text-anchor="middle" fill="#f8ecec" font-size="14" font-weight="700" font-family="Eczar,serif">✦ Article 51A</text><text x="130" y="56" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">ఆర్టికల్ 51ఏ</text><text x="130" y="82" text-anchor="middle" fill="#d4b0b0" font-size="10.5" font-family="Archivo,sans-serif">Lists Fundamental Duties</text><text x="130" y="100" text-anchor="middle" fill="#d4b0b0" font-size="10.5" font-family="Archivo,sans-serif">of every citizen</text></g>
+    <g class="fnode" data-k="o4" transform="translate(984,105)"><rect class="fbox" width="226" height="120" rx="9" fill="#2fbfa814" stroke="#2fbfa8" stroke-width="2.8"/><text x="113" y="34" text-anchor="middle" fill="#f8ecec" font-size="14" font-weight="700" font-family="Eczar,serif">10 Duties</text><text x="113" y="56" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">10 విధులు</text><text x="113" y="82" text-anchor="middle" fill="#d4b0b0" font-size="10.5" font-family="Archivo,sans-serif">Clauses (a) to (j)</text><text x="113" y="100" text-anchor="middle" fill="#d4b0b0" font-size="10.5" font-family="Archivo,sans-serif">originally</text></g>
+    <g class="fnode" data-k="o5" transform="translate(950,280)"><rect class="fbox" width="260" height="120" rx="9" fill="#5b8fd914" stroke="#5b8fd9" stroke-width="2.6"/><text x="130" y="34" text-anchor="middle" fill="#f8ecec" font-size="14" font-weight="700" font-family="Eczar,serif">86th Amendment · 2002</text><text x="130" y="56" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">86వ సవరణ</text><text x="130" y="82" text-anchor="middle" fill="#d4b0b0" font-size="10.5" font-family="Archivo,sans-serif">Added clause (k) — 11th duty</text><text x="130" y="100" text-anchor="middle" fill="#d4b0b0" font-size="10.5" font-family="Archivo,sans-serif">to educate children 6–14</text></g>
+    <text x="20" y="446" fill="#d4b0b0" font-size="12" font-family="Archivo,sans-serif">✦ Duties were not in the original Constitution; they were added in 1976, inspired by the USSR.</text>
+   </svg>
+  </div><div class="flow-cap"><span>IMG-01 · origin-of-51A · 1240×480</span><span>1976 → 2002</span></div></div>
+  <div class="card flow-detail" data-detail="flowOrigin"></div>
+ </div>
+
+ <!-- FLOW 2 -->
+ <div class="flow-block rv" style="--fc:#e8b84b">
+  <div class="flow-head">
+   <h3><span class="bi"><span class="en">Image 2 · The eleven duties grouped</span><span class="te" lang="te">చిత్రం 2 · పదకొండు విధుల సమూహాలు</span></span></h3>
+   <div class="flow-actions"><button type="button" class="btn sm" data-png="flowDuties">PNG image</button><button type="button" class="btn sm ghost" data-svg="flowDuties">SVG</button></div>
+  </div>
+  <div class="flow-frame"><div class="flow-stage">
+   <svg id="flowDuties" viewBox="0 0 1240 680" role="img" aria-label="The eleven Fundamental Duties grouped by theme">
+    <defs><marker id="aDu2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e8b84b"/></marker>
+    <pattern id="pDu2" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#e8b84b" stroke-opacity=".06"/></pattern></defs>
+    <rect width="1240" height="680" fill="#1a0d10"/><rect width="1240" height="680" fill="url(#pDu2)"/>
+    <text x="20" y="32" fill="#e8b84b" font-family="Azeret Mono,monospace" font-size="13" font-weight="700" letter-spacing="2">ARTICLE 51A · ELEVEN DUTIES BY THEME</text>
+    <g stroke="#e8b84b" stroke-width="2" fill="none" class="fedge" marker-end="url(#aDu2)">
+     <path d="M620 130 L620 180"/><path d="M620 180 L220 260"/><path d="M620 180 L620 260"/><path d="M620 180 L1020 260"/>
+    </g>
+    <g class="fnode" data-k="d0" transform="translate(470,70)"><rect class="fbox" width="300" height="60" rx="30" fill="#e0484f14" stroke="#e0484f" stroke-width="2.4"/><text x="150" y="26" text-anchor="middle" fill="#f8ecec" font-size="14" font-weight="700" font-family="Eczar,serif">FUNDAMENTAL DUTIES</text><text x="150" y="46" text-anchor="middle" fill="#ffdca8" font-size="11.5" font-family="Noto Sans Telugu,sans-serif">ప్రాథమిక విధులు · 51ఏ (ఏ–కే)</text></g>
+    <g class="fnode" data-k="d1" transform="translate(30,260)"><rect class="fbox" width="380" height="360" rx="10" fill="#e0484f12" stroke="#e0484f" stroke-width="2.6"/><text x="190" y="34" text-anchor="middle" fill="#e0484f" font-size="15" font-weight="700" font-family="Eczar,serif">NATION &amp; CONSTITUTION</text><text x="190" y="56" text-anchor="middle" fill="#ffdca8" font-size="11.5" font-family="Noto Sans Telugu,sans-serif">జాతీయత, రాజ్యాంగం</text>
+     <g font-family="Archivo,sans-serif" font-size="12" fill="#f8ecec">
+      <text x="24" y="92">(a) Respect Constitution, Flag, Anthem</text>
+      <text x="24" y="124">(c) Uphold sovereignty, unity, integrity</text>
+      <text x="24" y="156">(d) Defend the country</text>
+      <text x="24" y="188">(i) Safeguard public property</text>
+     </g>
+     <g font-family="Azeret Mono,monospace" font-size="10" fill="#9a7578">
+      <text x="24" y="112">(ఏ) రాజ్యాంగం, జెండా, గీతం గౌరవం</text>
+      <text x="24" y="144">(సి) సార్వభౌమాధికారం, ఐక్యత కాపాడటం</text>
+      <text x="24" y="176">(డి) దేశ రక్షణ</text>
+      <text x="24" y="208">(ఐ) ప్రజా ఆస్తి సంరక్షణ</text>
+     </g>
+    </g>
+    <g class="fnode" data-k="d2" transform="translate(430,260)"><rect class="fbox" width="380" height="360" rx="10" fill="#e8b84b12" stroke="#e8b84b" stroke-width="2.6"/><text x="190" y="34" text-anchor="middle" fill="#e8b84b" font-size="15" font-weight="700" font-family="Eczar,serif">SOCIETY · CULTURE · ENVIRONMENT</text><text x="190" y="56" text-anchor="middle" fill="#ffdca8" font-size="11.5" font-family="Noto Sans Telugu,sans-serif">సమాజం, సంస్కృతి, పర్యావరణం</text>
+     <g font-family="Archivo,sans-serif" font-size="12" fill="#f8ecec">
+      <text x="24" y="92">(b) Cherish freedom-struggle ideals</text>
+      <text x="24" y="124">(e) Harmony; dignity of women</text>
+      <text x="24" y="156">(f) Preserve composite culture</text>
+      <text x="24" y="188">(g) Protect environment</text>
+     </g>
+     <g font-family="Azeret Mono,monospace" font-size="10" fill="#9a7578">
+      <text x="24" y="112">(బి) స్వాతంత్ర్య ఆదర్శాలు</text>
+      <text x="24" y="144">(ఇ) సామరస్యం; మహిళా గౌరవం</text>
+      <text x="24" y="176">(ఎఫ్) సమ్మిశ్ర సంస్కృతి భద్రత</text>
+      <text x="24" y="208">(జి) పర్యావరణ రక్షణ</text>
+     </g>
+    </g>
+    <g class="fnode" data-k="d3" transform="translate(830,260)"><rect class="fbox" width="380" height="360" rx="10" fill="#9d6fe012" stroke="#9d6fe0" stroke-width="2.6"/><text x="190" y="34" text-anchor="middle" fill="#9d6fe0" font-size="15" font-weight="700" font-family="Eczar,serif">SELF · EXCELLENCE · EDUCATION</text><text x="190" y="56" text-anchor="middle" fill="#ffdca8" font-size="11.5" font-family="Noto Sans Telugu,sans-serif">వ్యక్తిత్వం, శ్రేష్ఠత, విద్య</text>
+     <g font-family="Archivo,sans-serif" font-size="12" fill="#f8ecec">
+      <text x="24" y="92">(h) Scientific temper, humanism</text>
+      <text x="24" y="124">(j) Strive for excellence</text>
+      <text x="24" y="156">(k) Educate children 6–14</text>
+      <text x="24" y="188" fill="#5b8fd9">✦ (k) added by 86th Amendment</text>
+     </g>
+     <g font-family="Azeret Mono,monospace" font-size="10" fill="#9a7578">
+      <text x="24" y="112">(హెచ్) శాస్త్రీయ దృక్పథం, మానవత్వం</text>
+      <text x="24" y="144">(జే) శ్రేష్ఠత కోసం కృషి</text>
+      <text x="24" y="176">(కే) 6–14 పిల్లలకు విద్య</text>
+      <text x="24" y="208" fill="#5b8fd9">✦ 86వ సవరణ జోడించింది</text>
+     </g>
+    </g>
+    <text x="20" y="652" fill="#d4b0b0" font-size="12" font-family="Archivo,sans-serif">✦ Eleven duties total: (a)–(j) from 1976; (k) added in 2002.</text>
+   </svg>
+  </div><div class="flow-cap"><span>IMG-02 · eleven-duties · 1240×680</span><span>3 themes</span></div></div>
+  <div class="card flow-detail" data-detail="flowDuties"></div>
+ </div>
+
+ <!-- FLOW 3 -->
+ <div class="flow-block rv" style="--fc:#2fbfa8">
+  <div class="flow-head">
+   <h3><span class="bi"><span class="en">Image 3 · Rights, Duties and Directives</span><span class="te" lang="te">చిత్రం 3 · హక్కులు, విధులు, ఆదేశాలు</span></span></h3>
+   <div class="flow-actions"><button type="button" class="btn sm" data-png="flowTriad">PNG image</button><button type="button" class="btn sm ghost" data-svg="flowTriad">SVG</button></div>
+  </div>
+  <div class="flow-frame"><div class="flow-stage">
+   <svg id="flowTriad" viewBox="0 0 1240 640" role="img" aria-label="Comparison of Fundamental Rights, Fundamental Duties and Directive Principles">
+    <defs><marker id="aTr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2fbfa8"/></marker>
+    <pattern id="pTr3" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#2fbfa8" stroke-opacity=".06"/></pattern></defs>
+    <rect width="1240" height="640" fill="#1a0d10"/><rect width="1240" height="640" fill="url(#pTr3)"/>
+    <text x="20" y="32" fill="#2fbfa8" font-family="Azeret Mono,monospace" font-size="13" font-weight="700" letter-spacing="2">THE CONSTITUTIONAL TRIAD</text>
+    <g stroke="#2fbfa8" stroke-width="2" fill="none" class="fedge" marker-end="url(#aTr3)">
+     <path d="M620 140 L620 200"/><path d="M620 200 L220 280"/><path d="M620 200 L620 280"/><path d="M620 200 L1020 280"/>
+    </g>
+    <g class="fnode" data-k="t0" transform="translate(470,80)"><rect class="fbox" width="300" height="60" rx="30" fill="#e8b84b14" stroke="#e8b84b" stroke-width="2.4"/><text x="150" y="26" text-anchor="middle" fill="#e8b84b" font-size="14" font-weight="700" font-family="Eczar,serif">CONSCIENCE OF THE CONSTITUTION</text><text x="150" y="46" text-anchor="middle" fill="#ffdca8" font-size="11.5" font-family="Noto Sans Telugu,sans-serif">రాజ్యాంగ మనస్సాక్షి</text></g>
+    <g class="fnode" data-k="t1" transform="translate(40,280)"><rect class="fbox" width="360" height="280" rx="10" fill="#e0484f12" stroke="#e0484f" stroke-width="2.6"/><text x="180" y="36" text-anchor="middle" fill="#e0484f" font-size="15" font-weight="700" font-family="Eczar,serif">FUNDAMENTAL RIGHTS</text><text x="180" y="58" text-anchor="middle" fill="#ffdca8" font-size="11.5" font-family="Noto Sans Telugu,sans-serif">ప్రాథమిక హక్కులు</text>
+     <g font-family="Archivo,sans-serif" font-size="12" fill="#f8ecec">
+      <text x="24" y="96">Part III · Articles 12–35</text>
+      <text x="24" y="124">Claims of citizen vs State</text>
+      <text x="24" y="152">Justiciable · enforceable</text>
+      <text x="24" y="180">Mostly negative (restrain)</text>
+     </g></g>
+    <g class="fnode" data-k="t2" transform="translate(440,280)"><rect class="fbox" width="360" height="280" rx="10" fill="#2fbfa812" stroke="#2fbfa8" stroke-width="2.6"/><text x="180" y="36" text-anchor="middle" fill="#2fbfa8" font-size="15" font-weight="700" font-family="Eczar,serif">FUNDAMENTAL DUTIES</text><text x="180" y="58" text-anchor="middle" fill="#ffdca8" font-size="11.5" font-family="Noto Sans Telugu,sans-serif">ప్రాథమిక విధులు</text>
+     <g font-family="Archivo,sans-serif" font-size="12" fill="#f8ecec">
+      <text x="24" y="96">Part IVA · Article 51A</text>
+      <text x="24" y="124">Obligations of the citizen</text>
+      <text x="24" y="152">Non-justiciable</text>
+      <text x="24" y="180">Positive (what to do)</text>
+     </g></g>
+    <g class="fnode" data-k="t3" transform="translate(840,280)"><rect class="fbox" width="360" height="280" rx="10" fill="#9d6fe012" stroke="#9d6fe0" stroke-width="2.6"/><text x="180" y="36" text-anchor="middle" fill="#9d6fe0" font-size="15" font-weight="700" font-family="Eczar,serif">DIRECTIVE PRINCIPLES</text><text x="180" y="58" text-anchor="middle" fill="#ffdca8" font-size="11.5" font-family="Noto Sans Telugu,sans-serif">ఆదేశిక సూత్రాలు</text>
+     <g font-family="Archivo,sans-serif" font-size="12" fill="#f8ecec">
+      <text x="24" y="96">Part IV · Articles 36–51</text>
+      <text x="24" y="124">Obligations of the State</text>
+      <text x="24" y="152">Non-justiciable</text>
+      <text x="24" y="180">Positive (what State should do)</text>
+     </g></g>
+    <text x="20" y="612" fill="#d4b0b0" font-size="12" font-family="Archivo,sans-serif">✦ Rights are claims against the State; Duties are the citizen's obligations; Directives are the State's obligations.</text>
+   </svg>
+  </div><div class="flow-cap"><span>IMG-03 · rights-duties-dpsp · 1240×640</span><span>the triad</span></div></div>
+  <div class="card flow-detail" data-detail="flowTriad"></div>
+ </div>
+
+ <!-- FLOW 4 -->
+ <div class="flow-block rv" style="--fc:#5b8fd9">
+  <div class="flow-head">
+   <h3><span class="bi"><span class="en">Image 4 · The 86th Amendment link</span><span class="te" lang="te">చిత్రం 4 · 86వ సవరణ అనుసంధానం</span></span></h3>
+   <div class="flow-actions"><button type="button" class="btn sm" data-png="flowLink">PNG image</button><button type="button" class="btn sm ghost" data-svg="flowLink">SVG</button></div>
+  </div>
+  <div class="flow-frame"><div class="flow-stage">
+   <svg id="flowLink" viewBox="0 0 1240 400" role="img" aria-label="How the 86th Amendment linked the duty to educate with the right to education">
+    <defs><marker id="aLi4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5b8fd9"/></marker>
+    <pattern id="pLi4" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#5b8fd9" stroke-opacity=".06"/></pattern></defs>
+    <rect width="1240" height="400" fill="#1a0d10"/><rect width="1240" height="400" fill="url(#pLi4)"/>
+    <text x="20" y="32" fill="#5b8fd9" font-family="Azeret Mono,monospace" font-size="13" font-weight="700" letter-spacing="2">86th AMENDMENT · RIGHT + DUTY OF EDUCATION</text>
+    <g stroke="#5b8fd9" stroke-width="2.6" fill="none" class="fedge" marker-end="url(#aLi4)">
+     <path d="M400 165 L520 165"/><path d="M720 165 L840 165"/>
+    </g>
+    <g class="fnode" data-k="l1" transform="translate(40,105)"><rect class="fbox" width="360" height="120" rx="10" fill="#5b8fd914" stroke="#5b8fd9" stroke-width="2.8"/><text x="180" y="34" text-anchor="middle" fill="#5b8fd9" font-size="14" font-weight="700" font-family="Eczar,serif">✦ 86th AMENDMENT · 2002</text><text x="180" y="56" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">86వ సవరణ · 2002</text><text x="180" y="84" text-anchor="middle" fill="#d4b0b0" font-size="10.5" font-family="Archivo,sans-serif">Linked a right and a duty together</text><text x="180" y="102" text-anchor="middle" fill="#d4b0b0" font-size="10.5" font-family="Archivo,sans-serif">హక్కును, విధిని కలిపింది</text></g>
+    <g class="fnode" data-k="l2" transform="translate(520,105)"><rect class="fbox" width="200" height="120" rx="10" fill="#2fbfa814" stroke="#2fbfa8" stroke-width="2.6"/><text x="100" y="34" text-anchor="middle" fill="#2fbfa8" font-size="14" font-weight="700" font-family="Eczar,serif">ART 21A</text><text x="100" y="56" text-anchor="middle" fill="#ffdca8" font-size="11" font-family="Noto Sans Telugu,sans-serif">ఆర్ట్ 21ఏ</text><text x="100" y="84" text-anchor="middle" fill="#d4b0b0" font-size="10" font-family="Archivo,sans-serif">Right to education</text><text x="100" y="100" text-anchor="middle" fill="#d4b0b0" font-size="10" font-family="Noto Sans Telugu,sans-serif">విద్యా హక్కు</text></g>
+    <g class="fnode" data-k="l3" transform="translate(840,105)"><rect class="fbox" width="360" height="120" rx="10" fill="#e8b84b14" stroke="#e8b84b" stroke-width="2.8"/><text x="180" y="34" text-anchor="middle" fill="#e8b84b" font-size="14" font-weight="700" font-family="Eczar,serif">ART 51A(k)</text><text x="180" y="56" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">ఆర్ట్ 51ఏ(కే)</text><text x="180" y="84" text-anchor="middle" fill="#d4b0b0" font-size="10.5" font-family="Archivo,sans-serif">Duty to educate child aged 6–14</text><text x="180" y="102" text-anchor="middle" fill="#d4b0b0" font-size="10.5" font-family="Noto Sans Telugu,sans-serif">6–14 ఏళ్ల బిడ్డకు విద్య విధి</text></g>
+    <g class="fnode" data-k="l4" transform="translate(220,280)"><rect class="fbox" width="800" height="70" rx="10" fill="#e0484f12" stroke="#e0484f" stroke-width="2.8"/><text x="400" y="30" text-anchor="middle" fill="#e0484f" font-size="13.5" font-weight="700" font-family="Eczar,serif">✦ The State provides the right; the parent performs the duty</text><text x="400" y="52" text-anchor="middle" fill="#ffdca8" font-size="12" font-family="Noto Sans Telugu,sans-serif">రాష్ట్రం హక్కును ఇస్తుంది; తల్లిదండ్రులు విధిని నిర్వహిస్తారు</text></g>
+    <text x="20" y="370" fill="#d4b0b0" font-size="12" font-family="Archivo,sans-serif">✦ The 86th Amendment is the only amendment that added a Fundamental Duty.</text>
+   </svg>
+  </div><div class="flow-cap"><span>IMG-04 · 86th-amendment-link · 1240×400</span><span>21A + 51A(k)</span></div></div>
+  <div class="card flow-detail" data-detail="flowLink"></div>
+ </div>
+</section>
+
+<!-- ===== LOOKUPS ===== -->
+<section id="lookups" style="--acc:var(--flame)">
+ <div class="sec-head rv">
+  <span class="kicker">Rapid Revision Lookups</span>
+  <h2><span class="bi"><span class="en">Ten tables. Every fact an examiner loves.</span><span class="te" lang="te">పది పట్టికలు — పరీక్షకు ప్రాణమైన ప్రతి వాస్తవం.</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Search across English &amp; Telugu, switch tabs, export CSV. Exam-trap notes flag the classic confusions.</span><span class="te" lang="te">ఇంగ్లిష్–తెలుగు రెండింటిలోనూ వెతకండి, ట్యాబులు మార్చండి, CSV ఎగుమతి.</span></span></p>
+ </div>
+ <div class="rv">
+  <div class="lk-toolbar">
+   <div class="lk-tabs" id="lkTabs" role="tablist"></div>
+   <div class="lk-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5 5"/></svg><input id="lkSearch" type="text" placeholder="Search facts / వెతకండి…" aria-label="Search lookup tables"></div>
+  </div>
+  <div class="lk-meta"><span class="cnt-txt" id="lkCount"></span><button type="button" class="btn sm ghost" id="lkCsv">⬇ CSV</button></div>
+  <div class="tbl-wrap"><table id="lkTable"><thead></thead><tbody></tbody></table></div>
+  <div class="hook lk-note" id="lkNote"></div>
+ </div>
+</section>
+
+<!-- ===== MEMORY ===== -->
+<section id="memory" style="--acc:var(--gold)">
+ <div class="sec-head rv">
+  <span class="kicker">Memory Hooks · జ్ఞాపక సూత్రాలు</span>
+  <h2><span class="bi"><span class="en">Sixteen shortcuts that lock the facts in</span><span class="te" lang="te">వాస్తవాలను బంధించే 16 షార్ట్‌కట్‌లు</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Read the hook → hide the mapping → recall aloud → reveal. That 20-second loop is active recall.</span><span class="te" lang="te">సూత్రం చదవండి → జాబితా దాచండి → గట్టిగా జ్ఞాపకం చేసుకోండి → సరిచూడండి.</span></span></p>
+ </div>
+ <div class="mn-toolbar rv" id="mnToolbar"></div>
+ <div class="mn-grid" id="mnGrid"></div>
+</section>
+
+<!-- ===== QUIZ ===== -->
+<section id="quiz" style="--acc:var(--teal)">
+ <div class="sec-head rv">
+  <span class="kicker">Exam Drill</span>
+  <h2><span class="bi"><span class="en">Eighteen questions. Instant verdicts.</span><span class="te" lang="te">పద్దెనిమిది ప్రశ్నలు — తక్షణ తీర్పు.</span></span></h2>
+  <p class="lede"><span class="bi"><span class="en">Keys <span class="kbd">1</span>–<span class="kbd">4</span> answer, <span class="kbd">Enter</span> advances. Best score saved on this device.</span><span class="te" lang="te"><span class="kbd">1</span>–<span class="kbd">4</span> కీలతో సమాధానం, <span class="kbd">Enter</span>తో ముందుకు.</span></span></p>
+ </div>
+ <div class="card quiz-shell rv" id="quizBox" aria-live="polite"></div>
+</section>
+</main>
+
+<footer>
+ <div class="foot-in">
+  <div>
+   <div class="foot-brand">DUTY FLAME CODEX · విధుల మంట కోడెక్స్</div>
+   <p><span class="bi"><span class="en">Unit 10: Fundamental Duties. Firm anchors: Part IVA, Article 51A; added by the 42nd Amendment (1976) on the Swaran Singh Committee's recommendation, borrowing the idea from the USSR; originally ten duties; the 86th Amendment (2002) added clause (k) on educating children aged 6–14; duties are non-justiciable and apply to citizens only, yet Parliament may enforce them by law and courts use them in interpretation. The Duty Torch Console is a schematic teaching model, not an official record. Verify against the latest official text before the examination.</span><span class="te" lang="te">యూనిట్ 10: ప్రాథమిక విధులు. స్థిర ఆధారాలు: పార్ట్ ఐవీఏ, ఆర్టికల్ 51ఏ; స్వరణ్ సింగ్ కమిటీ సిఫార్సుపై 42వ సవరణ (1976) జోడించింది, ఆ ఆలోచన యుఎస్ఎస్ఆర్ నుంచి అరువు; అసలు పది విధులు; 86వ సవరణ (2002) 6–14 ఏళ్ల పిల్లల విద్యపై (కే) నిబంధన జోడించింది; విధులు న్యాయసమీక్షకు లోబడవు, పౌరులకు మాత్రమే వర్తిస్తాయి; అయినా పార్లమెంటు చట్టం ద్వారా అమలు చేయవచ్చు, కోర్టులు వ్యాఖ్యానంలో వాటిని ఉపయోగిస్తాయి. విధుల దివ్వె కన్సోల్ బోధనా నమూనా, అధికారిక రికార్డు కాదు. పరీక్షకు ముందు తాజా అధికారిక పాఠ్యంతో ధృవీకరించండి.</span></span></p>
+  </div>
+  <div>
+   <h4>Verify &amp; extend</h4>
+   <ul>
+    <li><a href="https://legislative.gov.in" target="_blank" rel="noopener noreferrer">legislative.gov.in — Constitution</a></li>
+    <li><a href="https://www.indiacode.nic.in" target="_blank" rel="noopener noreferrer">indiacode.nic.in — India Code</a></li>
+    <li><a href="https://main.sci.gov.in" target="_blank" rel="noopener noreferrer">sci.gov.in — Supreme Court</a></li>
+    <li><a href="https://www.upsc.gov.in" target="_blank" rel="noopener noreferrer">upsc.gov.in — syllabi &amp; papers</a></li>
+   </ul>
+  </div>
+  <div>
+   <h4>Shortcuts · షార్ట్‌కట్‌లు</h4>
+   <ul>
+    <li><span class="kbd">L</span> — cycle language / భాష</li>
+    <li><span class="kbd">Space</span> — cycle duties</li>
+    <li><span class="kbd">←</span> <span class="kbd">→</span> — step one duty</li>
+    <li><span class="kbd">1</span>–<span class="kbd">4</span> — quiz answers</li>
+   </ul>
+  </div>
+ </div>
+</footer>
+
+<button type="button" id="toTop" aria-label="Back to top">↑</button>
+<div id="toast" role="status"></div>
+
+<script>
+"use strict";
+/* ===== helpers ===== */
+const B=(e,t)=>({e,t});
+const bi=(o,inline)=>`<span class="bi${inline?" inline":""}"><span class="en">${o.e}</span><span class="te" lang="te">${o.t}</span></span>`;
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const lang=()=>document.body.dataset.lang;
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),2400);}
+function copyText(txt,msg){const done=()=>toast(msg);const fb=()=>{const ta=document.createElement("textarea");ta.value=txt;ta.style.cssText="position:fixed;opacity:0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done();}catch(e){toast("Copy failed — select manually");}ta.remove();};
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(fb);}else fb();}
+function saveBlob(name,blob){const u=URL.createObjectURL(blob);const a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);}
+function download(name,content,type){saveBlob(name,new Blob([content],{type}));}
+function cardHTML(d){return `<div class="card info-card rv" style="--ic:${d.c}"><h4>${bi(d.t)}</h4><p>${bi(d.b)}</p>${d.tags?`<div class="tags">${d.tags.map(t=>`<span class="chip">${t}</span>`).join("")}</div>`:""}</div>`;}
+
+/* ===== DUTY DATA ===== */
+const CATS=[
+ {key:"nation",c:"#e0484f",t:B("Nation & Constitution","జాతీయత, రాజ్యాంగం")},
+ {key:"society",c:"#e8b84b",t:B("Society & Culture","సమాజం, సంస్కృతి")},
+ {key:"environment",c:"#2fbfa8",t:B("Environment","పర్యావరణం")},
+ {key:"self",c:"#9d6fe0",t:B("Self, Excellence & Education","వ్యక్తిత్వం, శ్రేష్ఠత, విద్య")}
+];
+const CATMAP={};CATS.forEach(c=>CATMAP[c.key]=c);
+const DUTIES=[
+ {key:"a",cat:"nation",c:"#e0484f",t:B("Respect the Constitution","రాజ్యాంగాన్ని గౌరవించడం"),full:B("Abide by the Constitution and respect its ideals and institutions, the National Flag and the National Anthem.","రాజ్యాంగాన్ని పాటించడం, దాని ఆదర్శాలు, సంస్థలు, జాతీయ జెండా, జాతీయ గీతాలను గౌరవించడం.")},
+ {key:"b",cat:"society",c:"#e8b84b",t:B("Cherish freedom ideals","స్వాతంత్ర్య ఆదర్శాలను ఆదరించడం"),full:B("Cherish and follow the noble ideals that inspired the national struggle for freedom.","జాతీయ స్వాతంత్ర్య పోరాటానికి స్ఫూర్తినిచ్చిన ఉన్నత ఆదర్శాలను ఆదరించి, అనుసరించడం.")},
+ {key:"c",cat:"nation",c:"#e0484f",t:B("Uphold sovereignty & unity","సార్వభౌమాధికారం, ఐక్యత కాపాడటం"),full:B("Uphold and protect the sovereignty, unity and integrity of India.","భారతదేశ సార్వభౌమాధికారం, ఐక్యత, సమగ్రతలను కాపాడి, రక్షించడం.")},
+ {key:"d",cat:"nation",c:"#e0484f",t:B("Defend the country","దేశాన్ని రక్షించడం"),full:B("Defend the country and render national service when called upon to do so.","దేశాన్ని రక్షించడం, పిలుపు వచ్చినప్పుడు జాతీయ సేవ చేయడం.")},
+ {key:"e",cat:"society",c:"#e8b84b",t:B("Promote harmony","సామరస్యాన్ని పెంపొందించడం"),full:B("Promote harmony and common brotherhood among all people; renounce practices derogatory to the dignity of women.","మత, భాషా, ప్రాంతీయ వైవిధ్యాలను అధిగమించి అందరి మధ్య సామరస్యం, సోదరభావం పెంపొందించడం; మహిళల గౌరవాన్ని తగ్గించే ఆచారాలను త్యజించడం.")},
+ {key:"f",cat:"society",c:"#e8b84b",t:B("Preserve composite culture","సమ్మిశ్ర సంస్కృతిని భద్రపరచడం"),full:B("Value and preserve the rich heritage of India's composite culture.","భారత సమ్మిశ్ర సంస్కృతి గొప్ప వారసత్వాన్ని విలువ చేసి, భద్రపరచడం.")},
+ {key:"g",cat:"environment",c:"#2fbfa8",t:B("Protect the environment","పర్యావరణాన్ని రక్షించడం"),full:B("Protect and improve the natural environment — forests, lakes, rivers and wildlife — and have compassion for living creatures.","అడవులు, సరస్సులు, నదులు, వన్యప్రాణులు సహా సహజ పర్యావరణాన్ని రక్షించి, మెరుగుపరచడం; జీవులపై కరుణ చూపడం.")},
+ {key:"h",cat:"self",c:"#9d6fe0",t:B("Develop scientific temper","శాస్త్రీయ దృక్పథం పెంపొందించడం"),full:B("Develop scientific temper, humanism and the spirit of inquiry and reform.","శాస్త్రీయ దృక్పథం, మానవత్వం, అన్వేషణ, సంస్కరణ స్ఫూర్తిని పెంపొందించడం.")},
+ {key:"i",cat:"nation",c:"#e0484f",t:B("Safeguard public property","ప్రజా ఆస్తిని కాపాడటం"),full:B("Safeguard public property and abjure violence.","ప్రజా ఆస్తిని కాపాడటం, హింసను త్యజించడం.")},
+ {key:"j",cat:"self",c:"#9d6fe0",t:B("Strive for excellence","శ్రేష్ఠత కోసం కృషి చేయడం"),full:B("Strive towards excellence in all spheres of individual and collective activity.","వ్యక్తిగత, సామూహిక కార్యకలాపాల అన్ని రంగాలలో శ్రేష్ఠత కోసం కృషి చేయడం.")},
+ {key:"k",cat:"self",c:"#5b8fd9",t:B("Educate children 6–14","6–14 పిల్లలకు విద్య"),full:B("Provide opportunities for education to a child or ward between six and fourteen years.","ఆరు నుంచి పద్నాలుగు సంవత్సరాల మధ్య వయస్సు గల బిడ్డకు లేదా సంరక్షితునికి విద్యావకాశాలు కల్పించడం."),added:"86th Amendment, 2002"}
+];
+
+/* ===== SYLLABUS ===== */
+const SYLLABUS=[
+ {n:"A",sc:"var(--crimson)",t:B("Article 51A and the 42nd Constitutional Amendment","ఆర్టికల్ 51ఏ, 42వ రాజ్యాంగ సవరణ"),k:[B("Part IVA · single Article 51A","పార్ట్ ఐవీఏ · ఒక్క ఆర్టికల్ 51ఏ"),B("Swaran Singh Committee · USSR source","స్వరణ్ సింగ్ కమిటీ · యుఎస్ఎస్ఆర్ మూలం")],go:"#article51a",gl:B("Article 51A","ఆర్టికల్ 51ఏ")},
+ {n:"B",sc:"var(--flame)",t:B("The eleven duties and the 86th Amendment addition","పదకొండు విధులు, 86వ సవరణ చేర్పు"),k:[B("Clauses (a) to (k) with themes","(ఏ) నుంచి (కే) నిబంధనలు, అంశాలతో"),B("Clause (k): educate children 6–14","(కే) నిబంధన: 6–14 పిల్లలకు విద్య")],go:"#duties",gl:B("Eleven Duties","పదకొండు విధులు")},
+ {n:"C",sc:"var(--navy)",t:B("Enforceability, civic responsibility and judicial use","అమలు, పౌర బాధ్యత, న్యాయ వినియోగం"),k:[B("Non-justiciable but not meaningless","న్యాయసమీక్షకు లోబడవు కానీ అర్థరహితం కావు"),B("Parliament can enforce by law","పార్లమెంటు చట్టం ద్వారా అమలు చేయవచ్చు")],go:"#enforce",gl:B("Enforceability","అమలు")}
+];
+
+/* ===== CONTENT ===== */
+const ART51=[
+ {c:"var(--gold)",t:B("Part IVA · Article 51A","పార్ట్ ఐవీఏ · ఆర్టికల్ 51ఏ"),b:B("Fundamental Duties are in Part IVA, which has only one Article — 51A.","ప్రాథమిక విధులు పార్ట్ ఐవీఏలో ఉన్నాయి; ఇందులో ఒక్క ఆర్టికల్ — 51ఏ — మాత్రమే ఉంటుంది."),tags:["✦ Part IVA"]},
+ {c:"var(--crimson)",t:B("Not in the original Constitution","అసలు రాజ్యాంగంలో లేవు"),b:B("The original Constitution did not contain Fundamental Duties; they were added by the 42nd Amendment in 1976.","అసలు రాజ్యాంగంలో ప్రాథమిక విధులు లేవు; 1976లో 42వ సవరణ జోడించింది."),tags:["✦ added 1976"]},
+ {c:"var(--flame)",t:B("For citizens only","పౌరులకు మాత్రమే"),b:B("Fundamental Duties apply only to citizens, not to foreigners.","ప్రాథమిక విధులు పౌరులకు మాత్రమే వర్తిస్తాయి, విదేశీయులకు కాదు."),tags:["✦ citizens"]},
+ {c:"var(--teal)",t:B("Correlative to rights","హక్కులకు అనుబంధం"),b:B("Rights and duties are two sides of the same coin; every right implies a duty.","హక్కులు, విధులు ఒకే నాణెం రెండు వైపులు; ప్రతి హక్కు ఒక విధిని సూచిస్తుంది."),tags:["balance"]},
+ {c:"var(--violet)",t:B("Moral force","నైతిక శక్తి"),b:B("Though not enforceable, the duties carry moral force and guide citizens toward nation-building.","అమలు చేయలేకపోయినా, విధులకు నైతిక శక్తి ఉంది; అవి పౌరులను జాతీయ నిర్మాణం వైపు నడిపిస్తాయి."),tags:["moral"]},
+ {c:"var(--navy)",t:B("Can be enforced by law","చట్టం ద్వారా అమలు చేయవచ్చు"),b:B("Parliament may enforce duties through suitable legislation even though they are non-justiciable.","విధులు న్యాయసమీక్షకు లోబడకపోయినా, పార్లమెంటు తగిన చట్టాల ద్వారా వాటిని అమలు చేయవచ్చు."),tags:["✦ Parliament"]}
+];
+const AMEND42=[
+ {c:"var(--crimson)",t:B("42nd Amendment · 1976","42వ సవరణ · 1976"),b:B("The 42nd Constitutional Amendment Act inserted Part IVA and Article 51A, listing ten Fundamental Duties.","42వ రాజ్యాంగ సవరణ చట్టం పార్ట్ ఐవీఏ, ఆర్టికల్ 51ఏలను చేర్చి పది ప్రాథమిక విధులను జాబితా చేసింది."),tags:["✦ 1976"]},
+ {c:"var(--flame)",t:B("Swaran Singh Committee","స్వరణ్ సింగ్ కమిటీ"),b:B("The Swaran Singh Committee, set up in 1976, recommended the inclusion of Fundamental Duties.","1976లో ఏర్పాటైన స్వరణ్ సింగ్ కమిటీ ప్రాథమిక విధుల చేర్పును సిఫార్సు చేసింది."),tags:["✦ committee"]},
+ {c:"var(--navy)",t:B("Source · USSR","మూలం · యుఎస్ఎస్ఆర్"),b:B("The idea of listing citizens' duties was drawn from the Constitution of the erstwhile USSR.","పౌరుల విధుల జాబితా ఆలోచన మాజీ యుఎస్ఎస్ఆర్ రాజ్యాంగం నుంచి తీసుకోబడింది."),tags:["✦ USSR"]},
+ {c:"var(--teal)",t:B("Emergency context","అత్యవసర సందర్భం"),b:B("The 42nd Amendment was enacted during the Emergency, which is why it made many far-reaching changes.","42వ సవరణ అత్యవసర పరిస్థితి సమయంలో ఆమోదించబడింది; అందుకే అనేక విస్తృత మార్పులు చేసింది."),tags:["context"]},
+ {c:"var(--gold)",t:B("Ten duties originally","అసలు పది విధులు"),b:B("Clauses (a) to (j) were the original ten duties added in 1976.","(ఏ) నుంచి (జే) వరకు నిబంధనలు 1976లో జోడించిన అసలు పది విధులు."),tags:["✦ (a)–(j)"]},
+ {c:"var(--violet)",t:B("A few countries list duties","కొన్ని దేశాలే విధులు జాబితా చేస్తాయి"),b:B("India is among the few countries — like the former USSR, Japan and China — that list citizens' duties in the Constitution.","భారతదేశం మాజీ యుఎస్ఎస్ఆర్, జపాన్, చైనా వంటి కొన్ని దేశాలలో ఒకటి; రాజ్యాంగంలో పౌరుల విధులను జాబితా చేస్తుంది."),tags:["comparative"]}
+];
+const AMEND86=[
+ {c:"var(--navy)",t:B("86th Amendment · 2002","86వ సవరణ · 2002"),b:B("The 86th Constitutional Amendment Act added clause (k) to Article 51A.","86వ రాజ్యాంగ సవరణ చట్టం ఆర్టికల్ 51ఏకి (కే) నిబంధనను జోడించింది."),tags:["✦ 2002"]},
+ {c:"var(--navy)",t:B("The 11th duty","11వ విధి"),b:B("Clause (k) makes it a duty of a parent or guardian to provide opportunities for education to a child between six and fourteen years.","(కే) నిబంధన ఆరు నుంచి పద్నాలుగు సంవత్సరాల బిడ్డకు విద్యావకాశాలు కల్పించడాన్ని తల్లిదండ్రులు లేదా సంరక్షకుడి విధిగా చేస్తుంది."),tags:["✦ clause (k)"]},
+ {c:"var(--teal)",t:B("Paired with Article 21A","ఆర్టికల్ 21ఏతో జత"),b:B("The same Amendment inserted Article 21A, making education for ages 6–14 a Fundamental Right.","అదే సవరణ ఆర్టికల్ 21ఏని చేర్చింది; 6–14 ఏళ్ల విద్యను ప్రాథమిక హక్కుగా చేసింది."),tags:["✦ right + duty"]},
+ {c:"var(--gold)",t:B("Right and duty together","హక్కు, విధి కలిసి"),b:B("The State provides the right to education; the parent performs the duty to ensure the child receives it.","రాష్ట్రం విద్యా హక్కును అందిస్తుంది; బిడ్డ విద్య పొందేలా తల్లిదండ్రులు విధి నిర్వహిస్తారు."),tags:["balance"]},
+ {c:"var(--crimson)",t:B("Count today","నేటి సంఖ్య"),b:B("After the 86th Amendment there are eleven Fundamental Duties, not ten.","86వ సవరణ తర్వాత ప్రాథమిక విధులు పది కాదు, పదకొండు."),tags:["✦ eleven"]}
+];
+const ENFORCE=[
+ {c:"var(--teal)",t:B("Non-justiciable","న్యాయసమీక్షకు లోబడవు"),b:B("No court can directly punish a citizen for failing to perform a Fundamental Duty.","ప్రాథమిక విధి నిర్వహించకపోతే ఏ కోర్టు పౌరుడిని నేరుగా శిక్షించలేదు."),tags:["✦ non-justiciable"]},
+ {c:"var(--crimson)",t:B("But not toothless","కానీ పదును లేనివి కావు"),b:B("Parliament can enforce duties through law; for example, the Prevention of Insults to National Honour Act supports duty (a).","పార్లమెంటు చట్టాల ద్వారా విధులను అమలు చేయవచ్చు; ఉదాహరణకు జాతీయ గౌరవ అవమాన నిరోధక చట్టం విధి (ఏ)కి మద్దతు ఇస్తుంది."),tags:["✦ legislation"]},
+ {c:"var(--flame)",t:B("Courts use them","కోర్టులు వాటిని ఉపయోగిస్తాయి"),b:B("Courts refer to Fundamental Duties to interpret laws and to promote civic responsibility.","చట్టాల వ్యాఖ్యానానికి, పౌర బాధ్యత ప్రోత్సాహానికి కోర్టులు ప్రాథమిక విధులను ప్రస్తావిస్తాయి."),tags:["✦ interpretation"]},
+ {c:"var(--gold)",t:B("Citizen's moral code","పౌరుడి నైతిక నియమావళి"),b:B("The duties serve as a moral code reminding citizens of their obligations to the nation, society and environment.","విధులు దేశం, సమాజం, పర్యావరణం పట్ల బాధ్యతలను గుర్తుచేసే నైతిక నియమావళిగా పనిచేస్తాయి."),tags:["moral"]},
+ {c:"var(--violet)",t:B("Civic education","పౌర విద్య"),b:B("Committees have recommended teaching the duties in schools to build a responsible citizenry.","బాధ్యతాయుత పౌరులను నిర్మించడానికి పాఠశాలల్లో విధులను బోధించాలని కమిటీలు సిఫార్సు చేశాయి."),tags:["education"]},
+ {c:"var(--navy)",t:B("Duty to vote?","ఓటు వేసే విధి?"),b:B("Voting is not listed as a Fundamental Duty, though it is a civic responsibility — a common exam trap.","ఓటు వేయడం పౌర బాధ్యతైనప్పటికీ, ప్రాథమిక విధిగా జాబితా చేయబడలేదు — ఇది సాధారణ పరీక్ష ఉచ్చు."),tags:["✦ trap"]}
+];
+const COMPARE=[
+ {c:"var(--crimson)",t:B("Fundamental Rights","ప్రాథమిక హక్కులు"),b:B("Part III · Articles 12–35 · claims of the citizen against the State · justiciable · mostly negative obligations.","పార్ట్ III · ఆర్టికల్స్ 12–35 · పౌరుడి రాష్ట్రంపై దావాలు · న్యాయసమీక్షకు లోబడతాయి · ఎక్కువగా ప్రతికూల బాధ్యతలు."),tags:["✦ Part III"]},
+ {c:"var(--teal)",t:B("Fundamental Duties","ప్రాథమిక విధులు"),b:B("Part IVA · Article 51A · obligations of the citizen · non-justiciable · positive directions.","పార్ట్ ఐవీఏ · ఆర్టికల్ 51ఏ · పౌరుడి బాధ్యతలు · న్యాయసమీక్షకు లోబడవు · సానుకూల ఆదేశాలు."),tags:["✦ Part IVA"]},
+ {c:"var(--violet)",t:B("Directive Principles","ఆదేశిక సూత్రాలు"),b:B("Part IV · Articles 36–51 · obligations of the State · non-justiciable · positive directions for policy.","పార్ట్ IV · ఆర్టికల్స్ 36–51 · రాష్ట్ర బాధ్యతలు · న్యాయసమీక్షకు లోబడవు · విధానానికి సానుకూల ఆదేశాలు."),tags:["✦ Part IV"]},
+ {c:"var(--gold)",t:B("The common thread","ఉమ్మడి దారం"),b:B("All three shape the conscience of the Constitution: rights protect the individual, directives guide the State, and duties inspire the citizen.","మూడూ రాజ్యాంగ మనస్సాక్షిని రూపొందిస్తాయి: హక్కులు వ్యక్తిని రక్షిస్తాయి, ఆదేశాలు రాష్ట్రానికి మార్గదర్శనం చేస్తాయి, విధులు పౌరుడిని ప్రేరేపిస్తాయి."),tags:["conscience"]}
+];
+const JUDICIAL=[
+ {c:"var(--flame)",t:B("M.C. Mehta v. Union of India · 1983","ఎం.సి. మెహతా వర్సెస్ యూనియన్ ఆఫ్ ఇండియా · 1983"),b:B("The Supreme Court directed that lessons on Fundamental Duties be taught in schools.","ప్రాథమిక విధులపై పాఠాలను పాఠశాలల్లో బోధించాలని సుప్రీంకోర్టు ఆదేశించింది."),tags:["✦ 1983"]},
+ {c:"var(--navy)",t:B("Justice Verma Committee · 1999","జస్టిస్ వర్మ కమిటీ · 1999"),b:B("Recommended practical ways to operationalise Fundamental Duties through education and policy.","విద్య, విధానాల ద్వారా ప్రాథమిక విధులను ఆచరణలో పెట్టే ఆచరణాత్మక మార్గాలను సిఫార్సు చేసింది."),tags:["✦ 1999"]},
+ {c:"var(--violet)",t:B("Ranganath Mishra Commission","రంగనాథ్ మిశ్రా కమిషన్"),b:B("Also recommended measures for the implementation of Fundamental Duties.","ప్రాథమిక విధుల అమలుకు చర్యలను కూడా సిఫార్సు చేసింది."),tags:["commission"]},
+ {c:"var(--teal)",t:B("Environment cases","పర్యావరణ కేసులు"),b:B("Courts have invoked duty (g) to support environmental protection laws.","పర్యావరణ రక్షణ చట్టాలను సమర్థించడానికి కోర్టులు విధి (జి)ని ప్రస్తావించాయి."),tags:["✦ clause (g)"]},
+ {c:"var(--gold)",t:B("National honour","జాతీయ గౌరవం"),b:B("Duty (a) on respecting the Flag and Anthem is backed by laws on national honour.","జెండా, గీతాలను గౌరవించే విధి (ఏ)కి జాతీయ గౌరవ చట్టాలు మద్దతు ఇస్తాయి."),tags:["✦ clause (a)"]},
+ {c:"var(--crimson)",t:B("Limits of judicial use","న్యాయ వినియోగ పరిమితులు"),b:B("Courts use duties as interpretive aids, not as independent grounds for punishment.","కోర్టులు విధులను శిక్షకు స్వతంత్ర ఆధారాలుగా కాదు, వ్యాఖ్యాన సహాయాలుగా ఉపయోగిస్తాయి."),tags:["✦ limit"]}
+];
+const TIMELINE=[
+ {y:"1950",c:"var(--crimson)",t:B("No duties in the original text","అసలు పాఠ్యంలో విధులు లేవు"),b:B("The Constitution as adopted contained no Fundamental Duties.","ఆమోదించబడిన రాజ్యాంగంలో ప్రాథమిక విధులు లేవు."),tags:["original"]},
+ {y:"1976",c:"var(--flame)",t:B("Swaran Singh Committee","స్వరణ్ సింగ్ కమిటీ"),b:B("The committee recommends the inclusion of Fundamental Duties.","కమిటీ ప్రాథమిక విధుల చేర్పును సిఫార్సు చేస్తుంది."),tags:["✦ committee"]},
+ {y:"1976",c:"var(--gold)",t:B("42nd Amendment","42వ సవరణ"),b:B("Part IVA and Article 51A are inserted with ten duties.","పార్ట్ ఐవీఏ, ఆర్టికల్ 51ఏ పది విధులతో చేర్చబడతాయి."),tags:["✦ 10 duties"]},
+ {y:"1983",c:"var(--teal)",t:B("M.C. Mehta case","ఎం.సి. మెహతా కేసు"),b:B("Supreme Court directs that duties be taught in schools.","విధులను పాఠశాలల్లో బోధించాలని సుప్రీంకోర్టు ఆదేశిస్తుంది."),tags:["✦ schools"]},
+ {y:"1999",c:"var(--navy)",t:B("Justice Verma Committee","జస్టిస్ వర్మ కమిటీ"),b:B("Suggests ways to operationalise the duties.","విధులను ఆచరణలో పెట్టే మార్గాలను సూచిస్తుంది."),tags:["operationalise"]},
+ {y:"2002",c:"var(--navy)",t:B("86th Amendment","86వ సవరణ"),b:B("Adds clause (k) — the duty to educate children aged 6–14 — and Article 21A.","(కే) నిబంధనను — 6–14 ఏళ్ల పిల్లలకు విద్యా విధిని —, ఆర్టికల్ 21ఏను జోడిస్తుంది."),tags:["✦ 11th duty"]}
+];
+
+/* ===== MIND MAP ===== */
+const MIND={branches:[
+ {id:"part4a",c:"#e0484f",t:B("Part IVA · Article 51A","పార్ట్ ఐవీఏ · ఆర్టికల్ 51ఏ"),leaves:[
+  {t:B("Single Article","ఒక్క ఆర్టికల్"),d:B("Part IVA has only Article 51A.","పార్ట్ ఐవీఏలో ఆర్టికల్ 51ఏ మాత్రమే."),h:"✦ 51A"},
+  {t:B("Added 1976","1976లో జోడింపు"),d:B("Not in the original Constitution.","అసలు రాజ్యాంగంలో లేవు."),h:"✦ 42nd"},
+  {t:B("Citizens only","పౌరులకు మాత్రమే"),d:B("Duties do not apply to foreigners.","విధులు విదేశీయులకు వర్తించవు."),h:"✦ scope"},
+  {t:B("Non-justiciable","న్యాయసమీక్షకు లోబడవు"),d:B("Not directly enforceable in court.","కోర్టులో నేరుగా అమలు చేయలేనివి."),h:"✦ limit"}]},
+ {id:"amend42",c:"#ff8a3c",t:B("42nd Amendment","42వ సవరణ"),leaves:[
+  {t:B("Year 1976","సంవత్సరం 1976"),d:B("Inserted Part IVA.","పార్ట్ ఐవీఏని చేర్చింది."),h:"✦ year"},
+  {t:B("Swaran Singh","స్వరణ్ సింగ్"),d:B("Committee recommended duties.","కమిటీ విధులను సిఫార్సు చేసింది."),h:"✦ committee"},
+  {t:B("USSR source","యుఎస్ఎస్ఆర్ మూలం"),d:B("Idea drawn from the USSR Constitution.","ఆలోచన యుఎస్ఎస్ఆర్ రాజ్యాంగం నుంచి."),h:"✦ source"},
+  {t:B("Ten duties","పది విధులు"),d:B("Clauses (a) to (j).","(ఏ) నుంచి (జే) నిబంధనలు."),h:"✦ count"}]},
+ {id:"amend86",c:"#5b8fd9",t:B("86th Amendment","86వ సవరణ"),leaves:[
+  {t:B("Year 2002","సంవత్సరం 2002"),d:B("Added the 11th duty.","11వ విధిని జోడించింది."),h:"✦ year"},
+  {t:B("Clause (k)","నిబంధన (కే)"),d:B("Educate children aged 6–14. 6–14","ఏళ్ల పిల్లలకు విద్య."),h:"✦ 11th"},
+  {t:B("Paired with 21A","21ఏతో జత"),d:B("Also inserted the right to education.","విద్యా హక్కును కూడా చేర్చింది."),h:"✦ right+duty"},
+  {t:B("Parent's duty","తల్లిదండ్రుల విధి"),d:B("Guardian must provide education.","సంరక్షకుడు విద్య కల్పించాలి."),h:"guardian"}]},
+ {id:"nation",c:"#e0484f",t:B("Nation Duties","జాతీయ విధులు"),leaves:[
+  {t:B("(a) Constitution","(ఏ) రాజ్యాంగం"),d:B("Respect ideals, Flag, Anthem.","ఆదర్శాలు, జెండా, గీతం గౌరవం."),h:"✦ (a)"},
+  {t:B("(c) Sovereignty","(సి) సార్వభౌమాధికారం"),d:B("Uphold unity and integrity.","ఐక్యత, సమగ్రత కాపాడటం."),h:"✦ (c)"},
+  {t:B("(d) Defence","(డి) రక్షణ"),d:B("Defend the country.","దేశాన్ని రక్షించడం."),h:"✦ (d)"},
+  {t:B("(i) Property","(ఐ) ఆస్తి"),d:B("Safeguard public property.","ప్రజా ఆస్తిని కాపాడటం."),h:"✦ (i)"}]},
+ {id:"society",c:"#e8b84b",t:B("Society & Culture","సమాజం, సంస్కృతి"),leaves:[
+  {t:B("(b) Freedom ideals","(బి) స్వాతంత్ర్య ఆదర్శాలు"),d:B("Cherish noble ideals.","ఉన్నత ఆదర్శాలను ఆదరించడం."),h:"✦ (b)"},
+  {t:B("(e) Harmony","(ఇ) సామరస్యం"),d:B("Brotherhood; dignity of women.","సోదరభావం; మహిళా గౌరవం."),h:"✦ (e)"},
+  {t:B("(f) Culture","(ఎఫ్) సంస్కృతి"),d:B("Preserve composite culture.","సమ్మిశ్ర సంస్కృతిని భద్రపరచడం."),h:"✦ (f)"}]},
+ {id:"environment",c:"#2fbfa8",t:B("Environment","పర్యావరణం"),leaves:[
+  {t:B("(g) Protect","(జి) రక్షించడం"),d:B("Forests, lakes, rivers, wildlife.","అడవులు, సరస్సులు, నదులు, వన్యప్రాణులు."),h:"✦ (g)"},
+  {t:B("Compassion","కరుణ"),d:B("Have compassion for living creatures.","జీవులపై కరుణ చూపడం."),h:"compassion"},
+  {t:B("Courts use it","కోర్టులు ఉపయోగిస్తాయి"),d:B("Supports environmental laws.","పర్యావరణ చట్టాలకు మద్దతు."),h:"✦ judicial"},
+  {t:B("Every citizen","ప్రతి పౌరుడు"),d:B("A duty of all citizens.","అన్ని పౌరుల విధి."),h:"all"}]},
+ {id:"self",c:"#9d6fe0",t:B("Self & Excellence","వ్యక్తిత్వం, శ్రేష్ఠత"),leaves:[
+  {t:B("(h) Scientific temper","(హెచ్) శాస్త్రీయ దృక్పథం"),d:B("Humanism and inquiry.","మానవత్వం, అన్వేషణ."),h:"✦ (h)"},
+  {t:B("(j) Excellence","(జే) శ్రేష్ఠత"),d:B("Strive in all activity.","అన్ని కార్యకలాపాలలో కృషి."),h:"✦ (j)"},
+  {t:B("(k) Education","(కే) విద్య"),d:B("Added by 86th Amendment.","86వ సవరణ జోడించింది."),h:"✦ (k)"},
+  {t:B("Individual growth","వ్యక్తిగత ఎదుగుదల"),d:B("Duties build character.","విధులు వ్యక్తిత్వాన్ని నిర్మిస్తాయి."),h:"character"}]},
+ {id:"enforce",c:"#5b8fd9",t:B("Enforceability","అమలు"),leaves:[
+  {t:B("Non-justiciable","న్యాయసమీక్షకు లోబడవు"),d:B("No direct court enforcement.","కోర్టు నేరుగా అమలు చేయలేదు."),h:"✦ limit"},
+  {t:B("By law","చట్టం ద్వారా"),d:B("Parliament may enforce through legislation.","పార్లమెంటు చట్టాల ద్వారా అమలు చేయవచ్చు."),h:"✦ Parliament"},
+  {t:B("Interpretive aid","వ్యాఖ్యాన సహాయం"),d:B("Courts refer to duties in judgments.","కోర్టులు తీర్పులలో విధులను ప్రస్తావిస్తాయి."),h:"✦ courts"},
+  {t:B("Moral force","నైతిక శక్తి"),d:B("Guide civic conduct.","పౌర ప్రవర్తనకు మార్గదర్శకం."),h:"moral"}]},
+ {id:"compare",c:"#e8b84b",t:B("Rights vs Duties vs DPSP","హక్కులు–విధులు–ఆదేశాలు"),leaves:[
+  {t:B("FR","ప్రాథమిక హక్కులు"),d:B("Justiciable claims.","న్యాయసమీక్ష దావాలు."),h:"✦ Part III"},
+  {t:B("FD","ప్రాథమిక విధులు"),d:B("Citizen's obligations.","పౌరుడి బాధ్యతలు."),h:"✦ Part IVA"},
+  {t:B("DPSP","ఆదేశిక సూత్రాలు"),d:B("State's obligations.","రాష్ట్ర బాధ్యతలు."),h:"✦ Part IV"},
+  {t:B("Balance","సమతుల్యం"),d:B("Rights and duties go together.","హక్కులు, విధులు కలిసి ఉంటాయి."),h:"✦ together"}]},
+ {id:"cases",c:"#2fbfa8",t:B("Cases & Committees","కేసులు, కమిటీలు"),leaves:[
+  {t:B("M.C. Mehta 1983","ఎం.సి. మెహతా 1983"),d:B("Teach duties in schools.","పాఠశాలల్లో విధుల బోధన."),h:"✦ 1983"},
+  {t:B("Verma Committee 1999","వర్మ కమిటీ 1999"),d:B("Operationalise duties.","విధులను ఆచరణలో పెట్టడం."),h:"✦ 1999"},
+  {t:B("Ranganath Mishra","రంగనాథ్ మిశ్రా"),d:B("Implementation measures.","అమలు చర్యలు."),h:"commission"},
+  {t:B("Environment law","పర్యావరణ చట్టం"),d:B("Duty (g) supports protection.","విధి (జి) రక్షణకు మద్దతు."),h:"✦ (g)"}]},
+ {id:"confuse",c:"#ff8a3c",t:B("Don't Confuse","గందరగోళం వద్దు"),leaves:[
+  {t:B("10 vs 11","10 vs 11"),d:B("Originally 10; now 11 after 2002.","అసలు 10; 2002 తర్వాత 11."),h:"✦ count"},
+  {t:B("42nd vs 86th","42వ vs 86వ"),d:B("42nd added Part IVA; 86th added clause (k).","42వ పార్ట్ ఐవీఏ జోడించింది; 86వ (కే) జోడించింది."),h:"✦ pair"},
+  {t:B("Duties vs DPSP","విధులు vs ఆదేశాలు"),d:B("Duties to citizens; DPSP to State.","విధులు పౌరులకు; ఆదేశాలు రాష్ట్రానికి."),h:"✦ pair"},
+  {t:B("Not voting","ఓటింగ్ కాదు"),d:B("Voting is not a Fundamental Duty.","ఓటు వేయడం ప్రాథమిక విధి కాదు."),h:"✦ trap"}]},
+ {id:"exam",c:"#e0484f",t:B("Exam Essentials","పరీక్షా ముఖ్యాంశాలు"),leaves:[
+  {t:B("Part IVA","పార్ట్ ఐవీఏ"),d:B("Location of duties.","విధుల స్థానం."),h:"✦ Part"},
+  {t:B("Article 51A","ఆర్టికల్ 51ఏ"),d:B("The duties Article.","విధుల ఆర్టికల్."),h:"✦ Article"},
+  {t:B("Swaran Singh","స్వరణ్ సింగ్"),d:B("The committee.","కమిటీ."),h:"✦ committee"},
+  {t:B("Clause (k)","నిబంధన (కే)"),d:B("Education duty, 86th Amendment.","విద్యా విధి, 86వ సవరణ."),h:"✦ 86th"}]}
+]};
+
+const FLOW_NOTES={
+ o1:{y:"1976",t:B("Swaran Singh Committee","స్వరణ్ సింగ్ కమిటీ"),n:B("Recommended the inclusion of Fundamental Duties.","ప్రాథమిక విధుల చేర్పును సిఫార్సు చేసింది.")},
+ o2:{y:"1976",t:B("42nd Amendment","42వ సవరణ"),n:B("Inserted Part IVA and Article 51A.","పార్ట్ ఐవీఏ, ఆర్టికల్ 51ఏలను చేర్చింది.")},
+ o3:{y:"51A",t:B("Article 51A","ఆర్టికల్ 51ఏ"),n:B("Lists the Fundamental Duties of citizens.","పౌరుల ప్రాథమిక విధులను జాబితా చేస్తుంది.")},
+ o4:{y:"origin",t:B("Ten duties","పది విధులు"),n:B("Clauses (a) to (j) were the original duties.","(ఏ) నుంచి (జే) అసలు విధులు.")},
+ o5:{y:"2002",t:B("86th Amendment","86వ సవరణ"),n:B("Added clause (k), the 11th duty on education.","విద్యపై 11వ విధి (కే)ని జోడించింది.")},
+ d0:{y:"51A",t:B("Fundamental Duties","ప్రాథమిక విధులు"),n:B("Eleven duties from clause (a) to (k).","(ఏ) నుంచి (కే) వరకు పదకొండు విధులు.")},
+ d1:{y:"nation",t:B("Nation & Constitution","జాతీయత, రాజ్యాంగం"),n:B("Respect, sovereignty, defence and property.","గౌరవం, సార్వభౌమాధికారం, రక్షణ, ఆస్తి.")},
+ d2:{y:"society",t:B("Society · Culture · Environment","సమాజం · సంస్కృతి · పర్యావరణం"),n:B("Ideals, harmony, heritage and nature.","ఆదర్శాలు, సామరస్యం, వారసత్వం, ప్రకృతి.")},
+ d3:{y:"self",t:B("Self · Excellence · Education","వ్యక్తిత్వం · శ్రేష్ఠత · విద్య"),n:B("Temper, striving and teaching a child.","దృక్పథం, కృషి, బిడ్డకు విద్య.")},
+ t0:{y:"triad",t:B("Conscience of the Constitution","రాజ్యాంగ మనస్సాక్షి"),n:B("Rights, duties and directives together.","హక్కులు, విధులు, ఆదేశాలు కలిసి.")},
+ t1:{y:"Part III",t:B("Fundamental Rights","ప్రాథమిక హక్కులు"),n:B("Justiciable claims of the citizen.","పౌరుడి న్యాయసమీక్ష దావాలు.")},
+ t2:{y:"Part IVA",t:B("Fundamental Duties","ప్రాథమిక విధులు"),n:B("Non-justiciable obligations of the citizen.","పౌరుడి అమలు చేయలేని బాధ్యతలు.")},
+ t3:{y:"Part IV",t:B("Directive Principles","ఆదేశిక సూత్రాలు"),n:B("Non-justiciable obligations of the State.","రాష్ట్ర అమలు చేయలేని బాధ్యతలు.")},
+ l1:{y:"2002",t:B("86th Amendment","86వ సవరణ"),n:B("Linked the right and the duty of education.","విద్యా హక్కును, విధిని అనుసంధానించింది.")},
+ l2:{y:"21A",t:B("Right to education","విద్యా హక్కు"),n:B("The State provides education for ages 6–14.","రాష్ట్రం 6–14 ఏళ్లకు విద్య అందిస్తుంది.")},
+ l3:{y:"51A(k)",t:B("Duty to educate","విద్యా విధి"),n:B("The parent ensures the child is educated.","బిడ్డకు విద్య అందేలా తల్లిదండ్రులు చూస్తారు.")},
+ l4:{y:"balance",t:B("Right and duty","హక్కు, విధి"),n:B("The State gives the right; the parent performs the duty.","రాష్ట్రం హక్కు ఇస్తుంది; తల్లిదండ్రులు విధి నిర్వహిస్తారు.")}
+};
+
+/* ===== TABLES ===== */
+const TABLES=[
+ {id:"core",title:B("Core Facts","కేంద్ర వాస్తవాలు"),cols:[B("Item","అంశం"),B("Fact","వాస్తవం")],rows:[
+  [B("Article","ఆర్టికల్"),B("Article 51A","ఆర్టికల్ 51ఏ")],
+  [B("Part","భాగం"),B("Part IVA","పార్ట్ ఐవీఏ")],
+  [B("Added by","జోడించినది"),B("42nd Amendment, 1976","42వ సవరణ, 1976")],
+  [B("Recommended by","సిఫార్సు"),B("Swaran Singh Committee","స్వరణ్ సింగ్ కమిటీ")],
+  [B("Source","మూలం"),B("USSR (erstwhile)","యుఎస్ఎస్ఆర్ (మాజీ)")],
+  [B("Original count","అసలు సంఖ్య"),B("10 duties","10 విధులు")],
+  [B("Current count","ప్రస్తుత సంఖ్య"),B("11 duties","11 విధులు")],
+  [B("11th added by","11వది జోడించినది"),B("86th Amendment, 2002","86వ సవరణ, 2002")],
+  [B("Justiciability","న్యాయసమీక్ష"),B("Non-justiciable","న్యాయసమీక్షకు లోబడవు")],
+  [B("Apply to","వర్తించేది"),B("Citizens only","పౌరులకు మాత్రమే")]
+ ],note:B("✦ The master table of Unit 10. Memorise Part IVA, Article 51A, 42nd and 86th Amendments.","✦ యూనిట్ 10 ప్రధాన పట్టిక. పార్ట్ ఐవీఏ, ఆర్టికల్ 51ఏ, 42వ, 86వ సవరణలను కంఠతా పట్టండి.")},
+ {id:"duties",title:B("Eleven Duties","పదకొండు విధులు"),cols:[B("Clause","నిబంధన"),B("Duty","విధి")],rows:[
+  [B("(a)","(ఏ)"),B("Abide by Constitution; respect ideals, Flag, Anthem","రాజ్యాంగం పాటించడం; ఆదర్శాలు, జెండా, గీతం గౌరవించడం")],
+  [B("(b)","(బి)"),B("Cherish ideals of freedom struggle","స్వాతంత్ర్య పోరాట ఆదర్శాలను ఆదరించడం")],
+  [B("(c)","(సి)"),B("Uphold sovereignty, unity, integrity","సార్వభౌమాధికారం, ఐక్యత, సమగ్రత కాపాడటం")],
+  [B("(d)","(డి)"),B("Defend the country; render national service","దేశ రక్షణ; జాతీయ సేవ")],
+  [B("(e)","(ఇ)"),B("Harmony; renounce practices against women's dignity","సామరస్యం; మహిళా గౌరవ విరుద్ధ ఆచారాల త్యాగం")],
+  [B("(f)","(ఎఫ్)"),B("Preserve composite culture","సమ్మిశ్ర సంస్కృతి భద్రత")],
+  [B("(g)","(జి)"),B("Protect environment, forests, wildlife","పర్యావరణం, అడవులు, వన్యప్రాణుల రక్షణ")],
+  [B("(h)","(హెచ్)"),B("Scientific temper, humanism, inquiry","శాస్త్రీయ దృక్పథం, మానవత్వం, అన్వేషణ")],
+  [B("(i)","(ఐ)"),B("Safeguard public property; abjure violence","ప్రజా ఆస్తి సంరక్షణ; హింసా త్యాగం")],
+  [B("(j)","(జే)"),B("Strive for excellence","శ్రేష్ఠత కోసం కృషి")],
+  [B("(k)","(కే)"),B("Educate child/ward aged 6–14","6–14 ఏళ్ల బిడ్డకు/సంరక్షితునికి విద్య")]
+ ],note:B("✦ Learn the clause letter with the duty. Clause (k) is the only one added later.","✦ నిబంధన అక్షరాన్ని విధితో నేర్చుకోండి. (కే) నిబంధన తర్వాత జోడించిన ఏకైకది.")},
+ {id:"themes",title:B("Duties by Theme","అంశాల వారీ విధులు"),cols:[B("Theme","అంశం"),B("Clauses","నిబంధనలు")],rows:[
+  [B("Nation & Constitution","జాతీయత, రాజ్యాంగం"),B("(a), (c), (d), (i)","(ఏ), (సి), (డి), (ఐ)")],
+  [B("Society & Culture","సమాజం, సంస్కృతి"),B("(b), (e), (f)","(బి), (ఇ), (ఎఫ్)")],
+  [B("Environment","పర్యావరణం"),B("(g)","(జి)")],
+  [B("Self, Excellence & Education","వ్యక్తిత్వం, శ్రేష్ఠత, విద్య"),B("(h), (j), (k)","(హెచ్), (జే), (కే)")]
+ ],note:B("✦ Grouping the duties by theme makes recall easier.","✦ విధులను అంశాల వారీగా సమూహపరిస్తే జ్ఞాపకం సులభం.")},
+ {id:"amendments",title:B("Amendments","సవరణలు"),cols:[B("Amendment","సవరణ"),B("Year","సంవత్సరం"),B("Change","మార్పు")],rows:[
+  [B("42nd","42వ"),B("1976","1976"),B("Added Part IVA and ten duties, (a)–(j)","పార్ట్ ఐవీఏ, పది విధులు (ఏ)–(జే) జోడింపు")],
+  [B("86th","86వ"),B("2002","2002"),B("Added clause (k) and Article 21A","(కే) నిబంధన, ఆర్టికల్ 21ఏ జోడింపు")]
+ ],note:B("✦ Only two amendments touch Fundamental Duties: the 42nd and the 86th.","✦ ప్రాథమిక విధులను తాకేది రెండే సవరణలు: 42వ, 86వ.")},
+ {id:"enforce",title:B("Enforceability","అమలు"),cols:[B("Aspect","అంశం"),B("Position","స్థానం")],rows:[
+  [B("Direct enforcement","నేరుగా అమలు"),B("No — non-justiciable","కాదు — న్యాయసమీక్షకు లోబడవు")],
+  [B("Through law","చట్టం ద్వారా"),B("Parliament may enforce by legislation","పార్లమెంటు చట్టాల ద్వారా అమలు చేయవచ్చు")],
+  [B("In courts","కోర్టుల్లో"),B("Used as interpretive aid","వ్యాఖ్యాన సహాయంగా ఉపయోగం")],
+  [B("Example","ఉదాహరణ"),B("National Honour Act supports duty (a)","జాతీయ గౌరవ చట్టం విధి (ఏ)కి మద్దతు")]
+ ],note:B("✦ Non-justiciable does not mean unenforceable — Parliament can give them legal force.","✦ న్యాయసమీక్షకు లోబడవు అంటే అమలు చేయలేవని కాదు — పార్లమెంటు చట్టపరమైన బలం ఇవ్వవచ్చు.")},
+ {id:"compare",title:B("FR vs FD vs DPSP","హక్కులు–విధులు–ఆదేశాలు"),cols:[B("Aspect","అంశం"),B("Rights","హక్కులు"),B("Duties","విధులు"),B("DPSP","ఆదేశాలు")],rows:[
+  [B("Part","భాగం"),B("Part III","పార్ట్ III"),B("Part IVA","పార్ట్ ఐవీఏ"),B("Part IV","పార్ట్ IV")],
+  [B("For","ఎవరి కోసం"),B("Citizens' claims","పౌరుల దావాలు"),B("Citizens' obligations","పౌరుల బాధ్యతలు"),B("State's obligations","రాష్ట్ర బాధ్యతలు")],
+  [B("Justiciable","న్యాయసమీక్ష"),B("Yes","అవును"),B("No","కాదు"),B("No","కాదు")],
+  [B("Nature","స్వభావం"),B("Mostly negative","ఎక్కువగా ప్రతికూలం"),B("Positive","సానుకూలం"),B("Positive","సానుకూలం")]
+ ],note:B("✦ This three-way comparison is a favourite long-answer question.","✦ ఈ మూడు-విధాల పోలిక ప్రియమైన దీర్ఘ సమాధాన ప్రశ్న.")},
+ {id:"cases",title:B("Cases & Committees","కేసులు, కమిటీలు"),cols:[B("Case / Committee","కేసు / కమిటీ"),B("Year","సంవత్సరం"),B("Contribution","సహకారం")],rows:[
+  [B("M.C. Mehta","ఎం.సి. మెహతా"),B("1983","1983"),B("Teach duties in schools","పాఠశాలల్లో విధుల బోధన")],
+  [B("Justice Verma Committee","జస్టిస్ వర్మ కమిటీ"),B("1999","1999"),B("Operationalise duties","విధుల ఆచరణ మార్గాలు")],
+  [B("Ranganath Mishra","రంగనాథ్ మిశ్రా"),B("2000s","2000లు"),B("Implementation measures","అమలు చర్యలు")]
+ ],note:B("✦ Match the case or committee to its contribution.","✦ కేసు లేదా కమిటీని దాని సహకారంతో జత చేయండి.")},
+ {id:"sources",title:B("Sources & Comparisons","మూలాలు, పోలికలు"),cols:[B("Point","అంశం"),B("Detail","వివరం")],rows:[
+  [B("Source country","మూల దేశం"),B("USSR (erstwhile)","యుఎస్ఎస్ఆర్ (మాజీ)")],
+  [B("Other countries","ఇతర దేశాలు"),B("Japan and China also list duties","జపాన్, చైనా కూడా విధులను జాబితా చేస్తాయి")],
+  [B("Western democracies","పాశ్చాత్య ప్రజాస్వామ్యాలు"),B("Most do not list duties separately","చాలావరకు విధులను వేరుగా జాబితా చేయవు")]
+ ],note:B("✦ India is unusual among democracies in listing duties explicitly.","✦ విధులను స్పష్టంగా జాబితా చేయడంలో భారతదేశం ప్రజాస్వామ్యాలలో అసాధారణమైనది.")},
+ {id:"traps",title:B("Exam Traps","పరీక్ష ఉచ్చులు"),cols:[B("Trap","ఉచ్చు"),B("Correct reading","సరైన చదవడం")],rows:[
+  [B("Which Part?","ఏ భాగం?"),B("Part IVA","పార్ట్ ఐవీఏ")],
+  [B("Which Article?","ఏ ఆర్టికల్?"),B("Article 51A","ఆర్టికల్ 51ఏ")],
+  [B("Which Amendment added them?","ఏ సవరణ జోడించింది?"),B("42nd Amendment","42వ సవరణ")],
+  [B("How many originally?","అసలు ఎన్ని?"),B("10","10")],
+  [B("How many now?","ఇప్పుడు ఎన్ని?"),B("11","11")],
+  [B("11th duty?","11వ విధి?"),B("Educate children 6–14 · 86th Amendment","6–14 పిల్లలకు విద్య · 86వ సవరణ")],
+  [B("Justiciable?","న్యాయసమీక్షకు లోబడతాయా?"),B("No","కాదు")],
+  [B("Apply to whom?","ఎవరికి వర్తిస్తాయి?"),B("Citizens only","పౌరులకు మాత్రమే")],
+  [B("Voting a duty?","ఓటింగ్ విధియా?"),B("No — not a Fundamental Duty","కాదు — ప్రాథమిక విధి కాదు")]
+ ],note:B("✦ These nine traps cover most one-mark questions from this unit.","✦ ఈ తొమ్మిది ఉచ్చులు ఈ యూనిట్ ఎక్కువ ఒక్క-మార్కు ప్రశ్నలను కవర్ చేస్తాయి.")},
+ {id:"quick",title:B("Quick Recall","త్వరిత జ్ఞాపకం"),cols:[B("Prompt","ప్రశ్న"),B("Answer","సమాధానం")],rows:[
+  [B("Committee","కమిటీ"),B("Swaran Singh","స్వరణ్ సింగ్")],
+  [B("Source","మూలం"),B("USSR","యుఎస్ఎస్ఆర్")],
+  [B("Flag & Anthem duty","జెండా, గీత విధి"),B("Clause (a)","నిబంధన (ఏ)")],
+  [B("Environment duty","పర్యావరణ విధి"),B("Clause (g)","నిబంధన (జి)")],
+  [B("Education duty","విద్యా విధి"),B("Clause (k)","నిబంధన (కే)")],
+  [B("Paired right","జత హక్కు"),B("Article 21A","ఆర్టికల్ 21ఏ")]
+ ],note:B("✦ Rapid-fire pairings for last-minute revision.","✦ చివరి నిమిష పునశ్చరణ కోసం వేగవంతమైన జంటలు.")}
+];
+
+/* ===== MNEMONICS ===== */
+const MNEMONICS=[
+ {theme:"core",c:"var(--crimson)",t:B("Location in one line","ఒక్క వాక్యంలో స్థానం"),hook:B("“Part IVA, Article 51A — the citizen's oath.”","“పార్ట్ ఐవీఏ, ఆర్టికల్ 51ఏ — పౌరుడి ప్రమాణం.”"),map:[["Part","Part IVA","పార్ట్ ఐవీఏ"],["Article","51A","ఆర్టికల్ 51ఏ"],["Nature","Fundamental Duties","ప్రాథమిక విధులు"]]},
+ {theme:"date",c:"var(--flame)",t:B("The two amendments","రెండు సవరణలు"),hook:B("“Forty-two gave ten duties in seventy-six; eighty-six gave the eleventh in two-thousand-two.”","“నలభై రెండు డెభ్భై ఆరులో పది విధులు ఇచ్చింది; ఎనభై ఆరు రెండు వేల రెండులో పదకొండవది ఇచ్చింది.”"),map:[["42nd","1976 · ten duties","1976 · పది విధులు"],["86th","2002 · 11th duty (k)","2002 · 11వ విధి (కే)"]]},
+ {theme:"people",c:"var(--gold)",t:B("The committee","కమిటీ"),hook:B("“Swaran Singh wrote the list of duties.”","“స్వరణ్ సింగ్ విధుల జాబితా రాశారు.”"),map:[["Swaran Singh","Committee of 1976","1976 కమిటీ"],["Result","Recommended duties","విధులను సిఫార్సు చేసింది"]]},
+ {theme:"core",c:"var(--navy)",t:B("The source","మూలం"),hook:B("“The duties came from the USSR.”","“విధులు యుఎస్ఎస్ఆర్ నుంచి వచ్చాయి.”"),map:[["USSR","Erstwhile constitution","మాజీ రాజ్యాంగం"],["Idea","Listing citizens' duties","పౌరుల విధుల జాబితా"]]},
+ {theme:"number",c:"var(--teal)",t:B("The count chant","సంఖ్య జపం"),hook:B("“Ten became eleven.”","“పది పదకొండు అయింది.”"),map:[["1976","10 duties","10 విధులు"],["2002","11 duties","11 విధులు"],["11th","Clause (k) · education","(కే) నిబంధన · విద్య"]]},
+ {theme:"trap",c:"var(--violet)",t:B("The 11th duty","11వ విధి"),hook:B("“Clause K for Kids.”","“పిల్లల కోసం (కే) నిబంధన.”"),map:[["(k)","Educate child 6–14","6–14 బిడ్డకు విద్య"],["86th","Amendment of 2002","2002 సవరణ"],["Paired","Article 21A","ఆర్టికల్ 21ఏ"]]},
+ {theme:"core",c:"var(--crimson)",t:B("Nation duties","జాతీయ విధులు"),hook:B("“A, C, D, I — for the nation.”","“ఏ, సి, డి, ఐ — జాతీయత కోసం.”"),map:[["(a)","Respect Constitution, Flag, Anthem","రాజ్యాంగం, జెండా, గీతం గౌరవం"],["(c)","Sovereignty, unity, integrity","సార్వభౌమాధికారం, ఐక్యత, సమగ్రత"],["(d)","Defend the country","దేశ రక్షణ"],["(i)","Safeguard public property","ప్రజా ఆస్తి సంరక్షణ"]]},
+ {theme:"core",c:"var(--gold)",t:B("Society duties","సామాజిక విధులు"),hook:B("“B, E, F — ideals, harmony, culture.”","“బి, ఇ, ఎఫ్ — ఆదర్శాలు, సామరస్యం, సంస్కృతి.”"),map:[["(b)","Freedom-struggle ideals","స్వాతంత్ర్య పోరాట ఆదర్శాలు"],["(e)","Harmony; women's dignity","సామరస్యం; మహిళా గౌరవం"],["(f)","Composite culture","సమ్మిశ్ర సంస్కృతి"]]},
+ {theme:"core",c:"var(--teal)",t:B("Environment duty","పర్యావరణ విధి"),hook:B("“G for Green.”","“ఆకుపచ్చ కోసం (జి).”"),map:[["(g)","Protect environment","పర్యావరణ రక్షణ"],["Scope","Forests, lakes, rivers, wildlife","అడవులు, సరస్సులు, నదులు, వన్యప్రాణులు"],["Also","Compassion for creatures","జీవులపై కరుణ"]]},
+ {theme:"core",c:"var(--violet)",t:B("Self duties","వ్యక్తిత్వ విధులు"),hook:B("“H, J, K — temper, excellence, education.”","“హెచ్, జే, కే — దృక్పథం, శ్రేష్ఠత, విద్య.”"),map:[["(h)","Scientific temper","శాస్త్రీయ దృక్పథం"],["(j)","Strive for excellence","శ్రేష్ఠత కోసం కృషి"],["(k)","Educate children","పిల్లలకు విద్య"]]},
+ {theme:"trap",c:"var(--teal)",t:B("Not justiciable","న్యాయసమీక్షకు లోబడవు"),hook:B("“Duties guide, they don't punish — directly.”","“విధులు మార్గదర్శనం చేస్తాయి, నేరుగా శిక్షించవు.”"),map:[["Non-justiciable","No direct court remedy","నేరుగా కోర్టు పరిహారం లేదు"],["But","Parliament may enforce by law","పార్లమెంటు చట్టం ద్వారా అమలు చేయవచ్చు"]]},
+ {theme:"trap",c:"var(--crimson)",t:B("Citizens only","పౌరులకు మాత్రమే"),hook:B("“Duties follow citizenship, like some rights.”","“కొన్ని హక్కుల మాదిరి విధులు పౌరసత్వాన్ని అనుసరిస్తాయి.”"),map:[["FD","Apply to citizens only","పౌరులకు మాత్రమే వర్తిస్తాయి"],["Like","Articles 15, 16, 19","ఆర్టికల్స్ 15, 16, 19 మాదిరి"]]},
+ {theme:"people",c:"var(--flame)",t:B("M.C. Mehta","ఎం.సి. మెహతా"),hook:B("“Eighty-three: teach duties in school.”","“ఎనభై మూడు: పాఠశాలలో విధులను బోధించండి.”"),map:[["1983","M.C. Mehta case","ఎం.సి. మెహతా కేసు"],["Held","Teach duties in schools","పాఠశాలల్లో విధుల బోధన"]]},
+ {theme:"seq",c:"var(--navy)",t:B("Rights–Duties link","హక్కులు–విధుల అనుసంధానం"),hook:B("“Every right has a matching duty.”","“ప్రతి హక్కుకు సరిపోలే విధి ఉంటుంది.”"),map:[["Right to education","21A","విద్యా హక్కు 21ఏ"],["Duty to educate","51A(k)","విద్యా విధి 51ఏ(కే)"],["Both","Added by 86th Amendment","రెండూ 86వ సవరణ జోడించింది"]]},
+ {theme:"trap",c:"var(--gold)",t:B("Voting is not a duty","ఓటింగ్ విధి కాదు"),hook:B("“Voting is a right and a responsibility, not a Fundamental Duty.”","“ఓటింగ్ హక్కు, బాధ్యత — ప్రాథమిక విధి కాదు.”"),map:[["Voting","Not listed in 51A","51ఏలో జాబితా చేయలేదు"],["Trap","Common exam confusion","సాధారణ పరీక్ష గందరగోళం"]]},
+ {theme:"seq",c:"var(--crimson)",t:B("Full clause chant","పూర్తి నిబంధన జపం"),hook:B("“A-B-C-D-E-F-G-H-I-J-K — eleven letters, eleven duties.”","“ఏ-బి-సి-డి-ఇ-ఎఫ్-జి-హెచ్-ఐ-జే-కే — పదకొండు అక్షరాలు, పదకొండు విధులు.”"),map:[["11 clauses","(a) to (k)","(ఏ) నుంచి (కే)"],["Only 51A","Single Article","ఒక్క ఆర్టికల్ 51ఏ"],["Part","IVA","ఐవీఏ"]]}
+];
+
+/* ===== QUIZ ===== */
+const QUIZ=[
+ {tag:B("Article","ఆర్టికల్"),q:B("The Fundamental Duties are enshrined in which Article?","ప్రాథమిక విధులు ఏ ఆర్టికల్‌లో పొందుపరచబడ్డాయి?"),o:[B("Article 51A","ఆర్టికల్ 51ఏ"),B("Article 32","ఆర్టికల్ 32"),B("Article 21","ఆర్టికల్ 21"),B("Article 14","ఆర్టికల్ 14")],a:0,w:B("Fundamental Duties are in Article 51A, the only Article in Part IVA.","ప్రాథమిక విధులు ఆర్టికల్ 51ఏలో ఉన్నాయి; ఇది పార్ట్ ఐవీఏలో ఏకైక ఆర్టికల్.")},
+ {tag:B("Part","భాగం"),q:B("Fundamental Duties are contained in…","ప్రాథమిక విధులు ఏ భాగంలో ఉన్నాయి?"),o:[B("Part V","పార్ట్ వీ"),B("Part IVA","పార్ట్ ఐవీఏ"),B("Part III","పార్ట్ III"),B("Part IV","పార్ట్ IV")],a:1,w:B("Fundamental Duties are in Part IVA of the Constitution.","ప్రాథమిక విధులు రాజ్యాంగం పార్ట్ ఐవీఏలో ఉన్నాయి.")},
+ {tag:B("Amendment","సవరణ"),q:B("Fundamental Duties were added by which Amendment?","ప్రాథమిక విధులను ఏ సవరణ జోడించింది?"),o:[B("86th Amendment","86వ సవరణ"),B("52nd Amendment","52వ సవరణ"),B("42nd Amendment","42వ సవరణ"),B("44th Amendment","44వ సవరణ")],a:2,w:B("The 42nd Amendment (1976) added Part IVA and Article 51A.","42వ సవరణ (1976) పార్ట్ ఐవీఏ, ఆర్టికల్ 51ఏలను జోడించింది.")},
+ {tag:B("Committee","కమిటీ"),q:B("Fundamental Duties were recommended by…","ప్రాథమిక విధులను ఎవరు సిఫార్సు చేశారు?"),o:[B("Nehru Committee","నెహ్రూ కమిటీ"),B("Sarkaria Commission","సర్కారియా కమిషన్"),B("Verma Committee","వర్మ కమిటీ"),B("Swaran Singh Committee","స్వరణ్ సింగ్ కమిటీ")],a:3,w:B("The Swaran Singh Committee recommended the inclusion of Fundamental Duties.","స్వరణ్ సింగ్ కమిటీ ప్రాథమిక విధుల చేర్పును సిఫార్సు చేసింది.")},
+ {tag:B("Count","సంఖ్య"),q:B("How many Fundamental Duties were there originally?","అసలు ప్రాథమిక విధులు ఎన్ని ఉన్నాయి?"),o:[B("12","12"),B("10","10"),B("11","11"),B("9","9")],a:1,w:B("Originally there were ten duties, clauses (a) to (j).","అసలు పది విధులు ఉండేవి, (ఏ) నుంచి (జే) నిబంధనలు.")},
+ {tag:B("Count","సంఖ్య"),q:B("How many Fundamental Duties are there at present?","ప్రస్తుతం ప్రాథమిక విధులు ఎన్ని ఉన్నాయి?"),o:[B("12","12"),B("9","9"),B("11","11"),B("10","10")],a:2,w:B("There are eleven Fundamental Duties today, after clause (k) was added.","నేడు (కే) నిబంధన జోడించిన తర్వాత పదకొండు ప్రాథమిక విధులు ఉన్నాయి.")},
+ {tag:B("Amendment","సవరణ"),q:B("The 11th Fundamental Duty was added by…","11వ ప్రాథమిక విధిని ఏ సవరణ జోడించింది?"),o:[B("42nd Amendment","42వ సవరణ"),B("44th Amendment","44వ సవరణ"),B("91st Amendment","91వ సవరణ"),B("86th Amendment","86వ సవరణ")],a:3,w:B("The 86th Amendment (2002) added clause (k), the 11th duty.","86వ సవరణ (2002) (కే) నిబంధనను, 11వ విధిని జోడించింది.")},
+ {tag:B("Duty (k)","విధి (కే)"),q:B("The 11th duty relates to…","11వ విధి దేనికి సంబంధించినది?"),o:[B("Educating children aged 6–14","6–14 ఏళ్ల పిల్లలకు విద్య"),B("Protecting the environment","పర్యావరణ రక్షణ"),B("Defending the country","దేశ రక్షణ"),B("Paying taxes","పన్నులు చెల్లించడం")],a:0,w:B("Clause (k) makes it a duty to provide education to a child between six and fourteen years.","(కే) నిబంధన ఆరు నుంచి పద్నాలుగు ఏళ్ల బిడ్డకు విద్య అందించడాన్ని విధిగా చేస్తుంది.")},
+ {tag:B("Source","మూలం"),q:B("The concept of Fundamental Duties was borrowed from…","ప్రాథమిక విధుల భావన ఎక్కడి నుంచి అరువు తీసుకోబడింది?"),o:[B("Britain","బ్రిటన్"),B("Ireland","ఐర్లాండ్"),B("USSR","యుఎస్ఎస్ఆర్"),B("USA","యుఎస్ఏ")],a:2,w:B("The idea of listing citizens' duties was drawn from the Constitution of the erstwhile USSR.","పౌరుల విధుల జాబితా ఆలోచన మాజీ యుఎస్ఎస్ఆర్ రాజ్యాంగం నుంచి తీసుకోబడింది.")},
+ {tag:B("Nature","స్వభావం"),q:B("Fundamental Duties are…","ప్రాథమిక విధులు…"),o:[B("Justiciable","న్యాయసమీక్షకు లోబడతాయి"),B("Enforceable by the Supreme Court directly","సుప్రీంకోర్టు ద్వారా నేరుగా అమలు చేయదగినవి"),B("Punishable if violated","ఉల్లంఘిస్తే శిక్షార్హం"),B("Non-justiciable","న్యాయసమీక్షకు లోబడవు")],a:3,w:B("Fundamental Duties are non-justiciable; no court can directly punish a citizen for not performing them.","ప్రాథమిక విధులు న్యాయసమీక్షకు లోబడవు; విధి నిర్వహించకపోతే ఏ కోర్టు పౌరుడిని నేరుగా శిక్షించలేదు.")},
+ {tag:B("Scope","పరిధి"),q:B("Fundamental Duties apply to…","ప్రాథమిక విధులు ఎవరికి వర్తిస్తాయి?"),o:[B("Citizens only","పౌరులకు మాత్రమే"),B("All persons","అందరు వ్యక్తులకు"),B("Foreigners","విదేశీయులకు"),B("Only government servants","ప్రభుత్వ ఉద్యోగులకు మాత్రమే")],a:0,w:B("Fundamental Duties apply only to citizens, not to foreigners.","ప్రాథమిక విధులు పౌరులకు మాత్రమే వర్తిస్తాయి, విదేశీయులకు కాదు.")},
+ {tag:B("Case","కేసు"),q:B("Which case directed that Fundamental Duties be taught in schools?","ప్రాథమిక విధులను పాఠశాలల్లో బోధించాలని ఏ కేసు ఆదేశించింది?"),o:[B("Maneka Gandhi case","మేనకా గాంధీ కేసు"),B("M.C. Mehta v. Union of India","ఎం.సి. మెహతా వర్సెస్ యూనియన్ ఆఫ్ ఇండియా"),B("Kesavananda Bharati case","కేశవానంద భారతి కేసు"),B("Minerva Mills case","మినర్వా మిల్స్ కేసు")],a:1,w:B("In M.C. Mehta v. Union of India (1983), the Supreme Court directed that Fundamental Duties be taught in schools.","ఎం.సి. మెహతా వర్సెస్ యూనియన్ ఆఫ్ ఇండియా (1983)లో, సుప్రీంకోర్టు ప్రాథమిక విధులను పాఠశాలల్లో బోధించాలని ఆదేశించింది.")},
+ {tag:B("Committee","కమిటీ"),q:B("Which committee suggested ways to operationalise Fundamental Duties?","ప్రాథమిక విధులను ఆచరణలో పెట్టే మార్గాలను ఏ కమిటీ సూచించింది?"),o:[B("Swaran Singh Committee","స్వరణ్ సింగ్ కమిటీ"),B("Nehru Committee","నెహ్రూ కమిటీ"),B("Sarkaria Commission","సర్కారియా కమిషన్"),B("Justice Verma Committee","జస్టిస్ వర్మ కమిటీ")],a:3,w:B("The Justice Verma Committee (1999) recommended practical measures to operationalise Fundamental Duties.","జస్టిస్ వర్మ కమిటీ (1999) ప్రాథమిక విధులను ఆచరణలో పెట్టడానికి ఆచరణాత్మక చర్యలను సిఫార్సు చేసింది.")},
+ {tag:B("Right","హక్కు"),q:B("The 86th Amendment also added which Fundamental Right?","86వ సవరణ ఏ ప్రాథమిక హక్కును కూడా జోడించింది?"),o:[B("Article 21A — right to education","ఆర్టికల్ 21ఏ — విద్యా హక్కు"),B("Article 19(1)(a)","ఆర్టికల్ 19(1)(ఏ)"),B("Article 17","ఆర్టికల్ 17"),B("Article 32","ఆర్టికల్ 32")],a:0,w:B("The 86th Amendment added Article 21A (right to education) along with duty clause (k).","86వ సవరణ ఆర్టికల్ 21ఏ (విద్యా హక్కు)ని విధి నిబంధన (కే)తో పాటు జోడించింది.")},
+ {tag:B("Enforcement","అమలు"),q:B("Fundamental Duties can be enforced through…","ప్రాథమిక విధులను ఏ విధంగా అమలు చేయవచ్చు?"),o:[B("They cannot be enforced at all","వాటిని ఎట్టి పరిస్థితుల్లోనూ అమలు చేయలేము"),B("Suitable legislation by Parliament","పార్లమెంటు తగిన చట్టాల ద్వారా"),B("Direct order of the Supreme Court","సుప్రీంకోర్టు ప్రత్యక్ష ఉత్తర్వు ద్వారా"),B("An executive circular","కార్యనిర్వాహక సర్క్యులర్ ద్వారా")],a:1,w:B("Though non-justiciable, Parliament can enforce Fundamental Duties through suitable laws.","న్యాయసమీక్షకు లోబడకపోయినా, పార్లమెంటు తగిన చట్టాల ద్వారా ప్రాథమిక విధులను అమలు చేయవచ్చు.")},
+ {tag:B("Clause","నిబంధన"),q:B("Respecting the National Flag and National Anthem is a duty under…","జాతీయ జెండా, జాతీయ గీతాలను గౌరవించడం ఏ నిబంధన కింద విధి?"),o:[B("Article 51A(j)","ఆర్టికల్ 51ఏ(జే)"),B("Article 51A(k)","ఆర్టికల్ 51ఏ(కే)"),B("Article 51A(a)","ఆర్టికల్ 51ఏ(ఏ)"),B("Article 51A(g)","ఆర్టికల్ 51ఏ(జి)")],a:2,w:B("Clause (a) directs citizens to abide by the Constitution and respect the National Flag and Anthem.","నిబంధన (ఏ) పౌరులను రాజ్యాంగాన్ని పాటించమని, జాతీయ జెండా, గీతాలను గౌరవించమని ఆదేశిస్తుంది.")},
+ {tag:B("Clause","నిబంధన"),q:B("Protecting the natural environment is a duty under…","సహజ పర్యావరణాన్ని రక్షించడం ఏ నిబంధన కింద విధి?"),o:[B("Article 51A(d)","ఆర్టికల్ 51ఏ(డి)"),B("Article 51A(g)","ఆర్టికల్ 51ఏ(జి)"),B("Article 51A(a)","ఆర్టికల్ 51ఏ(ఏ)"),B("Article 51A(h)","ఆర్టికల్ 51ఏ(హెచ్)")],a:1,w:B("Clause (g) directs citizens to protect and improve the natural environment.","నిబంధన (జి) పౌరులను సహజ పర్యావరణాన్ని రక్షించి, మెరుగుపరచమని ఆదేశిస్తుంది.")},
+ {tag:B("Enforcement","అమలు"),q:B("The Constitution provides for enforcement of Fundamental Duties by…","ప్రాథమిక విధుల అమలుకు రాజ్యాంగం ఎవరిని అందిస్తుంది?"),o:[B("The Supreme Court suo motu","సుప్రీంకోర్టు స్వయంగా"),B("The Election Commission","ఎన్నికల సంఘం"),B("Parliament through law","పార్లమెంటు చట్టం ద్వారా"),B("The President directly","రాష్ట్రపతి నేరుగా")],a:2,w:B("The Constitution leaves enforcement of Fundamental Duties to Parliament through suitable legislation.","ప్రాథమిక విధుల అమలును రాజ్యాంగం తగిన చట్టాల ద్వారా పార్లమెంటుకు వదిలింది.")}
+];
+/* ===== LANGUAGE ===== */
+function setLang(l){if(!["both","en","te"].includes(l))l="both";document.body.dataset.lang=l;store.set("ipu10-lang",l);
+ $$(".lang-seg button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===l)));
+ document.dispatchEvent(new CustomEvent("langchange"));}
+$$(".lang-seg button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+setLang(store.get("ipu10-lang","both"));
+
+/* ===== RENDER ===== */
+$("#sylGrid").innerHTML=SYLLABUS.map((s,i)=>`<div class="card syl rv" style="--sc:${s.sc};--d:${i*0.05}s"><span class="num">TOPIC ${s.n}</span><h3>${bi(s.t)}</h3><ul>${s.k.map(k=>`<li>${bi(k)}</li>`).join("")}</ul><a class="go" href="${s.go}">→ ${bi(s.gl,true)}</a></div>`).join("");
+$("#art51Grid").innerHTML=ART51.map(cardHTML).join("");
+$("#dutyGrid").innerHTML=DUTIES.map(d=>`<div class="card duty-card rv" style="--dc:${d.c}"><div class="clause">CLAUSE (${d.key.toUpperCase()})</div><div class="nm">${bi(d.t)}</div><p>${bi(d.full)}</p>${d.added?`<span class="add">+ ${d.added}</span>`:""}</div>`).join("");
+$("#amend42Grid").innerHTML=AMEND42.map(cardHTML).join("");
+$("#amend86Grid").innerHTML=AMEND86.map(cardHTML).join("");
+$("#enforceGrid").innerHTML=ENFORCE.map(cardHTML).join("");
+$("#compareGrid").innerHTML=COMPARE.map(cardHTML).join("");
+$("#judicialGrid").innerHTML=JUDICIAL.map(cardHTML).join("");
+$("#tlWrap").innerHTML=TIMELINE.map((n,i)=>`<div class="tl-node rv" style="--ec:${n.c};--d:${(i%4)*0.05}s"><div class="card tl-card"><div class="tl-year">${n.y}<small>${bi(B("Milestone","మైలురాయి"))}</small></div><div class="tl-body"><h3>${bi(n.t)}</h3><p>${bi(n.b)}</p><div class="tl-tags">${n.tags.map(t=>`<span class="chip">${t}</span>`).join("")}</div></div></div></div>`).join("");
+
+/* ===== DUTY TORCH CONSOLE ===== */
+const Torch=(()=>{
+ const NS="http://www.w3.org/2000/svg",svg=$("#dtSvg");
+ const THEME={
+  oath:{stage:"#1a0d10",sheet:"#241318",sheet2:"#2c181e",edge:"#e0484f",ink:"#f8ecec",sub:"#ffdca8",dim:"#9a7578",
+   crimson:"#e0484f",flame:"#ff8a3c",gold:"#e8b84b",teal:"#2fbfa8",violet:"#9d6fe0",navy:"#5b8fd9",track:"#3a2028",grid:"#e0484f"},
+  ember:{stage:"#140a06",sheet:"#221208",sheet2:"#2c1a0e",edge:"#ff8a3c",ink:"#fdf6e6",sub:"#ffdca8",dim:"#a88a6a",
+   crimson:"#e0504a",flame:"#ff9a4a",gold:"#ffc857",teal:"#3fd99b",violet:"#b48cff",navy:"#5cd6ee",track:"#3d2a18",grid:"#ff8a3c"},
+  resolve:{stage:"#0a1420",sheet:"#131c2c",sheet2:"#182338",edge:"#5b8fd9",ink:"#eaf6fb",sub:"#ffd9a8",dim:"#7d95a5",
+   crimson:"#f45b6e",flame:"#ffa04d",gold:"#ffd06a",teal:"#39e5a4",violet:"#9d6fe0",navy:"#5cd6ee",track:"#1f3348",grid:"#5b8fd9"}
+ };
+ const S={sel:"a",cats:{nation:true,society:true,environment:true,self:true},flame:1,orbit:150,lbl:12,speed:1,layout:"torch",theme:"oath",labels:true,adds:true,guides:true,grid:false,loop:false,playing:false,hl:0};
+ let raf=null,last=0,acc=0;
+ const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e;};
+ const T=()=>THEME[S.theme];
+ const selDuty=()=>DUTIES.find(d=>d.key===S.sel)||DUTIES[0];
+ const litDuties=()=>DUTIES.filter(d=>S.cats[d.cat]);
+ const litCount=()=>litDuties().length;
+ function build(){
+  const t=T();
+  svg.innerHTML="";
+  el("rect",{x:0,y:0,width:1000,height:800,fill:t.stage});
+  const root=el("g",{});
+  if(S.grid){
+   const g=el("g",{opacity:".14"},root);
+   for(let x=0;x<=1000;x+=50)el("line",{x1:x,y1:0,x2:x,y2:800,stroke:t.grid,"stroke-width":.6},g);
+   for(let y=0;y<=800;y+=50)el("line",{x1:0,y1:y,x2:1000,y2:y,stroke:t.grid,"stroke-width":.6},g);
+  }
+  const h1=el("text",{x:500,y:44,"text-anchor":"middle",fill:t.ink,"font-size":"24","font-weight":"700","font-family":"Eczar,serif","letter-spacing":"1"},root);
+  h1.textContent="DUTY TORCH · CLAUSE ("+selDuty().key.toUpperCase()+")";
+  const h2=el("text",{x:500,y:68,"text-anchor":"middle",fill:t.sub,"font-size":"13","font-family":"'Noto Sans Telugu',sans-serif"},root);
+  const lg=document.body.dataset.lang||"both";
+  h2.textContent=lg==="en"?selDuty().t.e+" · "+litCount()+"/11 duties lit":lg==="te"?"విధుల దివ్వె · "+selDuty().t.t+" · "+litCount()+"/11 విధులు వెలుగుతున్నాయి":"విధుల దివ్వె · "+selDuty().t.e+" · "+selDuty().t.t;
+  if(S.layout==="torch")renderTorch(root,t);
+  else if(S.layout==="grid")renderGrid(root,t);
+  else renderCompare(root,t);
+  renderStrip(root,t);
+  paintHud();paintLegend(t);paintVerdict();
+ }
+ function renderTorch(root,t){
+  const cx=500,cy=400;
+  // torch flame intensity based on lit duties
+  const intensity=0.35+(litCount()/11)*0.65;
+  const fh=70*S.flame*(0.6+litCount()/11*0.6);
+  el("circle",{cx,cy:cy-40,r:120,fill:t.flame,opacity:0.08*intensity+0.06},root);
+  el("ellipse",{cx,cy:cy-40,rx:46*S.flame,ry:fh,fill:t.flame,opacity:0.22*intensity},root);
+  el("path",{d:`M${cx} ${cy-40-fh} q22 ${fh*0.5} 0 ${fh} q-22 ${-fh*0.5} 0 ${-fh}z`,fill:t.flame,opacity:0.75*intensity},root);
+  el("path",{d:`M${cx} ${cy-34-fh*0.6} q12 ${fh*0.3} 0 ${fh*0.6} q-12 ${-fh*0.3} 0 ${-fh*0.6}z`,fill:t.gold,opacity:0.85*intensity},root);
+  // torch handle
+  el("path",{d:`M${cx-14} ${cy-30} h28 l-8 60 h-12z`,fill:t.sheet2,stroke:t.edge,"stroke-width":2},root);
+  el("rect",{x:cx-20,y:cy+28,width:40,height:10,rx:4,fill:t.gold,opacity:".9"},root);
+  // duties in orbit
+  const rr=S.orbit+45;
+  DUTIES.forEach((d,i)=>{
+   const a=(-90+i*(360/DUTIES.length))*Math.PI/180;
+   const px=cx+Math.cos(a)*rr,py=cy-20+Math.sin(a)*rr;
+   const lit=S.cats[d.cat];
+   const sel=d.key===S.sel;
+   const col=CATMAP[d.cat].c;
+   el("line",{x1:cx,y1:cy-20,x2:px,y2:py,stroke:lit?col:t.track,"stroke-width":sel?2.2:1,opacity:lit?(sel?".8":".4"):".25"},root);
+   el("circle",{cx:px,cy:py,r:sel?22:15,fill:lit?col:t.track,opacity:lit?".95":".35",stroke:sel?t.ink:col,"stroke-width":sel?2.4:1.4},root);
+   if(S.labels){
+    const lt=el("text",{x:px,y:py+Math.round(S.lbl*0.38),"text-anchor":"middle",fill:lit?"#12080a":t.dim,"font-size":sel?String(S.lbl+1):String(S.lbl-1),"font-weight":"700","font-family":"Azeret Mono,monospace"},root);
+    lt.textContent=d.key.toUpperCase();
+   }
+   if(S.adds&&d.added&&lit){
+    const at=el("text",{x:px,y:py+34,"text-anchor":"middle",fill:t.navy,"font-size":"8.5","font-weight":"700","font-family":"Azeret Mono,monospace"},root);
+    at.textContent="+86th";
+   }
+  });
+  if(S.guides){
+   const gt=el("text",{x:500,y:666,"text-anchor":"middle",fill:t.sub,"font-size":String(S.lbl),"font-family":"'Noto Sans Telugu',sans-serif"},root);
+   const lg2=document.body.dataset.lang||"both";
+   gt.textContent=lg2==="en"?"Flame brightness reflects lit duties · "+litCount()+" / 11":"మంట ప్రకాశం వెలిగిన విధుల సంఖ్యపై ఆధారపడి ఉంటుంది · "+litCount()+" / 11";
+  }
+ }
+ function renderGrid(root,t){
+  const list=DUTIES.filter(d=>S.cats[d.cat]);
+  const cw=296,ch=120,gap=20,perCol=4;
+  list.forEach((d,i)=>{
+   const col=Math.floor(i/perCol),row=i%perCol;
+   const bx=36+col*(cw+gap),by=120+row*(ch+gap);
+   const sel=d.key===S.sel;
+   const catcol=CATMAP[d.cat].c;
+   el("rect",{x:bx,y:by,width:cw,height:ch,rx:10,fill:sel?catcol:t.sheet,opacity:sel?".95":".9",stroke:sel?t.ink:catcol,"stroke-width":sel?2.4:1.4},root);
+   if(S.labels){
+    const cl=el("text",{x:bx+14,y:by+26,fill:sel?"#12080a":catcol,"font-size":"11","font-weight":"700","font-family":"Azeret Mono,monospace"},root);
+    cl.textContent="("+d.key.toUpperCase()+")";
+    const nm=el("text",{x:bx+52,y:by+26,fill:sel?"#12080a":t.ink,"font-size":String(S.lbl),"font-weight":"700","font-family":"Eczar,serif"},root);
+    nm.textContent=d.t.e.length>24?d.t.e.slice(0,23)+"…":d.t.e;
+    const tt=el("text",{x:bx+14,y:by+50,fill:sel?"#241500":t.sub,"font-size":"10.5","font-family":"'Noto Sans Telugu',sans-serif"},root);
+    tt.textContent=(document.body.dataset.lang==="en")?d.cat.toUpperCase():d.t.t;
+    if(S.adds&&d.added){
+     const ad=el("text",{x:bx+14,y:by+76,fill:sel?"#241500":t.navy,"font-size":"9","font-weight":"700","font-family":"Azeret Mono,monospace"},root);
+     ad.textContent="+ "+d.added;
+    }
+   }
+  });
+  if(S.guides){
+   const lg3=document.body.dataset.lang||"both";
+   const gg=el("text",{x:500,y:672,"text-anchor":"middle",fill:t.sub,"font-size":String(S.lbl),"font-family":"'Noto Sans Telugu',sans-serif"},root);
+   gg.textContent=lg3==="te"?`చూపిన విధులు: ${list.length} / 11 · ఎంచుకున్నది (${S.sel.toUpperCase()})`:`Showing ${list.length} / 11 duties · Selected (${S.sel.toUpperCase()})`;
+  }
+ }
+ function renderCompare(root,t){
+  const cols=[
+   {t:B("Fundamental Rights","ప్రాథమిక హక్కులు"),c:t.crimson,rows:[B("Part III · Arts 12–35","పార్ట్ III · ఆర్టికల్స్ 12–35"),B("Claims vs the State","రాష్ట్రంపై దావాలు"),B("Justiciable","న్యాయసమీక్షకు లోబడతాయి"),B("Mostly negative","ఎక్కువగా ప్రతికూలం")]},
+   {t:B("Fundamental Duties","ప్రాథమిక విధులు"),c:t.gold,rows:[B("Part IVA · Art 51A","పార్ట్ ఐవీఏ · ఆర్టికల్ 51ఏ"),B("Obligations of citizen","పౌరుడి బాధ్యతలు"),B("Non-justiciable","న్యాయసమీక్షకు లోబడవు"),B("Positive","సానుకూలం")]},
+   {t:B("Directive Principles","ఆదేశిక సూత్రాలు"),c:t.teal,rows:[B("Part IV · Arts 36–51","పార్ట్ IV · ఆర్టికల్స్ 36–51"),B("Obligations of State","రాష్ట్ర బాధ్యతలు"),B("Non-justiciable","న్యాయసమీక్షకు లోబడవు"),B("Positive","సానుకూలం")]}
+  ];
+  const cw=280,ch=420,gap=30;
+  cols.forEach((c,i)=>{
+   const bx=90+i*(cw+gap),by=120;
+   const sel=i===1;
+   el("rect",{x:bx,y:by,width:cw,height:ch,rx:12,fill:t.sheet,stroke:c.c,"stroke-width":sel?3:1.6},root);
+   if(sel)el("rect",{x:bx,y:by,width:cw,height:ch,rx:12,fill:c.c,opacity:".1"},root);
+   const ht=el("text",{x:bx+cw/2,y:by+34,"text-anchor":"middle",fill:c.c,"font-size":"14","font-weight":"700","font-family":"Eczar,serif"},root);
+   ht.textContent=c.t.e;
+   const ht2=el("text",{x:bx+cw/2,y:by+56,"text-anchor":"middle",fill:t.sub,"font-size":"11","font-family":"'Noto Sans Telugu',sans-serif"},root);
+   ht2.textContent=(document.body.dataset.lang==="en")?"":c.t.t;
+   c.rows.forEach((r,j)=>{
+    const ry=by+92+j*70;
+    el("rect",{x:bx+18,y:ry,width:cw-36,height:52,rx:8,fill:t.sheet2,stroke:c.c,"stroke-width":1,opacity:".85"},root);
+    const rt=el("text",{x:bx+cw/2,y:ry+22,"text-anchor":"middle",fill:t.ink,"font-size":String(Math.max(9,S.lbl-1)),"font-weight":"600","font-family":"Archivo,sans-serif"},root);
+    rt.textContent=r.e;
+    const rt2=el("text",{x:bx+cw/2,y:ry+40,"text-anchor":"middle",fill:t.sub,"font-size":"9.5","font-family":"'Noto Sans Telugu',sans-serif"},root);
+    rt2.textContent=(document.body.dataset.lang==="en")?"":r.t;
+   });
+  });
+  if(S.guides){
+   const lg4=document.body.dataset.lang||"both";
+   const cg=el("text",{x:500,y:600,"text-anchor":"middle",fill:t.sub,"font-size":String(S.lbl),"font-family":"'Noto Sans Telugu',sans-serif"},root);
+   cg.textContent=lg4==="te"?"హక్కులు (పార్ట్ III) · విధులు (పార్ట్ IVA) · ఆదేశాలు (పార్ట్ IV)":"Rights (Part III) · Duties (Part IVA) · Directives (Part IV)";
+  }
+ }
+ function renderStrip(root,t){
+  const y=700,x0=70,w=860;
+  const items=[[B("Clause","నిబంధన"),"("+selDuty().key.toUpperCase()+")",selDuty().c],
+   [B("Theme","అంశం"),CATMAP[selDuty().cat].t.e.split(" ")[0],CATMAP[selDuty().cat].c],
+   [B("Lit","వెలిగినవి"),litCount()+"/11",t.gold],
+   [B("Justiciable","న్యాయసమీక్ష"),document.body.dataset.lang==="en"?"No":document.body.dataset.lang==="te"?"కాదు":"No · కాదు",t.teal]];
+  const bw=(w-3*16)/4;
+  items.forEach(([label,v,col],i)=>{
+   const x=x0+i*(bw+16);
+   el("rect",{x,y,width:bw,height:62,rx:9,fill:col,opacity:".14",stroke:col,"stroke-width":1.8},root);
+   const t1=el("text",{x:x+14,y:y+26,fill:col,"font-size":"15","font-family":"Azeret Mono,monospace","font-weight":"600"},root);
+   t1.textContent=v.length>14?v.slice(0,13)+"…":v;
+   const t2=el("text",{x:x+14,y:y+46,fill:t.dim,"font-size":"10","font-family":"Archivo,sans-serif"},root);
+   t2.textContent=(document.body.dataset.lang==="en")?label.e:(document.body.dataset.lang==="te")?label.t:label.e+" · "+label.t;
+  });
+  const foot=el("text",{x:500,y:782,"text-anchor":"middle",fill:t.dim,"font-size":"10.5","font-family":"Azeret Mono,monospace"},root);
+  foot.textContent=(document.body.dataset.lang==="en")?"SCHEMATIC TEACHING MODEL · NOT AN OFFICIAL RECORD":(document.body.dataset.lang==="te")?"బోధనా నమూనా · అధికారిక రికార్డు కాదు":"SCHEMATIC TEACHING MODEL · బోధనా నమూనా · NOT AN OFFICIAL RECORD";
+ }
+ function paintHud(){
+  const d=selDuty();
+  $("#dtHud").innerHTML=`<span class="hud-pill">CLAUSE (${d.key.toUpperCase()})</span>`+
+   `<span class="hud-pill warm">${CATMAP[d.cat].t.e.toUpperCase()}</span>`+
+   `<span class="hud-pill ok">${litCount()} LIT</span>`+
+   `<span class="hud-pill cool">${d.added?"+86th":"42nd"}</span>`;
+ }
+ function paintLegend(t){
+  $("#dtLegend").innerHTML=CATS.map(c=>`<span><i style="background:${c.c};opacity:${S.cats[c.key]?1:.35}"></i>${c.t.e} · ${c.t.t}</span>`).join("");
+ }
+ function paintVerdict(){
+  const d=selDuty(),cat=CATMAP[d.cat];
+  const checks=[
+   {ok:litCount()===11,t:B("All eleven duties are lit","పదకొండు విధులూ వెలుగుతున్నాయి")},
+   {ok:litCount()>=8&&litCount()<11,t:B("Most duties are lit","ఎక్కువ విధులు వెలుగుతున్నాయి")},
+   {ok:!!d.added,t:B("This duty was added by the 86th Amendment","ఈ విధిని 86వ సవరణ జోడించింది")},
+   {ok:!d.added,t:B("This duty is part of the original 1976 set","ఈ విధి అసలు 1976 సమూహంలో భాగం")},
+   {ok:cat.key==="nation",t:B("A duty to the nation and Constitution","జాతీయత, రాజ్యాంగం పట్ల విధి")},
+   {ok:cat.key==="society",t:B("A duty to society and culture","సమాజం, సంస్కృతి పట్ల విధి")},
+   {ok:cat.key==="environment",t:B("A duty toward the environment","పర్యావరణం పట్ల విధి")},
+   {ok:cat.key==="self",t:B("A duty toward self, excellence or education","వ్యక్తిత్వం, శ్రేష్ఠత లేదా విద్య పట్ల విధి")}
+  ];
+  const rel=checks.filter(c=>c.ok);
+  $("#verdictBox").innerHTML=`
+   <div class="v-top"><span class="v-badge cool">${d.t.e}<span class="te">${d.t.t}</span></span>
+    <span class="v-num">Clause (${d.key.toUpperCase()}) · ${cat.t.e} · ${d.added?"86th Am.":"42nd Am."}</span></div>
+   <div class="v-grid">
+    <div class="v-cell" style="--vc:${d.c}"><b>(${d.key.toUpperCase()})</b><span>${bi(B("Clause","నిబంధన"),true)}</span></div>
+    <div class="v-cell" style="--vc:${cat.c}"><b>${cat.t.e.split(" ")[0]}</b><span>${bi(B("Theme","అంశం"),true)}</span></div>
+    <div class="v-cell" style="--vc:var(--gold)"><b>${litCount()}/11</b><span>${bi(B("Duties lit","వెలిగిన విధులు"),true)}</span></div>
+    <div class="v-cell" style="--vc:var(--teal)"><b>No</b><span>${bi(B("Justiciable","న్యాయసమీక్ష"),true)}</span></div>
+   </div>
+   <div class="v-meter"><i style="width:${(litCount()/11*50).toFixed(1)}%;background:var(--gold)"></i><i style="width:${((S.flame-0.5)/1.3*50).toFixed(1)}%;background:var(--flame)"></i></div>
+   <ul class="v-checks">${rel.map(c=>`<li class="pass"><span class="mk">✔</span><span>${bi(c.t)}</span></li>`).join("")}</ul>
+   <p class="v-note"><b>${bi(B("The duty: ","విధి: "),true)}</b>${bi(d.full)}</p>
+   <div class="hook" style="margin-top:12px">${bi(B("Non-justiciable but meaningful: Parliament can give duties legal force, and courts use them to interpret law and promote civic responsibility.","న్యాయసమీక్షకు లోబడవు కానీ అర్థవంతం: పార్లమెంటు విధులకు చట్టపరమైన బలం ఇవ్వగలదు; కోర్టులు చట్ట వ్యాఖ్యానానికి, పౌర బాధ్యత ప్రోత్సాహానికి వాటిని ఉపయోగిస్తాయి."))}</div>`;
+ }
+ function buildDutySelect(){
+  $("#cDuty").innerHTML=DUTIES.map(d=>`<option value="${d.key}" ${d.key===S.sel?"selected":""}>(${d.key.toUpperCase()}) ${d.t.e}</option>`).join("");
+ }
+ function buildCatRow(){
+  $("#catRow").innerHTML=CATS.map(c=>{
+   const on=S.cats[c.key];
+   return `<button type="button" class="cat-btn ${on?"on":""}" data-c="${c.key}" style="background:${on?c.c:"transparent"};border-color:${c.c}" aria-pressed="${on}">${c.t.e}</button>`;}).join("");
+ }
+ function sync(){
+  buildDutySelect();buildCatRow();
+  $("#cFlame").value=S.flame;$("#cOrbit").value=S.orbit;$("#cLbl").value=S.lbl;$("#cSpeed").value=S.speed;
+  $("#cLayout").value=S.layout;$("#cTheme").value=S.theme;
+  $("#cLabels").checked=S.labels;$("#cAdds").checked=S.adds;$("#cGuides").checked=S.guides;
+  $("#cGrid").checked=S.grid;$("#cLoop").checked=S.loop;
+  $("#oFlame").textContent=S.flame.toFixed(2)+"×";$("#oOrbit").textContent=S.orbit;$("#oLbl").textContent=S.lbl;
+  $("#oSpeed").textContent=S.speed.toFixed(2)+"×";
+ }
+ function loop(ts){
+  if(!S.playing){raf=null;return;}
+  if(!last)last=ts;const dt=ts-last;last=ts;acc+=dt;
+  if(acc>=700/S.speed){acc=0;
+   const idx=DUTIES.findIndex(d=>d.key===S.sel);
+   S.sel=DUTIES[(idx+1)%DUTIES.length].key;
+   sync();build();
+   if(idx===DUTIES.length-1&&!S.loop)stop();
+  }
+  raf=requestAnimationFrame(loop);
+ }
+ function play(){if(S.playing)return;S.playing=true;last=0;acc=0;$("#bPlay").textContent="❚❚ Pause";raf=requestAnimationFrame(loop);}
+ function stop(){S.playing=false;$("#bPlay").textContent="▶ Cycle duties";if(raf){cancelAnimationFrame(raf);raf=null;}}
+ function bind(){
+  buildDutySelect();buildCatRow();
+  $("#cDuty").addEventListener("change",e=>{stop();S.sel=e.target.value;build();});
+  $("#catRow").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(!b)return;S.cats[b.dataset.c]=!S.cats[b.dataset.c];buildCatRow();build();});
+  $("#cFlame").addEventListener("input",e=>{S.flame=+e.target.value;sync();build();});
+  $("#cOrbit").addEventListener("input",e=>{S.orbit=+e.target.value;sync();build();});
+  $("#cLbl").addEventListener("input",e=>{S.lbl=+e.target.value;sync();build();});
+  $("#cSpeed").addEventListener("input",e=>{S.speed=+e.target.value;sync();});
+  $("#cLayout").addEventListener("change",e=>{S.layout=e.target.value;build();});
+  $("#cTheme").addEventListener("change",e=>{S.theme=e.target.value;build();});
+  [["#cLabels","labels"],["#cAdds","adds"],["#cGuides","guides"],["#cGrid","grid"],["#cLoop","loop"]]
+   .forEach(([id,key])=>$(id).addEventListener("change",e=>{S[key]=e.target.checked;build();}));
+  $("#bPlay").addEventListener("click",()=>S.playing?stop():play());
+  $("#bRandom").addEventListener("click",()=>{stop();S.sel=DUTIES[Math.floor(Math.random()*DUTIES.length)].key;sync();build();toast("Random duty · యాదృచ్ఛిక విధి");});
+  $("#bReset").addEventListener("click",()=>{stop();Object.assign(S,{sel:"a",flame:1,orbit:150,lbl:12,speed:1,layout:"torch",theme:"oath",labels:true,adds:true,guides:true,grid:false,loop:false});CATS.forEach(c=>S.cats[c.key]=true);sync();build();toast("Reset · రీసెట్");});
+  const clone=()=>{const c=svg.cloneNode(true);c.setAttribute("xmlns",NS);c.setAttribute("width",1000);c.setAttribute("height",800);return c;};
+  $("#bSvg").addEventListener("click",()=>{download(`duty-torch-${S.sel}.svg`,new XMLSerializer().serializeToString(clone()),"image/svg+xml;charset=utf-8");toast("Torch SVG saved · SVG భద్రం");});
+  $("#bPng").addEventListener("click",()=>{
+   const url=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(clone())],{type:"image/svg+xml;charset=utf-8"}));
+   const img=new Image();toast("Rendering PNG…");
+   img.onload=()=>{try{const cv=document.createElement("canvas");cv.width=2000;cv.height=1600;
+    const x=cv.getContext("2d");x.fillStyle=T().stage;x.fillRect(0,0,2000,1600);x.drawImage(img,0,0,2000,1600);
+    cv.toBlob(b=>{if(b){saveBlob(`duty-torch-${S.sel}.png`,b);toast("PNG saved · చిత్రం భద్రం");}else toast("PNG unavailable — use SVG");},"image/png");
+    }catch(err){toast("PNG blocked — use SVG");}URL.revokeObjectURL(url);};
+   img.onerror=()=>{URL.revokeObjectURL(url);toast("PNG failed — use SVG");};img.src=url;});
+  $("#bReport").addEventListener("click",()=>{
+   const d=selDuty(),cat=CATMAP[d.cat];
+   const txt=["INDIAN POLITY · FUNDAMENTAL DUTIES REPORT","భారత రాజ్యాంగం · ప్రాథమిక విధుల నివేదిక","",
+    `Selected: Clause (${d.key.toUpperCase()}) · ${d.t.e} / ${d.t.t}`,
+    `Theme: ${cat.t.e} / ${cat.t.t}`,`Origin: ${d.added?d.added:"42nd Amendment, 1976"}`,"",
+    d.full.e,"",d.full.t,"","All eleven duties:",
+    ...DUTIES.map(x=>`  (${x.key.toUpperCase()}) ${x.t.e} / ${x.t.t}${x.added?" · "+x.added:""}`),
+    "","Fixed anchors:",
+    "Part IVA, Article 51A — added by the 42nd Amendment (1976).",
+    "Recommended by the Swaran Singh Committee; idea from the USSR.",
+    "Originally 10 duties; the 86th Amendment (2002) added clause (k) on education.",
+    "Non-justiciable; apply to citizens only; Parliament may enforce by law.",
+    "M.C. Mehta (1983) directed teaching duties in schools.",
+    "Schematic teaching model — not an official record."].join("\n");
+   download(`duty-report-${S.sel}.txt`,txt,"text/plain;charset=utf-8");toast("Report exported · నివేదిక ఎగుమతి");});
+  document.addEventListener("keydown",e=>{
+   if(e.ctrlKey||e.metaKey||e.altKey)return;
+   if(e.target&&typeof e.target.matches==="function"&&e.target.matches("input,textarea,select"))return;
+   const r=$("#console").getBoundingClientRect();
+   if(!(r.top<innerHeight&&r.bottom>0))return;
+   if(e.code==="Space"){e.preventDefault();S.playing?stop():play();}
+   else if(e.key==="ArrowRight"){e.preventDefault();stop();const idx=DUTIES.findIndex(d=>d.key===S.sel);S.sel=DUTIES[(idx+1)%DUTIES.length].key;sync();build();}
+   else if(e.key==="ArrowLeft"){e.preventDefault();stop();const idx=DUTIES.findIndex(d=>d.key===S.sel);S.sel=DUTIES[(idx-1+DUTIES.length)%DUTIES.length].key;sync();build();}});
+ }
+ sync();bind();build();
+ document.addEventListener("langchange",build);
+ return {stop};
+})();
+
+/* ===== MIND MAP ===== */
+(()=>{
+ const svg=$("#mmSvg"),NS="http://www.w3.org/2000/svg",CX=800,CY=800;
+ const st={zoom:1,panX:0,panY:0,spread:280,label:13,curve:45,leaves:true,hooks:true,drift:false,theta:0,open:MIND.branches.map(()=>true),sel:null};
+ const meas=document.createElement("canvas").getContext("2d");
+ const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e;};
+ let gRoot,branchRefs=[],leafRefs=[],raf=null;
+ function build(){
+  svg.innerHTML="";
+  const defs=el("defs",{});
+  const g=el("radialGradient",{id:"core10",cx:".4",cy:".35",r:".85"},defs);
+  el("stop",{offset:"0","stop-color":"#e0484f"},g);el("stop",{offset:".5","stop-color":"#ff8a3c"},g);el("stop",{offset:"1","stop-color":"#e8b84b"},g);
+  el("rect",{class:"mm-bg",x:-4000,y:-4000,width:9600,height:9600,fill:"transparent"});
+  gRoot=el("g",{});const gE=el("g",{},gRoot),gN=el("g",{},gRoot);
+  const core=el("g",{class:"mm-core"},gN);
+  el("circle",{cx:CX,cy:CY,r:104,fill:"none",stroke:"#e0484f","stroke-width":1.6,class:"mm-pulse"},core);
+  el("circle",{cx:CX,cy:CY,r:88,fill:"url(#core10)",stroke:"#12080a","stroke-width":2.5},core);
+  const t1=el("text",{x:CX,y:CY-14,"text-anchor":"middle",fill:"#12080a","font-size":"20","font-weight":"800","font-family":"Eczar,serif"},core);t1.textContent="DUTIES";
+  const t2=el("text",{x:CX,y:CY+12,"text-anchor":"middle",fill:"#241500","font-weight":"700","font-size":"14","font-family":"'Noto Sans Telugu',sans-serif"},core);t2.textContent="ప్రాథమిక విధులు";
+  const t3=el("text",{x:CX,y:CY+40,"text-anchor":"middle",fill:"#12080a","font-size":"11","font-family":"'Azeret Mono',monospace","letter-spacing":"3"},core);t3.textContent="UNIT · 10";
+  core.style.cursor="pointer";core.addEventListener("click",()=>select(null));
+  branchRefs=[];leafRefs=[];
+  MIND.branches.forEach((br,i)=>{
+   const edge=el("path",{fill:"none",stroke:br.c,"stroke-width":2.2,opacity:.5},gE);
+   const bg=el("g",{class:"mm-branch"},gN);
+   const rect=el("rect",{rx:8,fill:br.c,stroke:"#12080a","stroke-width":2},bg);
+   const b1=el("text",{"text-anchor":"middle",fill:"#12080a","font-weight":"700","font-family":"Archivo,'Noto Sans Telugu',sans-serif"},bg);
+   const b2=el("text",{"text-anchor":"middle",fill:"#241500","font-weight":"600","font-family":"'Noto Sans Telugu','Nirmala UI',sans-serif"},bg);
+   const cnt=el("text",{"text-anchor":"middle",fill:"#9a7578","font-size":"10","font-family":"'Azeret Mono',monospace"},bg);
+   bg.addEventListener("click",ev=>{ev.stopPropagation();st.open[i]=!st.open[i];layout();});
+   const leaves=br.leaves.map((lf,j)=>{
+    const le=el("path",{fill:"none",stroke:br.c,"stroke-width":1.3,opacity:".45"},gE);
+    const lg=el("g",{class:"mm-leaf"},gN);
+    const dot=el("circle",{r:4.4,fill:br.c,stroke:"#12080a","stroke-width":1.5},lg);
+    const l1=el("text",{fill:"#f8ecec","font-family":"Archivo,sans-serif"},lg);
+    const l2=el("text",{fill:"#ffdca8","font-family":"'Noto Sans Telugu','Nirmala UI',sans-serif"},lg);
+    const star=el("text",{fill:"#e8b84b","font-size":"11"},lg);star.textContent="✦";
+    lg.addEventListener("click",ev=>{ev.stopPropagation();select({b:i,l:j});});
+    return {le,lg,dot,l1,l2,star,data:lf};
+   });
+   branchRefs.push({edge,rect,b1,b2,cnt,data:br,leaves});leafRefs.push(leaves);
+  });
+  layout();
+ }
+ const tw=(s,sz,te)=>{meas.font=`700 ${sz}px ${te?"'Noto Sans Telugu'":"Archivo"},sans-serif`;return meas.measureText(s).width;};
+ function layout(){
+  const L=lang(),both=L==="both",fs=st.label,R=st.spread,R2=R+186,n=MIND.branches.length;
+  branchRefs.forEach((b,i)=>{
+   const ang=(-90+i*360/n)*Math.PI/180,bx=CX+R*Math.cos(ang),by=CY+R*Math.sin(ang);
+   const en=b.data.t.e,te=b.data.t.t;
+   const w=Math.max(both?Math.max(tw(en,fs+2),tw(te,fs+2)):tw(L==="te"?te:en,fs+2,L==="te"),106)+30;
+   const h=both?fs*2+26:fs+22;
+   b.rect.setAttribute("x",bx-w/2);b.rect.setAttribute("y",by-h/2);b.rect.setAttribute("width",w);b.rect.setAttribute("height",h);
+   b.b1.setAttribute("font-size",fs+2);b.b2.setAttribute("font-size",fs+1);
+   if(L==="te"){b.b1.textContent="";b.b2.textContent=te;b.b2.setAttribute("x",bx);b.b2.setAttribute("y",by+fs/2+1);}
+   else{b.b1.textContent=en;b.b1.setAttribute("x",bx);b.b1.setAttribute("y",both?by-3:by+fs/2);
+    b.b2.textContent=both?te:"";b.b2.setAttribute("x",bx);b.b2.setAttribute("y",by+fs+8);}
+   b.cnt.setAttribute("x",bx);b.cnt.setAttribute("y",by+h/2+13);b.cnt.textContent=st.open[i]?"− fold −":"+ "+b.leaves.length+" +";
+   const bulge=st.curve/100*44,mx=CX+(R*.5)*Math.cos(ang)-bulge*Math.sin(ang),my=CY+(R*.5)*Math.sin(ang)+bulge*Math.cos(ang);
+   b.edge.setAttribute("d",`M${CX+92*Math.cos(ang)} ${CY+92*Math.sin(ang)} Q${mx} ${my} ${bx-(w/2+4)*Math.cos(ang)} ${by-(h/2+4)*Math.sin(ang)}`);
+   const m=b.leaves.length;
+   const gap=Math.min(10.8,(360/n)*0.72/Math.max(1,m-1));
+   b.leaves.forEach((lf,j)=>{
+    const show=st.open[i]&&st.leaves;lf.lg.style.display=show?"":"none";lf.le.style.display=show?"":"none";if(!show)return;
+    const la=ang+((j-(m-1)/2)*gap)*Math.PI/180,lx=CX+R2*Math.cos(la),ly=CY+R2*Math.sin(la);
+    lf.pos={x:lx,y:ly};lf.dot.setAttribute("cx",lx);lf.dot.setAttribute("cy",ly);
+    const right=Math.cos(la)>=0,dx=right?12:-12,anc=right?"start":"end";
+    lf.l1.setAttribute("font-size",fs);lf.l2.setAttribute("font-size",fs-1);
+    lf.l1.setAttribute("text-anchor",anc);lf.l2.setAttribute("text-anchor",anc);
+    if(L==="te"){lf.l1.textContent="";lf.l2.textContent=lf.data.t.t;lf.l2.setAttribute("x",lx+dx);lf.l2.setAttribute("y",ly+fs/2);}
+    else{lf.l1.textContent=lf.data.t.e;lf.l1.setAttribute("x",lx+dx);lf.l1.setAttribute("y",both?ly-2:ly+fs/2);
+     lf.l2.textContent=both?lf.data.t.t:"";lf.l2.setAttribute("x",lx+dx);lf.l2.setAttribute("y",ly+fs+4);}
+    lf.star.setAttribute("x",right?lx+dx+tw(L==="te"?lf.data.t.t:lf.data.t.e,fs,L==="te")+6:lx+dx-12);
+    lf.star.setAttribute("y",ly-(both?6:0)+4);lf.star.style.display=st.hooks?"":"none";
+    const lm=(R+R2)/2,lb=st.curve/100*18;
+    lf.le.setAttribute("d",`M${bx+(w/2)*Math.cos(la)} ${by+(h/2)*Math.sin(la)} Q${CX+lm*Math.cos(la)-lb*Math.sin(la)} ${CY+lm*Math.sin(la)+lb*Math.cos(la)} ${lx-8*Math.cos(la)} ${ly-8*Math.sin(la)}`);
+    lf.lg.classList.toggle("sel",!!st.sel&&st.sel.b===i&&st.sel.l===j);
+   });
+  });
+  apply();
+ }
+ function apply(){gRoot.setAttribute("transform",`translate(${CX+st.panX} ${CY+st.panY}) rotate(${st.theta}) scale(${st.zoom}) translate(${-CX} ${-CY})`);
+  $("#oZoom").textContent=st.zoom.toFixed(2)+"×";$("#cZoom").value=st.zoom;}
+ function select(sel){st.sel=sel;const d=$("#mmDetail");
+  if(!sel){d.style.setProperty("--dc","#e0484f");
+   d.innerHTML=`<span class="d-tag">${bi(B("CORE","కేంద్రం"),true)}</span><h4>${bi(B("Unit 10 · Fundamental Duties","యూనిట్ 10 · ప్రాథమిక విధులు"))}</h4><p>${bi(B("Twelve branches cover the whole unit. Click a leaf for its exam note; fold branches to self-test.","పన్నెండు శాఖలు మొత్తం యూనిట్‌ను కవర్ చేస్తాయి. ఆకును నొక్కితే పరీక్షా నోట్; శాఖలు ముడిచి స్వీయ పరీక్ష."))}</p><div class="hook">${bi(B("Fold → recall → unfold → verify.","ముడుచు → జ్ఞాపకం → విప్పు → సరిచూడు."))}</div>`;
+  }else{const br=MIND.branches[sel.b],lf=br.leaves[sel.l];d.style.setProperty("--dc",br.c);
+   d.innerHTML=`<span class="d-tag" style="color:${br.c}">${bi(br.t,true)}</span><h4>${bi(lf.t)}</h4><p>${bi(lf.d)}</p><div class="hook">${bi(B(lf.h,lf.h))}</div>`;}
+  layout();}
+ let drag=null;
+ svg.addEventListener("pointerdown",e=>{if(e.target.closest(".mm-branch,.mm-leaf,.mm-core"))return;drag={x:e.clientX,y:e.clientY,px:st.panX,py:st.panY};svg.classList.add("dragging");svg.setPointerCapture(e.pointerId);});
+ svg.addEventListener("pointermove",e=>{if(!drag)return;const r=svg.getBoundingClientRect(),k=1600/Math.min(r.width,r.height);st.panX=drag.px+(e.clientX-drag.x)*k;st.panY=drag.py+(e.clientY-drag.y)*k;apply();});
+ const end=()=>{drag=null;svg.classList.remove("dragging");};
+ svg.addEventListener("pointerup",end);svg.addEventListener("pointercancel",end);
+ const pt=e=>{const r=svg.getBoundingClientRect(),s=Math.min(r.width,r.height);return{x:(e.clientX-r.left-(r.width-s)/2)/s*1600,y:(e.clientY-r.top-(r.height-s)/2)/s*1600};};
+ svg.addEventListener("wheel",e=>{e.preventDefault();const p=pt(e),z=Math.min(2.4,Math.max(.45,st.zoom*Math.exp(-e.deltaY*.0012)));
+  st.panX=p.x-CX-(z/st.zoom)*(p.x-CX-st.panX);st.panY=p.y-CY-(z/st.zoom)*(p.y-CY-st.panY);st.zoom=z;apply();},{passive:false});
+ const setZ=z=>{st.panX*=z/st.zoom;st.panY*=z/st.zoom;st.zoom=z;apply();};
+ function loop(){if(!st.drift){raf=null;return;}st.theta=(st.theta+.02)%360;apply();raf=requestAnimationFrame(loop);}
+ $("#cZoom").addEventListener("input",e=>setZ(+e.target.value));
+ $("#cSpreadMm").addEventListener("input",e=>{st.spread=+e.target.value;$("#oSpreadMm").textContent=st.spread;layout();});
+ $("#cLabel").addEventListener("input",e=>{st.label=+e.target.value;$("#oLabel").textContent=st.label;layout();});
+ $("#cCurve").addEventListener("input",e=>{st.curve=+e.target.value;$("#oCurve").textContent=st.curve;layout();});
+ $("#cLeaves").addEventListener("change",e=>{st.leaves=e.target.checked;layout();});
+ $("#cHooks").addEventListener("change",e=>{st.hooks=e.target.checked;layout();});
+ $("#cDrift").addEventListener("change",e=>{st.drift=e.target.checked;if(st.drift&&!raf)raf=requestAnimationFrame(loop);if(!st.drift){st.theta=0;apply();}});
+ $("#bExpand").addEventListener("click",()=>{st.open=st.open.map(()=>true);layout();toast("Expanded · విప్పబడ్డాయి");});
+ $("#bCollapse").addEventListener("click",()=>{st.open=st.open.map(()=>false);layout();toast("Folded — recall each branch");});
+ $("#bRandomMM").addEventListener("click",()=>{const b=Math.floor(Math.random()*MIND.branches.length);st.open[b]=true;
+  const l=Math.floor(Math.random()*MIND.branches[b].leaves.length);select({b,l});
+  const p=leafRefs[b][l].pos;if(p){st.panX=-st.zoom*(p.x-CX);st.panY=-st.zoom*(p.y-CY);apply();}toast("Random recall ✦");});
+ $("#bResetMM").addEventListener("click",()=>{Object.assign(st,{zoom:1,panX:0,panY:0,theta:0,spread:280,label:13,curve:45});
+  $("#cSpreadMm").value=280;$("#cLabel").value=13;$("#cCurve").value=45;$("#oSpreadMm").textContent=280;$("#oLabel").textContent=13;$("#oCurve").textContent=45;
+  st.open=st.open.map(()=>true);select(null);toast("View reset · రీసెట్");});
+ $("#bExportMM").addEventListener("click",()=>{const c=svg.cloneNode(true);c.setAttribute("xmlns",NS);
+  const bg=document.createElementNS(NS,"rect");bg.setAttribute("x",-4000);bg.setAttribute("y",-4000);bg.setAttribute("width",9600);bg.setAttribute("height",9600);bg.setAttribute("fill","#1a0d10");
+  c.insertBefore(bg,c.firstChild.nextSibling);download("indian-polity-unit10-mindmap.svg",new XMLSerializer().serializeToString(c),"image/svg+xml");toast("Mind map exported");});
+ document.addEventListener("langchange",layout);
+ build();select(null);
+})();
+
+/* ===== FLOW EXPORT + NOTES ===== */
+(()=>{
+ const NS="http://www.w3.org/2000/svg";
+ const prep=svg=>{const vb=svg.viewBox.baseVal,c=svg.cloneNode(true);
+  c.setAttribute("xmlns",NS);c.setAttribute("xmlns:xlink","http://www.w3.org/1999/xlink");
+  c.setAttribute("width",vb.width);c.setAttribute("height",vb.height);
+  c.querySelectorAll(".fnode").forEach(n=>n.classList.remove("sel"));
+  const bg=document.createElementNS(NS,"rect");bg.setAttribute("x",vb.x);bg.setAttribute("y",vb.y);
+  bg.setAttribute("width",vb.width);bg.setAttribute("height",vb.height);bg.setAttribute("fill","#1a0d10");
+  c.insertBefore(bg,c.firstChild);return {c,w:vb.width,h:vb.height};};
+ const exSVG=id=>{const s=document.getElementById(id);if(!s)return;const {c}=prep(s);
+  download(`indian-polity-unit10-${id}.svg`,new XMLSerializer().serializeToString(c),"image/svg+xml;charset=utf-8");toast("SVG saved");};
+ const exPNG=id=>{const s=document.getElementById(id);if(!s)return;const {c,w,h}=prep(s);
+  const scale=Math.min(2,Math.max(1,2400/w));
+  const url=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(c)],{type:"image/svg+xml;charset=utf-8"}));
+  const img=new Image();toast("Rendering PNG…");
+  img.onload=()=>{try{const cv=document.createElement("canvas");cv.width=Math.round(w*scale);cv.height=Math.round(h*scale);
+   const x=cv.getContext("2d");x.fillStyle="#1a0d10";x.fillRect(0,0,cv.width,cv.height);x.drawImage(img,0,0,cv.width,cv.height);
+   cv.toBlob(b=>{if(b){saveBlob(`indian-polity-unit10-${id}.png`,b);toast("PNG saved");}else{exSVG(id);toast("PNG unavailable — SVG saved");}},"image/png");
+   }catch(err){exSVG(id);toast("PNG blocked — SVG saved");}URL.revokeObjectURL(url);};
+  img.onerror=()=>{URL.revokeObjectURL(url);exSVG(id);toast("PNG failed — SVG saved");};img.src=url;};
+ $$(".fnode").forEach(g=>{g.setAttribute("tabindex","0");g.setAttribute("role","button");
+  const n=FLOW_NOTES[g.dataset.k];if(n)g.setAttribute("aria-label",n.t.e+" — "+n.y);
+  const act=()=>{if(!n)return;const svg=g.ownerSVGElement;
+   svg.querySelectorAll(".fnode").forEach(x=>x.classList.remove("sel"));g.classList.add("sel");
+   const box=document.querySelector(`[data-detail="${svg.id}"]`);
+   if(box){box.classList.add("show");box.innerHTML=`<span class="fyear">${n.y}</span><h4>${bi(n.t)}</h4><p>${bi(n.n)}</p>`;}};
+  g.addEventListener("click",act);
+  g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();act();}});});
+ $$("[data-svg]").forEach(b=>b.addEventListener("click",()=>exSVG(b.dataset.svg)));
+ $$("[data-png]").forEach(b=>b.addEventListener("click",()=>exPNG(b.dataset.png)));
+})();
+
+/* ===== LOOKUPS ===== */
+(()=>{
+ let cur=0,q="";const tabs=$("#lkTabs"),th=$("#lkTable thead"),tb=$("#lkTable tbody");
+ const rt=r=>r.map(c=>(c.e+" "+c.t).toLowerCase()).join(" ");
+ function tabsHTML(){tabs.innerHTML=TABLES.map((t,i)=>`<button type="button" role="tab" class="${i===cur?"act":""}" data-i="${i}" aria-selected="${i===cur}">${bi(t.title,true)}<span class="cnt">${t.rows.length}</span></button>`).join("");}
+ function paint(){const t=TABLES[cur];
+  th.innerHTML=`<tr>${t.cols.map(c=>`<th>${bi(c)}</th>`).join("")}</tr>`;
+  const rows=t.rows.filter(r=>!q||rt(r).includes(q));
+  tb.innerHTML=rows.length?rows.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("")
+   :`<tr><td colspan="${t.cols.length}" style="text-align:center;color:var(--dim);padding:26px">No match · ఫలితం లేదు — "${esc(q)}"</td></tr>`;
+  $("#lkCount").textContent=`${t.title.e} · ${rows.length}/${t.rows.length} rows`;
+  $("#lkNote").innerHTML=bi(t.note);tabsHTML();}
+ tabs.addEventListener("click",e=>{const b=e.target.closest("button[data-i]");if(!b)return;cur=+b.dataset.i;paint();});
+ $("#lkSearch").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();paint();});
+ $("#lkCsv").addEventListener("click",()=>{const t=TABLES[cur],qs=s=>{let v=String(s);if(/^[=+\-@\t\r]/.test(v))v="'"+v;return `"${v.replace(/"/g,'""')}"`;};
+  const rows=t.rows.filter(r=>!q||rt(r).includes(q));
+  const csv=[t.cols.map(c=>qs(c.e+" / "+c.t)).join(",")].concat(rows.map(r=>r.map(c=>qs(c.e+" / "+c.t)).join(","))).join("\n");
+  download(`indian-polity-unit10-${t.id}.csv`,"\uFEFF"+csv,"text/csv;charset=utf-8");toast("CSV downloaded");});
+ paint();
+})();
+
+/* ===== MNEMONICS ===== */
+(()=>{
+ const themes={all:B("All","అన్నీ"),core:B("Core lesson","కేంద్ర పాఠం"),seq:B("Sequence","క్రమం"),trap:B("Traps","ఉచ్చులు"),number:B("Numbers","సంఖ్యలు"),date:B("Dates","తేదీలు"),people:B("People","వ్యక్తులు")};
+ let f="all";const bar=$("#mnToolbar"),grid=$("#mnGrid");
+ function barHTML(){bar.innerHTML=Object.keys(themes).map(k=>`<button type="button" class="mn-filter ${k===f?"act":""}" data-f="${k}">${bi(themes[k],true)}</button>`).join("")
+  +`<span style="flex:1"></span><button type="button" class="btn sm ghost" id="mnHide">🙈 Hide all</button><button type="button" class="btn sm ghost" id="mnShow">👁 Show all</button><button type="button" class="btn sm ghost no-print" id="mnPrint">🖨 Print</button>`;
+  bar.querySelectorAll("[data-f]").forEach(b=>b.addEventListener("click",()=>{f=b.dataset.f;barHTML();gridHTML();}));
+  $("#mnHide").addEventListener("click",()=>{grid.querySelectorAll(".mn-card").forEach(c=>c.classList.add("testing"));toast("Recall aloud, then reveal");});
+  $("#mnShow").addEventListener("click",()=>grid.querySelectorAll(".mn-card").forEach(c=>c.classList.remove("testing")));
+  $("#mnPrint").addEventListener("click",()=>window.print());}
+ function gridHTML(){const list=MNEMONICS.map((m,i)=>({m,i})).filter(x=>f==="all"||x.m.theme===f);
+  grid.innerHTML=list.map(({m,i})=>`<div class="card mn-card rv on" style="--mc:${m.c}" data-i="${i}"><span class="mn-theme">${m.theme.toUpperCase()} · HOOK ${String(i+1).padStart(2,"0")}</span><h3>${bi(m.t)}</h3><div class="mn-hook">${bi(m.hook)}</div><ul class="mn-map">${m.map.map(r=>`<li><span class="k">${r[0]}</span><span>${bi(B(r[1],r[2]))}</span></li>`).join("")}</ul><div class="mn-reveal"><button type="button" class="btn sm" data-reveal>Tap to reveal · చూపించు</button></div><div class="mn-foot"><button type="button" class="btn sm ghost" data-test>🙈 Self-test</button><button type="button" class="btn sm ghost" data-copy>⧉ Copy</button></div></div>`).join("");}
+ grid.addEventListener("click",e=>{const c=e.target.closest(".mn-card");if(!c)return;const m=MNEMONICS[+c.dataset.i];
+  if(e.target.closest("[data-test]"))c.classList.toggle("testing");
+  else if(e.target.closest("[data-reveal]"))c.classList.remove("testing");
+  else if(e.target.closest("[data-copy]"))copyText(m.hook.e+"\n"+m.hook.t+"\n"+m.map.map(r=>r[0]+" = "+r[1]+" · "+r[2]).join("\n"),"Hook copied");});
+ barHTML();gridHTML();
+ document.addEventListener("langchange",()=>{barHTML();gridHTML();});
+})();
+
+/* ===== QUIZ ===== */
+(()=>{
+ const box=$("#quizBox"),N=QUIZ.length;let order=[],idx=0,score=0,answered=false,missed=[],state="start",shuffle=true;
+ const KEY="ipu10-best";const best=()=>Math.min(N,Math.max(0,parseInt(store.get(KEY,0),10)||0));
+ function start(){state="start";
+  box.innerHTML=`<div class="qz-start"><div class="big">🔥</div><h3>${bi(B("Unit 10 Exam Drill","యూనిట్ 10 పరీక్షా సాధన"))}</h3><p>${bi(B("18 bilingual MCQs on Fundamental Duties — Article 51A, the 42nd and 86th Amendments, and their enforceability. Instant verdicts, explanations, and a review of everything you miss.","ప్రాథమిక విధులు — ఆర్టికల్ 51ఏ, 42వ, 86వ సవరణలు, వాటి అమలుపై 18 ద్విభాషా ఎంసీక్యూలు. తక్షణ ఫలితం, వివరణలు, తప్పినవాటి సమీక్ష."))}</p><div class="qz-best">✦ BEST · ఉత్తమం: ${best()}/${N}</div><label class="qz-shuffle"><span>${bi(B("Shuffle questions","ప్రశ్నలు షఫుల్"),true)}</span><span class="sw"><input type="checkbox" id="qzShuffle" ${shuffle?"checked":""}><i></i></span></label><br><button type="button" class="btn" id="qzGo">▶ ${bi(B("Start the drill","ప్రారంభించు"),true)}</button></div>`;
+  $("#qzShuffle").addEventListener("change",e=>shuffle=e.target.checked);$("#qzGo").addEventListener("click",begin);}
+ function begin(){order=QUIZ.map((_,i)=>i);
+  if(shuffle)for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}
+  idx=0;score=0;missed=[];state="q";render();}
+ function render(){answered=false;const q=QUIZ[order[idx]];
+  box.innerHTML=`<div class="qz-top"><span class="qz-count">Q ${idx+1} / ${N}</span><span class="chip acc">${bi(q.tag,true)}</span><span class="qz-count">SCORE ${score}</span></div><div class="qz-bar"><i style="width:${idx/N*100}%"></i></div><div class="qz-q">${bi(q.q)}</div><div class="qz-opts">${q.o.map((o,i)=>`<button type="button" class="qz-opt" data-o="${i}"><span class="abc">${"ABCD"[i]}</span><span>${bi(o)}</span></button>`).join("")}</div><div class="qz-why" id="qzWhy"></div><div class="qz-nav"><button type="button" class="btn" id="qzNext" style="display:none">${bi(B(idx===N-1?"See result →":"Next →",idx===N-1?"ఫలితం →":"తదుపరి →"),true)}</button></div>`;
+  requestAnimationFrame(()=>{const b=box.querySelector(".qz-bar i");if(b)b.style.width=((idx+1)/N*100)+"%";});
+  $("#qzNext").addEventListener("click",next);}
+ function answer(i){if(state!=="q"||answered)return;answered=true;const q=QUIZ[order[idx]];
+  box.querySelectorAll(".qz-opt").forEach((b,j)=>{b.disabled=true;
+   if(j===q.a)b.classList.add("correct");else if(j===i)b.classList.add("wrong");else b.classList.add("dim");});
+  if(i===q.a)score++;else missed.push(order[idx]);
+  const w=$("#qzWhy");w.innerHTML=`<b>${i===q.a?"✔ "+bi(B("Correct!","సరైనది!"),true):"✘ "+bi(B("Not quite.","కాదు."),true)}</b><br>${bi(q.w)}`;w.classList.add("show");
+  const nx=$("#qzNext");nx.style.display="inline-flex";nx.focus();
+  box.querySelector(".qz-top .qz-count:last-child").textContent="SCORE "+score;}
+ function next(){if(!answered)return;if(idx<N-1){idx++;render();}else result();}
+ function result(){state="result";if(score>best())store.set(KEY,score);
+  const p=score/N,C=2*Math.PI*74;
+  const grade=p>=.9?B("Excellent! 🏆","అద్భుతం! 🏆"):p>=.65?B("Good progress ⭐","మంచి పురోగతి ⭐"):p>=.4?B("Keep drilling 💪","సాధన కొనసాగించు 💪"):B("Back to the lookups 📖","పట్టికలకు తిరిగి వెళ్లండి 📖");
+  box.innerHTML=`<div class="qz-result"><div class="qz-ring"><svg width="170" height="170" viewBox="0 0 170 170"><circle cx="85" cy="85" r="74" fill="none" stroke="#3a2028" stroke-width="12"/><circle id="qzArc" cx="85" cy="85" r="74" fill="none" stroke="url(#qg10)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C}" style="transition:stroke-dashoffset 1.2s cubic-bezier(.2,.7,.2,1)"/><defs><linearGradient id="qg10" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0484f"/><stop offset="1" stop-color="#e8b84b"/></linearGradient></defs></svg><div class="val">${score}<small>/${N}</small></div></div><div class="qz-grade">${bi(grade)}</div><p>${bi(B(`Best on this device: ${Math.max(score,best())}/${N}. ${missed.length?"Review your misses below, then run it again.":"Flawless — run a shuffled round to lock it in."}`,`ఉత్తమం: ${Math.max(score,best())}/${N}. ${missed.length?"కింద తప్పినవి సమీక్షించండి.":"పూర్తి స్కోరు — షఫుల్ రౌండ్ చేయండి."}`))}</p>${missed.length?`<div class="qz-review">${missed.map(mi=>{const q=QUIZ[mi];return `<div class="qz-rev"><div>${bi(q.q)}</div><div class="ans">✔ ${bi(q.o[q.a])}</div></div>`;}).join("")}</div>`:""}<div class="qz-actions"><button type="button" class="btn" id="qzAgain">↻ ${bi(B("Restart","మళ్లీ"),true)}</button><a class="btn ghost" href="#console">${bi(B("Back to the Torch","దివ్వెకు"),true)}</a></div></div>`;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{const a=$("#qzArc");if(a)a.style.strokeDashoffset=C*(1-p);}));
+  $("#qzAgain").addEventListener("click",begin);}
+ box.addEventListener("click",e=>{const b=e.target.closest(".qz-opt");if(b)answer(+b.dataset.o);});
+ document.addEventListener("keydown",e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;if(e.target&&typeof e.target.matches==="function"&&e.target.matches("input,textarea,select"))return;
+  if(state==="q"){if(["1","2","3","4"].includes(e.key))answer(+e.key-1);
+   else if(e.key==="Enter"&&answered){e.preventDefault();next();}}});
+ start();
+})();
+
+/* ===== AMBIENT & CHROME ===== */
+(()=>{
+ const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ if(!reduce){const f=$("#sparkField"),cols=["#e0484f","#ff8a3c","#e8b84b","#2fbfa8","#9d6fe0","#5b8fd9"];
+  for(let i=0;i<20;i++){const p=document.createElement("i");p.className="spark";const s=3+Math.random()*6;
+   p.style.cssText=`left:${Math.random()*100}%;width:${s}px;height:${s}px;background:${cols[i%6]};box-shadow:0 0 8px ${cols[i%6]};animation-duration:${15+Math.random()*15}s;animation-delay:${-Math.random()*25}s;opacity:${.2+Math.random()*.35}`;f.appendChild(p);}}
+ const rv=$$(".rv");
+ if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("on");io.unobserve(en.target);}}),{threshold:.1});rv.forEach(e=>io.observe(e));}
+ else rv.forEach(e=>e.classList.add("on"));
+ const links=$$("#mainNav a"),secs=links.map(a=>$(a.getAttribute("href")));
+ if("IntersectionObserver" in window){const spy=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle("act",a.getAttribute("href")==="#"+en.target.id));});},{rootMargin:"-38% 0px -55% 0px"});secs.forEach(s=>s&&spy.observe(s));}
+ const head=$("#siteHead"),prog=$("#readProgress"),top=$("#toTop"),art=$("#heroArt svg"),wm=$("#heroWm");let tick=false;
+ function onScroll(){if(tick)return;tick=true;requestAnimationFrame(()=>{const y=scrollY,max=document.documentElement.scrollHeight-innerHeight;
+  prog.style.width=(max>0?y/max*100:0)+"%";head.classList.toggle("scrolled",y>10);top.classList.toggle("show",y>700);
+  if(!reduce&&y<innerHeight*1.2){if(art)art.style.transform=`translateY(${y*.08}px)`;if(wm)wm.style.transform=`translateY(${y*.05}px)`;}tick=false;});}
+ addEventListener("scroll",onScroll,{passive:true});onScroll();
+ top.addEventListener("click",()=>scrollTo({top:0,behavior:reduce?"auto":"smooth"}));
+ document.addEventListener("keydown",e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;if(e.target&&typeof e.target.matches==="function"&&e.target.matches("input,textarea,select"))return;
+  if(e.key.toLowerCase()==="l"){const seq=["both","en","te"],c=document.body.dataset.lang;setLang(seq[(seq.indexOf(c)+1)%3]);toast("Language · భాష: "+document.body.dataset.lang.toUpperCase());}});
+ addEventListener("beforeunload",()=>{try{Torch.stop();}catch(e){}});
+})();
+</script>
+</body>
+</html>
